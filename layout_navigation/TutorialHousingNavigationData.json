@@ -1,0 +1,146 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 3301264752356766230
+  },
+  "m_Name": "TutorialHousingNavigationData",
+  "NavigationDataList": [
+    {
+      "_navigationName": "チェストかベッドを置いてみよう",
+      "_targetFixtureId": 141,
+      "_isMultiPutNavigation": 0,
+      "_isNoAnimation": 0,
+      "_dragStartGuideId": 0,
+      "_dragEndGuideId": 1,
+      "_navigationGroupId": 1,
+      "_cameraPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "_fixturePutPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "_cameraYaw": 180.0,
+      "_targetSectionId": 5,
+      "_targetSequenceId": 0
+    },
+    {
+      "_navigationName": "チェストかベッドを置いてみよう",
+      "_targetFixtureId": 140,
+      "_isMultiPutNavigation": 0,
+      "_isNoAnimation": 0,
+      "_dragStartGuideId": 0,
+      "_dragEndGuideId": 2,
+      "_navigationGroupId": 1,
+      "_cameraPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "_fixturePutPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "_cameraYaw": 180.0,
+      "_targetSectionId": 5,
+      "_targetSequenceId": 0
+    },
+    {
+      "_navigationName": "道柵を置いてみよう",
+      "_targetFixtureId": 114,
+      "_isMultiPutNavigation": 1,
+      "_isNoAnimation": 0,
+      "_dragStartGuideId": 6,
+      "_dragEndGuideId": 9,
+      "_navigationGroupId": 2,
+      "_cameraPosition": {
+        "x": 1.149999976158142,
+        "y": 0.0,
+        "z": -1.0
+      },
+      "_fixturePutPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "_cameraYaw": 0.0,
+      "_targetSectionId": 15,
+      "_targetSequenceId": 0
+    },
+    {
+      "_navigationName": "道柵を置いてみよう",
+      "_targetFixtureId": 111,
+      "_isMultiPutNavigation": 1,
+      "_isNoAnimation": 0,
+      "_dragStartGuideId": 14,
+      "_dragEndGuideId": 22,
+      "_navigationGroupId": 2,
+      "_cameraPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "_fixturePutPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "_cameraYaw": 0.0,
+      "_targetSectionId": 15,
+      "_targetSequenceId": 0
+    },
+    {
+      "_navigationName": "タイヤを置いてみよう",
+      "_targetFixtureId": 189,
+      "_isMultiPutNavigation": 0,
+      "_isNoAnimation": 1,
+      "_dragStartGuideId": 0,
+      "_dragEndGuideId": 0,
+      "_navigationGroupId": 3,
+      "_cameraPosition": {
+        "x": 1.149999976158142,
+        "y": 0.0,
+        "z": -2.0
+      },
+      "_fixturePutPosition": {
+        "x": 1.0,
+        "y": 0.0,
+        "z": -2.0
+      },
+      "_cameraYaw": 0.0,
+      "_targetSectionId": 7,
+      "_targetSequenceId": 0
+    },
+    {
+      "_navigationName": "ベンチを置いてみよう",
+      "_targetFixtureId": 193,
+      "_isMultiPutNavigation": 0,
+      "_isNoAnimation": 1,
+      "_dragStartGuideId": 0,
+      "_dragEndGuideId": 0,
+      "_navigationGroupId": 3,
+      "_cameraPosition": {
+        "x": 1.149999976158142,
+        "y": 0.0,
+        "z": -2.0
+      },
+      "_fixturePutPosition": {
+        "x": 1.0,
+        "y": 0.0,
+        "z": -2.0
+      },
+      "_cameraYaw": 0.0,
+      "_targetSectionId": 7,
+      "_targetSequenceId": 0
+    }
+  ]
+}

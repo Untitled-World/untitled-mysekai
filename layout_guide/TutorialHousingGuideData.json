@@ -1,0 +1,500 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -8905366093751993954
+  },
+  "m_Name": "TutorialHousingGuideData",
+  "GuideDataList": [
+    {
+      "_fixtureName": "ベッド",
+      "_guideId": 1,
+      "_fixtureId": 141,
+      "_textureId": 1,
+      "_siteId": 2,
+      "_position": {
+        "_x": -7,
+        "_y": 0,
+        "_z": -4
+      },
+      "_rotation": 2,
+      "_fencePreviewSet": 0,
+      "_canReverse": 0,
+      "_canAllDirection": 0,
+      "_targetSectionId": 5,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "チェスト",
+      "_guideId": 2,
+      "_fixtureId": 140,
+      "_textureId": 1,
+      "_siteId": 2,
+      "_position": {
+        "_x": -4,
+        "_y": 0,
+        "_z": -6
+      },
+      "_rotation": 2,
+      "_fencePreviewSet": 0,
+      "_canReverse": 0,
+      "_canAllDirection": 0,
+      "_targetSectionId": 5,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "タイヤ",
+      "_guideId": 3,
+      "_fixtureId": 193,
+      "_textureId": 1,
+      "_siteId": 1,
+      "_position": {
+        "_x": 8,
+        "_y": 0,
+        "_z": -10
+      },
+      "_rotation": 0,
+      "_fencePreviewSet": 0,
+      "_canReverse": 1,
+      "_canAllDirection": 0,
+      "_targetSectionId": 7,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "タイヤ",
+      "_guideId": 4,
+      "_fixtureId": 193,
+      "_textureId": 1,
+      "_siteId": 1,
+      "_position": {
+        "_x": 8,
+        "_y": 0,
+        "_z": -13
+      },
+      "_rotation": 0,
+      "_fencePreviewSet": 0,
+      "_canReverse": 1,
+      "_canAllDirection": 0,
+      "_targetSectionId": 7,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "ベンチ",
+      "_guideId": 5,
+      "_fixtureId": 189,
+      "_textureId": 1,
+      "_siteId": 1,
+      "_position": {
+        "_x": 12,
+        "_y": 0,
+        "_z": -12
+      },
+      "_rotation": 1,
+      "_fencePreviewSet": 0,
+      "_canReverse": 0,
+      "_canAllDirection": 0,
+      "_targetSectionId": 7,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "柵",
+      "_guideId": 6,
+      "_fixtureId": 114,
+      "_textureId": 1,
+      "_siteId": 1,
+      "_position": {
+        "_x": 7,
+        "_y": 0,
+        "_z": -6
+      },
+      "_rotation": 0,
+      "_fencePreviewSet": 1,
+      "_canReverse": 0,
+      "_canAllDirection": 1,
+      "_targetSectionId": 15,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "柵",
+      "_guideId": 7,
+      "_fixtureId": 114,
+      "_textureId": 1,
+      "_siteId": 1,
+      "_position": {
+        "_x": 9,
+        "_y": 0,
+        "_z": -6
+      },
+      "_rotation": 0,
+      "_fencePreviewSet": 0,
+      "_canReverse": 0,
+      "_canAllDirection": 1,
+      "_targetSectionId": 15,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "柵",
+      "_guideId": 8,
+      "_fixtureId": 114,
+      "_textureId": 1,
+      "_siteId": 1,
+      "_position": {
+        "_x": 11,
+        "_y": 0,
+        "_z": -6
+      },
+      "_rotation": 0,
+      "_fencePreviewSet": 0,
+      "_canReverse": 0,
+      "_canAllDirection": 1,
+      "_targetSectionId": 15,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "柵",
+      "_guideId": 9,
+      "_fixtureId": 114,
+      "_textureId": 1,
+      "_siteId": 1,
+      "_position": {
+        "_x": 13,
+        "_y": 0,
+        "_z": -6
+      },
+      "_rotation": 0,
+      "_fencePreviewSet": 2,
+      "_canReverse": 0,
+      "_canAllDirection": 1,
+      "_targetSectionId": 15,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "柵",
+      "_guideId": 10,
+      "_fixtureId": 114,
+      "_textureId": 1,
+      "_siteId": 1,
+      "_position": {
+        "_x": 4,
+        "_y": 0,
+        "_z": -9
+      },
+      "_rotation": 3,
+      "_fencePreviewSet": 3,
+      "_canReverse": 0,
+      "_canAllDirection": 1,
+      "_targetSectionId": 15,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "柵",
+      "_guideId": 11,
+      "_fixtureId": 114,
+      "_textureId": 1,
+      "_siteId": 1,
+      "_position": {
+        "_x": 4,
+        "_y": 0,
+        "_z": -11
+      },
+      "_rotation": 3,
+      "_fencePreviewSet": 0,
+      "_canReverse": 0,
+      "_canAllDirection": 1,
+      "_targetSectionId": 15,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "柵",
+      "_guideId": 12,
+      "_fixtureId": 114,
+      "_textureId": 1,
+      "_siteId": 1,
+      "_position": {
+        "_x": 4,
+        "_y": 0,
+        "_z": -13
+      },
+      "_rotation": 3,
+      "_fencePreviewSet": 0,
+      "_canReverse": 0,
+      "_canAllDirection": 1,
+      "_targetSectionId": 15,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "柵",
+      "_guideId": 13,
+      "_fixtureId": 114,
+      "_textureId": 1,
+      "_siteId": 1,
+      "_position": {
+        "_x": 4,
+        "_y": 0,
+        "_z": -15
+      },
+      "_rotation": 3,
+      "_fencePreviewSet": 4,
+      "_canReverse": 0,
+      "_canAllDirection": 1,
+      "_targetSectionId": 15,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "道",
+      "_guideId": 14,
+      "_fixtureId": 111,
+      "_textureId": 1,
+      "_siteId": 1,
+      "_position": {
+        "_x": -8,
+        "_y": 0,
+        "_z": -2
+      },
+      "_rotation": 0,
+      "_fencePreviewSet": 0,
+      "_canReverse": 0,
+      "_canAllDirection": 1,
+      "_targetSectionId": 15,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "道",
+      "_guideId": 15,
+      "_fixtureId": 111,
+      "_textureId": 1,
+      "_siteId": 1,
+      "_position": {
+        "_x": -6,
+        "_y": 0,
+        "_z": -2
+      },
+      "_rotation": 0,
+      "_fencePreviewSet": 0,
+      "_canReverse": 0,
+      "_canAllDirection": 1,
+      "_targetSectionId": 15,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "道",
+      "_guideId": 16,
+      "_fixtureId": 111,
+      "_textureId": 1,
+      "_siteId": 1,
+      "_position": {
+        "_x": -4,
+        "_y": 0,
+        "_z": -2
+      },
+      "_rotation": 0,
+      "_fencePreviewSet": 0,
+      "_canReverse": 0,
+      "_canAllDirection": 1,
+      "_targetSectionId": 15,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "道",
+      "_guideId": 17,
+      "_fixtureId": 111,
+      "_textureId": 1,
+      "_siteId": 1,
+      "_position": {
+        "_x": -2,
+        "_y": 0,
+        "_z": -2
+      },
+      "_rotation": 0,
+      "_fencePreviewSet": 0,
+      "_canReverse": 0,
+      "_canAllDirection": 1,
+      "_targetSectionId": 15,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "道",
+      "_guideId": 18,
+      "_fixtureId": 111,
+      "_textureId": 1,
+      "_siteId": 1,
+      "_position": {
+        "_x": 0,
+        "_y": 0,
+        "_z": -2
+      },
+      "_rotation": 0,
+      "_fencePreviewSet": 0,
+      "_canReverse": 0,
+      "_canAllDirection": 1,
+      "_targetSectionId": 15,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "道",
+      "_guideId": 19,
+      "_fixtureId": 111,
+      "_textureId": 1,
+      "_siteId": 1,
+      "_position": {
+        "_x": 2,
+        "_y": 0,
+        "_z": -2
+      },
+      "_rotation": 0,
+      "_fencePreviewSet": 0,
+      "_canReverse": 0,
+      "_canAllDirection": 1,
+      "_targetSectionId": 15,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "道",
+      "_guideId": 20,
+      "_fixtureId": 111,
+      "_textureId": 1,
+      "_siteId": 1,
+      "_position": {
+        "_x": 4,
+        "_y": 0,
+        "_z": -2
+      },
+      "_rotation": 0,
+      "_fencePreviewSet": 0,
+      "_canReverse": 0,
+      "_canAllDirection": 1,
+      "_targetSectionId": 15,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "道",
+      "_guideId": 21,
+      "_fixtureId": 111,
+      "_textureId": 1,
+      "_siteId": 1,
+      "_position": {
+        "_x": 6,
+        "_y": 0,
+        "_z": -2
+      },
+      "_rotation": 0,
+      "_fencePreviewSet": 0,
+      "_canReverse": 0,
+      "_canAllDirection": 1,
+      "_targetSectionId": 15,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "道",
+      "_guideId": 22,
+      "_fixtureId": 111,
+      "_textureId": 1,
+      "_siteId": 1,
+      "_position": {
+        "_x": 8,
+        "_y": 0,
+        "_z": -2
+      },
+      "_rotation": 0,
+      "_fencePreviewSet": 0,
+      "_canReverse": 0,
+      "_canAllDirection": 1,
+      "_targetSectionId": 15,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "道",
+      "_guideId": 23,
+      "_fixtureId": 111,
+      "_textureId": 1,
+      "_siteId": 1,
+      "_position": {
+        "_x": 8,
+        "_y": 0,
+        "_z": 0
+      },
+      "_rotation": 0,
+      "_fencePreviewSet": 0,
+      "_canReverse": 0,
+      "_canAllDirection": 1,
+      "_targetSectionId": 15,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "道",
+      "_guideId": 24,
+      "_fixtureId": 111,
+      "_textureId": 1,
+      "_siteId": 1,
+      "_position": {
+        "_x": 8,
+        "_y": 0,
+        "_z": 2
+      },
+      "_rotation": 0,
+      "_fencePreviewSet": 0,
+      "_canReverse": 0,
+      "_canAllDirection": 1,
+      "_targetSectionId": 15,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "道",
+      "_guideId": 25,
+      "_fixtureId": 111,
+      "_textureId": 1,
+      "_siteId": 1,
+      "_position": {
+        "_x": 8,
+        "_y": 0,
+        "_z": 4
+      },
+      "_rotation": 0,
+      "_fencePreviewSet": 0,
+      "_canReverse": 0,
+      "_canAllDirection": 1,
+      "_targetSectionId": 15,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "道",
+      "_guideId": 26,
+      "_fixtureId": 111,
+      "_textureId": 1,
+      "_siteId": 1,
+      "_position": {
+        "_x": 8,
+        "_y": 0,
+        "_z": 6
+      },
+      "_rotation": 0,
+      "_fencePreviewSet": 0,
+      "_canReverse": 0,
+      "_canAllDirection": 1,
+      "_targetSectionId": 15,
+      "_targetSequenceId": 0
+    },
+    {
+      "_fixtureName": "道",
+      "_guideId": 27,
+      "_fixtureId": 111,
+      "_textureId": 1,
+      "_siteId": 1,
+      "_position": {
+        "_x": 8,
+        "_y": 0,
+        "_z": 8
+      },
+      "_rotation": 0,
+      "_fencePreviewSet": 0,
+      "_canReverse": 0,
+      "_canAllDirection": 1,
+      "_targetSectionId": 15,
+      "_targetSequenceId": 0
+    }
+  ]
+}
