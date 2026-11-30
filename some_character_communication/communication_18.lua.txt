@@ -1,0 +1,77 @@
+-- 複数人行動 : まふゆ
+
+while enable_communication() do
+
+    change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip01)
+    change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_01, 0)
+    wait_time(3.5)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip03)
+    wait_time(0.1)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip01)
+    wait_time(0.1)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip03)
+    wait_time(0.2)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip01)
+    wait_time(0.1)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip03)
+    wait_time(0.1)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip01)
+    
+    wait_time(4)
+    
+    
+    change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_07, 0)
+    change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip01)
+    wait_time(2)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip03)
+    wait_time(0.1)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip01)
+    wait_time(0.1)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip03)
+    wait_time(0.2)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip01)
+    wait_time(0.1)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip03)
+    wait_time(0.1)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip01)
+    wait_time(0.1)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip03)
+    wait_time(0.1)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip01)
+    
+    wait_time(3)
+    
+    
+    change_animation(Characters.Mafuyu, Motions.w_silent_nod_06, 0)
+    change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip01)
+    wait_time(0.1)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip03)
+    wait_time(0.1)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip01)
+    wait_time(0.1)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip03)
+    wait_time(0.2)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip01)
+    wait_time(0.1)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip03)
+    wait_time(0.1)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip01)
+    wait_time(3)
+    
+    change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_03, 0)
+    change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+    wait_time(0.1)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip03)
+    wait_time(0.1)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip01)
+    wait_time(0.1)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip03)
+    wait_time(0.2)
+    change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip01)
+    wait_time(3)
+    
+  
+    end
