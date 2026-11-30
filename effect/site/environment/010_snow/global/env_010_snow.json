@@ -1,0 +1,124 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -1301693985249312792
+  },
+  "m_Name": "env_010_snow",
+  "description": "雪",
+  "rendererType": 0,
+  "_gridColorKey": "1_Dark",
+  "_emissionType": 1,
+  "lightSettings": {
+    "characterDirectionalLightColor": {
+      "r": 0.9811320900917053,
+      "g": 0.8561765551567078,
+      "b": 0.8561765551567078,
+      "a": 1.0
+    },
+    "characterShadeSkinColor": {
+      "r": 1.0,
+      "g": 0.8920000195503235,
+      "b": 0.9136000275611877,
+      "a": 1.0
+    },
+    "characterBodyShadeColor": {
+      "r": 0.8726415038108826,
+      "g": 0.9374000430107117,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "phenomenaDirectionalLightColor": {
+      "r": 0.8296101689338684,
+      "g": 0.9382760524749756,
+      "b": 0.9716981053352356,
+      "a": 1.0
+    },
+    "phenomenaShadeColor": {
+      "r": 0.8306336998939514,
+      "g": 0.8355089426040649,
+      "b": 0.9622641801834106,
+      "a": 1.0
+    },
+    "angleXZ": 75.0,
+    "angleY": 54.0,
+    "_homeSiteLightAngleData": {
+      "_isActive": 0,
+      "_angleXZ": 0.0,
+      "_angleY": 55.0
+    },
+    "dropShadowColor1": {
+      "r": 0.7688679099082947,
+      "g": 0.9006537199020386,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "dropShadowColor2": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.686274528503418
+    },
+    "dropShadowEdgeSmoothness": 1.0
+  },
+  "cloudSettings": {
+    "cloudShadowTexture": {
+      "m_FileID": 4,
+      "m_PathID": 5131717877764442520
+    },
+    "cloudShadowOpacity": 0.699999988079071,
+    "cloudShadowTextureSize": 0.4480000138282776,
+    "cloudScrollVelocity": {
+      "x": 1.0,
+      "y": 0.0
+    },
+    "cloudScrollSpeed": 0.4429999887943268
+  },
+  "globalCharacterSettings": {
+    "outlineWidth": 0.001500000013038516,
+    "outlineDepthOffset": 0.0,
+    "outlineWidthMaxRate": 1.0,
+    "outlineWidthMinRate": 1.0,
+    "outlineColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+    }
+  },
+  "globalFixtureSettings": {
+    "_outlineWidth": 0.0,
+    "_outlineDepthOffset": 0.0,
+    "_outlineWidthMaxRate": 1.0,
+    "_outlineWidthMinRate": 1.0,
+    "_outlineColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+    }
+  },
+  "globalWindSettingsData": {
+    "windSpeed": 2.0,
+    "windColor": {
+      "r": 0.9861931204795837,
+      "g": 1.0,
+      "b": 0.6289308071136475,
+      "a": 0.27450981736183167
+    },
+    "vertexWaveAnimationAmount": 0.009999999776482582,
+    "vertexWaveExponent": 2.0,
+    "vertexRandomAnimationAmount": 0.10000000149011612,
+    "vertexRandomAnimationSpeed": 0.05000000074505806,
+    "windWaveDistortionAmount": 0.3499999940395355,
+    "windWaveDistortionFrequency": 1.0,
+    "windNoiseTexture": {
+      "m_FileID": 5,
+      "m_PathID": -7101463081304845130
+    }
+  }
+}
