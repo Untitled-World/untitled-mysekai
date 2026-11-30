@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_013bubble_009_000
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_013bubble_009_000_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_nod_02, 0)
+text("すごいな、こんな素敵な景色まで見れちゃうなんて！")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_013bubble_009_000_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_04r, 0)
+text("この浮いてるの、シャボン玉だよね？\nせっかくの景色だし、なるべく消えずに飛んでてほしいね")
+wait_click()
+
+-- 

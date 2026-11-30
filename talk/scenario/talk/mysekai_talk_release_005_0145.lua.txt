@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_005_0145
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.6)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0145_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_joy_01, 0)
+text("のどかだなぁ……。\n……風も気持ちよくて、寝ちゃいそう……")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0145_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal01)
+emoticon(Characters.Minori, Emoticons.emo_zzz_loop)
+change_animation(Characters.Minori, Motions.w_silent_joy_02, 0,0.4)
+text("すー……すー……")
+wait_click()
+
+

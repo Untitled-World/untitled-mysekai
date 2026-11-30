@@ -1,0 +1,50 @@
+﻿-- シナリオID : mysekai_talk_release_012_0054
+
+
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0054_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile02)
+change_animation(Characters.Toya, Motions.m_smart_joy_01, 0)
+text("……ふふっ")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0054_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.hohoemi)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile03)
+change_animation(Characters.Toya, Motions.m_smart_nod_01, 0)
+text("……すまない。小さい頃からお世話になっている先輩のことを\nまた思い出してしまったんだ")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0054_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_tilthead_02r, 0)
+text("木馬はペガサスマンだったあの人にとって愛馬で、\nいろいろな敵を一緒にやっつけていたなと……")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0054_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile03)
+change_animation(Characters.Toya, Motions.m_normal_tilthead_02r, 0)
+text("遊ぶ時はだいたい先輩達が一緒だったからな。\n昔を思い出すと、どうしても真っ先に浮かんでしまうんだ")
+wait_click()
+
+

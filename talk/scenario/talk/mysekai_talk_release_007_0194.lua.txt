@@ -1,0 +1,20 @@
+﻿-- シナリオID : mysekai_talk_release_007_0194
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0194_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal)
+change_npc_eye(Characters.Airi, EyePresets.sparkling,0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_adult_joy_01, 0)
+text("すごいわね……。\nこんなの、おとぎ話の世界にしかないと思ってたわ……")
+wait_click()
+
+

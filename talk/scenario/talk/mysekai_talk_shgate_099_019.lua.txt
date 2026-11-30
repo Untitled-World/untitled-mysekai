@@ -1,0 +1,62 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_019
+
+-- look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Saki, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_019_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal, 0)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,0)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_04l, 0)
+text("こはねちゃんって、ここでは何してることが多いの？")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_shgate_099_019_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal, 0)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01,0)
+change_animation(Characters.Kohane, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Kohane, Motions.w_silent_joy_13, 4.6)
+text("お散歩したり、のんびりしたり……。\nあとは、写真を撮らせてもらったりもするよ")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_019_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile, 0)
+change_npc_eye(Characters.Saki, EyePresets.normal, 5)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,0)
+change_animation(Characters.Saki, Motions.w_normal_tilthead_05, 0)
+change_animation(Characters.Saki, Motions.w_normal_nod_03, 5)
+text("写真か〜！　たしかに、撮りたくなっちゃうかも。\nこのセカイ、いろんなものがあるもんね！")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_019_04_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal, 0)
+change_npc_eye(Characters.Saki, EyePresets.smile, 4.2)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,0)
+change_animation(Characters.Saki, Motions.w_normal_understand_01, 0)
+change_animation(Characters.Saki, Motions.w_cute_fun_01, 4.2)
+emoticon(Characters.Saki,Emoticons.emo_hirameki, 0.7,2)
+text("そうだ！　あとで、アタシとも記念撮影しようよ♪\nこのセカイでバッタリ会った記念！")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_shgate_099_019_05_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile, 0)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01,0)
+change_animation(Characters.Kohane, Motions.w_adult_nod_02, 0)
+text("うん！\nどこで撮るのがいいか、一緒に見にいこっか")
+wait_click()

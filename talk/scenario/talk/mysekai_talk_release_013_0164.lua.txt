@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_013_0164
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0164_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+text("寧々が役者として実力をつけていく姿を見ると、\nオレも負けていられないと思うのだ")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0164_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("やはり、同じように世界で活躍することを目指しているからな。\n意識するのも当然のことだろう")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0164_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_joy_01, 0)
+text("寧々はどう思っているかはわからんが……\nオレは、仲間でありライバルだと思っている！\nこれからも、互いに高め合って実力をつけていきたいものだ！")
+wait_click()
+
+

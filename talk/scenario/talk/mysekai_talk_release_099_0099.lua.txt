@@ -1,0 +1,47 @@
+﻿-- シナリオID : mysekai_talk_release_099_0099
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_57_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+text("こはね、なんか嬉しそうだね")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0099_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+text("ふふ。実は、ここに来る前にちょっとだけ\nパール伯爵のお世話をしてきたの")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0099_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+text("エサをあげた後、\nケースが少し汚れてたからそこだけ拭いたんだけど、\nその時、伯爵が私の手にすり寄ってきてくれて！")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.smile)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+text("『ありがとう』って言いたかったのかもね")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0099_05_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+text("うん。そうだったら嬉しいな")
+wait_click()
+
+

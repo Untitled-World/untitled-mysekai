@@ -1,0 +1,54 @@
+-- シナリオID : mysekai_talk_egg_042_001
+
+-- look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_fixture(Characters.LonLuka)
+look_at_to_npc(837,Characters.LonLuka, 0.5)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_48_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_nod_01, 0)
+text("みみっちから話は聞いていたけど、\n本当に睡眠学習装置を使っているのね")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_11_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_nod_02")
+text("はい。向こうに戻った後ちょっと改良を加えて、\nここに来られるように設定し直したんです")
+wait_click()
+
+-- 
+
+label("まめっち")
+change_fixture_character_eye(837, EyePresets.egg1_smile_sad)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile02)
+change_fixture_timeline(837, "tl_egg1_tilthead_02")
+text("なので、もう睡眠学習の機能はないんですけど……")
+wait_click()
+
+--
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.smile)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_02l, 0)
+text("じゃあ、装置の名前も\n今の機能に合わせたものにするのはどうかしら？")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_12_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_nod_01")
+text("たしかにそうですね！\nんー、どんな名前がいいでしょうか")
+wait_click()
+
+-- 

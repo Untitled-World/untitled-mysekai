@@ -1,0 +1,64 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_116
+
+-- look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shgate_099_116_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01,0)
+change_animation(Characters.Mizuki, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Mizuki, Motions.w_silent_joy_13, 4)
+text("……ボクさ、ちょっと心配だったんだよね。\nまふゆがここに来れなくなっちゃうんじゃないかって")
+wait_click()
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shgate_099_116_02_020", Characters.Mizuki)
+look_at_body(Characters.Mizuki, Characters.Mafuyu, 0.5)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Mizuki, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01,0)
+change_animation(Characters.Mizuki, Motions.w_adult_tilthead_03l, 0)
+text("でも……なんか大丈夫そう？")
+wait_time_on_auto_mode(1.5)
+look_at_body(Characters.Mafuyu, Characters.Mizuki, 0.5)
+wait_click()
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_shgate_099_116_03_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal, 0)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01,0)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_03, 0)
+text("うん。みんな、それなりに知ってる人だからかな")
+wait_click()
+-- この子＝ユーザー
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shgate_099_116_04_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal, 0)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal, 0.8)
+change_npc_eye(Characters.Mizuki, EyePresets.hohoemi, 1.2)
+change_npc_eye(Characters.Mizuki, EyePresets.close_angry, 1.6)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_angry, 1.9)
+change_npc_eye(Characters.Mizuki, EyePresets.smile_angry, 4.8)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01,0)
+change_animation(Characters.Mizuki, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Mizuki, Motions.w_silent_joy_05, 4.4)
+text("そっか……。けど、なんかあったらすぐ教えてよ。\nボクも、この子もいるしさ！")
+wait_click()
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_shgate_099_116_05_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_04, 0)
+text("わかった")
+wait_click()

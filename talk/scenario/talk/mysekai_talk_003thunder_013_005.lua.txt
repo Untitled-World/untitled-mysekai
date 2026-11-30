@@ -1,0 +1,15 @@
+-- シナリオID : mysekai_talk_003thunder_013_005
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_003thunder_013_005_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_cool_nod_02, 0)
+text("こんなにも立派な池と橋があるとは！\nまるで日本庭園だな")
+wait_click()
+
+-- 

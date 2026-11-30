@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_tutorial_016_003
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_tutorial_016_003_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_nod_03l, 0)
+text("やあ、いい遊び場が出来たね")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_tutorial_016_003_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.smile,2.7)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03)
+change_animation(Characters.Rui, Motions.m_smart_tilthead_02l, 0)
+text("あのレイアウトも、君が考えたのかい？\nフフ、素晴らしいセンスだね")
+wait_click()

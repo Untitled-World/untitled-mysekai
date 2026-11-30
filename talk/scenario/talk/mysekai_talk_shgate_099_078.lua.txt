@@ -1,0 +1,50 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_078
+
+-- look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+-- ユーザーに
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_shgate_099_078_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal, 0)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.normal01,0)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_04r, 0)
+emoticon(Characters.Kohane,Emoticons.emo_hatena, 0,1.7)
+text("ねえ、アメリカのお菓子って食べたことある？")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_shgate_099_078_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal, 0)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,0)
+change_animation(Characters.Toya, Motions.m_adult_nod_02r, 0)
+text("味も見た目も、日本のものとはずいぶん違うんだ")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_shgate_099_078_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal, 0)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01,0)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.Kohane, Motions.w_silent_joy_13, 4.7)
+text("キャンディとかグミだけじゃなくて、\nポップコーンにも色がついてるんだよ。\n水色とか、ピンクとか")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_shgate_099_078_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal, 0)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,0)
+change_animation(Characters.Toya, Motions.m_adult_tilthead_02r, 0)
+change_animation(Characters.Toya, Motions.m_smart_nod_01, 3.4)
+text("綺麗な色で、見ているだけで面白いな。\nもし君が興味があれば、また見かけた時に買ってこよう")
+wait_click()

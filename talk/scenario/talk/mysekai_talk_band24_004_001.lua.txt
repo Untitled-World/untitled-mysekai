@@ -1,0 +1,50 @@
+-- シナリオID : mysekai_talk_band24_004_001
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_band24_004_001_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_02, 0)
+text("……あのさ、君には憧れの人っている？")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_band24_004_001_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Shiho, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_cool_nod_01, 0)
+text("私はいるよ。\nベースを始めるきっかけをくれた人なんだけど")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_band24_004_001_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_03l, 0)
+change_animation(Characters.Shiho, Motions.w_adult_nod_02, 4.4)
+text("この前、テレビ番組に出演した時に\nその人とセッションする機会があったんだ")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_band24_004_001_04_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.hohoemi,4.6)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_03r, 0)
+change_animation(Characters.Shiho, Motions.w_silent_joy_13, 5.5)
+text("憧れの人に、私の音がちゃんと届いてるのがわかって……\n本当に嬉しかったな")
+wait_click()
+
+-- 

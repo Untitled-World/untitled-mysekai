@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_halloween2026_013_002
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_halloween2026_013_002_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_joy_03, 0)
+text("おお！　これはなんともカッコイイな！\nここで眠れば、吸血鬼の気分を味わえそうだ")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_halloween2026_013_002_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_01, 0)
+text("役作りをすることがあれば、ぜひ借りたいものだな")
+wait_click()
+
+-- 

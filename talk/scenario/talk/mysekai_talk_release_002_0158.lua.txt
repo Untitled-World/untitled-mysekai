@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_002_0158
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.6)
+look_at_body(Characters.Saki, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0158_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 0)
+text("アタシの部屋は、お星さまがいっぱいなんだよ！\n小さい頃、お兄ちゃんやみんなと一緒に貼ったんだ")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0158_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+emoticon(Characters.Saki,Emoticons.emo_kirakira)
+change_animation(Characters.Saki, Motions.w_cute_joy_02, 0)
+text("だから、いつでも星空を見ることができるんだよ！\n……えへへ、羨ましいでしょ〜♪")
+wait_click()
+
+
+

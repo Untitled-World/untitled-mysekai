@@ -1,0 +1,61 @@
+﻿-- シナリオID : mysekai_talk_release_099_0031
+
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0031_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.sparkling, 0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal04)
+text("は、遥ちゃんすごい……！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0031_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+text("わたしも、遥ちゃんみたいに\nできるようになりたいなあ")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_099_0031_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+text("焦らなくて大丈夫だよ。\nここのダンベルは、\n私がいつも使ってるものより負荷が軽いだけだし")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_099_0031_04_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+text("筋トレは自分に合わせてやるのが一番だから、\nみのりはみのりのペースでね")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0031_05_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.sparkling, 0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+text("遥ちゃん……！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0031_06_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+text("ありがとう！\n出来ることから、がんばってみる！")
+wait_click()
+
+

@@ -1,0 +1,67 @@
+-- シナリオID : mysekai_talk_egg_009_002
+
+-- look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_fixture(Characters.Kohane)
+look_at_to_npc(838,Characters.Kohane, 0.5)
+change_fixture_timeline(838, "tl_egg2_idle_02")
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_egg_009_002_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_03r, 0)
+text("……それじゃあくちぱっちも\nめめっちやみんなと同じ学校に通ってるんだね")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_egg_009_002_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile_sad)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_03l, 0)
+text("私、チームでひとりだけ学校違うから、\n一緒に通えるのちょっと羨ましいな")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+fixture_voice("partvoice_15_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_normal)
+change_fixture_timeline(838, "tl_egg2_talk_01")
+change_fixture_timeline(838, "tl_egg2_idle_02",5.0)
+text("でも、４人はとっても仲良しだっち！\n学校が違うのに出会って、\n友達になっちゃうなんてビックリだっち！")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_egg_009_002_04_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_nod_01, 0)
+change_animation(Characters.Kohane, Motions.w_silent_joy_01, 5.0)
+text("たしかに、出会いはすごく偶然って感じだったかも。\nチームを組むまでもいろいろあったし")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+change_fixture_character_eye(838, EyePresets.egg2_normal)
+change_fixture_timeline(838, "tl_egg2_tilthead_03")
+text("そうなんだっち？　みんながどうやって出会って\n仲良くなったのか、聞きたいだっち！")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_egg_009_002_06_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_nod_04, 0)
+change_animation(Characters.Kohane, Motions.w_silent_tilthead_02, 4.0)
+text("ふふ、いいよ。最初に杏ちゃんと知り合ったんだけど、\nおつかいの帰りに道に迷って、困ってたら歌が聞こえてね——")
+wait_click()
+
+-- 

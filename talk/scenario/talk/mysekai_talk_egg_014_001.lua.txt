@@ -1,0 +1,73 @@
+-- シナリオID : mysekai_talk_egg_014_001
+
+-- look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_fixture(Characters.Emu)
+look_at_to_npc(837,Characters.Emu, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_egg_014_001_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_happy_joy_01, 0)
+text("こんにちはー！　あたし、鳳えむっていうの！\nよろしくね！")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_04_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_smile)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile02)
+change_fixture_timeline(837, "tl_egg1_nod_02")
+text("えむさんですね！　ぼくはまめっちといいます。\nよろしくお願いします！")
+wait_click()
+
+-- 
+
+label("まめっち")
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_talk_01")
+change_fixture_timeline(837, "tl_egg1_idle_02",5.0)
+text("そうだ！　くちぱっちからアクロバットが得意な方がいると\n聞いたんですが、たしかえむさんがそうですよね！")
+
+change_npc_eye(Characters.Emu, EyePresets.normal,0.7)
+
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_egg_014_001_04_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_eye(Characters.Emu, EyePresets.normal,3.7)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry,4.8)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_normal_joy_01, 0)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_02, 4.6)
+emoticon(Characters.Emu,Emoticons.emo_joy)
+text("うん♪　あたし体動かすの得意なんだっ☆\nあとね、カキンカキン！ズバーッ！って、殺陣もできるよ！")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_09_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_sparkling)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_joy_01")
+text("か、かっこいい……！\nその殺陣、ぜひ見てみたいです！")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_egg_014_001_06_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile_angry)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_cute_nod_01, 0)
+text("いいよっ☆　じゃあ、司くん達を呼んでこなくっちゃ♪")
+wait_click()
+
+-- 

@@ -1,0 +1,34 @@
+﻿-- シナリオID : mysekai_talk_release_008_0016
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0016_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal,1.7)
+change_npc_eye(Characters.Shizuku, EyePresets.hohoemi,2.6)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile03,1.8)
+change_animation(Characters.Shizuku, Motions.w_silent_tilthead_02)
+change_animation(Characters.Shizuku, Motions.w_cute_tilthead_03r, 1.2)
+text("身だしなみを整えて……っと")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0016_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_01, 0)
+emoticon(Characters.Shizuku,Emoticons.emo_kirakira)
+text("うん、これで大丈夫だわ")
+wait_click()
+
+

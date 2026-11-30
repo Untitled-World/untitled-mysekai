@@ -1,0 +1,47 @@
+﻿-- シナリオID : mysekai_talk_release_007_0179
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.6)
+wait_time(0.5,false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0179_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+emoticon(Characters.Airi, Emoticons.emo_talk,0,1)
+change_animation(Characters.Airi, Motions.w_cute_notice_01, 0)
+text("見て！　流れ星があんなに……！\n空から降り注いでいるわ！")
+wait_click()
+
+
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0179_02_007", Characters.Airi)
+
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal01)
+change_animation(Characters.Airi, Motions.w_silent_tilthead_03)
+
+change_npc_eye(Characters.Airi, EyePresets.close_normal,1)
+change_npc_eye(Characters.Airi, EyePresets.normal_l,2)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02,1)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_01, 1)
+text("これだけの流れ星があったら一体どれだけの数の\n願い事が叶うのかしら？")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0179_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal)
+change_npc_eye(Characters.Airi, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_adult_nod_02, 0)
+text("……願い事はひとり１つまでよね。\nもちろんわかってるわよ！")
+wait_click()
+
+
+

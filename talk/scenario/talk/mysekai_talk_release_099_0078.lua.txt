@@ -1,0 +1,61 @@
+﻿-- シナリオID : mysekai_talk_release_099_0078
+
+
+
+
+look_at_body(Characters.Kohane, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Kohane, 0.6)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0078_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_eye(Characters.Kohane, EyePresets.normal, 3.3)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_joy_01, 0)
+emoticon(Characters.Kohane,Emoticons.emo_happy)
+text("わあ、美味しそうなお弁当！\nこれも、あの子が作ったのかな？")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_14_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_normal_nod_02, 0)
+text("だろうね。\nピクニックの準備でもしてるのかも")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0078_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_eye(Characters.Kohane, EyePresets.normal, 1.7)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_joy_01, 0)
+text("ふふ。このセカイは緑もいっぱいで、\n外に出て食べるだけでも、楽しそうでいいな")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_09_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_cool_tilthead_02, 0)
+text("じゃあ今度、ここでピクニックさせてもらう？\nお弁当もみんなで作ってさ")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0078_05_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_nod_01, 0)
+text("わ、楽しそうだね！\nあの子や杏ちゃん達に相談してみなきゃ！")
+wait_click()
+
+

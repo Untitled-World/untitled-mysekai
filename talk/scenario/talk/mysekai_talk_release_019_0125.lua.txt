@@ -1,0 +1,18 @@
+﻿-- シナリオID : mysekai_talk_release_019_0125
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0125_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.smile)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_02, 0)
+emoticon(Characters.Ena, Emoticons.emo_happy , 0 )
+text("なにこの雪だるま、可愛いじゃん！\nふふ、隣に並んで自撮りしちゃおうかな")
+wait_click()
+
+

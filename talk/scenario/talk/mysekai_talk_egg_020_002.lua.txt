@@ -1,0 +1,74 @@
+-- シナリオID : mysekai_talk_egg_020_002
+
+-- look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_fixture(Characters.Mizuki)
+look_at_to_npc(838,Characters.Mizuki, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_egg_020_002_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_eye(Characters.Mizuki, EyePresets.smile,3.4)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_talk_01, 0)
+change_animation(Characters.Mizuki, Motions.w_silent_nod_03, 2.7)
+text("——って感じで、絵名と一緒に\nカフェのスイーツ巡りをしたんだ")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+fixture_voice("partvoice_04_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_sparkling)
+change_fixture_timeline(838, "tl_egg2_talk_01")
+change_fixture_timeline(838, "tl_egg2_idle_02",5.0)
+text("みんなの世界のケーキにプリンにパフェ……。\n……じゅるり。どんなのか、食べてみたいだっち！")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+change_fixture_character_eye(838, EyePresets.egg2_normal)
+change_fixture_character_eye(838, EyePresets.egg2_normal_sad,0.3)
+change_fixture_timeline(838, "tl_egg2_sad_02")
+show_fixture_emoticon(838,Emoticons.emo_hungry_egg2)
+text("うう……。\n想像してたら、お腹すいてきちゃっただっち……")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_egg_020_002_04_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_eye(Characters.Mizuki, EyePresets.smile_sad,5.6)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01,1.0)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02,5.6)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_04r, 5.4)
+text("……あ、クッキーなら持ってるよ！\nスイーツの口になっちゃってるだろうから、微妙かもだけど")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+fixture_voice("partvoice_14_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_sparkling)
+change_fixture_timeline(838, "tl_egg2_joy_01")
+show_fixture_emoticon(838,Emoticons.emo_happy_egg2)
+text("そんなことないだっち！\n食べ物があるだけで幸せだっち！")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_egg_020_002_06_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_eye(Characters.Mizuki, EyePresets.smile,4.5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_02, 0)
+change_animation(Characters.Mizuki, Motions.w_cute_nod_01, 3.8)
+text("ほんと？　じゃあ、飯テロならぬ\nスイーツテロしちゃったお詫びにあげるね！")
+wait_click()
+
+-- 

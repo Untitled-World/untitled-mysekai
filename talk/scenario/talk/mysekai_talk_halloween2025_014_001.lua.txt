@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_halloween2025_014_001
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_halloween2025_014_001_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry)
+change_npc_eye(Characters.Emu, EyePresets.smile_angry,3.8)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.u_emu_pose_01, 0)
+text("トリック・オア・トリート！\nイタズラしないと、お菓子あげちゃうぞ！")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_halloween2025_014_001_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_eye(Characters.Emu, EyePresets.smile,0.7)
+change_npc_eye(Characters.Emu, EyePresets.normal,1.7)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_02, 0)
+text("なーんちゃってっ☆\n『お菓子くれなきゃ、イタズラしちゃうぞ』を入れ替えてみたの！")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_halloween2025_014_001_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_04l, 0)
+text("えへへ、あたしのイタズラびっくりしたでしょー！")
+wait_click()
+
+-- 

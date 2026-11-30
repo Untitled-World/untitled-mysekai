@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_018_0067
+
+
+
+look_at_body(Characters.Player, Characters.Mafuyu, 0.6)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0067_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_04, 0)
+text("このゲーム自体は知ってるよ。\n同じ色をつなげて消していくんだよね")
+wait_click()
+
+
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0067_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_06, 0)
+text("……私が得意そう？\n何かコツがあるなら、覚えれば\n私じゃなくてもうまくなれると思うけど")
+wait_click()
+
+
+

@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_099_0140
+
+
+
+
+look_at_body(Characters.NigMiku, Characters.Mafuyu, 0.7)
+look_at_body(Characters.Mafuyu, Characters.NigMiku, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_55_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_tilthead_03, 0)
+text("……すごく、カラフルで綺麗。\nサンドイッチと……このお花の形のは何？")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_099_0140_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_05, 0)
+text("にんじんだね。包丁で飾り切りしたか、\n型抜きで花の形にしてるんだと思う")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_47_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.smile01)
+change_animation(Characters.NigMiku, Motions.w_silent_nod_04, 0)
+text("そうなんだ……。\n可愛いから、このお花だけ残しておけたらいいのにな")
+wait_click()
+
+

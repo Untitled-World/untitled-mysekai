@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_049_0146
+
+
+
+look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_49_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal,1.5)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_cool_nod_01, 0)
+text("今日も頑張ってるみたいね")
+wait_click()
+
+
+
+label("MEIKO")
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_normal_tilthead_05, 0)
+text("でも、頑張りすぎには気をつけて？\n私が、カフェをカイトに任せてここに遊びに来ているように、\n息抜きは必要よ")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_06_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_normal_nod_01, 0)
+text("だから、疲れたって思う前に、\n休憩も考えてちょうだいね")
+wait_click()
+
+

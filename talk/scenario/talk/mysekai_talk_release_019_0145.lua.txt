@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_019_0145
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0145_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04r, 0)
+text("え……苦手な食べ物？")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0145_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.uniq1_ena,0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_silent_fun_02, 0)
+text("…………にんじん")
+wait_click()
+
+
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0145_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_angry)
+change_npc_eye(Characters.Ena, EyePresets.normal_angry,0.2)
+change_npc_mouth(Characters.Ena, LipSyncPresets.angry)
+change_animation(Characters.Ena, Motions.w_normal_angry_01, 0)
+text("言っておくけど、弟も食べられないから。\n私だけじゃないから！")
+wait_click()
+
+

@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_008_0160
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0160_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_02, 0)
+text("みのりちゃんは、とっても素敵な子よ。\nいつも一生懸命で、明るくて……一緒にいると元気をもらえるの")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0160_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal)
+change_npc_eye(Characters.Shizuku, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_03l, 0)
+text("いつかみのりちゃんと一緒にここに来られたらいいわね。\nとっても楽しく過ごせそうじゃない？")
+wait_click()
+
+
+
+

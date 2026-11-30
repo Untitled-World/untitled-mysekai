@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_017seacastle_013_002
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_017seacastle_013_002_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("珊瑚のオブジェか。\nかなり出来がいいな！")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_017seacastle_013_002_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_01, 0)
+text("以前、人魚姫のショーをしたんだが\nその時のセットで、こういう珊瑚を使ったことがあるんだ")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_017seacastle_013_002_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_cool_tilthead_02r, 0)
+text("懐かしいな。あの時のセットは、まだ残っているのだろうか……")
+wait_click()
+
+-- 

@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_012vintage_007_002
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_012vintage_007_002_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.Airi, Motions.w_adult_nod_02, 3.5)
+text("マットレスを長持ちさせる方法って知ってる？\n定期的なローテーションよ！")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_012vintage_007_002_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_04r, 0)
+change_animation(Characters.Airi, Motions.w_silent_joy_03, 7.4)
+text("180度回転させて、頭を置いてた方を足元にしたり\n表と裏をひっくり返して使ったり、\n同じ場所に負担がかかり続けないようにするの")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_012vintage_007_002_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_eye(Characters.Airi, EyePresets.smile,3.5)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_normal_nod_02, 0)
+text("簡単なことだけど、結構大事なのよ。\nよかったら試してみてちょうだい")
+wait_click()
+
+-- 

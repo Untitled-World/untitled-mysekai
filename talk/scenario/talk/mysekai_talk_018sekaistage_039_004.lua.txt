@@ -1,0 +1,34 @@
+-- シナリオID : mysekai_talk_018sekaistage_039_004
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_51_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_happy_nod_01, 0)
+text("DJブースじゃん！\nしかも、めちゃくちゃオシャレ！")
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_cool_tilthead_02r, 0)
+text("ねえ！　よかったら、ちょっとオレに触らせてよ。\nかっこいいプレイ見せるから！")
+wait_click()
+
+-- 
+
+label("レン")
+voice("talk", "partvoice_mysekai_20_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile_angry)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_happy_joy_03, 0)
+text("……いいの？　やったー！\n気合い入れてやるから、しっかり見ててよ！")
+wait_click()
+
+-- ※セリフ後、DJプレイ

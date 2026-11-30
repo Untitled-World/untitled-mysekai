@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_release_012_0107
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0107_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_normal_tilthead_02r, 0)
+text("こうやって提灯が並んでいるのを見ると、\n彰人と参加した夏祭りを思い出す")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0107_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile03)
+change_animation(Characters.Toya, Motions.m_normal_nod_02r, 0)
+text("俺と彰人でダンスパフォーマンスをして……。\n終わったあと会場に来ていた彰人のお姉さんと、\nそのご友人の皆さんと祭りを楽しんだんだ")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0107_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_nod_02r, 0)
+text("輪投げをしたり、お土産のりんご飴を買ったりと\nいい思い出がたくさんできた")
+wait_click()
+
+-- 

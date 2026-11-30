@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_016_0161
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0161_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 0)
+text("ワンダーランズ×ショウタイムのメンバーは、\nみんな本当に個性的でね")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0161_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_nod_01, 0)
+text("いろいろな個性が組み合わさってできるショーは、\n時に僕の想像を超えることもあって……\nとても演出のしがいがあるんだ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0161_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+text("君もいつか、僕達のショーを見に来てくれたら嬉しいな")
+wait_click()
+
+

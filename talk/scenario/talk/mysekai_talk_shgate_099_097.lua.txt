@@ -1,0 +1,61 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_097
+
+-- look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Toya, 0.5)
+wait_time(0.5,false)
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_shgate_099_097_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal, 0)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,0)
+change_animation(Characters.Toya, Motions.m_adult_nod_02r, 0)
+change_animation(Characters.Toya, Motions.m_adult_tilthead_02r, 2.5)
+text("こんなところで会うとは思っていませんでした。\nここには何か用事で？")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_shgate_099_097_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Kanade, EyePresets.normal, 2)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01,0)
+change_animation(Characters.Kanade, Motions.w_silent_shakehead_01, 0)
+text("ううん。なんとなく気分転換に。\n青柳くんは？")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_shgate_099_097_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal, 0)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,0)
+change_animation(Characters.Toya, Motions.m_smart_nod_01, 0)
+change_animation(Characters.Toya, Motions.m_smart_joy_01, 2.5)
+text("俺はアメリカのお土産を渡しに来たんです。\nあ、よければ宵崎さんも一緒にどうですか？")
+change_animation(Characters.Kanade, Motions.w_silent_idl_01, 1.5)
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_shgate_099_097_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal, 0)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,0)
+change_animation(Characters.Toya, Motions.m_normal_nod_03r, 0)
+text("向こうでしか手に入らないお菓子や\n民芸品を持ってきたんです")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_shgate_099_097_05_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal, 0)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01,0)
+change_animation(Characters.Kanade, Motions.w_silent_fun_02, 0)
+change_animation(Characters.Kanade, Motions.w_silent_joy_13, 3)
+text("へえ……。なんだか面白そうだし、\nちょっと見させてもらおうかな")
+wait_click()

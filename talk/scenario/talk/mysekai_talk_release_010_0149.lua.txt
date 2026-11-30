@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_010_0149
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0149_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cute_tilthead_04r, 0)
+text("……委員会？　入ってるよ！\nふふ、なんだと思う？")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0149_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_eye(Characters.An, EyePresets.smile,2.0)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_npc_mouth(Characters.An, LipSyncPresets.smile03,2.0)
+change_animation(Characters.An, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.An, Motions.w_cool_joy_02, 2.0)
+text("正解は……放送委員会！")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0149_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile03)
+change_animation(Characters.An, Motions.w_cool_joy_01, 0)
+emoticon(Characters.An, Emoticons.emo_joy , 0 )
+text("いいよね。自分が好きな曲を流せて、\nみんなにも聴いてもらえるなんてさ！")
+wait_click()
+
+
+

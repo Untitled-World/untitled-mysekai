@@ -1,0 +1,17 @@
+-- シナリオID : mysekai_talk_012vintage_030_001
+
+look_at_body(Characters.Player, Characters.WnsMiku, 0.5)
+look_at_body(Characters.WnsMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_28_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.normal03)
+change_animation(Characters.WnsMiku, Motions.w_cute_tilthead_02, 0)
+emoticon(Characters.WnsMiku, Emoticons.emo_hatena, 0 , 3 ,false)
+
+text("むむむ～。\nこのトゲトゲした葉っぱさん、なんていうんだっけ？")
+wait_click()
+
+-- 

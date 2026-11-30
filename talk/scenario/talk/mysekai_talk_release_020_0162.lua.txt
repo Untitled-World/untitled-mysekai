@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_020_0162
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0162_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_adult_tilthead_03l, 0)
+text("天気とか時間帯までいろいろ変わるなんて、\nほんとセカイって、不思議だなあ……")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0162_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal,3)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_l,4.7)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal01)
+emoticon(Characters.Mizuki, Emoticons.emo_hatena,0.3,2)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_01, 0)
+text("好きな時間と天気？\nうーん、時間なら夜が好きだけど……")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0162_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,2)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_tilthead_05, 0)
+text("天気は……無難に晴れかな。\nお気に入りの服が汚れたら困るしね！")
+wait_click()
+
+

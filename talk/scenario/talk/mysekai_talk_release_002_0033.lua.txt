@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_002_0033
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.6)
+look_at_body(Characters.Saki, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0033_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_normal_tilthead_01, 0)
+emoticon(Characters.Saki, Emoticons.emo_kirakira, 0)
+text("アタシ、絵本には詳しいんだ！")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0033_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_01, 0)
+text("昔いっぱい読んだから。\n好きなのはどれって言われると難しいんだけど……")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0033_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_eye(Characters.Saki, EyePresets.smile, 0.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_joy_01, 0)
+text("お母さんやお兄ちゃんがよく読んでくれた、\nクマが街におでかけする本が、お気に入りだったな～♪")
+wait_click()
+
+
+

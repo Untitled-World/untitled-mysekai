@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_018_0046
+
+
+
+look_at_body(Characters.Player, Characters.Mafuyu, 0.6)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0046_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_04, 0)
+text("……こういう車のおもちゃ、\n私の周りでは遊んでる人いなかったな")
+wait_click()
+
+
+
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0046_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_02, 0)
+text("……私は得意そう？\n動かしかたがわかれば、少しはできると思うけど……")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0046_03_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_04, 0)
+text("こういうのが好きで得意なのは瑞希じゃないかな")
+wait_click()
+
+
+

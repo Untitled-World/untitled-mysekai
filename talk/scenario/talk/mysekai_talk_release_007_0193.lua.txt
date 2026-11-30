@@ -1,0 +1,25 @@
+﻿-- シナリオID : mysekai_talk_release_007_0193
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0193_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cool_joy_01, 0)
+text("なんだか、前にロケで山に行った時を思い出すわ。\nとっても星がきれいに見えてね")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0193_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cool_nod_01, 0)
+text("空気が澄んでる場所の夜空って、なんであんなにきれいなのかしら")
+wait_click()

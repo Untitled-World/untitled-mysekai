@@ -1,0 +1,42 @@
+-- シナリオID : mysekai_talk_014space_005_003
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_014space_005_003_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal_angry)
+change_npc_eye(Characters.Minori, EyePresets.smile_angry,4.0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_fun_01, 0)
+change_animation(Characters.Minori, Motions.w_normal_joy_02, 3.5)
+emoticon(Characters.Minori,Emoticons.emo_star,4.0)
+text("銀河の果てまで希望を届けて！\n——モアモア号、発進っ！！")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_014space_005_003_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.surprise)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal01)
+change_animation(Characters.Minori, Motions.w_cute_notice_01, 0)
+text("……えっ？")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_014space_005_003_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_sad)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad,0.3)
+change_npc_eye(Characters.Minori, EyePresets.smile_sad,2.4)
+change_npc_mouth(Characters.Minori, LipSyncPresets.hawawa)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01,2.4)
+change_animation(Characters.Minori, Motions.w_cute_blushed_02, 0)
+emoticon(Characters.Minori,Emoticons.emo_sweat,0,4.7)
+text("も、もしかして今の……\n聞いてらっしゃいましたでしょうか……")
+wait_click()
+
+-- 恥ずかしい

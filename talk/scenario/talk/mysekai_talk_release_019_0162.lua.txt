@@ -1,0 +1,44 @@
+﻿-- シナリオID : mysekai_talk_release_019_0162
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.6)
+look_at_body(Characters.Ena, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0162_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_03r, 0)
+text("……ニーゴの曲の歌詞？\nだいたい、まふゆが書いてるよ")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0162_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad_l, 0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile03)
+change_animation(Characters.Ena, Motions.w_cool_tilthead_01, 0)
+text("……癪だけど、いい歌詞書くんだよね。\n深いところまでえぐられて……。\n文字通り、刺さるって感じ")
+wait_click()
+
+
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0162_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_sad)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile03)
+change_animation(Characters.Ena, Motions.w_normal_tilthead_05, 0)
+text("……今の話、絶対本人には言わないでよ？")
+wait_click()
+
+
+
+
+

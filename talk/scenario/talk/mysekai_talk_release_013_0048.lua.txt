@@ -1,0 +1,17 @@
+﻿-- シナリオID : mysekai_talk_release_013_0048
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0048_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_angry)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_animation(Characters.Tsukasa, Motions.m_smart_tilthead_01, 0)
+text("いつかショーで本物の馬に乗ることもあるかもしれんし、\n乗馬に慣れておくのもいいかもしれんな……")
+wait_click()
+
+

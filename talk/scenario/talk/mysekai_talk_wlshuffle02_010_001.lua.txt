@@ -1,0 +1,44 @@
+-- シナリオID : mysekai_talk_wlshuffle02_010_001
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_wlshuffle02_010_001_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_eye(Characters.An, EyePresets.smile,6.8)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_talk_01, 0)
+change_animation(Characters.An, Motions.w_normal_nod_01, 6.5)
+text("ねえねえ、聞いて聞いて！　ちょっと前にさ、\nプロのダンサーを目指してるふたりが\n『相棒』になるところに立ち会えちゃったの！")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_wlshuffle02_010_001_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_eye(Characters.An, EyePresets.close_normal,6.0)
+change_npc_eye(Characters.An, EyePresets.hohoemi,6.5)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_tilthead_02, 0)
+change_animation(Characters.An, Motions.w_cool_nod_01, 5.0)
+text("こはねに一緒に歌おうって言った時のこととか、\n本当の相棒になれた時のこととか\nいろいろ思い出しちゃった")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_wlshuffle02_010_001_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.normal,5.1)
+change_npc_eye(Characters.An, EyePresets.smile,5.7)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_silent_joy_13, 0)
+change_animation(Characters.An, Motions.w_cool_joy_02, 5.1)
+emoticon(Characters.An,Emoticons.emo_kirakira,5.7)
+text("……隣にいたい、一緒に夢を叶えたいって思える誰かが\nいてくれるのって、やっぱりいいよね！")
+wait_click()
+
+-- 

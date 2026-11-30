@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_001kitchen_013_001
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_001kitchen_013_001_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_03l, 0)
+text("ずいぶん野菜がたくさんあるな。\nもしや、好きなのか？")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_001kitchen_013_001_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal,2.0)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad,3.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,3.3)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("ん？　オレか？\n……ひとつだけ苦手な野菜がある")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_001kitchen_013_001_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_01, 0)
+text("だが、うちはお残し禁止だからな。\n妹もいる手前、出されたらちゃんと食べるぞ")
+wait_click()
+
+-- 

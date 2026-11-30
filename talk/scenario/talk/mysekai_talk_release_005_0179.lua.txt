@@ -1,0 +1,47 @@
+﻿-- シナリオID : mysekai_talk_release_005_0179
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.6)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0179_01_005", Characters.Minori)
+change_animation(Characters.Minori, Motions.w_cute_lookaway_01, 0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+
+change_npc_eye(Characters.Minori,EyePresets.close_normal)
+change_npc_eye(Characters.Minori,EyePresets.normal_r,0.3)
+change_npc_eye(Characters.Minori,EyePresets.close_normal,1.5)
+change_npc_eye(Characters.Minori,EyePresets.normal_l,1.9)
+change_npc_eye(Characters.Minori,EyePresets.close_normal,3)
+change_npc_eye(Characters.Minori,EyePresets.normal,3.4)
+
+change_animation(Characters.Minori,Motions.w_adult_tilthead_03l,3)
+text("すごい！　流れ星がこんなに……！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0179_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02)
+change_animation(Characters.Minori, Motions.w_cute_notice_01, 0)
+text("はっ、そうだ！　こんな時はお願い事をしなくちゃね！\nえーっと、わたしのお願い事は……")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0179_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.trouble)
+change_npc_mouth(Characters.Minori, LipSyncPresets.hawawa)
+emoticon(Characters.Minori, Emoticons.emo_sweat,0,1)
+change_animation(Characters.Minori, Motions.w_cute_hawawa_01, 0)
+text("……どうしよう、たくさんありすぎて決められないよ〜！")
+wait_click()
+
+
+

@@ -1,0 +1,41 @@
+-- シナリオID : mysekai_talk_005garage_013_003
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_005garage_013_003_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_cool_tilthead_02r, 0)
+text("ちょうどよかった。寧々や類が、\nオレにはこのバイクが似合いそうと言うんだが、どうだ？")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_005garage_013_003_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("オレ自身はもっと大型で、\nかっこよく決まるバイクこそふさわしいと思っているんだがな")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_005garage_013_003_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry, 0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02)
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_02)
+emoticon(Characters.Tsukasa, Emoticons.emo_kirakira, 0 , 3 ,false)
+
+change_npc_eye(Characters.Tsukasa, EyePresets.smile, 4.8)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01, 4.8)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_04, 4.8)
+text("ライダースーツに身を包み、颯爽と駆けていくオレ！\n日曜日のヒーローさながらのかっこよさがあると思わないか？")
+wait_click()
+
+-- 

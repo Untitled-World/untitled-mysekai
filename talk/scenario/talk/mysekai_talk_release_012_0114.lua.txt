@@ -1,0 +1,55 @@
+﻿-- シナリオID : mysekai_talk_release_012_0114
+
+
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0114_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01,3.7)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_01, 0)
+change_animation(Characters.Toya, Motions.m_adult_notice_01, 3.7)
+emoticon(Characters.Toya, Emoticons.emo_talk, 3.7 , 1)
+text("星に関する本がたくさんあるな。\n……おや、これは……！")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0114_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile03)
+change_animation(Characters.Toya, Motions.m_adult_tilthead_02l, 0)
+text("うちの高校にもある星の神話の本だ。\nしかも、全巻そろっている")
+wait_click()
+
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0114_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_nod_02l, 0)
+text("実は、数年前に借りた生徒が紛失してしまったようで、\nうちの図書室には最終巻の５巻がないんだ。\nまさか気になっていた本をここで見つけるとは……")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0114_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.surprise,0.2)
+change_npc_eye(Characters.Toya, EyePresets.close_normal,3.3)
+change_npc_eye(Characters.Toya, EyePresets.hohoemi,3.6)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_02l, 0)
+change_animation(Characters.Toya, Motions.m_smart_nod_02, 3.3)
+text("……借りてもいいのか？\nでは、ありがたく読ませてもらうとしよう")
+wait_click()
+
+

@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_039_0048
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_47_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal01)
+change_animation(Characters.VbsLen, Motions.m_cool_tilthead_02l, 0)
+text("この車、電池入れるところはなさそうだけど……。\nへえ、自分で動かすタイプのおもちゃなのか")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal,0.7)
+change_npc_eye(Characters.VbsLen, EyePresets.normal,1.0)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_nod_01, 0)
+text("ってことは、壁を走らせたりもできるってことだな！\nいや、手で持つんだし地面もいらないじゃん！")
+wait_click()
+
+
+
+label("レン")
+voice("talk", "partvoice_33_023", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_normal_joy_01, 0)
+text("あはは。操作技術とかいらないし、\nこれはこれで楽しめそうだな")
+wait_click()
+
+

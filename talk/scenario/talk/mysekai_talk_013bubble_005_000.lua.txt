@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_013bubble_005_000
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_013bubble_005_000_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 0)
+text("あ、見て見て！\nシャボン玉にセカイの景色が映っててキレイだよ！")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_013bubble_005_000_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_01, 0)
+emoticon(Characters.Minori,Emoticons.emo_hatena,0,1.7)
+text("……って、あれ？\nこんなにたくさんのシャボン玉、どこからきてるんだろ？")
+wait_click()
+
+-- 

@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_017seacastle_012_000
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_017seacastle_012_000_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_other_lookup_01, 0)
+text("…………")
+wait_click()
+
+-- 水面をぼうっと見ている
+
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_017seacastle_012_000_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_02r, 0)
+text("……ああ、すまない。水面を眺めていたんだ")
+
+
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_017seacastle_012_000_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_nod_02r, 0)
+text("差し込む光と、常に揺れる光景が幻想的で……\nいつまでも見ていられそうだな")
+wait_click()
+
+-- 

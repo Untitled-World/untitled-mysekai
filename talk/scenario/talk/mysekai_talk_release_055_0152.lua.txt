@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_055_0152
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_10_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_normal_nod_01, 0)
+text("ショーには、不思議な力があるって僕は思うんだ")
+wait_click()
+
+
+
+label("KAITO")
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_tilthead_01, 0)
+text("だって、それぞれ違う想いを抱えた観客のみんなが、\nステージを見ている時は、喜んだり悲しんだり\n一緒に感情を分かち合えるんだからね")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_05_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile02)
+change_animation(Characters.WnsKAITO, Motions.m_adult_joy_01, 0)
+text("でも……何より、ショーを見たみんなが\n笑顔になってくれるのが、僕は一番嬉しいなって思うよ")
+wait_click()
+
+

@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_024sweets_027_001
+
+look_at_body(Characters.Player, Characters.LonMiku, 0.5)
+look_at_body(Characters.LonMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_54_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_normal_nod_02, 0)
+text("このライト、かわいいよね。\n……へえ、フォトスポットにもなるんだ")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal)
+change_npc_eye(Characters.LonMiku, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_adult_tilthead_03r, 0)
+text("そういえば、写真を撮る時は光源が大事だ、って\n咲希がドヤ顔で言ってたっけ")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.close_sad)
+change_npc_eye(Characters.LonMiku, EyePresets.normal,0.3)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_adult_tilthead_03l, 0)
+text("これも、いい光源になるのかな。\n今度会った時、聞いてみよう")
+wait_click()
+
+-- 

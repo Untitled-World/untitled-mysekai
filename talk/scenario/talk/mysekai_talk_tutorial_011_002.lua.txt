@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_tutorial_011_002
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_tutorial_011_002_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_adult_joy_01, 0)
+text("悪ぃな、面倒な仕事増やしちまって。\n準備はそっちのペースで大丈夫だぞ")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_tutorial_011_002_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_adult_nod_02r, 0)
+text("今日はちょうど練習も終わってるし、時間もあるからな。\nその辺でのんびり待ってる")
+wait_click()
+
+

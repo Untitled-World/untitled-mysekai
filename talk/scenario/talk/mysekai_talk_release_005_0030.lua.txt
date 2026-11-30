@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_005_0030
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0030_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+text("砂場は弟だけじゃなくて、\n飼ってる犬のサモちゃんともよく一緒に遊んだよ")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0030_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_03l, 0)
+text("サモちゃん、穴を掘るのが大好きで\n砂場に入るとすぐ穴をいくつも掘ってたな")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0030_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal, 0)
+change_npc_eye(Characters.Minori, EyePresets.smile, 0.5)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_silent_fun_01, 0)
+text("でも、わたしと弟が埋め直しちゃうから、\n『あれ？　ここの穴は？』って首をかしげるの。\nふふ、あの首をかしげてるサモちゃん、かわいかったなあ")
+wait_click()
+
+

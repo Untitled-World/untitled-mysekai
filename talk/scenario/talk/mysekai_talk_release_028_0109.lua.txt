@@ -1,0 +1,45 @@
+﻿-- シナリオID : mysekai_talk_release_028_0109
+
+
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_10_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.normal01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_01, 0)
+text("リンちゃんが苦戦してたステップはたしか……")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_silent_tilthead_02, 0)
+text("あ……こんにちは。\n今ね、リンちゃんが練習してるステップの確認をしてたんだ")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_04r, 0)
+text("『軸足の切り替えがうまくいかない』って困ってたから、\n何かアドバイスできることないかなって")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile,0.5)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_nod_02, 0)
+text("……ふふ。応援してくれてありがとう♪\nあなたの気持ち、リンちゃんにも伝えておくね")
+wait_click()
+
+

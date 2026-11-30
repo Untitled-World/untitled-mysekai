@@ -1,0 +1,43 @@
+﻿-- シナリオID : mysekai_talk_release_019_0150
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.6)
+look_at_body(Characters.Ena, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0150_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04l, 0)
+text("……どういう時に絵のアイディアが浮かぶか？")
+wait_click()
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0150_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.normal_l,0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_01, 0)
+text("んー、ニーゴでイラスト描いてるからかもだけど、\n曲を聴いてると浮かびやすいかな")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0150_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal,0)
+change_npc_eye(Characters.Ena, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Ena, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cool_nod_01, 0)
+text("あとはやっぱり、綺麗な景色や印象的なものを見た時とか。\nここでも、絵に描きたいなって思う場所いくつかみつけたしね")
+wait_click()
+
+
+

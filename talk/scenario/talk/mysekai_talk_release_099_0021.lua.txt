@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_099_0021
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_099_0021_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+text("ふう、ちょっと休憩だね")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_099_0021_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad,1.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+text("うん。……でも、のどかすぎて\nちょっと息つくどころか、寝ちゃいそうだな")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_099_0021_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile03)
+text("ふふ。寝ちゃっても、起こしてあげるから大丈夫だよ")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_099_0021_04_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_sad)
+change_npc_eye(Characters.Shiho, EyePresets.normal,0.3)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,3.3)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad,3.6)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03)
+text("まあ、穂波なら安心かな。\nもし隣にいるのが咲希だったら、\nいたずらされそうだから絶対寝ないけど")
+wait_click()
+
+

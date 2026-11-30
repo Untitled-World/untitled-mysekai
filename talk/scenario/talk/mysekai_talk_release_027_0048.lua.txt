@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_027_0048
+
+
+
+look_at_body(Characters.Player, Characters.LonMiku, 0.5)
+look_at_body(Characters.LonMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_20_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_normal_nod_01, 0)
+text("アロマキャンドル、私も結構好きだよ")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_adult_tilthead_02r, 0)
+text("前はそんなに興味なかったんだけど、\n穂波からもらって、よさに目覚めたんだ")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_47_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.LonMiku, EyePresets.normal,1.5)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_cool_nod_02, 0)
+text("香りもだけど、火が揺れてるの見ると落ちつくよね。\n使うなら、やっぱり夜がオススメかな")
+wait_click()
+
+

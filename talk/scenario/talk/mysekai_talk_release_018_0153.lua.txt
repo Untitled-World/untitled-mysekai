@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_release_018_0153
+
+
+
+look_at_body(Characters.Player, Characters.Mafuyu, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0153_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_05, 0)
+text("……最近あったこと、か……")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0153_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_02, 0)
+text("……奏達と一緒に、ファミレスに行った。\n曲をアップし終わった打ち上げで……")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0153_03_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_joy_13, 0)
+text("打ち上げは最初、瑞希がやろうって言いだしたと思うんだけど\nこんなにも続くなんて思ってなかった")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0153_04_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_joy_03, 0)
+text("楽しい……かどうかは、わからない。\nでも、嫌じゃないよ")
+wait_click()
+
+
+

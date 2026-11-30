@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_027_0026
+
+
+
+look_at_body(Characters.Player, Characters.LonMiku, 0.5)
+look_at_body(Characters.LonMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_40_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.normal01)
+change_animation(Characters.LonMiku, Motions.w_adult_tilthead_02r, 0)
+text("シーソーって楽しそうだけど……\n親子でやったら重さが全然違うから、\n子供がずっと宙に浮いちゃうんじゃない？")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.close_sad)
+change_npc_eye(Characters.LonMiku, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.normal01)
+change_animation(Characters.LonMiku, Motions.w_adult_tilthead_01, 0)
+text("……その場合、どうするんだろう。\nちゃんと楽しめるのかな？")
+wait_click()
+
+

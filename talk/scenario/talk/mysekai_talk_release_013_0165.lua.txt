@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_release_013_0165
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0165_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_animation(Characters.Tsukasa, Motions.m_adult_tilthead_01, 0)
+text("類と初めて会った時のことか……\nあいつは、ロボットやらドローンと一緒にショーをしていたぞ")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0165_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("変わったヤツだと思ったが……その演出が、なかなか面白くてな。\n演出家として、ぜひ引き入れたいと思ったのだ！")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0165_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_cool_nod_01, 0)
+text("今でも、突拍子もないような演出を提案してくることもあるが……\n実現できたら必ず面白いものになる、という確信があるのだ")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0165_04_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02)
+change_animation(Characters.Tsukasa, Motions.m_cool_joy_01, 0)
+emoticon(Characters.Tsukasa,Emoticons.emo_kirakira)
+text("だからこそ、オレは役者として\nあいつの演出に全力で応えねばと思う！\nそれが、最高のショーを届けるために必要なことだからな！")
+wait_click()
+
+

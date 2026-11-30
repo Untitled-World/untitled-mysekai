@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_003thunder_019_001
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_003thunder_019_001_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04r, 0)
+text("なんか、すごい迫力ある太鼓だね")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_003thunder_019_001_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile02)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04l, 0)
+text("……え、叩いてみてもいいの？")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_003thunder_019_001_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile02)
+change_animation(Characters.Ena, Motions.w_adult_nod_02, 0)
+text("じゃあ、ちょっと叩いてみようかな。\nどんな音がするのか気になるし")
+wait_click()
+
+--

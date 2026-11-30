@@ -1,0 +1,49 @@
+﻿-- シナリオID : mysekai_talk_release_099_0001
+
+
+look_at_body(Characters.Ichika, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Ichika, 0.5)
+wait_time(0.5,false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_099_0001_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_adult_nod_01, 0)
+text("屏風をセンス良く部屋に置けるの、すごいな")
+wait_click()
+ 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_099_0001_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal_angry)
+change_npc_eye(Characters.Saki, EyePresets.close_angry,4.2)
+change_npc_eye(Characters.Saki, EyePresets.normal,4.5)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_normal_joy_01, 0)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02, 4.2)
+text("こういうのが部屋に置いてあったらかっこいいよね！\nなんかこう……雅っていうか！\nアタシ、試してみようかな！？")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_099_0001_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_02r, 0)
+text("雅はわかるけど……\n咲希の部屋の雰囲気に屏風は、ちょっと合わないんじゃないかな")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_099_0001_04_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile03)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_01, 0)
+text("うーん、それもそっかあ……")
+wait_click()
+

@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_release_031_0142
+
+
+
+look_at_body(Characters.Player, Characters.NigMiku, 0.5)
+look_at_body(Characters.NigMiku, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_41_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_nod_03, 0)
+text("……今日は、いろんなことがあったよ")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_tilthead_03, 0)
+text("……最初は、自分のセカイでリンと歌ってた。\n歌ってたら、瑞希が来て、持ってた飴をくれたの")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_19_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_nod_04, 0)
+text("わたしのはリンゴで、リンのはオレンジだった。\n……美味しかった")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_10_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_eye(Characters.NigMiku, EyePresets.close_normal,0.7)
+change_npc_eye(Characters.NigMiku, EyePresets.hohoemi,0.9)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.smile01)
+change_animation(Characters.NigMiku, Motions.w_silent_tilthead_02, 0)
+text("それから……ここに来て、あなたとお話してる。\n……ね、いろいろでしょ")
+wait_click()
+
+

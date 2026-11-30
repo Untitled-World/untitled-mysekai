@@ -1,0 +1,28 @@
+-- シナリオID : mysekai_talk_003thunder_020_004
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_003thunder_020_004_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_happy_joy_01, 0)
+text("えっ、めちゃくちゃ綺麗な池があるじゃん！\n橋も雰囲気あるなあ")
+wait_click()
+
+-- 
+
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_003thunder_020_004_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_02, 0)
+text("鯉もいたりする？　ちょっと探してみよっと！")
+wait_click()
+
+-- 

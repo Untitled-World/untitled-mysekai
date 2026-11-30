@@ -1,0 +1,51 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_110
+
+-- look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Ena, 0.5)
+wait_time(0.5,false)
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_110_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal, 0)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,0)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04r, 0)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04l, 4.5)
+text("神代さんって、発明とか得意なんですよね？\n私達がいつもくぐってるあの扉も、いつか作れたりして")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_110_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal, 0)
+change_npc_eye(Characters.Rui, EyePresets.smile, 5)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02l, 2.5)
+text("僕も興味はあるのですが、\nあれは機械仕掛けではないので、さっぱりですね")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_110_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal_sad, 0)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 0)
+text("分解して調べようにも、扉とその枠くらいしかありませんから")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_110_04_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal, 0)
+change_npc_eye(Characters.Ena, EyePresets.close_normal, 1)
+change_npc_eye(Characters.Ena, EyePresets.normal, 1.5)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01,0)
+change_animation(Characters.Ena, Motions.w_cool_nod_01, 0)
+change_animation(Characters.Ena, Motions.w_cool_tilthead_02, 2.5)
+text("たしかに……。やっぱり、セカイの不思議なパワーで\n繋がってるってことなのかな")
+wait_click()

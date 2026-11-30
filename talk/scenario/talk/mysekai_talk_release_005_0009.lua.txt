@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_005_0009
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0009_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+text("家族で使ってるパソコンに、\nキーボードを見ないで文字をうつための\n練習用のゲームが入ってるんだ")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0009_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_joy_01, 0)
+text("時間内に正しくネタの名前を入れると、\nおいしそうなお寿司になって流れてくるんだよ！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0009_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_normal_tilthead_01, 0)
+emoticon(Characters.Minori, Emoticons.emo_kirakira , 0 )
+text("だから、お寿司のネタなら\nキーボードを見ないで打つ自信あるよ！")
+wait_click()
+
+
+
+

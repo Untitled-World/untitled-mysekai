@@ -1,0 +1,71 @@
+﻿-- シナリオID : mysekai_talk_release_099_0081
+
+
+
+
+look_at_body(Characters.VbsMiku, Characters.Toya, 0.6)
+look_at_body(Characters.Toya, Characters.VbsMiku, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_02_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_normal_tilthead_04, 0)
+text("冬弥は、小さい頃絵本って読んでた？")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_099_0081_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_01, 0)
+
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01, 2.9)
+change_animation(Characters.Toya, Motions.m_smart_nod_02, 2.9)
+text("家ではあまり読まなかったな。\nだが、両親の知り合いの家に預けられていた時は、\n先輩とその妹さんと一緒に、絵本で遊ぶこともあった")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_26_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.normal01)
+change_animation(Characters.VbsMiku, Motions.w_cool_tilthead_02, 0)
+text("遊ぶ？")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_099_0081_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_nod_02l, 0)
+text("ああ。ページの中の、ものすごい数の人の中から、\n特定の人物を見つける、というものでな")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_48_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_normal_nod_03, 0)
+text("へえ、おもしろそう。\nそれ私でもできる？")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_099_0081_06_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_smart_nod_02, 0)
+text("もちろんだ。\n今度その本を持ってきて、みんなでやってみよう")
+wait_click()
+
+

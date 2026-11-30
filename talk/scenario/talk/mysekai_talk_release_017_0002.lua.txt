@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_017_0002
+
+
+
+look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0002_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+change_animation(Characters.Kanade, Motions.w_silent_joy_03, 0)
+emoticon(Characters.Kanade,Emoticons.emo_hatena,0,1.5)
+text("……え、昨日の夜？\nえっと、作業してたけど……")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0002_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_03, 0)
+text("あ……もしかして、\n寝てないんじゃないかって、心配してくれてる？")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0002_03_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_nod_04, 0)
+text("それなら大丈夫だよ。\nお父さんのお見舞いに行くことにもなってたし、\n昨日は早めに休んだんだ")
+wait_click()
+
+

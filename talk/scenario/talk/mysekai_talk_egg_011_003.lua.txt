@@ -1,0 +1,58 @@
+-- シナリオID : mysekai_talk_egg_011_003
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.Akito)
+look_at_to_npc(839,Characters.Akito, 0.5)
+wait_time(0.5, false)
+
+label("みみっち")
+fixture_voice("partvoice_01_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_smile)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_talk_01")
+change_fixture_timeline(839, "tl_egg3_idle_02",5.0)
+text("はじめまして、みみっちだぴょん！\nお近づきの印に、一緒に計算ドリルやろうぴょん！")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_egg_011_003_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal04)
+change_animation(Characters.Akito, Motions.m_normal_tilthead_05l, 0)
+text("け、計算ドリル？\n簡単なヤツなら付き合ってやらなくもねえけど……")
+wait_click()
+
+-- 
+
+label("みみっち")
+change_fixture_character_eye(839, EyePresets.egg3_normal)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_tilthead_01")
+show_fixture_emoticon(839,Emoticons.emo_hatena,0,1.5)
+text("あれ？　彰人くんは、計算あんまり好きじゃないぴょん？\nじゃあ、習字はどうぴょん？")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_egg_011_003_04_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02r, 0)
+change_animation(Characters.Akito, Motions.m_cool_nod_02, 3.7)
+text("お前、習字もできんのか？\n計算ドリルよりもそっちの方が気になるな")
+wait_click()
+
+-- 
+
+label("みみっち")
+fixture_voice("partvoice_09_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_smile)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_nod_01")
+text("ほんとぴょん？\nじゃあ、習字大会を一緒にやるぴょん！")
+wait_click()
+
+-- 

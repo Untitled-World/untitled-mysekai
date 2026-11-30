@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_039_0062
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_02_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_tilthead_03l, 0)
+text("バランス感覚がいい人は、\nこのボールの上に立ったりできるんでしょ？　すごいよね")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal)
+change_npc_eye(Characters.VbsLen, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_nod_01, 0)
+text("オレもちょっとやってみたいけど……。\n普通に、座って足浮かせてみるところから始めようかな")
+wait_click()
+
+

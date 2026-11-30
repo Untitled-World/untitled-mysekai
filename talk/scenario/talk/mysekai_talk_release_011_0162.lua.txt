@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_011_0162
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0162_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_happy_tilthead_02r, 0)
+text("そういや、冬弥がクレーンゲーム得意って話したか？")
+wait_click()
+
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0162_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02r, 0)
+text("どうやって動かしたら、最小の手数で落とせるか……って考えて、\nそいつが思ったとおりにできると最高に楽しいらしい")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0162_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_happy_tilthead_01, 0)
+text("なんつーか、楽しみかたが\n頭いいやつならではって感じあるよな")
+wait_click()
+
+

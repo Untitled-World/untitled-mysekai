@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_033_0166
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_02_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_03l, 0)
+text("最近、自分がアイドルとして大事にしてることを\n振り返ってみてたんだけど……")
+wait_click()
+
+
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+emoticon(Characters.MmjRin,Emoticons.emo_star)
+change_animation(Characters.MmjRin, Motions.w_cute_fun_01, 0)
+text("わたしは、わたしの『楽しい』って気持ちを\nみんなでわけ合って、\n一緒に笑顔になってもらいたい！って思うんだ♪")
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_17_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.angry)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_normal_joy_01, 0)
+text("だから、わたしの気持ちがステージから伝わるように……\nダンスも歌も、もっとがんばりたいな！")
+wait_click()
+
+

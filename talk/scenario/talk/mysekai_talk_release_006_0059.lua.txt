@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_006_0059
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0059_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Haruka, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_cool_nod_02, 0)
+text("紅茶って、いろんな種類があるよね。\n茶葉によって、香りも味も全然違うし、\nどんな飲みかたが合うのかもそれぞれだし……")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0059_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_02l, 0)
+text("あなたは、どんな紅茶が好きとかある？\nもしよければ、教えてほしいな")
+wait_click()
+
+

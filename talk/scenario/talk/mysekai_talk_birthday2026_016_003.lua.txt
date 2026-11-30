@@ -1,0 +1,58 @@
+-- シナリオID : mysekai_talk_birthday2026_016_003
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_birthday2026_016_003_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+text("素敵な誕生日パーティーを開いてくれてありがとう")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_birthday2026_016_003_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02l, 0)
+text("僕のお祝いをしてくれる物好きが\nまたひとり増えるなんて、正直驚いたけれど——")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_birthday2026_016_003_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_nod_03l, 0)
+
+change_npc_eye(Characters.Rui, EyePresets.close_normal, 2.8)
+change_npc_eye(Characters.Rui, EyePresets.uniq1_rui,3.2)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 2.8)
+text("君の気持ちはしっかり受け取ったよ。\nこのお返しは、いずれ……")
+wait_click()
+
+-- ２行目、もったいぶった演技感でお願いします
+
+label("類")
+voice("talk", "voice_mysekai_talk_birthday2026_016_003_04_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_fun_01, 0)
+
+change_npc_eye(Characters.Rui, EyePresets.normal, 1.3)
+
+change_animation(Characters.Rui, Motions.m_adult_shakehand_01, 3.7)
+text("フフ、今日のところはお暇するよ。\nそれじゃあ、またね")
+wait_click()
+
+-- 
+
+hide_talk_window()
+change_npc_eye(Characters.Rui, EyePresets.smile)
+wait_time(3, false)
+

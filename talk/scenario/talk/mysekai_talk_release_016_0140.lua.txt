@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_016_0140
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0140_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03,2.2)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_01, 0)
+text("初めてここに来た時？　もちろん、とても驚いたよ。\nセカイにできたゲートをくぐったら、\n見知らぬ場所に着いたんだからね")
+wait_click()
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0140_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_eye(Characters.Rui, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 0)
+text("セカイに突然、次元移動装置ができたのかと思ったのだけど……\nどうやら、そういうわけではなかったみたいだね")
+wait_click()
+
+
+

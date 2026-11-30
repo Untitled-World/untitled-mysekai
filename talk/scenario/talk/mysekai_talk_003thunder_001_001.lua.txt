@@ -1,0 +1,15 @@
+-- シナリオID : mysekai_talk_003thunder_001_001
+
+look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_003thunder_001_001_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03)
+change_animation(Characters.Ichika, Motions.w_silent_joy_03, 0)
+text("鳥居の前に立つと、なんとなく背筋が伸びる気がするな")
+wait_click()
+
+-- 

@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_005_0140
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.6)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0140_01_005", Characters.Minori)
+change_animation(Characters.Minori,Motions.w_cute_lookaway_01,0)
+change_npc_mouth(Characters.Minori,LipSyncPresets.smile01)
+
+change_npc_eye(Characters.Minori,EyePresets.close_normal)
+change_npc_eye(Characters.Minori,EyePresets.normal_r,0.3)
+change_npc_eye(Characters.Minori,EyePresets.close_normal,1.2)
+change_npc_eye(Characters.Minori,EyePresets.normal_l,1.5)
+change_npc_eye(Characters.Minori,EyePresets.close_normal,2.3)
+change_npc_eye(Characters.Minori,EyePresets.normal,2.6)
+
+change_animation(Characters.Minori, Motions.w_adult_nod_01, 2.6)
+text("おうちもお庭も結構広いから、\nいろんなものを飾ったり置けたりしそうだね")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0140_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+emoticon(Characters.Minori, Emoticons.emo_happy)
+change_animation(Characters.Minori, Motions.w_cute_joy_01, 0)
+text("お花とかもたくさん育てられそうだし、\nここがどんな風になっていくのか楽しみだなあ")
+wait_click()
+
+

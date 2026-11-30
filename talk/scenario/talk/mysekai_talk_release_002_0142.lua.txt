@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_002_0142
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0142_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.normal02)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_03l, 0)
+text("ここの場所ぜーんぶ、\nあなたがひとりでお手入れしてるんだよね……？")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0142_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal_angry)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_normal_joy_02, 0)
+text("なにか手伝えることがあったら、いつでも言ってね！\n力仕事は難しいけど……小さな荷物くらいなら運べると思うから！")
+wait_click()
+
+
+

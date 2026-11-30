@@ -1,0 +1,54 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_006
+
+-- look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Ichika, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("一歌")
+voice("talk", "voice_mysekai_talk_shgate_099_006_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal, 0)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01,0)
+change_animation(Characters.Ichika, Motions.w_silent_nod_04, 0)
+text("ここで会うと、なんだか不思議な気分ですね")
+wait_click()
+
+-- 
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_shgate_099_006_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01,0)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_01, 0)
+text("ええ。セカイだからっていうのもあるけれど……")
+wait_click()
+
+-- にっこり
+
+label("雫")
+voice("talk", "voice_mysekai_talk_shgate_099_006_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 0)
+change_npc_eye(Characters.Shizuku, EyePresets.surprise, 5)
+change_npc_eye(Characters.Shizuku, EyePresets.smile, 5.6)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01,0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile03,5)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_02r, 0)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_01, 4.5)
+text("お友達のおうちに遊びにきたら、\n別のお友達に会えて『あっ！』ってなる感じ、かしら？")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_shgate_099_006_04_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal, 0)
+change_npc_eye(Characters.Ichika, EyePresets.smile, 1.5)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01,1.3)
+change_animation(Characters.Ichika, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Ichika, Motions.w_silent_fun_02, 1.5)
+text("あ……。ふふ。たしかにそんな感じがします")
+wait_click()

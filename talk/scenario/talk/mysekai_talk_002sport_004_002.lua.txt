@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_002sport_004_002
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_002sport_004_002_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_nod_02, 0)
+text("小さい頃に咲希達とやったことあるけど、\nなんか穂波がすごくうまくてさ")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_002sport_004_002_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_cute_tilthead_04r, 0)
+text("別に勝負してたわけじゃないけど、\nいつの間にか、穂波対私達３人になってたな")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_002sport_004_002_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_cool_nod_01, 0)
+text("それでも穂波はシャトル返してきてたし、\nあの頃から運動神経すごかったよ")
+wait_click()
+
+-- 

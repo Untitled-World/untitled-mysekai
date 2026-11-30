@@ -1,0 +1,17 @@
+﻿-- シナリオID : mysekai_talk_release_003_0009
+
+
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0009_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_nod_03l, 0)
+text("このチェスト……\nわたしの部屋にもあいそうだな")
+wait_click()
+
+

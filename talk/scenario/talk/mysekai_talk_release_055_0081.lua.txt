@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_055_0081
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_44_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_cool_nod_01, 0)
+text("おにぎりにおかずがあって、\nザ・お弁当という感じのお弁当だね")
+wait_click()
+
+
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal01)
+change_animation(Characters.WnsKAITO, Motions.m_cool_tilthead_02l, 0)
+emoticon(Characters.WnsKAITO,Emoticons.emo_hatena,0,1.5)
+text("……え、僕やみんながおにぎりを作るとしたら？")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_47_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_normal_nod_02l, 0)
+text("たしかに、綺麗な三角を作れるのか\n丸い形になるのか、ちょっと興味あるな。\nいつか、機会があったらやってみたいね")
+wait_click()
+
+

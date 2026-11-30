@@ -1,0 +1,78 @@
+﻿-- シナリオID : mysekai_talk_release_099_0105
+
+
+
+look_at_body(Characters.Tsukasa, Characters.Rui, 0.5)
+
+wait_time(0.5, false)
+
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_animation(Characters.Rui, Motions.m_smart_tilthead_02r, 0)
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_099_0105_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal02)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("……どうした、類？\nさっきから土管を見て悩んでいるようだが……")
+wait_click()
+
+look_at_body(Characters.Rui, Characters.Tsukasa, 0.5)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_099_0105_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_01, 0)
+text("実は、３連装砲っておもしろそうだなと思ってね")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_099_0105_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal04)
+change_animation(Characters.Tsukasa, Motions.m_happy_notice_01, 0)
+text("さ、３連装砲？\n大砲の親戚か何かか？")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_099_0105_04_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_nod_02, 0)
+
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal,1)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 1.3)
+change_animation(Characters.Tsukasa, Motions.m_happy_idl_01, 1.3)
+text("ああ。この土管のように\n３つの大砲を積み重ねた物だよ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_099_0105_05_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 0)
+text("３つの大砲から同時に射出される司くんと司くんと司くん。\nとてもおもしろい絵面だと思わないかい？")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_099_0105_06_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.uniq2_tsukasa,0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_02r, 0)
+text("まあ、たしかに絵面はおもしろいが……。\nオレの体はひとつだぞ")
+wait_click()
+
+

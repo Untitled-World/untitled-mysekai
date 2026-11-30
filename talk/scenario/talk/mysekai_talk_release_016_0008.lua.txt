@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_016_0008
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0008_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03)
+change_animation(Characters.Rui, Motions.m_smart_tilthead_01, 0)
+text("蓄音機か。\n小さい頃、自分で作れないか試したこともあったな……")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0008_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 0)
+text("どうせなら、自分とは違う声で再生できる機能もつけたほうが\n面白いと思って、いろいろ試行錯誤したんだ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0008_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+
+change_npc_eye(Characters.Rui, EyePresets.smile,8.8)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02l, 8.8)
+text("犬や猫の声で再生できるよう、近所にいる動物達の鳴き声を\nサンプルとして１日中集めたりもしたな。\nフフ、懐かしいね")
+wait_click()
+
+

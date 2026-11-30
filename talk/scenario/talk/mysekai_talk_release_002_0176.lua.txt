@@ -1,0 +1,31 @@
+﻿-- シナリオID : mysekai_talk_release_002_0176
+
+
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0176_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.sparkling,0.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_joy_01, 0)
+text("わあ〜、おっきいお月さま！\n模様までくっきり見えるね")
+wait_click()
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.6)
+look_at_body(Characters.Saki, Characters.Player, 0.6)
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0176_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02, 0)
+text("もっとよーーく見たら、お月さまに住むうさぎさんも見えるかな？")
+wait_click()
+
+
+

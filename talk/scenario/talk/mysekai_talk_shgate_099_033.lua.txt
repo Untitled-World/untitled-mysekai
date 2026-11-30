@@ -1,0 +1,66 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_033
+
+-- look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Honami, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_033_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal, 0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,0)
+change_animation(Characters.Honami, Motions.w_silent_nod_04, 0)
+text("……宵崎さん、今日はなんだか顔色がいい気がします")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_shgate_099_033_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal, 0)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01,0)
+change_animation(Characters.Kanade, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Kanade, Motions.w_silent_fun_02, 1.8)
+text("そう？　……あ、さっきまで仮眠してたからかな")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_shgate_099_033_03_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal, 0)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01,0)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_03, 0)
+change_animation(Characters.Kanade, Motions.w_silent_nod_03, 3.8)
+text("でも、なんだか頭がぼーっとしてたから、\n眠気覚ましにここに来たんだ")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_033_04_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal, 0)
+change_npc_eye(Characters.Honami, EyePresets.close_normal, 6.8)
+change_npc_eye(Characters.Honami, EyePresets.normal_sad, 7.1)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,2.5)
+change_animation(Characters.Honami, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_03l, 2.5)
+text("そうだったんですね。……そうだ、ご飯は食べましたか？\nエネルギーがないと頭も体も働いてくれませんよ")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_shgate_099_033_05_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Kanade, EyePresets.normal_sad, 0.3)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal, 5.5)
+change_npc_eye(Characters.Kanade, EyePresets.normal, 6)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01,0)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_06, 0)
+change_animation(Characters.Kanade, Motions.w_silent_nod_05, 4.7)
+text("……言われてみれば、お腹がすいてる気がする。\n帰ったら食べるよ")
+wait_click()

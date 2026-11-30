@@ -1,0 +1,68 @@
+-- シナリオID : mysekai_talk_egg_015_004
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.Nene)
+look_at_to_npc(840,Characters.Nene, 0.5)
+wait_time(0.5, false)
+
+label("めめっち")
+fixture_voice("partvoice_01_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_smile)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile01)
+change_fixture_timeline(840, "tl_egg4_nod_02")
+text("あたしはめめっちよ！\nよろしくね、寧々ちゃん！")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_egg_015_004_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01,2.7)
+change_animation(Characters.Nene, Motions.w_silent_nod_04, 0)
+change_animation(Characters.Nene, Motions.w_silent_joy_03, 2.7)
+text("うん、よろしく。\n……ところで、その頭のぐるぐるって……")
+wait_click()
+
+-- 
+
+label("めめっち")
+change_fixture_character_eye(840, EyePresets.egg4_normal)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_talk_01")
+change_fixture_timeline(840, "tl_egg4_idle_02",5.0)
+text("あら！　あたし自慢のぐるぐるヘアーに\n真っ先に反応するなんて、センスがいいのね♪")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_egg_015_004_04_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03r, 0)
+text("……そのぐるぐる、髪だったんだ")
+wait_click()
+
+-- 
+
+label("めめっち")
+fixture_voice("partvoice_02_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_normal_angry)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile01)
+change_fixture_timeline(840, "tl_egg4_angry_01")
+text("どう？　この巻き具合、ステキでしょ？\nどれくらい巻きを強くするか、毎日こだわってるのよ♪")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_egg_015_004_06_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile03)
+change_animation(Characters.Nene, Motions.w_adult_nod_02, 0)
+text("う、うん。毎日はすごいね。\n髪を巻くの大変って聞くし")
+wait_click()
+
+-- 

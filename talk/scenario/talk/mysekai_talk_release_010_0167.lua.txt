@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_010_0167
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0167_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_nod_02, 0)
+text("彰人も冬弥も中学の頃から知ってたけど、\nまさか一緒にチームを組むことになるなんて\nあの頃は全然思ってなかったな")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0167_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_silent_joy_05, 0)
+text("でも……こはねもそうだけど、\n私がつらかったり苦しかったりした時に、助けてくれたりして——")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0167_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal, 0)
+change_npc_eye(Characters.An, EyePresets.smile, 0.5)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_joy_02, 0)
+emoticon(Characters.An, Emoticons.emo_kirakira , 0 )
+text("チームを組んだのがあのふたりでよかったなって、\n心から思うよ")
+wait_click()
+
+

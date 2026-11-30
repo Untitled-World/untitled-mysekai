@@ -1,0 +1,39 @@
+-- シナリオID : mysekai_talk_017seacastle_013_000
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_017seacastle_013_000_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_angry,10.5)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_animation(Characters.Tsukasa, Motions.m_cool_tilthead_02r, 0)
+text("ふむ……海に沈んだかと思われた町の住民は、\n実は海底で魚達と共に暮らしていて……\nいや、ここは王道の人魚姫をベースにしても……")
+wait_click()
+
+-- 
+
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+
+label("司")
+voice("talk", "voice_mysekai_talk_017seacastle_013_000_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_01, 0)
+emoticon(Characters.Tsukasa,Emoticons.emo_talk,0,1.5)
+text("……おお、お前か！　今、このセカイでショーをするなら、\nどんなものがいいか考えていたんだ！")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_017seacastle_013_000_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_04, 0)
+change_animation(Characters.Tsukasa, Motions.m_normal_fun_01, 3.2)
+text("そうだ、お前の意見も聞かせてくれ。\n共に最高のショーを作ろうではないか！")
+wait_click()
+
+-- 

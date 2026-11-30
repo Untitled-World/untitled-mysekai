@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_055_0050
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_02_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_happy_nod_02, 0)
+text("これ知ってるよ。\n後ろに引っ張ると、ピューっと前に走っていくんだよね")
+wait_click()
+
+
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_normal_nod_04, 0)
+text("実は、こういう動くおもちゃが大好きなんだ。\n驚きと面白さがたくさん詰まっているからね")
+wait_click()
+
+

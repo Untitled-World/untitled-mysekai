@@ -1,0 +1,78 @@
+-- シナリオID : mysekai_talk_egg_031_003
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.NigMiku)
+look_at_to_npc(839,Characters.NigMiku, 0.5)
+wait_time(0.5, false)
+
+label("みみっち")
+fixture_voice("partvoice_02_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_normal)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_nod_01")
+text("みみっちが迷子になったセカイのみんなは、\nバンドをやってたぴょん！\nミクちゃん達も、何か音楽をしてるぴょん？")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_27_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_joy_03, 0)
+text("奏達は、曲を作ってるけど……。\n……わたしは、歌うだけ")
+wait_click()
+
+-- 
+
+label("みみっち")
+change_fixture_character_eye(839, EyePresets.egg3_normal)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_tilthead_01")
+text("それって、どんな歌ぴょん？\nもしよかったら聴きたいぴょん！")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.smile01)
+change_animation(Characters.NigMiku, Motions.w_silent_joy_13, 0)
+text("……いいよ。じゃあ、歌うね")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.NigMiku, EyePresets.close_normal)
+change_npc_eye(Characters.NigMiku, EyePresets.normal,9.0)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.lip01)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.lip03,0.5)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.lip01,1.2)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.lip03,1.5)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.lip01,2.0)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.lip03,2.2)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.lip01,3.0)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.lip03,3.3)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.lip01,4.0)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.lip03,4.4)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.lip01,5.0)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.lip03,5.5)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.lip01,6.2)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.lip03,6.5)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.lip01,7.1)
+change_animation(Characters.NigMiku, Motions.w_silent_tilthead_01, 0)
+change_animation(Characters.NigMiku, Motions.w_silent_tilthead_02, 3.0)
+change_animation(Characters.NigMiku, Motions.w_silent_tilthead_01, 6.0)
+change_animation(Characters.NigMiku, Motions.w_silent_idl_01, 9.0)
+emoticon(Characters.NigMiku,Emoticons.emo_joy_loop,0,8.5)
+text("♪——……　♪————……")
+
+change_fixture_character_eye(839, EyePresets.egg3_smile,2.0)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01,2.0)
+change_fixture_timeline(839, "tl_egg3_idle_02",2.0)
+
+
+wait_click()
+
+-- 

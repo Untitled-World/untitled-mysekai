@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_016resort_018_005
+
+look_at_body(Characters.Player, Characters.Mafuyu, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_016resort_018_005_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_04)
+text("ハンモックで寝ると、睡眠の質が良くなったり\nストレスの軽減が期待できるんだって")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_016resort_018_005_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_02, 0)
+text("もし疲れが気になる時は、ベッドじゃなくて\nこっちで寝てみるのもいいかもね")
+wait_click()
+
+-- 

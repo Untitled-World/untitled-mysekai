@@ -1,0 +1,40 @@
+-- シナリオID : mysekai_talk_014space_015_001
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_014space_015_001_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_joy_13, 0)
+text("可愛いロボットだね。\nもしかしてAIが入ってて、いろんな反応してくれたりする？")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_014space_015_001_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_animation(Characters.Nene, Motions.w_silent_joy_03, 0)
+text("……え、声をかけてみたらわかる？")
+wait_click()
+
+-- 
+look_at_fixture(Characters.Nene, 0.5)
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_014space_015_001_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01,2.0)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_03, 0)
+change_animation(Characters.Nene, Motions.w_silent_nod_03, 2.0)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_02, 5.0)
+text("じゃあ……こんにちは。草薙寧々です。\nわたし、ロボットの友達がいるんだけど\nあなたとも友達になれたらいいな")
+wait_click()
+
+-- ロボットに

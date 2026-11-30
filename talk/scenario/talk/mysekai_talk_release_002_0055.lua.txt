@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_002_0055
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0055_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_04r, 0)
+text("アロマキャンドル見ると、\nほなちゃんのこと思い出しちゃうな～")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0055_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_joy_01, 0)
+text("たまに手作りのキャンドルプレゼントしてくれるんだよ！\nしかも、全部すっごくいいにおいで……")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0055_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+emoticon(Characters.Saki,Emoticons.emo_joy_loop, 0, 3)
+change_animation(Characters.Saki, Motions.w_cute_fun_01, 0)
+text("次はいつ作ってくれるのかな～って、\nちょっと楽しみにしてるんだ♪")
+wait_click()
+
+

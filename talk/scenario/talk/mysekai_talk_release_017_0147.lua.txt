@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_017_0147
+
+
+
+look_at_body(Characters.Player, Characters.Kanade, 0.6)
+look_at_body(Characters.Kanade, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0147_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_03, 0)
+text("……え、趣味？\nそうだな……音楽を聴くこと、かな")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0147_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_nod_04, 0)
+text("アーティストが歌ってる曲とかミクの曲とか、\n映画のサントラとかも聴くよ。曲作りの参考になるしね")
+wait_click()
+
+
+

@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_001kitchen_005_001
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_001kitchen_005_001_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_03l, 0)
+text("野菜がいろいろ入ってるね。\nブロッコリーまで……")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_001kitchen_005_001_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_03r, 0)
+text("食べられるのすごいなあ。わたしはマヨネーズを\nいっっっぱいかけてやっとって感じだし……")
+wait_click()
+
+-- 

@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_042_0004
+
+
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_37_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.normal01)
+emoticon(Characters.LonLuka,Emoticons.emo_talk,0,3)
+change_animation(Characters.LonLuka, Motions.w_adult_notice_01, 0)
+text("あら、ラグにポリポリチップスの欠片が落ちてるわ")
+wait_click()
+
+
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_21_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.close_normal)
+change_npc_eye(Characters.LonLuka, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile03)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_01, 0)
+text("もしかして、犯人は咲希かしら？\n……ちゃんと掃除するように言っておかなくちゃ")
+wait_click()
+
+

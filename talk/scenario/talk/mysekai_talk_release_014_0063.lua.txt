@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_014_0063
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.6)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0063_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_normal_joy_01, 0)
+text("あたし達も練習の前は、\nしっかりストレッチしてるんだよ！")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0063_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_happy_joy_02)
+change_npc_eye(Characters.Emu, EyePresets.normal,3.5)
+change_animation(Characters.Emu, Motions.w_happy_nod_01,3.5)
+text("のびのび〜ってすると、気持ちいいんだ〜！\nふたりでするやつもあるし……今度、一緒にやってみようっ♪")
+wait_click()
+
+
+

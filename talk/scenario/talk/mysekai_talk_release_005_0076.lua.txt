@@ -1,0 +1,32 @@
+﻿-- シナリオID : mysekai_talk_release_005_0076
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0076_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_adult_joy_02, 0)
+
+change_npc_eye(Characters.Minori, EyePresets.normal_sad, 4)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01, 4)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_05, 4)
+text("これ、友達とゲームセンターで何度かやったことがあるよ！\n楽しいけど、連鎖で消すのって難しいよね")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0076_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile_sad)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_hawawa_01, 0)
+emoticon(Characters.Minori, Emoticons.emo_sweat , 0 ,1.3)
+text("上手い人の真似をして、いっぱい積んでみたことあるけど、\n２連鎖くらいしかしなくて\nそのままゲームオーバーになっちゃった……")
+wait_click()
+
+

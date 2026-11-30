@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_020_0025
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0025_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_joy_01, 0)
+emoticon(Characters.Mizuki, Emoticons.emo_joy , 0 )
+text("さあ、問題です！\nボクは鉄棒できるでしょうか？")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0025_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_angry)
+change_npc_eye(Characters.Mizuki, EyePresets.smile,2.0)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_tilthead_01, 0)
+change_animation(Characters.Mizuki, Motions.w_normal_nod_01, 2.0)
+text("正解は……『できる』だよ♪")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0025_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_silent_joy_04, 0)
+text("逆上がりもできたし、足をかけて前回りするヤツもできたんだ。\nま、小学校の頃の話だから、今はわかんないけど")
+wait_click()
+
+

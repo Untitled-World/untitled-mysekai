@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_004rainbow_003_003
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_004rainbow_003_003_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01, 4)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_01, 0)
+text("抽象画……なのかな？\n色使いがすごく綺麗だね")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_004rainbow_003_003_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal02)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_02r, 0)
+text("こういうのって下描きはしてるの？\nそれとも、感性で描き始めるの？")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_004rainbow_003_003_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal)
+change_npc_eye(Characters.Honami, EyePresets.hohoemi, 0.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_joy_02, 0)
+text("どっちだとしても、きっとセンスがあるんだろうね。\nいいなあ……")
+wait_click()
+
+-- 

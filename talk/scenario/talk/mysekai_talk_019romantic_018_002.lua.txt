@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_019romantic_018_002
+
+look_at_body(Characters.Player, Characters.Mafuyu, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_019romantic_018_002_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_07, 0)
+text("よくできてるね。\n本物の馬が石になったみたいで")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_019romantic_018_002_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_04, 0)
+text("……大丈夫。本当にそう思ってるわけじゃないから")
+wait_click()
+
+-- 

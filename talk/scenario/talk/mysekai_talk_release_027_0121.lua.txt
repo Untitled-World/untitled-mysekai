@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_027_0121
+
+
+
+look_at_body(Characters.Player, Characters.LonMiku, 0.5)
+look_at_body(Characters.LonMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_adult_tilthead_03r, 0)
+text("キミは日によって、歌いたい曲とか弾きたい曲が\n違ったりすることってない？")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal)
+change_npc_eye(Characters.LonMiku, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_normal_nod_02, 0)
+text("今の私は、爽やかな曲をやりたい気分かな。\n……このセカイの空気を吸ってると、そう思うよ")
+wait_click()
+
+

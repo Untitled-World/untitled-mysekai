@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_release_099_0006
+
+
+
+look_at_body(Characters.Shiho, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Shiho, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_099_0006_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_03r, 0)
+text("あ、犬のぬいぐるみだ。\nまるで本物みたいにもふもふしてるな")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_099_0006_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_nod_03l, 0)
+text("うん。ついなでたくなっちゃうね")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_099_0006_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal_r,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.lip05)
+change_animation(Characters.Shiho, Motions.w_cool_shy_01, 0)
+text("（……ひとりの時、ちょっとなでさせてもらおうかな）")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_099_0006_04_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.lip13)
+change_animation(Characters.Honami, Motions.w_silent_fun_01, 0)
+text("（志歩ちゃん、なでてみたいって思ってそう。\n邪魔しないように、わたしはあっちにでも行っておこうかな）")
+wait_click()
+
+

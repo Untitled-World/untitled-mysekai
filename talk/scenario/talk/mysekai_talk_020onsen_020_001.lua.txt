@@ -1,0 +1,27 @@
+-- シナリオID : mysekai_talk_020onsen_020_001
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_020onsen_020_001_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal03)
+change_animation(Characters.Mizuki, Motions.w_cute_surprise_01, 0)
+emoticon(Characters.Mizuki, Emoticons.emo_odoroki, 0 , 3 ,false)
+text("す、すご……。ついに露天風呂まで……")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_020onsen_020_001_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_05, 0)
+text("キミはもう入ってみたの？\nよかったら感想聞かせてよ！")
+wait_click()
+
+-- 

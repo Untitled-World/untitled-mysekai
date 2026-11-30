@@ -1,0 +1,65 @@
+-- シナリオID : mysekai_talk_egg_049_001
+
+-- look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_fixture(Characters.VbsMEIKO)
+look_at_to_npc(837,Characters.VbsMEIKO, 0.5)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_01_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_normal_nod_01, 0)
+text("あなたがまめっちね。\nはじめまして、メイコよ")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_01_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_eye(837, EyePresets.egg1_close_normal,0.7)
+change_fixture_character_eye(837, EyePresets.egg1_normal,1.5)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_bow_01")
+text("はじめまして！　めめっちから聞いていますよ。\nカフェのマスターさんだそうですね！")
+wait_click()
+
+-- 
+
+label("MEIKO")
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_nod_01, 0)
+text("ええ。普段はお店にいて、コーヒーをいれたり\n料理を作ったりしているの")
+wait_click()
+
+-- 
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_05_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_tilthead_02r, 0)
+text("でも、たまにお店の番を代わってもらって\nここに遊びに来るから、会えた時はよろしくね")
+wait_click()
+
+-- 
+
+label("まめっち")
+change_fixture_character_eye(837, EyePresets.egg1_smile)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_nod_02")
+text("わ……。さすがはマスターさんです。\nなんていうか、とても落ち着いています")
+wait_click()
+
+-- 
+
+label("MEIKO")
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile_sad)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_tilthead_02l, 0)
+text("そう？　私がいるセカイには、ものすごい自由人と\n気まぐれでマイペースな人がいるから——\nどっしり構えてないと、振り回されてしまうのよね")
+wait_click()
+
+-- 

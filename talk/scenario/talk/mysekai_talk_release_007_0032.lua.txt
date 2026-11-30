@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_007_0032
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0032_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_03r, 0)
+text("こういうレトロなテレビって、\n色とか形が独特でかわいいわよね！")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0032_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_r)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_adult_tilthead_01, 0)
+text("うーん……インテリアとして、モアモアハウスに置くのも\nいいかもしれないわ。配信のネタにもなりそうだし……\n今度みんなに提案してみようかしら")
+wait_click()
+
+

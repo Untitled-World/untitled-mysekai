@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_010_0062
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0062_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_eye(Characters.An, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.An, EyePresets.normal,1.5)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_nod_01, 0)
+text("なにこのテーブル、足がない……いや、あるけど、\nフレームがぐるっと周りを囲んでるタイプなんだね")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0062_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_tilthead_02, 0)
+text("おもしろいけど……。掃除機かける時、\nちょっと持ち上げないといけないの、面倒じゃない？")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0062_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile_sad)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_silent_tilthead_04, 0)
+emoticon(Characters.An, Emoticons.emo_sweat , 0,2.7)
+text("あ、ごめん。すごい細かい話しちゃって。\n私、自分の部屋は自分で掃除してるからつい……")
+wait_click()
+
+

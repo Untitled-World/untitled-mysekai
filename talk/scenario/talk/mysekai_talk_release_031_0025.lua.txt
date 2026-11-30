@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_031_0025
+
+
+
+look_at_body(Characters.Player, Characters.NigMiku, 0.5)
+look_at_body(Characters.NigMiku, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_19_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_tilthead_03, 0)
+text("……これ、使う時は支える人がいたほうがいい？")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_joy_06, 0)
+text("わたし、多分できる。\nだから、必要な時は言ってほしい")
+wait_click()
+
+

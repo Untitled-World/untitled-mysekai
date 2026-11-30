@@ -1,0 +1,45 @@
+﻿-- シナリオID : mysekai_talk_shuffle65_007_001
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shuffle65_007_001_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal, 0)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01,0)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_04r, 0)
+text("ねえ、タイムカプセルって作ったことある？")
+wait_click()
+
+-- 
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shuffle65_007_001_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal, 0)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01,0)
+change_animation(Characters.Airi, Motions.w_adult_nod_02, 0)
+text("実はこの前、友達と一緒に作る機会があってね。\n夢を書いたカードと、思い出の品を入れたのよ")
+wait_click()
+-- 
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shuffle65_007_001_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile, 0)
+change_npc_eye(Characters.Airi, EyePresets.normal, 5.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01,0)
+change_animation(Characters.Airi, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Airi, Motions.w_silent_joy_13, 4.4)
+text("あのタイムカプセルを開ける時は、\nまたみんなで思い出を振り返ったり、新しい夢を語ったりしたいわ")
+wait_click()
+-- 
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shuffle65_007_001_04_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile, 0)
+change_npc_eye(Characters.Airi, EyePresets.normal, 2.6)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01,0)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_04l, 0)
+emoticon(Characters.Airi,Emoticons.emo_happy, 0)
+text("ふふ、面白そうでしょ。\nよかったら、あなたも作ってみて")
+wait_click()
+
+
+-- 

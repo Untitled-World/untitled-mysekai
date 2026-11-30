@@ -1,0 +1,69 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_055
+
+-- look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Shizuku, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("雫")
+voice("talk", "voice_mysekai_talk_shgate_099_055_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.normal01,0)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_01, 0)
+text("……ここでいろいろな人に会うようになったけれど、\n会う人みんなに『ひとりで来てるの？』\nって聞かれてる気がするわ")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_shgate_099_055_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Haruka, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01,0)
+change_animation(Characters.Haruka, Motions.w_cool_tilthead_02, 0)
+text("それは……ここ、いろいろ変わったりするから、\n雫が迷わないか心配なんじゃないかな")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_shgate_099_055_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Shizuku, EyePresets.normal_sad, 0.3)
+change_npc_eye(Characters.Shizuku, EyePresets.surprise, 2.6)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal, 4)
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 4.3)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01,0)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_01, 0)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_02r, 2.6)
+text("そうよね……。\nあ、大丈夫ってことを伝えるために、\n私がここを案内するのはどうかしら？")
+change_npc_eye(Characters.Haruka, EyePresets.close_normal, 1.5)
+change_npc_eye(Characters.Haruka, EyePresets.normal, 1.8)
+change_animation(Characters.Haruka, Motions.w_normal_idl_01, 1.5)
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_shgate_099_055_04_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 0)
+change_npc_eye(Characters.Shizuku, EyePresets.smile, 4.1)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01,0)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_02l, 0)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_04l, 4.1)
+text("案内できるくらい、ここのことをわかってるって伝われば\n安心してもらえると思うんだけど……")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_shgate_099_055_05_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal, 0)
+change_npc_eye(Characters.Haruka, EyePresets.smile, 2.5)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01,0)
+change_animation(Characters.Haruka, Motions.w_normal_nod_01, 0)
+change_animation(Characters.Haruka, Motions.w_silent_nod_04, 2)
+text("うん、いいアイディアだと思う！\n頑張ってね、雫")
+wait_click()

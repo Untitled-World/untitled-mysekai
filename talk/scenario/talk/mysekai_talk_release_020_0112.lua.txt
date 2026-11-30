@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_020_0112
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0112_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01, 0)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal01, 3)
+change_animation(Characters.Mizuki, Motions.w_normal_nod_03, 0)
+change_animation(Characters.Mizuki, Motions.w_cool_tilthead_01, 3)
+text("星についての本がいっぱいだね。\n……ん？")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0112_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.sparkling, 0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal02)
+emoticon(Characters.Mizuki,Emoticons.emo_talk,0,1.5)
+change_animation(Characters.Mizuki, Motions.w_adult_notice_01, 0)
+text("これ、星がモチーフの素材集じゃん！\nしかもこんなに分厚い！")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0112_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_adult_nod_01, 0)
+text("星の素材ならそれなりに持ってるけど、\n新しい素材をたくさん見つけられそうだよ！")
+wait_click()
+
+

@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_016_0070
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0070_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal02)
+
+change_npc_eye(Characters.Rui, EyePresets.smile, 4)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01, 4)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_01, 0)
+text("え、僕も使っていいのかい？\nフフ、ありがとう")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0070_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 0)
+text("それじゃあ、お言葉に甘えて\nたまには、トレーニングをするのもいいかもしれないね")
+wait_click()
+
+

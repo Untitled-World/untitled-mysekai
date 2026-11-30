@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_010dreamy_039_002
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_51_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_nod_04, 0)
+emoticon(Characters.VbsLen,Emoticons.emo_happy)
+text("このクッション、ふかふかだな！")
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_02l, 0)
+text("これ枕にして寝たら\n気持ちよすぎて、ずっと寝ちゃうんじゃないか？")
+wait_click()
+
+-- 

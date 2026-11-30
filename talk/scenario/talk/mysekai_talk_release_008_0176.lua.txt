@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_008_0176
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.6)
+look_at_body(Characters.Shizuku, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0176_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01,2.5)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_02l, 0)
+text("今日は雨なのね。\nでも、なんだかキラキラしていて綺麗ね")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0176_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_01, 0)
+text("そういえば、私達のセカイにはお花畑があって、\nたまに雨粒が降るんだけど、なんとなく雰囲気が似てるわ")
+wait_click()
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0176_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile03)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_01, 0)
+text("もしかして、セカイに降る雨って\nみんなこういう感じなのかしら？")
+wait_click()
+
+
+

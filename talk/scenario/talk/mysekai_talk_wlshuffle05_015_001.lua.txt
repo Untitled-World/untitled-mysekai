@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_wlshuffle05_015_001
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_wlshuffle05_015_001_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03r, 0)
+text("あ、ねえ、今日も何か作ったりしてるの？")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_wlshuffle05_015_001_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03l, 0)
+text("……よかったら、わたしも手伝っていいかな。\nこういうのあんまりやったことないから")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_wlshuffle05_015_001_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_joy_05, 0)
+text("最近、ちょっと思ったんだよね。どんな経験も……\nゲームとかも、思いがけないところで役に立つなって")
+wait_click()
+
+-- 苦笑

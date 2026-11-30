@@ -1,0 +1,71 @@
+﻿-- シナリオID : mysekai_talk_release_099_0175
+
+
+
+
+look_at_body(Characters.Mizuki, Characters.NigMiku, 0.5)
+look_at_body(Characters.NigMiku, Characters.Mizuki, 0.7)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_099_0175_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_tilthead_01, 0)
+text("この部屋にあるマンガ、どれもいいんだよね～")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_01_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_tilthead_02, 0)
+text("マンガ……。\n瑞希も、こういうの持ってるの？")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_099_0175_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_nod_01, 0)
+text("持ってるよ。\nまあ、最近はタブレットで読むことが多いけど")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_099_0175_04_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_joy_01, 0)
+text("でも、やっぱりこういう紙のマンガもいいんだよね！\n手に持った時のワクワク感とか、盛り上がってるところなのに\n残りのページが少ないって気づいた時のソワソワ感とか")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_099_0175_05_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cool_tilthead_02, 0)
+
+change_npc_eye(Characters.Mizuki, EyePresets.smile, 3.3)
+change_animation(Characters.Mizuki, Motions.w_cute_nod_01, 3.3)
+text("ミクも興味あるなら、貸してもらったら？\nというか、ボクのおすすめも今度持ってくるよ")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_05_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.smile01)
+change_animation(Characters.NigMiku, Motions.w_silent_nod_04, 0)
+text("うん、ありがとう")
+wait_click()
+
+

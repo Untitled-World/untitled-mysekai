@@ -1,0 +1,17 @@
+﻿-- シナリオID : mysekai_talk_release_017_0022
+
+
+
+look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0022_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile03)
+change_animation(Characters.Kanade, Motions.w_silent_nod_04, 0)
+text("洗い物もちゃんとしてるんだね。\nすごいな……")
+wait_click()
+
+

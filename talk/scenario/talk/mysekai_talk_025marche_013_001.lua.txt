@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_025marche_013_001
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_025marche_013_001_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+text("苦手な野菜でも、残さず食べるようにしているぞ。\n好き嫌いをしない方が大きくなれるからな")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_025marche_013_001_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_02r, 0)
+text("今のところ、野菜を全く食べない類の方が\nオレよりも背が高いが……")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_025marche_013_001_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry,0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_cool_nod_02, 0)
+change_animation(Characters.Tsukasa, Motions.m_happy_joy_03, 5.0)
+text("２年の頃より背も伸びたし、まだまだ成長中だ。\nじきにオレが追い越すだろう！")
+wait_click()
+
+-- 

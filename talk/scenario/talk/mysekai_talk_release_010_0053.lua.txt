@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_010_0053
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0053_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.normal01)
+change_animation(Characters.An, Motions.w_adult_tilthead_03r, 0)
+text("ドレッサーかあ。\n私はこういうちゃんとしたのは持ってないな")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0053_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_adult_nod_02, 0)
+text("寝ぐせとかついてたら嫌だし、アクセつけるために\n鏡は一応置いてあるけどね")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0053_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_nod_02, 0)
+emoticon(Characters.An, Emoticons.emo_joy)
+text("メイク、興味ないわけじゃないし、\n機会があったら、バチバチに決めてみたいな！")
+wait_click()
+
+

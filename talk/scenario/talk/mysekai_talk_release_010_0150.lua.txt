@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_010_0150
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0150_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.normal01)
+change_animation(Characters.An, Motions.w_normal_tilthead_05, 0)
+text("私、彰人と同じクラスなんだけど、\nあいつ、女子相手にはまだ猫かぶってるんだよね")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0150_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.normal01)
+change_animation(Characters.An, Motions.w_adult_nod_01, 0)
+text("草薙さんには……あ、同じクラスの子なんだけど、\n本性知ってる子相手には普通に話してるけど……")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0150_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.normal01)
+change_animation(Characters.An, Motions.w_cool_tilthead_01, 0)
+text("いちいち接しかた変えるの面倒じゃないのかな？")
+wait_click()
+
+
+

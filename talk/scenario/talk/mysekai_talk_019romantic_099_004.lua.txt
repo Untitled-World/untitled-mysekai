@@ -1,0 +1,40 @@
+-- シナリオID : mysekai_talk_019romantic_099_004
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+text("これ、ガゼボだっけ？\nわたし達がいるセカイにもあるけど、\nとっても可愛いよね！")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_019romantic_099_004_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+text("うん、そうみたい！\nでもせっかくならもっとかわいい名前でもいいのに")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_019romantic_099_004_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02)
+
+change_npc_eye(Characters.Minori, EyePresets.smile, 2.8)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01, 2.8)
+text("例えば……えっと、まあるい休憩所とか！")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile02)
+text("ふふ。たしかにかわいいし、言いやすそうだね。\n『ねえ、まあるい休憩所でひと息つこうよ』って")
+wait_click()
+
+-- 

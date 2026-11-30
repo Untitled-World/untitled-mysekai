@@ -1,0 +1,36 @@
+﻿-- シナリオID : mysekai_talk_release_042_0164
+
+
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_43_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_02l, 0)
+text("ここも、最初に来た時とは\nずいぶん景色が変わったわね")
+wait_click()
+
+
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_nod_01, 0)
+text("あなたがいろいろなものを飾るたびに、\nセカイの空気も新しくなっていくみたい")
+wait_click()
+
+
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_22_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.smile)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_cool_nod_02, 0)
+text("これからも、変化し続けるあなたのセカイを\n見届けさせてほしいわ")
+wait_click()
+
+

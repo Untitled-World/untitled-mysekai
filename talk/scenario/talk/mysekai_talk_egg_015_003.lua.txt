@@ -1,0 +1,66 @@
+-- シナリオID : mysekai_talk_egg_015_003
+
+-- look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_fixture(Characters.Nene)
+look_at_to_npc(839,Characters.Nene, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_egg_015_003_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_animation(Characters.Nene, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Nene, Motions.w_silent_joy_13, 4.0)
+text("へえ、ここでわたし達に会えるようにしたのって、\n迷子防止のためなんだね")
+wait_click()
+
+-- 
+
+label("みみっち")
+fixture_voice("partvoice_11_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_normal)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_nod_01")
+text("うん。それに、ここにいれば\nみみっちを助けてくれたセカイのみんなにも\n会えるって聞いたぴょん！")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_egg_015_003_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03r, 0)
+text("あ、みみっちもくちぱっちみたいに\n誰かの想いのセカイに行ってたんだっけ")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_egg_015_003_04_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_nod_02, 0)
+text("そのセカイの人達とも、早く会えるといいね")
+wait_click()
+
+-- 
+
+label("みみっち")
+change_fixture_character_eye(839, EyePresets.egg3_smile)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal03)
+change_fixture_timeline(839, "tl_egg3_nod_02")
+text("大丈夫だぴょん。\nだって、くちぱっちは寧々ちゃん達に会えたぴょん")
+wait_click()
+
+-- 
+
+label("みみっち")
+fixture_voice("partvoice_04_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_smile)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal03)
+change_fixture_timeline(839, "tl_egg3_nod_01")
+text("だからみみっちも、\nまたあの子達に会えるって、信じて待つぴょん！")
+wait_click()
+
+-- 

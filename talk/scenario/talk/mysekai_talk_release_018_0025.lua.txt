@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_018_0025
+
+
+
+look_at_body(Characters.Player, Characters.Mafuyu, 0.6)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0025_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_05, 0)
+text("……公園で遊んだことはあるよ。\n結構小さい頃だけど……")
+wait_click()
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0025_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_04, 0)
+text("ブランコにも乗ってたと思う。\nでも、別に思い出があるわけじゃないかな")
+wait_click()
+
+
+

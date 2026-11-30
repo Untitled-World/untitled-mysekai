@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_010dreamy_009_000
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_010dreamy_009_000_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.normal01)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_03r, 0)
+text("雲より高い山の上って、こんな感じなのかな？")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_010dreamy_009_000_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_nod_01, 0)
+text("こんな景色まで見れちゃうなんて、本当にこのセカイはすごいね")
+wait_click()
+
+-- 

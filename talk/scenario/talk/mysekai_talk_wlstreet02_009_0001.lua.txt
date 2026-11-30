@@ -1,0 +1,40 @@
+-- シナリオID : mysekai_talk_wlstreet02_009_0001
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_wlstreet02_009_0001_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.normal01)
+change_animation(Characters.Kohane, Motions.w_adult_tilthead_03r, 0)
+emoticon(Characters.Kohane,Emoticons.emo_hatena,0,1.5)
+text("……あなたは、『もしあの時こうしてたら』とか\n『ああしてなかったら』とか思うことある？")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_wlstreet02_009_0001_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal)
+change_npc_eye(Characters.Kohane, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_joy_03, 0)
+text("私、昔はなかなか勇気が出せなくて、\n『もっと勇気があれば』って思うことが何度もあって……")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_wlstreet02_009_0001_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_sad,0)
+change_npc_eye(Characters.Kohane, EyePresets.normal,0.3)
+change_npc_eye(Characters.Kohane, EyePresets.smile,4.0)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_joy_13, 0)
+change_animation(Characters.Kohane, Motions.w_adult_tilthead_03l, 4.0)
+text("でも、今は後悔することもなくなってきたんだ。\n……成長できてるってことかな")
+wait_click()
+
+-- 

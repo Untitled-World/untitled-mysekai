@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_018_0059
+
+
+
+look_at_body(Characters.Player, Characters.Mafuyu, 0.6)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0059_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_04, 0)
+text("フィットネスバイクは足の筋肉を鍛えるのにいいみたいだね。\n実は、関節への負担も小さいって聞くし")
+wait_click()
+
+
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0059_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_06, 0)
+text("私も人から聞いた話だから詳しくないけど、\nランニングよりフィットネスバイクのほうが頑張れるっていう人、\n結構いるみたいだよ")
+wait_click()
+
+
+

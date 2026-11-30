@@ -1,0 +1,31 @@
+﻿-- シナリオID : mysekai_talk_release_006_0028
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0028_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_cute_tilthead_03l, 0)
+text("この花、あなたが植えたの？")
+wait_click()
+
+
+
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0028_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.smile)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03)
+change_animation(Characters.Haruka, Motions.w_silent_joy_04, 0)
+text("すごく綺麗に手入れされてる……\nふふ、大切に育ててるんだね")
+wait_click()
+
+
+

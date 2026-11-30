@@ -1,0 +1,55 @@
+-- シナリオID : mysekai_talk_halloween2025_099_008
+
+-- look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.VbsMEIKO, 0.6)
+look_at_body(Characters.VbsMEIKO, Characters.VbsLen, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_01_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_02r, 0)
+text("ねえ、メイコ！\nハロウィンのお菓子って、もう用意した？")
+wait_click()
+
+-- 
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_43_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_normal_nod_01, 0)
+text("ええ、もちろん。\nレン達にいたずらされたら大変だもの")
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_tilthead_01, 0)
+text("あはは！　ちなみに、今までやったいたずらで\n一番困ったのはなに？")
+wait_click()
+
+-- 
+
+label("MEIKO")
+change_npc_eye(Characters.VbsMEIKO, EyePresets.close_normal)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_cool_tilthead_02, 0)
+text("そうねえ。やっぱり、ハロウィンパーティー用に\n用意した料理をつまみ食いされたことかしら")
+wait_click()
+
+-- 
+
+label("レン")
+voice("talk", "partvoice_mysekai_39_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal_sad)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_joy_01, 0)
+text("だって、パーティーまで待て……じゃなくて、\n困らせないといたずらにならないからね！")
+wait_click()
+
+-- 

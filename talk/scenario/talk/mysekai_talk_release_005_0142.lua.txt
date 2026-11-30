@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_005_0142
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.6)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0142_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_01, 0)
+text("あなたはここに初めてきた時、びっくりしなかった？")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0142_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile_sad)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_hawawa_01, 0)
+emoticon(Characters.Minori, Emoticons.emo_sweat , 0 , 2.7)
+text("わたしは初めてセカイでミクちゃん達に会った時、\nびっくりしたり感動したりで、もう大変だったよ！")
+wait_click()
+
+

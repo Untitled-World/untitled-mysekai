@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_008_0051
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.6)
+look_at_body(Characters.Shizuku, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0051_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile03)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_03, 0)
+emoticon(Characters.Shizuku,Emoticons.emo_bless)
+text("はあ……温かいお茶って、本当にほっとするわ")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0051_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_02, 0)
+text("今度、このお茶に合いそうなお菓子を探してみるわ。\nいいものが見つかったら、一緒にいただきましょう")
+wait_click()
+
+
+

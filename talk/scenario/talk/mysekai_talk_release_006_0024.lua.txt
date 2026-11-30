@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_006_0024
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0024_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_silent_joy_01, 0)
+text("サラダチキンって、レンジでも作れるって知ってた？\n私も、家で何度か作ったことがあるよ")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0024_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_normal_nod_01, 0)
+text("トレーニングのあとに食べることもあるから、\n手軽にできるのはありがたいな")
+wait_click()
+
+
+

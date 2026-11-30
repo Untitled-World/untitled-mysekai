@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_019romantic_012_002
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_019romantic_012_002_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_02r, 0)
+text("実は、乗馬体験をする機会が小さい頃にあったんだが……。\n馬上というのは思いのほか高くて、\n震えが止まらなくなってしまってな")
+wait_click()
+
+-- 演奏旅行時
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_019romantic_012_002_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_smart_nod_01, 0)
+text("そんな俺を、乗せていた馬はとても気にかけてくれて、\n一緒に乗っていた調教師が進めと合図しても\n動かないでいてくれたんだ")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_019romantic_012_002_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.hohoemi, 0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_tilthead_02r, 0)
+text("馬はとても賢くて優しい生き物と聞くが、\n本当に、彼はそうだったな")
+wait_click()
+
+-- 

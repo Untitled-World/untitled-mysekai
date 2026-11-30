@@ -1,0 +1,21 @@
+﻿-- シナリオID : mysekai_talk_release_001_0027
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.6)
+look_at_body(Characters.Ichika, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0027_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.smile)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_02r, 0)
+emoticon(Characters.Ichika,Emoticons.emo_joy,0,2)
+text("このベンチに座ると、\n絵本の中の登場人物になったような気がするんだ")
+wait_click()
+
+
+

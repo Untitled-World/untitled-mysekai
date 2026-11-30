@@ -1,0 +1,18 @@
+﻿-- シナリオID : mysekai_talk_release_020_0049
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0049_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_05, 0)
+emoticon(Characters.Mizuki, Emoticons.emo_joy, 0 )
+text("いいね、見せる収納！\nこういうののほうが、綺麗にしようっていう気持ちになるし")
+wait_click()
+
+

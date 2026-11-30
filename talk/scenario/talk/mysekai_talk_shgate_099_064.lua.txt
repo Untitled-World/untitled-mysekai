@@ -1,0 +1,67 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_064
+
+-- look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Airi, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shgate_099_064_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal, 0)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01,1.6)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_04l, 0)
+text("なんていうか、ここで他のみんなと会うのって\n不思議な感じがするわ")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shgate_099_064_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01,0)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_04r, 0)
+change_animation(Characters.Airi, Motions.w_adult_nod_02, 3.3)
+text("街で会った時は普通に挨拶できるのに、\nこっちだと、一瞬なんて声を掛けるか迷っちゃうもの")
+wait_click()
+
+-- ユーザーに
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_064_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal, 0)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+text("僕もですよ。\nけれど、いずれ慣れると思います")
+change_npc_eye(Characters.Airi, EyePresets.close_normal, 1.5)
+change_npc_eye(Characters.Airi, EyePresets.normal, 1.8)
+change_animation(Characters.Airi, Motions.w_normal_idl_01, 1.5)
+wait_click()
+
+-- ユーザーに
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_064_04_016", Characters.Rui)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+change_npc_eye(Characters.Rui, EyePresets.normal, 0)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02l, 0)
+text("ここには、共通の知り合いもいるわけだしね")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shgate_099_064_05_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal, 0)
+change_npc_eye(Characters.Airi, EyePresets.smile, 5)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01,0)
+change_animation(Characters.Airi, Motions.w_silent_joy_13, 0)
+change_animation(Characters.Airi, Motions.w_silent_joy_03, 1.5)
+text("それもそうね。せっかくなら一緒に話したいし、\n今みたいに、気軽に声をかけてちょうだい？")
+wait_time_on_auto_mode(1.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_click()

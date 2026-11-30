@@ -1,0 +1,52 @@
+﻿-- シナリオID : mysekai_talk_release_007_0170
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.6)
+look_at_body(Characters.Airi, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0170_01_007", Characters.Airi)
+change_npc_mouth(Characters.Airi,LipSyncPresets.smile02)
+change_animation(Characters.Airi,Motions.w_normal_lookaway_01,0)
+
+change_npc_eye(Characters.Airi,EyePresets.close_normal)
+change_npc_eye(Characters.Airi,EyePresets.normal_r,0.3)
+change_npc_eye(Characters.Airi,EyePresets.close_normal,1.3)
+change_npc_eye(Characters.Airi,EyePresets.normal_l,1.6)
+change_npc_eye(Characters.Airi,EyePresets.close_normal,2.6)
+change_npc_eye(Characters.Airi,EyePresets.normal_r,2.9)
+change_npc_eye(Characters.Airi,EyePresets.close_normal,3.9)
+change_npc_eye(Characters.Airi,EyePresets.normal,4.1)
+
+change_animation(Characters.Airi,Motions.w_normal_nod_02,4)
+text("ここもずいぶん変わったんじゃない？\n家具とかいろいろがんばってたものね")
+wait_click()
+
+
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0170_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal02)
+change_animation(Characters.Airi, Motions.w_adult_tilthead_03r,0)
+text("え、まだまだこれから？\n……なるほど。突き詰めようと思えば、いくらでもできるものね")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0170_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_cool_joy_02,0)
+emoticon(Characters.Airi, Emoticons.emo_joy , 0 )
+text("ふふ、いい顔してるじゃない！\nわたしもあなたに負けないように、\nアイドルをとことん突き詰めていくわ！")
+wait_click()
+
+

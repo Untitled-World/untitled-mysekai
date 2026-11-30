@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_011_0077
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0077_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile03)
+change_animation(Characters.Akito, Motions.m_adult_tilthead_01, 0)
+text("…………")
+wait_click()
+
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0077_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_smart_tilthead_02r, 0)
+text("ああ、悪い。小さい頃、母親と姉貴とオレで\n公園にピクニックに行ったのを思い出してた")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0077_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_smart_nod_01, 0)
+text("今でも、なんとなく記憶に残ってるんだが\nああいう時に外で食べるおにぎりって\nなんであんなにうまいんだろうな")
+wait_click()
+
+

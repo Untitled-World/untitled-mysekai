@@ -1,0 +1,52 @@
+-- シナリオID : mysekai_talk_016resort_007_004
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_016resort_007_004_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_angry)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal01)
+change_animation(Characters.Airi, Motions.w_normal_tilthead_04, 0)
+text("ハンモックを見ると、『ハンモックに体を縛りつけて、\n何回転できるか！？』っていう企画を思い出すわ")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_016resort_007_004_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_angry)
+change_npc_eye(Characters.Airi, EyePresets.normal,0.3)
+change_npc_eye(Characters.Airi, EyePresets.close_normal,3.9)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad,4.2)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal01)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_04r, 0)
+text("芸人さんが挑戦したんだけど、\n下向きで止まっちゃって、１回転するのも難しかったのよね")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_016resort_007_004_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_sad)
+change_npc_eye(Characters.Airi, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cool_nod_01, 0)
+text("でも、その人はそこで諦めないで、\n人間ハンモック耐久に企画を切り替えたの")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_016resort_007_004_04_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_eye(Characters.Airi, EyePresets.close_angry,7.3)
+change_npc_eye(Characters.Airi, EyePresets.normal_angry,7.6)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.Airi, Motions.w_cool_joy_02,7.3)
+text("真剣な顔でエビぞりになってぶらぶら揺れてるの、\nシュールだったけどおもしろかったし……\nプロの意地を見た気がしたわ！")
+wait_click()
+
+-- 

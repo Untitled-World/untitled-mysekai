@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_010_0156
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0156_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_tilthead_02, 0)
+text("……父さんのこと？\nああ、ひょっとして彰人から聞いたのかな")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0156_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_silent_joy_05, 0)
+text("元プロのミュージシャンで、\nRAD WEEKENDっていう伝説のイベントをやったひとりだよ")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0156_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_joy_02, 0)
+emoticon(Characters.An, Emoticons.emo_kirakira , 0 )
+text("ふふ、伝説を作ったミュージシャンってかっこいいでしょ？\n自慢の父さんなんだ")
+wait_click()
+
+
+

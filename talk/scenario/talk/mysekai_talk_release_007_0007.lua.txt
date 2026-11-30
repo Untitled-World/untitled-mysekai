@@ -1,0 +1,19 @@
+﻿-- シナリオID : mysekai_talk_release_007_0007
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0007_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cool_nod_01, 0)
+text("針を落としたら音楽が流れるって、\nレコードの仕組みっておもしろいわよね")
+wait_click()
+
+
+
+

@@ -1,0 +1,56 @@
+-- シナリオID : mysekai_talk_birthday2026_015_003
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_birthday2026_015_003_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_nod_04, 0)
+text("誕生日をお祝いしてくれて、本当にありがとう。\nいい思い出ができたな")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_birthday2026_015_003_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_02, 0)
+
+change_animation(Characters.Nene, Motions.w_silent_joy_03, 6.8)
+text("……あの、お芝居とかショーとか興味ある？\nもしよかったら、今日のお返しに\nわたし達の公演見に来てほしいなって")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_birthday2026_015_003_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_nod_02, 0)
+
+change_npc_eye(Characters.Nene, EyePresets.close_normal,5.3)
+change_npc_eye(Characters.Nene, EyePresets.hohoemi,5.6)
+text("もし来てもらえるなら、頑張って特等席用意するから。\nこっそり教えてね")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_birthday2026_015_003_04_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.smile)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_cute_tilthead_04r, 0)
+
+change_npc_eye(Characters.Nene, EyePresets.normal,1.5)
+text("ふふ、来てくれるの楽しみにしてる")
+wait_click()
+
+-- 
+
+hide_talk_window()
+change_animation(Characters.Nene, Motions.w_adult_shakehand_01, 0)
+wait_time(3, false)

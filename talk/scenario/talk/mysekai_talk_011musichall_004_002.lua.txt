@@ -1,0 +1,29 @@
+-- シナリオID : mysekai_talk_011musichall_004_002
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_011musichall_004_002_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_03l, 0)
+text("マリンバの音って、なんとなく南国っぽい雰囲気じゃない？\n最初に聴いた時の曲がそうだったからかな……")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_011musichall_004_002_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.surprise)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,2.8)
+change_npc_eye(Characters.Shiho, EyePresets.surprise,3.1)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,2.8)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_03r, 0)
+change_animation(Characters.Shiho, Motions.w_normal_nod_02, 2.8)
+text("え、これ叩いていいの？\nじゃあ、君にはどう聴こえるかやってみようか")
+wait_click()
+
+-- ※モーション有

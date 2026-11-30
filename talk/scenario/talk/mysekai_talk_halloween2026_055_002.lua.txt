@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_halloween2026_055_002
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_41_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_smart_nod_01, 0)
+text("このベッドは、棺桶の形になっているんだね……")
+wait_click()
+
+-- 独り言
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_tilthead_02r, 0)
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal, 2)
+text("ふふ。ゾンビのぬいぐるみくん達はこういうの、\n好きかもしれないな")
+wait_click()
+
+-- 

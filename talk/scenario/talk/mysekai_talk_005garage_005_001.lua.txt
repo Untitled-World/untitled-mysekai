@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_005garage_005_001
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_005garage_005_001_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+text("オープンカーって、\nかっこいい人が乗ってるイメージがあるよね！\nもし遥ちゃんだったら、どんな感じかなあ？")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_005garage_005_001_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_01, 0)
+emoticon(Characters.Minori, Emoticons.emo_shy, 0 , 3, false)
+text("………………")
+wait_click()
+
+-- 想像して頬染め
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_005garage_005_001_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.surprise)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal04)
+change_animation(Characters.Minori, Motions.w_cute_surprise_01, 0)
+emoticon(Characters.Minori, Emoticons.emo_bikkuri, 0 , 3 ,false)
+text("……はっ！\n想像上の遥ちゃんが素敵すぎて、見惚れちゃってた……！")
+wait_click()
+
+-- 

@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_003_0199
+
+
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0199_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01)
+change_animation(Characters.Honami, Motions.w_silent_joy_08, 0)
+text("お茶をいれてくれたの？")
+wait_click()
+
+
+
+label("穂波")
+emoticon(Characters.Honami, Emoticons.emo_happy, 0 , 0 ,false)
+voice("talk", "voice_mysekai_talk_release_003_0199_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile03)
+change_animation(Characters.Honami, Motions.w_adult_joy_02, 0)
+text("……いい香りだね！\n飲むのが楽しみだな")
+wait_click()
+
+

@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_010dreamy_007_002
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_010dreamy_007_002_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_normal_nod_02, 0)
+text("小さい頃、絵本をたくさん読んでたって話、\nしたの覚えてる？")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_010dreamy_007_002_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_adult_tilthead_03l, 0)
+text("でも実は、マンガもたくさん読んでたのよね。\n一番上のお姉ちゃんがいろいろ買ってたから")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_010dreamy_007_002_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_adult_tilthead_03r, 0)
+change_animation(Characters.Airi, Motions.w_adult_nod_02, 3.8)
+text("最初はお姉ちゃんに内緒で借りて読んでたけど、\nちゃんとバレてて、\n『読みたいなら、貸してって言いなさい』って怒られたわ")
+wait_click()
+
+-- 

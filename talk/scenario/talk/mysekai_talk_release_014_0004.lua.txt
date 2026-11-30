@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_014_0004
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.6)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0004_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_eye(Characters.Emu, EyePresets.smile,1.2)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_cute_joy_02, 0)
+text("ふわふわのラグだ〜！\nん～、気持ちいい〜……")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0004_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile_sad)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_hawawa_01)
+emoticon(Characters.Emu,Emoticons.emo_happy)
+text("……う～、気持ちよすぎて、\nお昼寝しちゃいそうだよ〜……")
+wait_click()

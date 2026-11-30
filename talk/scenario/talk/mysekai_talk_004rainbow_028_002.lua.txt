@@ -1,0 +1,15 @@
+-- シナリオID : mysekai_talk_004rainbow_028_002
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_33_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_nod_01, 0)
+text("あ、このチェスト、お花が咲いてるね。\nお花柄の服をしまっておきたくなっちゃうな♪")
+wait_click()
+
+-- 

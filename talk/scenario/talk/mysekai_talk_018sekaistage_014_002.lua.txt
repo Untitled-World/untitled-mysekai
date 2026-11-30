@@ -1,0 +1,31 @@
+-- シナリオID : mysekai_talk_018sekaistage_014_002
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_018sekaistage_014_002_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_happy_nod_01, 0)
+text("あたしね、こういうイスで足ぶらぶらするの好きなんだ♪")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_018sekaistage_014_002_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_eye(Characters.Emu, EyePresets.close_normal,2.4)
+change_npc_eye(Characters.Emu, EyePresets.normal,3.4)
+change_npc_eye(Characters.Emu, EyePresets.smile,4.2)
+change_npc_mouth(Characters.Emu, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01,4.2)
+change_animation(Characters.Emu, Motions.w_silent_tilthead_03, 0)
+change_animation(Characters.Emu, Motions.w_happy_tilthead_01, 4.2)
+emoticon(Characters.Emu,Emoticons.emo_hatena,0,1.5)
+text("……え、好きな理由？\nうーんと、なんでだろうねっ☆")
+wait_click()
+
+-- 

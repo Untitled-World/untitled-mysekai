@@ -1,0 +1,46 @@
+﻿-- シナリオID : mysekai_talk_release_014_0151
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0151_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_eye(Characters.Emu, EyePresets.smile, 2)
+change_npc_mouth(Characters.Emu, LipSyncPresets.normal02)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02, 2)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.Emu, Motions.w_cool_joy_02, 2)
+text("得意なこと……？　あ、体を動かすのは得意だよ！\n司くん達も、あたしのアクロバット、ほめてくれるんだ〜！")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0151_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_02, 0)
+text("教えてほしい？　いいよ！\nえっとね〜……")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0151_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry)
+change_npc_eye(Characters.Emu, EyePresets.smile, 3)
+change_npc_mouth(Characters.Emu, LipSyncPresets.normal02)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02, 3)
+change_animation(Characters.Emu, Motions.w_normal_joy_02, 0)
+change_animation(Characters.Emu, Motions.w_happy_joy_02, 3)
+change_animation(Characters.Emu, Motions.w_normal_tilthead_01, 5.5)
+text("足にぐぐぐ〜って力を入れて、ピョピョーンって跳ぶの！\nそしたら、くるくるくる〜って宙返りできるよ！")
+wait_click()
+
+

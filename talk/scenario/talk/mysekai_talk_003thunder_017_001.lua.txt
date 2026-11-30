@@ -1,0 +1,16 @@
+-- シナリオID : mysekai_talk_003thunder_017_001
+
+look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_003thunder_017_001_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+change_animation(Characters.Kanade, Motions.w_adult_tilthead_02r, 0)
+emoticon(Characters.Kanade,Emoticons.emo_hatena,0,1.5)
+text("……太鼓の上に何か乗ってるね。\nひょっとして、雷様？")
+wait_click()
+
+--

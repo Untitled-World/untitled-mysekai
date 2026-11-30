@@ -1,0 +1,27 @@
+-- シナリオID : mysekai_talk_011musichall_008_002
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_011musichall_008_002_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_03r, 0)
+text("前にね、『楽器ならハープが似合いそう』って\nファンの子に言われたことがあるの")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_011musichall_008_002_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal)
+change_npc_eye(Characters.Shizuku, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Shizuku, Motions.w_silent_nod_06, 4.5)
+text("弾けたら、きっと素敵でしょうけれど\n私には難しそうね……")
+wait_click()
+
+-- 

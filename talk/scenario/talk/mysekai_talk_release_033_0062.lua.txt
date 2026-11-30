@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_033_0062
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_43_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal,0.7)
+change_npc_eye(Characters.MmjRin, EyePresets.normal,1.2)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_nod_01, 0)
+text("こういう棚、いいなあ～。\n好きなもの、きれいに飾っておけて")
+wait_click()
+
+
+
+label("リン")
+
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.normal_l , 0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.normal01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_01, 0)
+text("わたしだったら、何を飾るかな……")
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_37_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.normal , 0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_adult_nod_02, 0)
+emoticon(Characters.MmjRin, Emoticons.emo_hirameki, 0 , 1.5)
+text("あ、わたし達のライブグッズとかどうかな！？\nみんなの活動の思い出にもなるよね！")
+wait_click()
+
+

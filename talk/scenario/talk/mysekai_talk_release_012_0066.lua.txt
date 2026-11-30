@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_012_0066
+
+
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0066_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_normal_tilthead_02l, 0)
+text("以前、クラスの友人に貸してもらって\nこの手の携帯ゲームをやったことがあるんだが……")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0066_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile03)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_01, 0)
+text("ふと、ゲームの数だけ世界や国があって、\n登場人物の数だけ物語があるのかと、少し驚いてしまった")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0066_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,2.4)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_02l, 0)
+text("貸してもらったゲームか？　勇者が魔王を倒す物語だったな。\nすぐに返してしまったから最後まではやっていないが、\n俺でも村をひとつ救えたぞ")
+wait_click()
+
+
+

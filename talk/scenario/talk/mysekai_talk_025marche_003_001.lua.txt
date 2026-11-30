@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_025marche_003_001
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_025marche_003_001_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_nod_04, 0)
+change_animation(Characters.Honami, Motions.w_silent_tilthead_02, 4)
+text("野菜も果物も、瑞々しい感じがするね。\nきっと、とれたてなんだろうな")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_025marche_003_001_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_eye(Characters.Honami, EyePresets.smile,4.4)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Honami, Motions.w_adult_nod_05, 3.7)
+text("ここの野菜を使って何か作るなら……\nせいろ蒸しとか美味しそうだな")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_025marche_003_001_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_nod_04r, 0)
+text("素材の味をしっかり活かせると思うんだ")
+wait_click()
+
+-- 

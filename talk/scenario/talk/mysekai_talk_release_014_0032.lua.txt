@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_014_0032
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.6)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0032_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_joy_01, 0)
+text("小さい頃、おじいちゃんに\nおうちにすべり台作って〜！ってお願いしたことがあるの")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0032_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_normal)
+change_npc_eye(Characters.Emu, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_03r, 0)
+text("そしたらおじいちゃんが\nすーっごく大きなすべり台を作ろうとしてくれたんだけど、\nお父さんが『大きすぎる』って止めたんだって……")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0032_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal_sad)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_01, 0)
+text("でもおっきなすべり台があったら、\n絶対楽しいと思うんだけどなあ……")
+wait_click()
+
+
+

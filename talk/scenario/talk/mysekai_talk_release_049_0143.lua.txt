@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_049_0143
+
+
+
+look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_41_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.close_normal)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_tilthead_01, 0)
+text("よくお邪魔させてもらってるけど、\n迷惑になったりしてないかしら……")
+wait_click()
+
+
+
+label("MEIKO")
+change_npc_eye(Characters.VbsMEIKO, EyePresets.close_sad)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal,0.2)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_tilthead_02l, 0)
+text("……え、むしろ歓迎？\nふふ、誰が遊びに来るか楽しみにしてくれてるのね")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_15_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_nod_01, 0)
+emoticon(Characters.VbsMEIKO,Emoticons.emo_joy)
+text("ありがとう。それを聞けて安心したわ")
+wait_click()
+
+

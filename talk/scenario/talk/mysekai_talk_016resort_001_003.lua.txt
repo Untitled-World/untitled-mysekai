@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_016resort_001_003
+
+look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_016resort_001_003_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.surprise)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal02)
+change_animation(Characters.Ichika, Motions.w_normal_notice_01, 0)
+text("え、プール！？")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_016resort_001_003_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.normal,0.2)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_silent_joy_05, 0)
+text("すごいね。プルメリアの花まで浮いてて、\nまるでリゾートホテルのプールみたい")
+wait_click()
+
+-- 

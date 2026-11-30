@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_007_0160
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.6)
+look_at_body(Characters.Airi, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0160_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_adult_nod_02, 0)
+text("あら、ちょうどよかった。\n実は今、前に来た時との違いを探していたの")
+wait_click()
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0160_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cool_tilthead_02, 0)
+text("作ろうとしてたあの家具はどうなったかなとか、\nインテリア増えてるかなとか、すごく気になっちゃって！")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0160_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_silent_fun_02, 0)
+text("よかったら教えてくれる？")
+wait_click()
+
+
+
+
+

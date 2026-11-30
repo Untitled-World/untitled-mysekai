@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_033_0068
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_02_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal,0.7)
+change_npc_eye(Characters.MmjRin, EyePresets.normal,1.2)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_nod_01, 0)
+text("前にMORE MORE JUMP！のみんなとセカイのみんなで、\nお茶会したことあるんだ")
+wait_click()
+
+
+
+label("リン")
+
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_cute_joy_02, 0)
+emoticon(Characters.MmjRin, Emoticons.emo_joy, 0 )
+text("お店みたいにメニューも作ったりして、\n楽しかったからまたやりたいな～♪")
+wait_click()
+
+

@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_halloween2026_016_001
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_halloween2026_016_001_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_smart_tilthead_01, 0)
+text("コウモリが描かれた蓋……。\nまるで、ヴァンパイアの棺のようだね")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_halloween2026_016_001_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_smart_tilthead_02l, 0)
+text("これは何かの大道具かい？\nそれとも、普段使いしているのかな")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_halloween2026_016_001_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+text("もしそうだとしたら、なかなか楽しい生活をしているんだねえ。\n羨ましい限りだ")
+wait_click()
+
+-- 興味深そうに

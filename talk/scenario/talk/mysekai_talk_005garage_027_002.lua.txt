@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_005garage_027_002
+
+look_at_body(Characters.Player, Characters.LonMiku, 0.5)
+look_at_body(Characters.LonMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_41_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.normal01)
+change_animation(Characters.LonMiku, Motions.w_adult_tilthead_03l, 0)
+emoticon(Characters.LonMiku,Emoticons.emo_hatena,0,1.5)
+text("こういう屋根がない車もあるんだね。\nでも、雨が降ったらどうするの？")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.normal01)
+change_animation(Characters.LonMiku, Motions.w_cool_tilthead_02, 0)
+text("傘をさしても、車が走り出したら\n風で裏返っちゃうよね")
+wait_click()
+
+-- 

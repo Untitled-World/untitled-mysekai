@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_042_0144
+
+
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_37_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.normal01)
+change_animation(Characters.LonLuka, Motions.w_cool_tilthead_01, 0)
+text("そういえば、今日の掃除当番はレンだったはずだけれど……\n気づいたら練習に入ってたわね")
+wait_click()
+
+
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.normal01)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_02r, 0)
+text("もしかして、忘れてるのかしら？\n……帰ったら聞いてみないと")
+wait_click()
+
+

@@ -1,0 +1,47 @@
+-- シナリオID : mysekai_talk_002sport_099_005
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_48_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+text("さすがメイコ。\nなかなか隙を見せないね")
+wait_click()
+
+-- 
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_21_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+text("そういうミクだって、十分上手だと思うわ")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.VbsMiku, EyePresets.close_normal)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal_angry, 0.3)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.normal03)
+text("…………")
+wait_click()
+
+-- すきをうかがう
+
+label("MEIKO")
+change_npc_eye(Characters.VbsMEIKO, EyePresets.close_normal)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal_angry, 0.3)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.normal03)
+text("…………")
+wait_click()
+
+-- すきをうかがう
+
+label("ミク")
+voice("talk", "partvoice_mysekai_20_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal_angry)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+text("……！　そこ！")
+wait_click()
+
+-- セリフ後、スマッシュ

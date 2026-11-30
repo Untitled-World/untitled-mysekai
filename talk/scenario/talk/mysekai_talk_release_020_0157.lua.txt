@@ -1,0 +1,53 @@
+﻿-- シナリオID : mysekai_talk_release_020_0157
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+hide_talk_window()
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.lip07)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.lip05,0.5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.lip07,0.7)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.lip05,1.0)
+emoticon(Characters.Mizuki, Emoticons.emo_joy,0,3)
+change_animation(Characters.Mizuki, Motions.w_adult_tilthead_02r, 0)
+wait_time(3,false)
+show_talk_window()
+
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0157_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_03l, 0)
+text("……あ、今の曲？\n今季イチオシのアニメの主題歌だよ")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0157_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,0.7)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_nod_01, 0)
+text("そういえば、ここってたしかテレビも置けるんだよね")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0157_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_tilthead_05, 0)
+text("そのテレビ、地上波映らないかなあ。\n映ったら一緒に見れるのに！")
+wait_click()
+
+

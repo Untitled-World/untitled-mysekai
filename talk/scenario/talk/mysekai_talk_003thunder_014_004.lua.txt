@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_003thunder_014_004
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_003thunder_014_004_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_cute_nod_01, 0)
+emoticon(Characters.Emu,Emoticons.emo_kirakira)
+text("すごーい！　池と橋がある！\nいいなあ……")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_003thunder_014_004_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_04l, 0)
+text("うちにもお庭あるけど、おうちが洋風だから\nこういうのはないんだ。いいな～！")
+wait_click()
+
+-- 

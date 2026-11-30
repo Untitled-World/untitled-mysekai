@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_014_0149
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0149_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_normal)
+change_npc_eye(Characters.Emu, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_03r, 0)
+text("夕方って、ちょっとだけ寂しくなっちゃうよね。\n楽しい時間が終わっちゃうんだ〜って……")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0149_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_normal)
+change_npc_eye(Characters.Emu, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_05, 0)
+text("でも、あたし思うんだ！\n次の日も楽しい日が待ってるって思えば、\n寂しさなんてなくなっちゃうんじゃないかな〜って！")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0149_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+emoticon(Characters.Emu, Emoticons.emo_star)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_02, 0)
+text("だから、毎日わんだほいな日になるように、\nたーっくさんニコニコになれること探そうっと☆")
+wait_click()
+
+

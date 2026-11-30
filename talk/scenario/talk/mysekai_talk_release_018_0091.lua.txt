@@ -1,0 +1,27 @@
+-- シナリオID : mysekai_talk_release_018_0091
+
+look_at_body(Characters.Player, Characters.Mafuyu, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0091_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.close_normal)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal_r,0.3)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_04, 0)
+text("お面、か……")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0091_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.close_normal)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_02, 0)
+text("自分じゃない誰かになれるような気がして、\nみんなつけるのかな")
+wait_click()
+
+-- 

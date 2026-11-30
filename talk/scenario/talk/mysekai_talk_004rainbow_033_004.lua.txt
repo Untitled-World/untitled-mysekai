@@ -1,0 +1,31 @@
+-- シナリオID : mysekai_talk_004rainbow_033_004
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_48_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_joy_01, 0)
+
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal, 2)
+change_npc_eye(Characters.MmjRin, EyePresets.surprise, 2.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.normal02, 2)
+change_animation(Characters.MmjRin, Motions.w_cute_notice_01, 2)
+emoticon(Characters.MmjRin, Emoticons.emo_talk, 2 , 4 ,false)
+text("絵の道具がいっぱいだね！\nあ、落ちちゃいそうな物もあるよ")
+wait_click()
+
+-- 
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_nod_01, 0)
+text("……うん。もし落ちちゃってるの見つけたら、\nここに戻しておくね")
+wait_click()
+
+-- 

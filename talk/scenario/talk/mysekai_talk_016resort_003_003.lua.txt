@@ -1,0 +1,39 @@
+-- シナリオID : mysekai_talk_016resort_003_003
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_016resort_003_003_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_01, 0)
+text("あ、これジェットバスなんだね")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_016resort_003_003_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal)
+change_npc_eye(Characters.Honami, EyePresets.normal,4.1)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,4.1)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_02r, 0)
+change_animation(Characters.Honami, Motions.w_adult_nod_03r, 5.8)
+text("たしか、血行促進とかリラックス効果とか、\n体と心に嬉しい効果がたくさんあるんだよね")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_016resort_003_003_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_eye(Characters.Honami, EyePresets.smile,3.8)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_nod_01)
+text("たくさん頑張ってるあなたにはぴったりだと思うし、\nゆっくり温まって、疲れをとってほしいな")
+wait_click()
+
+-- 

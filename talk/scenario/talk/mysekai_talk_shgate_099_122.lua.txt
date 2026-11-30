@@ -1,0 +1,54 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_122
+
+-- look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Minori, 0.5)
+wait_time(0.5,false)
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_122_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal, 0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal01,0)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_01, 0)
+emoticon(Characters.Minori,Emoticons.emo_hatena, 0,1.5)
+text("東雲くんって、よくランニングしてるんだよね。\n雨の日とかどうしてるの？")
+wait_click()
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_shgate_099_122_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal, 0)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01,0)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02r, 0)
+text("屋内で運動するか、\n自分達のセカイに行って走ったりだな")
+wait_click()
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_122_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile, 0)
+change_npc_eye(Characters.Minori, EyePresets.normal, 4.8)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01,0)
+change_animation(Characters.Minori, Motions.w_adult_nod_02, 0)
+text("あ、一緒！　『天気が悪いからセカイで』は、やるよね！\nミクちゃん達にお願いして、場所貸してもらって！")
+wait_click()
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_shgate_099_122_04_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal, 0)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01,0)
+change_animation(Characters.Akito, Motions.m_cool_nod_02, 0)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_01, 5)
+text("ああ。最初は便利に使ってるみてえで、悪い気もしてたが……\nどんな理由でも、セカイに行くと喜ばれるんだよな")
+wait_click()
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_122_05_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile, 0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01,0)
+change_animation(Characters.Minori, Motions.w_cute_joy_01, 0)
+text("えへへ、それも一緒だ。\n嬉しいよね、応援してもらえてるんだなって！")
+wait_click()

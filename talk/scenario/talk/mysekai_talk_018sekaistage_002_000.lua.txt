@@ -1,0 +1,40 @@
+-- シナリオID : mysekai_talk_018sekaistage_002_000
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_018sekaistage_002_000_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_04l, 0)
+text("ねえねえ！　この飛んでるキラキラ、もう捕まえてみた？")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_018sekaistage_002_000_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_04r, 0)
+text("さっき目の前に来たから、捕まえようとしたんだけど\n指の間をする～って逃げていっちゃって！")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_018sekaistage_002_000_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.trouble)
+change_npc_eye(Characters.Saki, EyePresets.normal,3.0)
+change_npc_eye(Characters.Saki, EyePresets.normal_angry,4.7)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_hawawa_01, 0)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02,3.0)
+change_animation(Characters.Saki, Motions.w_normal_joy_01,4.4)
+text("もう本当に惜しかったの！\n今度近くに飛んできたら、絶対捕まえちゃうもんね！")
+wait_click()
+
+-- 

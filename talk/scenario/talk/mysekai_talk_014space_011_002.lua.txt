@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_014space_011_002
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_014space_011_002_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.uniq1_akito,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_smart_tilthead_02r, 0)
+text("なあ、これなんだ……？")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_014space_011_002_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal,0.5)
+change_npc_eye(Characters.Akito, EyePresets.uniq1_akito,2.0)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_smart_shakehead_01, 0)
+text("いや、ロボットなのは見ればわかるっての")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_014space_011_002_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal02)
+change_animation(Characters.Akito, Motions.m_smart_surprise_01, 0)
+text("は、家具？　……ってことは、これもお前が作ったのか！\nマジでなんでもありだな……")
+wait_click()
+
+-- 

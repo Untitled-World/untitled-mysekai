@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_099_0082
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0082_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+text("このセカイに来ると、ついのんびりしちゃうな……")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_099_0082_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+text("だね！　でも今日は、こはねが隣にいるから\nいつもよりもも～っとリラックス効果高いなあ")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0082_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal)
+change_npc_eye(Characters.Kohane, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.normal02)
+text("え！")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0082_04_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+text("も、もう……杏ちゃん……")
+wait_click()
+
+

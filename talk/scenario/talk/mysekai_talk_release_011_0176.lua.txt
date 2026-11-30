@@ -1,0 +1,49 @@
+﻿-- シナリオID : mysekai_talk_release_011_0176
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0176_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.surprise, 0.2)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal02)
+change_animation(Characters.Akito, Motions.m_cool_notice_01, 0)
+text("ここ、雪まで降るのかよ")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0176_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal, 0.5)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal02)
+change_animation(Characters.Akito, Motions.m_cool_fun_01, 0)
+text("……好きなウィンタースポーツ？")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0176_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_01, 0)
+text("スノボ……かもな。\n前に謙さんに連れてってもらったスキー場でも滑ったし")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0176_04_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_normal_nod_03r, 0)
+text("ゲレンデを一気に滑り降りてくのは\nすげえ気持ちよかった")
+wait_click()
+
+

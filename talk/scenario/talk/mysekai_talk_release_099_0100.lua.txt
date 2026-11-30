@@ -1,0 +1,52 @@
+﻿-- シナリオID : mysekai_talk_release_099_0100
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_42_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.normal01)
+text("杏、ちょっと疲れてる？")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_099_0100_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+text("うん、あっちのセカイで練習してきたからね。\nこっちには息抜きさせてもらいに来たんだ")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_13_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+text("そっか。せっかくだし、一緒に歌おうと思ったけど、\n今日はやめて——")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_099_0100_04_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_sad)
+change_npc_eye(Characters.An, EyePresets.surprise,0.2)
+change_npc_eye(Characters.An, EyePresets.smile,3.2)
+change_npc_mouth(Characters.An, LipSyncPresets.normal02)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01,3.2)
+text("えっ、そんな寂しいこと言わないで歌おうよ！\nちょっと休憩させてもらえれば、全然いけるって！")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_09_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.close_normal)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+text("そう？　じゃあ、まずはしっかり休憩してもらわないとね")
+wait_click()
+
+

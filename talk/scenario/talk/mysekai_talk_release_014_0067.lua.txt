@@ -1,0 +1,18 @@
+﻿-- シナリオID : mysekai_talk_release_014_0067
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.6)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0067_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.norm)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_normal_joy_02, 0)
+text("ウイーン！ってするのはおもしろいけど、\nあたしはやっぱり、自転車でビューン！ってするのが好きだな～")
+wait_click()
+
+
+

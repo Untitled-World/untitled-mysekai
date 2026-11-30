@@ -1,0 +1,52 @@
+-- シナリオID : mysekai_talk_sanrio_019_001
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_sanrio_019_001_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_eye(Characters.Ena, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Ena, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cool_nod_01, 0)
+text("オシャレな休憩所があると思ったら、\n可愛いクロミのコスメポーチまであるじゃん")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_sanrio_019_001_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile03)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_01, 0)
+text("……元気でやってるかな、クロミ")
+wait_click()
+
+-- ぼそり、表情ほほえみ
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_sanrio_019_001_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.normal,0.3)
+change_npc_eye(Characters.Ena, EyePresets.smile,3.2)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,3.2)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04r, 3.2)
+text("……え、まるで知り合いみたい？\nふふ、知り合いっていうか、友達だから")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_sanrio_019_001_04_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_nod_02, 0)
+text("あ、そうだ。このクロミのポーチ、見せてよ。\nどんなコスメ使ってるのか、気になるんだよね")
+wait_click()
+
+-- セリフ後、腰かけてからポーチをあげる

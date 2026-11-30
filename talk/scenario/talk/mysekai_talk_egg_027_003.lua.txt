@@ -1,0 +1,67 @@
+-- シナリオID : mysekai_talk_egg_027_003
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.LonMiku)
+look_at_to_npc(839,Characters.LonMiku, 0.5)
+wait_time(0.5, false)
+
+label("みみっち")
+fixture_voice("partvoice_02_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_normal)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_nod_01")
+text("ミクちゃんは、みみっちとおそろいって聞いたぴょん。\nでも、何がおそろいぴょん？")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_40_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal)
+change_npc_eye(Characters.LonMiku, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_cute_tilthead_03r, 0)
+text("え？　えっと、おそろいっていうか……。\n同じ言葉を使ってるっていうか")
+wait_click()
+
+-- 
+
+label("みみっち")
+change_fixture_character_eye(839, EyePresets.egg3_normal)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+show_fixture_emoticon(839,Emoticons.emo_hatena,0,1.5)
+change_fixture_timeline(839, "tl_egg3_tilthead_01")
+text("同じ言葉……だぴょん？")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.normal_sad)
+change_npc_eye(Characters.LonMiku, EyePresets.normal_sad_l,0.8)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_cute_tilthead_03l, 0)
+text("その……『ぴょん』っていうの。\n私、仲間のひとりから『ミクぴょん』って呼ばれてて")
+wait_click()
+
+-- 
+
+label("みみっち")
+fixture_voice("partvoice_12_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_smile)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_nod_02")
+text("なるほどだぴょん！\nたしかに、ちょっとおそろいっぽいぴょん！")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_23_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.smile_sad)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_adult_tilthead_02r, 0)
+text("……そんなに喜んでもらえるなら、\nミクぴょんも悪くない……のかな")
+wait_click()
+
+-- 

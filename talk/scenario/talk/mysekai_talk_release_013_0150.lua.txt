@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_013_0150
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0150_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.surprise,6.0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_animation(Characters.Tsukasa, Motions.m_cool_tilthead_01, 0)
+text("……あだ名？\n特にこれといって特別なあだ名はないと思うが……。\nあ……")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0150_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad_l,0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal03)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("いや……そういえば、学校では類と合わせて\n『変人ワンツー』などと呼ばれているようだということを\n思い出してな")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0150_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_sad)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad,4.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal03)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+emoticon(Characters.Tsukasa, Emoticons.emo_moyamoya , 0 ,3)
+text("類はともかく、なぜオレまで変人と言われているのか、\nいまだに納得がいかん……")
+wait_click()
+
+

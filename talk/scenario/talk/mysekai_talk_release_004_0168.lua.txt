@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_004_0168
+
+
+
+look_at_body(Characters.Player, Characters.Shiho, 0.6)
+look_at_body(Characters.Shiho, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0168_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03)
+change_animation(Characters.Shiho, Motions.w_cool_joy_01, 0)
+text("ここの景色を自分が作ったって考えると、\nすごい愛着がわくんじゃない？")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0168_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho,EyePresets.close_normal)
+change_npc_eye(Characters.Shiho,EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_01, 0)
+text("……まあ、私も変わってくところ見てきたし、\nそこそこ思い入れはあるかな")
+wait_click()
+
+
+

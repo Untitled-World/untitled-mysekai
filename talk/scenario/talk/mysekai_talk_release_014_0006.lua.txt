@@ -1,0 +1,45 @@
+﻿-- シナリオID : mysekai_talk_release_014_0006
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.6)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0006_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_normal)
+change_npc_eye(Characters.Emu, EyePresets.sparkling,0.3)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+
+change_animation(Characters.Emu, Motions.w_happy_nod_01, 0)
+text("わあ！　あなたもレコード持ってるんだね！\nあたしも小さい頃、おじいちゃんと一緒に聴いたことあるんだ〜☆")
+wait_click()
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0006_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_normal)
+change_npc_eye(Characters.Emu, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_adult_tilthead_03r, 0)
+change_npc_eye(Characters.Emu, EyePresets.close_normal,5.0)
+change_animation(Characters.Emu, Motions.w_adult_joy_01, 5.0)
+change_npc_eye(Characters.Emu, EyePresets.normal,7.2)
+
+
+text("膝の上で聴いてたから、いつの間にか寝ちゃってたけど……\nふわふわ〜って優しい音だったなっていうのは覚えてるよ！")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0006_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_cute_nod_01, 0)
+emoticon(Characters.Emu,Emoticons.emo_happy)
+text("ここであなたと一緒に聴けて、嬉しいなあ♪")
+wait_click()
+
+
+

@@ -1,0 +1,46 @@
+-- シナリオID : mysekai_talk_halloween2025_099_004
+
+-- look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Haruka, 0.6)
+look_at_body(Characters.Haruka, Characters.MmjRin, 0.5)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_01_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_02, 0)
+text("これハロウィンの飾りだよね！\nたしか、遥ちゃん達も作るんだっけ？")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_halloween2025_099_004_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_nod_01, 0)
+text("うん。おもしろいジャック・オ・ランタンが作れるように、\nいろんな大きさや形のかぼちゃを用意したの")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_halloween2025_099_004_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_02l, 0)
+text("……そうだ。多分余ると思うから、いくつか持っていこうか？\nそうすれば、リン達も作れるし")
+wait_click()
+
+-- 
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_fun_01, 0)
+emoticon(Characters.MmjRin, Emoticons.emo_joy, 0 , 3 ,false)
+text("いいの！？　ありがとう、遥ちゃん！\nじゃあ、楽しみに待ってるね♪")
+wait_click()
+
+-- 

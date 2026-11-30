@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_003thunder_028_004
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_39_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_nod_02, 0)
+text("今ね、きつねさんに挨拶してたの")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_tilthead_03r, 0)
+text("ほら、こういうきつねさんって神さまの使いでしょ？\nだから『このセカイを見守っててください』って")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_22_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_joy_01, 0)
+emoticon(Characters.MmjMiku,Emoticons.emo_kirakira)
+text("わたしのお願い、神さまに届けてくれると嬉しいな")
+wait_click()
+
+-- 

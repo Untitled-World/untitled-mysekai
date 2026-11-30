@@ -1,0 +1,72 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_048
+
+-- look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Minori, 0.5)
+wait_time(0.5,false)
+-- 
+-- 
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_048_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.trouble, 0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.hawawa,0)
+change_animation(Characters.Minori, Motions.w_cute_hawawa_01, 0)
+emoticon(Characters.Minori,Emoticons.emo_sweat, 0,2.7)
+text("うー、まさかこはねちゃんが\nここのこと知ってたなんて！")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_shgate_099_048_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Kohane, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01,0)
+change_animation(Characters.Kohane, Motions.w_silent_nod_04, 0)
+text("ごめんね。ずっと黙ってて……")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_048_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_sad, 0)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad, 2)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01,0)
+change_animation(Characters.Minori, Motions.w_cute_shakehead_01, 0)
+text("ううん！　わたしこそ言えなくてごめんね！")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_048_04_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01,0)
+change_animation(Characters.Minori, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Minori, Motions.w_silent_joy_13, 4.8)
+text("実は……こはねちゃんが見たら、写真撮りたがるだろうな\nっていうの、このセカイで見かけたことがあって……")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_shgate_099_048_05_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile, 0)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01,0)
+change_animation(Characters.Kohane, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_04r, 1.7)
+text("そうなんだ！　ふふ、じゃあこれからは教えてもらえるね")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_048_06_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal, 0)
+change_npc_eye(Characters.Minori, EyePresets.smile, 0.5)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01,0)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+text("あ……うん！\n見かけたら、絶対！　すぐ連絡するよ！")
+wait_click()

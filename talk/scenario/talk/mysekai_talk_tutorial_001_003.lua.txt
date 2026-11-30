@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_tutorial_001_003
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_tutorial_001_003_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_silent_joy_13, 0)
+text("流星群、本当に綺麗だったね。\n望遠鏡も、しっかり星が見えてすごかったな")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_tutorial_001_003_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.smile)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03)
+change_animation(Characters.Ichika, Motions.w_silent_joy_03, 0)
+emoticon(Characters.Ichika,Emoticons.emo_kirakira)
+text("懐かしい気持ちにもなれてすごくいい思い出になったよ")
+wait_click()
+
+

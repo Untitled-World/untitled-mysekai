@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_033_0012
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_11_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_03l, 0)
+text("本棚といえば、最近みのりちゃんが\nいろんな本読んでるって言ってたっけ")
+wait_click()
+
+
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_adult_nod_01, 0)
+text("あ、小説とかじゃなくて、\nダンスとかおしゃべりの上達方法の本だよ。\n勉強熱心で、すごいよね！")
+wait_click()
+
+

@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_020_0021
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0021_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_05, 0)
+text("うわ、懐かしい！　ボクが遊びに行ってた公園にもあったよ。\n結構好きだったなあ")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0021_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_tilthead_05, 0)
+emoticon(Characters.Mizuki, Emoticons.emo_moyamoya , 0 ,1.5)
+text("けどさ、そのうさぎめちゃくちゃ真顔だったんだよね。\nもうちょっとカワイくできなかったのかな")
+wait_click()
+
+

@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_005_0069
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0069_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 0)
+text("これ、ヨガマットだよね？\nわたしもお風呂に入った後とか、\n寝る前にヨガやストレッチをしてるよ")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0069_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_joy_01, 0)
+emoticon(Characters.Minori, Emoticons.emo_joy , 0)
+text("体柔らかいほうがダンスもやりやすいし、\nストレッチで疲れもリセットできるし！\nいいことばっかりだよね！")
+wait_click()
+
+

@@ -1,0 +1,36 @@
+﻿-- シナリオID : mysekai_talk_release_055_0006
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_44_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_normal_nod_01, 0)
+text("音楽がある生活、いいね。\n僕も練習が休みの日は、よく聴いているよ")
+wait_click()
+
+
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_happy_tilthead_02r, 0)
+text("でも、僕がいるセカイはだいたいいつも\nミクやぬいぐるみ達の楽しそうな声が聞こえてくるからね")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_21_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_smart_joy_01, 0)
+text("みんなの元気な声をBGMにして、\n本を読んだり、メイコやルカとお茶をしたりすることもあるんだ")
+wait_click()
+
+

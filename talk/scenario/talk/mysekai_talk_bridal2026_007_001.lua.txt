@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_bridal2026_007_001
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_bridal2026_007_001_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_silent_joy_13, 0)
+text("新郎新婦がケーキを切り分けるのには、\nふたりの幸せをゲストにも分ける意味があるんですって")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_bridal2026_007_001_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_silent_joy_03, 0)
+text("そこにいる全員が幸せになれるようにって、\nとても素敵な考え方よね")
+wait_click()
+
+-- 

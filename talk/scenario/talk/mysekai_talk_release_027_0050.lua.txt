@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_027_0050
+
+
+
+look_at_body(Characters.Player, Characters.LonMiku, 0.5)
+look_at_body(Characters.LonMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_41_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal)
+change_npc_eye(Characters.LonMiku, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_normal_tilthead_05, 0)
+text("紅茶って種類がありすぎて、\n気に入ったものがあっても名前覚えられないんだよね")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.close_sad)
+change_npc_eye(Characters.LonMiku, EyePresets.normal,0.3)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_cool_nod_01, 0)
+text("でも、私が『好きだな』って言ったものは\nだいたい一歌や穂波が覚えてくれてて……")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.smile)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_adult_nod_02, 0)
+text("次来る時、また持ってきてくれるんだ")
+wait_click()
+
+

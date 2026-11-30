@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_019_0123
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0123_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_normal_tilthead_05, 0)
+text("板をくっつけただけのテーブルに見えるけど、\n実際作るってなったら大変なんだろうね")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0123_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_silent_tilthead_05, 0)
+text("少なくとも、材料全部カットしておいてもらわないと。\n自分で切るなんて絶対無理だし")
+wait_click()
+
+

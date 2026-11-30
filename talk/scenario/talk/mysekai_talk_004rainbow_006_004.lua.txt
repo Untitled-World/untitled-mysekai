@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_004rainbow_006_004
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_004rainbow_006_004_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03r, 0)
+text("絵を描いてるところだったの？")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_004rainbow_006_004_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal)
+change_npc_eye(Characters.Haruka, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.normal01)
+change_animation(Characters.Haruka, Motions.w_adult_nod_02, 0)
+text("……あ、私が見てたら描きづらいよね")
+wait_click()
+
+-- 少し豆腐と見つめ合って
+
+label("遥")
+voice("talk", "voice_mysekai_talk_004rainbow_006_004_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal)
+change_npc_eye(Characters.Haruka, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile02)
+change_animation(Characters.Haruka, Motions.w_normal_nod_02, 0)
+text("じゃあ、今度来た時に絵が完成してたら\n見せてもらおうかな")
+wait_click()
+
+-- 

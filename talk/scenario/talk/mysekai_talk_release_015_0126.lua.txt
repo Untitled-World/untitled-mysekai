@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_015_0126
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0126_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_eye(Characters.Nene, EyePresets.smile, 3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+emoticon(Characters.Nene, Emoticons.emo_talk, 0,2)
+change_animation(Characters.Nene, Motions.w_adult_notice_01, 0)
+change_animation(Characters.Nene, Motions.w_cute_tilthead_03r, 2.5)
+text("あ、雪だるま……。\nふふ、可愛いね")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0126_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_02l, 0)
+text("わたしが住んでる街は\n雪が降っても積もらないことが多いから、\nこんなに大きな雪だるまを作れるなんて、羨ましいな")
+wait_click()
+
+

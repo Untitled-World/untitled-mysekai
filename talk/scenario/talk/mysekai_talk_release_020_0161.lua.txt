@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_020_0161
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0161_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,1.4)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02)
+change_animation(Characters.Mizuki, Motions.w_normal_shakehand_01, 0)
+change_animation(Characters.Mizuki, Motions.w_normal_nod_02, 1)
+text("やっほー！　遊びに来たよ！")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0161_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_adult_tilthead_03r, 0)
+text("そうだ。いつもはボクが話を聞いてもらってばっかりだし、\nたまにはキミの話が聞きたいな！")
+wait_click()
+
+

@@ -1,0 +1,54 @@
+-- シナリオID : mysekai_talk_021avenew_099_001
+
+look_at_body(Characters.Akito, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Akito, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_021avenew_099_001_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01,3.5)
+text("冬弥、このブティックもう入ってみたか？\nお前に合いそうな服、いろいろあったぞ")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_021avenew_099_001_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+text("本当か？\nでは、いつものように見繕ってくれ")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_021avenew_099_001_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+text("いいけどよ。\nお前だってセンス悪くねえんだし、自分で選んでも……")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_021avenew_099_001_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.normal,0.8)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+text("いや。自分で選ぶよりも\n彰人に選んでもらったものの方がしっくりくるんだ")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_021avenew_099_001_05_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_sad)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad,1.5)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile02)
+text("……ったく、しょうがねえな")
+wait_click()
+
+-- 

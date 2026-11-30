@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_099_0125
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0125_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+text("カイトお兄さん、あのお花は見た？\n木と木の間に、サンサンしゃきーんって咲いてるお花！")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_40_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_normal)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal01)
+text("花があるのはいくつか見かけたけど、どれのことだろう？")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_58_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_sad)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal,0.3)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+text("えむちゃん、後でそこに連れて行ってくれるかい？\nサンサンしゃきーんと咲いている花、すごく気になるからね")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0125_04_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+text("うん♪　えへへ、見たらきっと\n『これはサンサンしゃきーんだっ！』ってわかると思うな☆")
+wait_click()
+
+

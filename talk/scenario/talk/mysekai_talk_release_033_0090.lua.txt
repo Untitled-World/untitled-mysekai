@@ -1,0 +1,19 @@
+﻿-- シナリオID : mysekai_talk_release_033_0090
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_43_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal,0.5)
+change_npc_eye(Characters.MmjRin, EyePresets.normal,1.0)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_happy_nod_01, 0)
+text("すっごくしっかりしたタンスだね！\n端っこの飾りとか、細かいなあ……")
+wait_click()
+
+

@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_003thunder_016_005
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_003thunder_016_005_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+text("昔、動物図鑑で読んだんだけれど、\nキツネがコーンと鳴くのは求愛の時みたいだよ")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_003thunder_016_005_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02l, 0)
+text("まあ、あくまで『コーン！』と聞こえるだけかもしれないけれど")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_003thunder_016_005_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 0)
+text("ちなみに、敵を威嚇したり、仲間に危険を知らせる時は\n犬のように『ワン！』と聞こえるように鳴くらしいね")
+wait_click()
+
+-- 

@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_016resort_039_003
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_38_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.surprise)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal01)
+change_animation(Characters.VbsLen, Motions.m_normal_surprise_01, 0)
+text("え、プールがある！？\nひょっとして、オレ達も泳いでいいの？")
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+emoticon(Characters.VbsLen, Emoticons.emo_joy , 0 )
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_cool_joy_02, 0)
+text("やったー！\nじゃあ、着替えとタオルを持ってこないと！")
+wait_click()
+
+-- 
+
+label("レン")
+voice("talk", "partvoice_mysekai_07_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_eye(Characters.VbsLen, EyePresets.smile,2)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_nod_02, 0)
+text("それと、遊ぶ前に準備体操しなきゃいけないんだろ？\nえへへ、それくらいオレだって知ってるよ！")
+wait_click()
+
+-- 

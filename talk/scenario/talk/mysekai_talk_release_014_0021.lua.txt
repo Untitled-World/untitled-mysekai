@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_014_0021
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.6)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0021_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_nod_01, 0)
+text("うがい、手洗いは大事だよね！\n風邪をひいちゃったら、\n一緒におしゃべりもできなくなっちゃうもん！")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0021_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_cute_forward_01, 0)
+change_animation(Characters.Emu, Motions.w_happy_fun_01, 3.7)
+text("というわけで、あなたも一緒に手を洗おー☆\nごしごし、ごしごし〜♪")
+wait_click()
+
+
+

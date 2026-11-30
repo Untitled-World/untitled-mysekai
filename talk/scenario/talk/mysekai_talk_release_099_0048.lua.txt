@@ -1,0 +1,51 @@
+﻿-- シナリオID : mysekai_talk_release_099_0048
+
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0048_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal01)
+text("ちょっと眠くなってきちゃったな")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_099_0048_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+text("今日はダンス練習たくさんしたものね")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_099_0048_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+text("休んでて大丈夫よ。\n帰る時間になったら私が起こすわ")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0048_04_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile03)
+text("ありがとう、雫ちゃん")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0048_05_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile_sad)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile03)
+text("でも、今寝ちゃったら絶対起きられない気がするから\n寝るのはうちに帰ってからにするね")
+wait_click()
+
+

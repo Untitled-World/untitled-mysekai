@@ -1,0 +1,56 @@
+-- シナリオID : mysekai_talk_birthday2026_055_003
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "voice_mysekai_talk_birthday2026_055_003_01_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_nod_01, 0)
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile,3.5)
+text("今日は、記念日のパーティーを開いてくれて\n本当にありがとう")
+wait_click()
+
+-- 
+
+label("KAITO")
+voice("talk", "voice_mysekai_talk_birthday2026_055_003_02_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_joy_01, 0)
+text("こんなに素敵な会場でお祝いしてもらえたなんて、\n一生の思い出になりそうだよ")
+wait_click()
+
+-- 
+
+label("KAITO")
+voice("talk", "voice_mysekai_talk_birthday2026_055_003_03_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_cool_nod_02, 0)
+text("君にも何か、一生の思い出になるようなお返しをしないとね")
+wait_click()
+
+-- 
+
+label("KAITO")
+voice("talk", "voice_mysekai_talk_birthday2026_055_003_04_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_cool_tilthead_02r, 0)
+
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01, 4.6)
+change_animation(Characters.WnsKAITO, Motions.m_smart_joy_01, 4.3)
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile,8.1)
+text("プレゼントするなら、やっぱりショーかな？\n座長としてかっこいいところを見せるから、楽しみにしていてね！")
+wait_click()
+
+-- 
+
+hide_talk_window()
+change_animation(Characters.WnsKAITO, Motions.m_normal_shakehand_01, 0)
+wait_time(3, false)

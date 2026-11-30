@@ -1,0 +1,51 @@
+﻿-- シナリオID : mysekai_talk_release_007_0022
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0022_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_04l, 0)
+text("食材の収納の仕方にコツがあるのは知ってるかしら？")
+wait_click()
+
+
+
+
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0022_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cool_nod_01, 0)
+text("たとえば、冷蔵庫は冷気が行き渡るように\n隙間をあけて食材を入れるのがいいけど、\n逆に冷凍庫は隙間を詰めたほうが節電になるの")
+wait_click()
+
+
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0022_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_normal_nod_02, 0)
+
+change_npc_eye(Characters.Airi, EyePresets.smile, 5)
+text("食材によっても、正しい保存の方法が全然違ったりするのよ。\nもし知りたければ、いつでも聞いてちょうだい！")
+wait_click()
+
+
+
+
+
+

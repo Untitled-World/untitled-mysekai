@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_029_0003
+
+
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_56_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_eye(Characters.VbsMiku, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal,1.5)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_cool_nod_01, 0)
+text("大きすぎず、小さすぎず、\nちょうどよさそうなサイズのテーブルだね")
+wait_click()
+
+
+
+label("ミク")
+
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.normal02)
+change_animation(Characters.VbsMiku, Motions.w_cool_tilthead_02, 0)
+text("……え？　大きいテーブルと小さいテーブルどっちが好き？")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_47_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_normal_nod_02, 0)
+text("大きいほうだね。いろいろ物も置けるし、\nべたっと突っ伏して、お昼寝することもできるしね")
+wait_click()
+
+

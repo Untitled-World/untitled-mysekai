@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_023gothic_013_001
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_023gothic_013_001_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("ほほう、鳥籠とは……。面白いものがあるな！\nショーのストーリーが浮かんできそうだ！")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_023gothic_013_001_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_normal_tilthead_02r, 0)
+text("囚われの姫を救う勇者の冒険譚、というのが王道だが——")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_023gothic_013_001_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile,7.0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+change_animation(Characters.Tsukasa, Motions.m_happy_joy_03, 5.0)
+text("むしろ、勇者から逃げるために魔王や姫が\n引きこもってしまった、という話はどうだ？\n色々と面白くできそうだぞ！")
+wait_click()
+
+-- 

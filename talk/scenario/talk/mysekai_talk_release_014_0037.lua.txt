@@ -1,0 +1,20 @@
+﻿-- シナリオID : mysekai_talk_release_014_0037
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.6)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0037_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_normal)
+change_npc_eye(Characters.Emu, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Emu, LipSyncPresets.normal03)
+emoticon(Characters.Emu, Emoticons.emo_sweat,0,1)
+change_animation(Characters.Emu, Motions.w_cute_hawawa_01, 0)
+text("むむ！　今何時かな〜？\nまだ帰らなきゃいけない時間になってないよね！？")
+wait_click()
+
+
+

@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_099_0046
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0046_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+text("こ、こんなに近くに遥ちゃんがいると、\nやっぱり照れちゃうな")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_099_0046_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal_sad)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+text("もう、みのりってば……。\n打ち合わせでも隣同士で座ることなんて、よくあるのに")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0046_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.trouble)
+change_npc_mouth(Characters.Minori, LipSyncPresets.hawawa)
+emoticon(Characters.Minori,Emoticons.emo_sweat,0,2.7)
+text("そ、そうなんだけど！\nドキドキしちゃって、心臓に悪いと言いますか！")
+wait_click()
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_099_0046_04_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.smile_sad)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+text("ふふ。心臓に悪いのはちょっと困っちゃうな")
+wait_click()

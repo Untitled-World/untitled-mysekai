@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_020onsen_006_002
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_020onsen_006_002_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_cute_tilthead_04r, 0)
+text("これって、足湯？\nもしかして、私達も使えたり……")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_020onsen_006_002_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal)
+change_npc_eye(Characters.Haruka, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.normal01)
+change_animation(Characters.Haruka, Motions.w_cool_notice_01, 0)
+text("……え、本当にいいの？")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_020onsen_006_002_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.smile)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_joy_02, 0)
+emoticon(Characters.Haruka, Emoticons.emo_joy, 0 , 3 ,false)
+text("ありがとう！\nじゃあ、さっそく使わせてもらうね")
+wait_click()
+
+-- セリフ後、足湯に入る

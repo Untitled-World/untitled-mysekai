@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_099_0029
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_099_0029_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+
+text("ねえ、ミクちゃん。お弁当なんだけど、\nおにぎりとサンドイッチ、どっちがいい？")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_41_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.normal01)
+
+text("んー、どっちか選ぶならサンドイッチかな。\nでも、お弁当って？")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_099_0029_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile03)
+
+text("何度も遊びに来させてもらってるお礼に、\n次はお弁当を持って来ようと思って。\nそれで、みんなに食べたい物を聞いてるの")
+wait_click()
+
+
+
+label("ミク")
+
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+
+text("なるほど。\nあの子も、喜んでくれるといいね")
+wait_click()
+
+

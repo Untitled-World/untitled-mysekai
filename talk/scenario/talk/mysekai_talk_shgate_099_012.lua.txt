@@ -1,0 +1,50 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_012
+
+-- look_at_body(Characters.Player, Characters.Ena, 0.5)
+-- 本当は違うと想いつつもフォロー
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+wait_time(0.5,false)
+-- 
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_012_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal, 0)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01,0)
+change_animation(Characters.Ena, Motions.w_cool_tilthead_01, 0)
+text("私達のセカイにはミク達がいるけど……\nあなたって、ちゃんと相談相手いるんだっけ？")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_012_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal, 0)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,0)
+change_animation(Characters.Ena, Motions.w_normal_nod_01, 0)
+text("ま、いろんな人がここに来てるみたいだから、\n相談したくなったらできるとは思うけどね")
+wait_click()
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_shgate_099_012_03_001", Characters.Ichika)
+look_at_body(Characters.Ichika, Characters.Ena, 0.5)
+change_npc_eye(Characters.Ichika, EyePresets.normal, 0)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01,0)
+change_animation(Characters.Ichika, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03l, 5)
+text("たしかに、頼りになる人たくさんいますしね。\n朝比奈先輩とか、特に")
+wait_time_on_auto_mode(1)
+look_at_body(Characters.Ena, Characters.Ichika, 0.5)
+wait_click()
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_012_04_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad, 0.3)
+change_npc_eye(Characters.Ena, EyePresets.close_sad, 6)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad, 6.8)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,0)
+change_animation(Characters.Ena, Motions.w_silent_tilthead_07, 0)
+change_animation(Characters.Ena, Motions.w_silent_nod_06, 5.3)
+text("あーまあ……問題がどこにあるとか気づいてくれたりするし……。\nそうかもね……")
+wait_click()

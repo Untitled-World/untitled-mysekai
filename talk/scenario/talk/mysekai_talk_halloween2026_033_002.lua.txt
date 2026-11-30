@@ -1,0 +1,29 @@
+-- シナリオID : mysekai_talk_halloween2026_033_002
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_36_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.normal04)
+change_animation(Characters.MmjRin, Motions.w_happy_notice_01, 0)
+emoticon(Characters.MmjRin, Emoticons.emo_odoroki, 0 , 3 ,false)
+text("わっ！　コウモリ！？")
+wait_click()
+
+-- 驚き
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_silent_joy_03, 0)
+
+change_npc_eye(Characters.MmjRin, EyePresets.smile_sad, 2)
+text("……って、ハロウィンの飾りかあ。\nえへへ、本物かと思っちゃった")
+wait_click()
+
+-- 

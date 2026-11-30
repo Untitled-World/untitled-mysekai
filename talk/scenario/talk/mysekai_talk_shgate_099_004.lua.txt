@@ -1,0 +1,58 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_004
+
+look_at_body(Characters.Minori, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Minori, 0.5)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_shgate_099_004_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal, 0)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01,0)
+change_animation(Characters.Ichika, Motions.w_silent_joy_03, 0)
+text("まさか、みのりとここで会えるなんてね")
+wait_click()
+
+-- 
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_004_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal, 0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01,0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal01,2.3)
+change_animation(Characters.Minori, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_04r, 2.3)
+emoticon(Characters.Minori,Emoticons.emo_hatena, 2.3,1.5)
+text("わたしもびっくりしちゃった！\n……って、あれ？")
+change_animation(Characters.Ichika, Motions.w_normal_idl_01, 1)
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_004_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal, 0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal01,0)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_01, 0)
+text("もしかして一歌ちゃん、ここに来るの\n今日が初めてじゃなかったりする？")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_shgate_099_004_04_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal, 0)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01,0)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01,1.1)
+change_animation(Characters.Ichika, Motions.w_silent_nod_04, 0)
+text("うん。あ、みのりもそうなの？")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_004_05_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile, 0)
+change_npc_eye(Characters.Minori, EyePresets.normal, 2.5)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01,0)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_05, 0)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 2.5)
+text("えへへ、実はそうなんだ！\n一歌ちゃんと入れ違いで遊びに来てたのかもね！")
+wait_click()

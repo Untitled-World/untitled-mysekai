@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_033_0150
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_01_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_04l, 0)
+text("MORE MORE JUMP！が出てる番組を見てて思ったんだけど、\n愛莉ちゃんって、すっごく周りを見てるよね")
+wait_click()
+
+
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_cute_joy_01, 0)
+text("おもしろいことを、ここだ！ってタイミングで言えるのも\n空気を読む力があるからなのかなって！")
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_24_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.normal_angry,0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_normal_joy_01, 0)
+text("ステージの上にいる時って、\nつい自分のことに一生懸命になっちゃうけど……\nわたしも、周りを見る意識、してみようかな")
+wait_click()
+
+

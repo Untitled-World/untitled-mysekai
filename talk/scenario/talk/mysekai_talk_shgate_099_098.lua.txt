@@ -1,0 +1,64 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_098
+
+-- look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Toya, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("冬弥")
+voice("talk", "voice_mysekai_talk_shgate_099_098_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal, 0)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,0)
+change_animation(Characters.Toya, Motions.m_normal_nod_03r, 0)
+change_animation(Characters.Toya, Motions.m_adult_tilthead_02r, 3.3)
+text("ここで暁山に会うとは。\n学校で会えない分、いろいろ話せるな")
+wait_click()
+
+-- 半分冗談で
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shgate_099_098_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile, 0)
+change_npc_eye(Characters.Mizuki, EyePresets.normal, 2.5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01,0)
+change_animation(Characters.Mizuki, Motions.w_normal_nod_02, 0)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_04l, 2.5)
+text("だね！　ボクは元からだけど、\n冬弥くん達、アメリカに行くようになってから\n学校ちょくちょく休んでるし")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shgate_099_098_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Mizuki, EyePresets.uniq1_mizuki, 0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile03,0)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_02, 0)
+text("そのうち、冬弥くん達も単位足りなくなったりして～？")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_shgate_099_098_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Toya, EyePresets.normal, 1.1)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,0)
+change_animation(Characters.Toya, Motions.m_adult_nod_02r, 0)
+text("それは問題ない。\n先生達ともしっかり確認済みだからな")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shgate_099_098_05_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_sad, 0)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad, 2)
+change_npc_eye(Characters.Mizuki, EyePresets.smile_sad, 2.6)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01,0)
+change_animation(Characters.Mizuki, Motions.w_cool_shakehead_01, 0)
+change_animation(Characters.Mizuki, Motions.w_cute_angry_01, 2.6)
+text("いやいやいや！　今は冗談だからね？\nボクのボケを潰さないでよ～")
+wait_click()

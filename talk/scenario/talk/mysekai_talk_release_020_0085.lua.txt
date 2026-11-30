@@ -1,0 +1,19 @@
+﻿-- シナリオID : mysekai_talk_release_020_0085
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0085_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal04)
+change_animation(Characters.Mizuki, Motions.w_cute_notice_01, 0)
+emoticon(Characters.Mizuki,Emoticons.emo_odoroki,0,1.5)
+text("え、これテーブルなの？\nその辺にあった箱に、テーブルクロス敷いただけじゃなくて？")
+wait_click()
+
+

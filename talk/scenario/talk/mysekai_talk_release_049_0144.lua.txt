@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_049_0144
+
+
+
+look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_34_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_normal_nod_02, 0)
+text("ここは視界を遮る建物もないから、\n本当に開放感があるわね")
+wait_click()
+
+
+
+label("MEIKO")
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile03)
+change_animation(Characters.VbsMEIKO, Motions.w_silent_joy_03, 0)
+text("光もたっぷり浴びることができて、\n健康にも良さそうだわ")
+wait_click()
+
+

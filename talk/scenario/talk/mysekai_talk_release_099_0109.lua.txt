@@ -1,0 +1,60 @@
+﻿-- シナリオID : mysekai_talk_release_099_0109
+
+
+
+
+look_at_body(Characters.WnsKAITO, Characters.Tsukasa, 0.6)
+look_at_body(Characters.Tsukasa, Characters.WnsKAITO, 0.5)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_48_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_smart_tilthead_02l, 0)
+text("へえ、車のおもちゃか……。\n司くんも、小さい頃こういうおもちゃで遊んでいたのかい？")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_099_0109_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+
+change_animation(Characters.WnsKAITO, Motions.m_smart_idl_01, 1)
+text("ああ、持ってはいたな。\nただ、そこまで頻繁に遊んだ記憶はない気がする")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_099_0109_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_02r, 0)
+text("特に咲希と一緒に遊ぶ時は、\nおままごとセットで即興ショーをすることが多かったからな")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_21_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_smart_joy_01, 0)
+text("ふふ、なるほど")
+wait_click()
+
+
+
+label("KAITO")
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.hohoemi)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_tilthead_02r, 0)
+text("（司くんは、本当にずっとずっと昔からいいお兄さんだね）")
+wait_click()
+
+

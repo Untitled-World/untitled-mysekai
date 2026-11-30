@@ -1,0 +1,36 @@
+﻿-- シナリオID : mysekai_talk_release_020_0150
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0150_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal03)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_01, 0)
+
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad, 3)
+change_npc_eye(Characters.Mizuki, EyePresets.close_sad, 4)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad, 4.5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal03, 3)
+change_animation(Characters.Mizuki, Motions.w_cool_nod_01, 3)
+text("キミって、きのこ食べられる人？\nボクはあのぐにゃっとした食感がダメでさ……")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0150_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad)
+change_npc_eye(Characters.Mizuki, EyePresets.close_sad,0.8)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,1.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal03)
+change_animation(Characters.Mizuki, Motions.w_silent_nod_01, 0)
+text("和食だと入ってること多いよね。\n五目ご飯とか、ボクそこそこ好きなんだけど\nだいたい入ってるから、がんばってひとつひとつよけるよ")
+wait_click()
+
+
+

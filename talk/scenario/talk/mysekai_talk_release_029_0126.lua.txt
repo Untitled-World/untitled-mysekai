@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_029_0126
+
+
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_47_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_normal_nod_01, 0)
+text("今日も頑張ってるみたいだね。\nけど、無理は禁物だよ")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile02)
+change_animation(Characters.VbsMiku, Motions.w_adult_nod_01, 0)
+emoticon(Characters.VbsMiku,Emoticons.emo_hirameki,0,1.5)
+text("そうだ。\n休憩中は、私の歌を聴いて感想を言う仕事をするのはどう？\nきっと楽しいと思うよ")
+wait_click()
+
+

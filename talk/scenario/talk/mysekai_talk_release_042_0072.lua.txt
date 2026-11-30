@@ -1,0 +1,36 @@
+﻿-- シナリオID : mysekai_talk_release_042_0072
+
+
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_01_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_02l, 0)
+text("これって、プリシよね？\n咲希からよく話は聞いているわ")
+wait_click()
+
+
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_cute_tilthead_03r, 0)
+text("前にLeo/needのみんなで撮ったものをもらったんだけれど……\n本当は友達同士で交換するらしいわね")
+wait_click()
+
+
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_21_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.smile)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_cool_tilthead_01, 0)
+text("……それなら、私も撮って咲希と交換しようかしら。\nあなたも記念に一緒に映る？")
+wait_click()
+
+

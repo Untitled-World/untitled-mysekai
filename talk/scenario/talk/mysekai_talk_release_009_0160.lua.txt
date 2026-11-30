@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_009_0160
+
+
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0160_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane,EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_joy_13, 0)
+text("なんだか、セカイが賑やかになってきたね")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0160_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_nod_04, 0)
+text("これからもどんどん、\n素敵なセカイになっていってほしいな")
+wait_click()
+
+
+

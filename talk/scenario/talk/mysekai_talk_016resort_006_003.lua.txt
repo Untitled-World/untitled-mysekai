@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_016resort_006_003
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_016resort_006_003_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_eye(Characters.Haruka, EyePresets.smile,1.8)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_cool_tilthead_02, 0)
+text("ジェットバスか、いいね。\n体の疲れがよくとれそう")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_016resort_006_003_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_cool_joy_01, 0)
+text("ゆっくり入って、しっかり温まってね")
+wait_click()
+
+-- 

@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_006_0173
+
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.6)
+look_at_body(Characters.Haruka, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0173_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03l, 0)
+text("今日は満月なんだね。あなたはもう見た？")
+wait_click()
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0173_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_cool_nod_01, 0)
+text("月の光を頼りに夜の散歩も気持ちよさそうだね。\nよかったら、少し歩かない？")
+wait_click()
+
+

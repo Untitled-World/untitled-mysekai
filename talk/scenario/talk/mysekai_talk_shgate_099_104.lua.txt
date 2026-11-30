@@ -1,0 +1,58 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_104
+
+-- look_at_body(Characters.Player, Characters.Emu, 0.5)
+-- ユーザーに
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+-- ユーザーに
+-- 
+-- 
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_104_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile, 0)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01,0)
+change_animation(Characters.Emu, Motions.w_happy_nod_01, 0)
+text("みのりちゃんとか、一歌ちゃんとも\n仲良しさんだったんだねー☆")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_104_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.surprise, 0)
+change_npc_eye(Characters.Emu, EyePresets.close_normal, 2.3)
+change_npc_eye(Characters.Emu, EyePresets.normal, 2.6)
+change_npc_mouth(Characters.Emu, LipSyncPresets.normal01,0)
+change_animation(Characters.Emu, Motions.w_cute_notice_01, 0)
+emoticon(Characters.Emu,Emoticons.emo_odoroki, 0,1.5)
+text("あっ！　じゃあもしかして、\n櫻子ちゃんとか、涼ちゃんともお友達だったり……！？")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_shgate_099_104_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.surprise, 0)
+change_npc_eye(Characters.Nene, EyePresets.close_normal, 1)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad, 1.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01,0)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03r, 0)
+text("え？　いや、それは……ないよね？")
+change_animation(Characters.Emu, Motions.w_happy_idl_01, 2)
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_shgate_099_104_04_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad, 2.4)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01,0)
+change_animation(Characters.Nene, Motions.w_silent_joy_13, 0)
+change_animation(Characters.Nene, Motions.w_silent_joy_03, 2.4)
+text("……うん、だよね。\nもしそうだったら、さすがに世間狭すぎるでしょ")
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01,1)
+wait_click()

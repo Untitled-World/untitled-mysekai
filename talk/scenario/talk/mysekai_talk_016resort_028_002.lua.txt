@@ -1,0 +1,15 @@
+-- シナリオID : mysekai_talk_016resort_028_002
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_tilthead_03r, 0)
+text("泡が出るお風呂なんておもしろいね。\n入るとどんな感じなんだろう？")
+wait_click()
+
+-- 

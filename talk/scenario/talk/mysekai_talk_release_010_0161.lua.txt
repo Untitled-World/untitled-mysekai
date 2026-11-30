@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_010_0161
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0161_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_silent_joy_03, 0)
+text("こはねは私の大切な相棒だよ")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0161_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal, 0)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_silent_joy_05, 0)
+text("今までいろんな人と歌ってきたけど、\nこはねと一緒に歌ってる時が一番わくわくして、\n気持ちが熱くなるんだよね")
+wait_click()
+
+

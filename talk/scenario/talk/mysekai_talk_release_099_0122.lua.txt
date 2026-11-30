@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_release_099_0122
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0122_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+text("もしあたしにセカイがあったら、どんな感じなのかなあ？")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_099_0122_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+text("そうだね……想像もつかないけれど、\nえむくん自身はどんなセカイがいいんだい？")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0122_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_normal	)
+change_npc_eye(Characters.Emu, EyePresets.normal,1.7)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+text("えっとねー！　やっぱり、遊園地がいいな！")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0122_04_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_eye(Characters.Emu, EyePresets.smile,8.5)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+text("それで、人やぬいぐるみさんに、お花とか虫さんとか、\nあと動物さんに宇宙人さんとか、いろんなひとが遊びに来るの！")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_099_0122_05_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile	)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+text("フフフ。えむくんらしい、とても賑やかで笑顔があふれる\n楽しいセカイになりそうだね")
+wait_click()
+
+

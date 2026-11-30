@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_008_0169
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0169_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_fun_01, 0)
+text("ここに迷い込んでしまった時と比べると、\nお庭もおうちもいろいろな物が増えて、\nとっても賑やかになっているわね")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0169_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal,0.7)
+change_npc_eye(Characters.Shizuku, EyePresets.hohoemi,1.0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_01, 0)
+text("本当に、来るたびにどんどん素敵な場所になっていくわ")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0169_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile02)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_01)
+emoticon(Characters.Shizuku, Emoticons.emo_happy)
+text("私ね、次はどんな風になっているかしら？って\nいつもワクワクしながら遊びに来ているのよ")
+wait_click()
+
+
+

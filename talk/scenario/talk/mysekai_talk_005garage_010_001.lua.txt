@@ -1,0 +1,39 @@
+-- シナリオID : mysekai_talk_005garage_010_001
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_005garage_010_001_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_normal_joy_01, 0)
+text("なにこれ！　オープンカーじゃん！\n乗ってるところ見せてよ")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_005garage_010_001_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.normal01)
+change_animation(Characters.An, Motions.w_adult_tilthead_03r, 0)
+
+change_npc_eye(Characters.An, EyePresets.smile, 2.8)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02, 2.8)
+change_animation(Characters.An, Motions.w_normal_tilthead_01, 2.8)
+text("……え、オブジェだから動かない？\nあはは、わかってるって！")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_005garage_010_001_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_nod_02, 0)
+text("乗ってるところ似合いそうだから\n写真撮りたいなって思ってさ")
+wait_click()
+
+-- 

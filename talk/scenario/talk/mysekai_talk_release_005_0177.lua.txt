@@ -1,0 +1,36 @@
+﻿-- シナリオID : mysekai_talk_release_005_0177
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.6)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0177_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+text("遥ちゃんから、雨の日はおうちで\nストレッチや筋トレをするといいよって教えてもらったんだ")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0177_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_01, 0)
+text("具体的な筋トレのやりかたも教えてもらったんだけど、\nなかなか実践できなくって……雨だとつい、ダラダラしちゃうんだ")
+wait_click()
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0177_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_adult_nod_02, 0)
+text("……せっかくだし、今日こそは\n筋トレしてみようかな？　あなたも一緒にやってみようよ！")
+wait_click()
+
+
+

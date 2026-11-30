@@ -1,0 +1,19 @@
+﻿-- シナリオID : mysekai_talk_release_033_0004
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_51_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_eye(Characters.MmjRin, EyePresets.smile,1)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+emoticon(Characters.MmjRin, Emoticons.emo_happy)
+change_animation(Characters.MmjRin, Motions.w_cute_joy_02, 0)
+text("このラグ、ふわふわで気持ちいい～！\nここに座ったら、動きたくなくなっちゃうよ～")
+wait_click()
+
+

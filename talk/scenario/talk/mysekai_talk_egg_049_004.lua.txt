@@ -1,0 +1,55 @@
+-- シナリオID : mysekai_talk_egg_049_004
+
+-- look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_fixture(Characters.VbsMEIKO)
+look_at_to_npc(840,Characters.VbsMEIKO, 0.5)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_21_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_silent_joy_03, 0)
+text("めめっち、また会えたわね！\n合唱はどう？　上手くいったかしら？")
+wait_click()
+
+-- 
+
+label("めめっち")
+fixture_voice("partvoice_11_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_smile_angry)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_angry_01")
+show_fixture_emoticon(840,Emoticons.emo_happy)
+text("バッチリよ！\n他の班なんて、あたし達の歌で圧倒しちゃったわ！")
+wait_click()
+
+-- 
+
+label("めめっち")
+change_fixture_character_eye(840, EyePresets.egg4_smile)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_nod_02")
+text("ふふ。なんだかあたし、前よりももっと\n歌が好きになった気がするわ！")
+wait_click()
+
+-- 
+
+label("MEIKO")
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_tilthead_03l, 0)
+text("本当？　それは教えた私達としても嬉しいわ")
+wait_click()
+
+-- 
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_22_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_nod_02, 0)
+text("よかったら、これからもたくさん歌ってちょうだいね")
+wait_click()
+
+-- 

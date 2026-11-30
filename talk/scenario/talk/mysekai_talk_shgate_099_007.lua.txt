@@ -1,0 +1,67 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_007
+
+-- look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Ichika, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("一歌")
+voice("talk", "voice_mysekai_talk_shgate_099_007_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal, 0)
+change_npc_eye(Characters.Ichika, EyePresets.smile, 3.7)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01,0)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03l, 0)
+change_animation(Characters.Ichika, Motions.w_adult_nod_02, 3)
+text("前に来た時と変わってるところを見つけるの\nすごく嬉しいよね")
+wait_click()
+
+-- 
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_shgate_099_007_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal, 0)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01,0)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03r, 0)
+change_animation(Characters.Ichika, Motions.w_silent_joy_13, 4.2)
+text("ここ変わってたよとか、新しい家具を見つけたよって\n咲希達と話したりするのもすごく楽しくて")
+wait_click()
+
+-- 
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_shgate_099_007_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile, 0)
+change_npc_eye(Characters.Kohane, EyePresets.normal, 2)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01,0)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_04r, 0)
+change_animation(Characters.Kohane, Motions.w_adult_nod_04r, 2)
+text("ふふ、わかるな。私も見つけたものや気づいたこととか\n杏ちゃん達に話してたから")
+change_npc_eye(Characters.Ichika, EyePresets.normal, 0)
+change_animation(Characters.Ichika, Motions.w_normal_idl_01, 1)
+wait_click()
+
+-- 
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_shgate_099_007_04_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal, 0)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01,1.2)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_04l, 0)
+text("あ、でも今度からは、一歌ちゃん達とも\nその話ができるんだね")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_shgate_099_007_05_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.smile, 0)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01,0)
+change_animation(Characters.Ichika, Motions.w_silent_nod_04, 0)
+text("うん。面白いものを見つけたら、教えてほしいな")
+wait_click()

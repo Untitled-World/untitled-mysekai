@@ -1,0 +1,44 @@
+-- シナリオID : mysekai_talk_wlband02_002_0001
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_wlband02_002_0001_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_adult_nod_02, 0)
+text("最近ね、友達とず～っと仲良しでいられる秘訣を調べてるの")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_wlband02_002_0001_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.surprise)
+change_npc_eye(Characters.Saki, EyePresets.close_normal,2.2)
+change_npc_eye(Characters.Saki, EyePresets.normal,4.2)
+change_npc_eye(Characters.Saki, EyePresets.smile,8.8)
+change_npc_mouth(Characters.Saki, LipSyncPresets.normal02)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,2.2)
+change_animation(Characters.Saki, Motions.w_cute_notice_01, 0)
+change_animation(Characters.Saki, Motions.w_cute_shakehead_01, 2.2)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_05, 4.3)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 8.1)
+text("あ、いっちゃん達とケンカしたとか、そういうのじゃないよ？\nただ、今みたいに仲良く一緒に居られる時間って\nすごく大切なものなんだなって思って")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_wlband02_002_0001_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_eye(Characters.Saki, EyePresets.smile,4.0)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02, 0)
+change_animation(Characters.Saki, Motions.w_happy_nod_01, 3.5)
+text("だから、おばあちゃんになっても仲良しでいられるように\nアタシもできることがあるならやりたいんだ！")
+wait_click()
+
+-- 

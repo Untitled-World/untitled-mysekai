@@ -1,0 +1,19 @@
+﻿-- シナリオID : mysekai_talk_release_011_0064
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0064_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_angry)
+change_npc_eye(Characters.Akito, EyePresets.angry, 1.5)
+
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_happy_shakehead_01, 0)
+text("でた……。\n言っとくが、一緒には撮らねえからな")
+wait_click()
+
+

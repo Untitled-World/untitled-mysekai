@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_033_0002
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_31_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.normal01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_04r, 0)
+text("今、枕があわなくて、ちょっと悩んでるんだ")
+wait_click()
+
+
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.close_sad)
+change_npc_eye(Characters.MmjRin, EyePresets.normal_sad_r,0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.normal01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_01, 0)
+text("いろんなのを試してみたんだけど、\nぴったりのものがなかなかなくて……")
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_05_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.close_sad)
+change_npc_eye(Characters.MmjRin, EyePresets.normal,0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_02, 0)
+text("でも、キミに作ってもらえたら、\n朝までスヤスヤの枕ができそうだね！")
+wait_click()
+
+

@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_wlshuffle01_017_001
+
+look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_wlshuffle01_017_001_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_02, 0)
+text("……あなたは、音楽を作ることに興味ある？")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_wlshuffle01_017_001_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_nod_04, 0)
+change_animation(Characters.Kanade, Motions.w_silent_joy_13, 4.8)
+text("実は、いつもとは違うメンバーで\n曲作りをする機会があったんだけど、いい刺激になったなって")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_wlshuffle01_017_001_03_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_adult_tilthead_03r, 0)
+text("だから、ちょっと刺激が欲しいなっていう時に\n一緒に曲作りなんてどうかなって思ったんだ")
+wait_click()
+
+-- 

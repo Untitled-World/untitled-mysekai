@@ -1,0 +1,47 @@
+-- シナリオID : mysekai_talk_newyear2026_099_010
+
+look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+look_at_body(Characters.NigMiku, Characters.Player, 0.7)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_newyear2026_099_010_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_joy_05, 0)
+text("あ、お邪魔してるよ。\nそれと、あけましておめでとう")
+wait_click()
+
+-- ユーザーに
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.smile01)
+change_animation(Characters.NigMiku, Motions.w_silent_tilthead_02, 0)
+text("……あなたは、お正月どう過ごすの？\nゆっくりできそう？")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_newyear2026_099_010_03_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_03, 0)
+text("……そうなんだ。\n私達は……瑞希が行きたがってるから、初詣には行くと思う")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_newyear2026_099_010_04_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_nod_04, 0)
+text("お正月の神社って独特な空気感があるし、\nいい刺激をもらえたらいいな")
+wait_click()
+
+-- 

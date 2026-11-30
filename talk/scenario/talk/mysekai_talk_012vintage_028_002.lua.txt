@@ -1,0 +1,24 @@
+-- シナリオID : mysekai_talk_012vintage_028_002
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_48_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_nod_01, 0)
+text("このシェルフ、アロマディフューザーに観葉植物とか\nいろんな物が置いてあるね")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_03r, 0)
+text("でも、全然ごちゃごちゃしてない……。\nそれだけ、あなたの収納が上手っていうことかな♪")
+wait_click()
+
+-- 

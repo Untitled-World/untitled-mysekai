@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_005garage_014_001
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_005garage_014_001_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_happy_joy_01, 0)
+text("あ、この車みたいに屋根がないやつ、\nうちのガレージで見たことある～！")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_005garage_014_001_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_02, 0)
+
+change_npc_eye(Characters.Emu, EyePresets.close_normal,3.2)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry,3.5)
+change_npc_mouth(Characters.Emu, LipSyncPresets.normal02,3.2)
+change_animation(Characters.Emu, Motions.w_normal_joy_02, 3.2)
+
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02,4.8)
+change_animation(Characters.Emu, Motions.w_happy_joy_02, 4.8)
+emoticon(Characters.Emu, Emoticons.emo_kirakira, 4.8, 3 ,false)
+
+change_npc_eye(Characters.Emu, EyePresets.smile,7.2)
+change_animation(Characters.Emu, Motions.w_cute_fun_01, 7.2)
+text("でもうちにあるのはかわいいっていうか、\nシュッ！キリッ！キラキラーン！って感じで、かっこいいんだ☆")
+wait_click()
+
+-- 

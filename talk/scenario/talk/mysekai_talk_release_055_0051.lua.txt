@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_055_0051
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_01_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_normal_nod_03r, 0)
+text("やあ、こんにちは")
+wait_click()
+
+
+
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile_sad)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_smart_nod_01, 0)
+text("……あっ。ここのぬいぐるみは\n動いたりしゃべったりしないんだったね。\n見かけるとつい挨拶してしまうな")
+wait_click()
+
+

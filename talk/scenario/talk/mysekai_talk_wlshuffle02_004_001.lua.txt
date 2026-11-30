@@ -1,0 +1,39 @@
+-- シナリオID : mysekai_talk_wlshuffle02_004_001
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_wlshuffle02_004_001_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_03l, 0)
+text("君は、セカイが生まれる瞬間って見たことある？")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_wlshuffle02_004_001_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,4.5)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03,4.4)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_03r, 0)
+change_animation(Characters.Shiho, Motions.w_silent_joy_02, 4.5)
+text("私は……たまたま見る機会があったんだけど、\nなんていうか、すごくあたたかくて、綺麗で——")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_wlshuffle02_004_001_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.hohoemi)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Shiho, Motions.w_silent_joy_13, 5.0)
+text("あんな風に私達のセカイも生まれたのかなって思ったら……\nこれからも、自分達のセカイを大事にしようっていう気持ちが\n強くなったよ")
+wait_click()
+
+-- 

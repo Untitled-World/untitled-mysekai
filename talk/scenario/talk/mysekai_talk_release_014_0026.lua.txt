@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_014_0026
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.6)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0026_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.normal02)
+change_animation(Characters.Emu, Motions.w_cute_surprise_01, 0)
+emoticon(Characters.Emu,Emoticons.emo_talk,0,2)
+text("わわ、柵かと思ったら、\nこっちにお花が咲いてたんだね！")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0026_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_nod_01, 0)
+text("上までにょきにょきーってしてる草もある……！\n……えへへ、みんな、お日さまをいっぱい浴びたいんだね！")
+wait_click()
+
+
+

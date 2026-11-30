@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_055_0015
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_11_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_tilthead_01, 0)
+text("そういえば、ショーや映画は見る機会も多いけど、\nそれ以外の普通の番組はあんまり見てないな")
+wait_click()
+
+
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_adult_nod_01, 0)
+text("君のおすすめの番組ってあるかな？\nよければ教えてほしいな")
+wait_click()
+
+

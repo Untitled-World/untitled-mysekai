@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_008_0085
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0085_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_01, 0)
+text("私も昔、ピクニックに行く時は\nこういうバスケットを持っていってたわ")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0085_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_sad)
+change_npc_eye(Characters.Shizuku, EyePresets.normal_sad,0.8)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile03)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_01, 0)
+text("でも、何を入れていくか悩んじゃって……。\n結局、全部しぃちゃんに決めてもらってたのよね")
+wait_click()
+
+

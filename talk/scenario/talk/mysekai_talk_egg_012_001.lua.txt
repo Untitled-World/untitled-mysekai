@@ -1,0 +1,70 @@
+-- シナリオID : mysekai_talk_egg_012_001
+
+-- look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_fixture(Characters.Toya)
+look_at_to_npc(837,Characters.Toya, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_egg_012_001_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,4.8)
+change_animation(Characters.Toya, Motions.m_normal_nod_02r, 0)
+change_animation(Characters.Toya, Motions.m_normal_tilthead_02r, 4.8)
+text("……なるほど。まめっちのお父さんは研究者なんだな。\nでは、まめっちの発明好きも父親譲りということか")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_12_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_nod_01")
+text("そうですね。ぱぱまめっちから話を聞いたり、\n研究本が身近にあったおかげかもしれません！")
+wait_click()
+
+-- 
+
+label("まめっち")
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_tilthead_02")
+show_fixture_emoticon(837,Emoticons.emo_hatena,0,1.5)
+text("そうだ。冬弥さんのお父さんはどんな方なんですか？")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_egg_012_001_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_smart_nod_01, 0)
+text("音楽家だ。主にクラシック音楽をやっていて、\nピアノを弾いたり、作曲をしたりしている")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_06_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_smile)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_talk_01")
+change_fixture_timeline(837, "tl_egg1_idle_02",5.0)
+text("すごい人なんですね！\nじゃあ、冬弥さんもお父さんの影響で音楽を？")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_egg_012_001_06_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_nod_02r, 0)
+change_animation(Characters.Toya, Motions.m_adult_tilthead_02r, 4.0)
+text("そうだな。今はストリート音楽をやっているが、\n父から受けた影響はとても大きいな")
+wait_click()
+
+-- 

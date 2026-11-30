@@ -1,0 +1,36 @@
+﻿-- シナリオID : mysekai_talk_release_016_0148
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0148_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_sad)
+change_npc_eye(Characters.Rui, EyePresets.normal_sad,4.0)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_animation(Characters.Rui, Motions.m_smart_tilthead_01, 0)
+text("野菜なんて、食べなくても問題ない……\n君も、そう思わないかい？")
+wait_click()
+
+
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0148_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_sad)
+change_npc_eye(Characters.Rui, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal02)
+change_animation(Characters.Rui, Motions.m_adult_notice_01, 0)
+
+change_npc_eye(Characters.Rui, EyePresets.close_sad, 3.7)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03, 3.7)
+change_animation(Characters.Rui, Motions.m_adult_sad_01, 3.7)
+text("え、食べたほうがいい？\nそうかい……世の中には、いろんな意見があるね")
+wait_click()
+
+
+

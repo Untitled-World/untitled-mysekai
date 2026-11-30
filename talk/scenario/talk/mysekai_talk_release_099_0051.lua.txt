@@ -1,0 +1,45 @@
+﻿-- シナリオID : mysekai_talk_release_099_0051
+
+
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0051_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+text("なんだかんだ、すっかりこのセカイにも慣れたわね")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_099_0051_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.hohoemi)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile03)
+text("そうだね。\nここに来ると、とっても気持ちが落ち着くな")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_099_0051_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_eye(Characters.Shizuku, EyePresets.hohoemi,5.7)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+text("でも、今日はいつもよりリラックスできてる気がする……。\nふふ、愛莉ちゃんが隣にいるからかな？")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0051_04_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.surprise)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad,1.7)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal02)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01,1.7)
+text("なによ、急に。\nおだてたって、何も出ないわよ")
+wait_click()
+
+
+

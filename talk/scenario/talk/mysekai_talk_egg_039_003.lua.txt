@@ -1,0 +1,66 @@
+-- シナリオID : mysekai_talk_egg_039_003
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.VbsLen)
+look_at_to_npc(839,Characters.VbsLen, 0.5)
+wait_time(0.5, false)
+
+label("みみっち")
+fixture_voice("partvoice_01_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_normal)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_nod_02")
+text("こんにちはだぴょん！\nえっと、レンくんって呼んでいいぴょん？")
+wait_click()
+
+-- 
+
+label("レン")
+voice("talk", "partvoice_mysekai_43_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_nod_01, 0)
+text("うん！　オレはみみっちって呼ばせてもらうね！")
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_tilthead_02r, 0)
+text("ねえ、みみっちは計算が得意なんだよね！\nよかったら、オレにちょっと教えてくれないかな？")
+wait_click()
+
+-- 
+
+label("みみっち")
+change_fixture_character_eye(839, EyePresets.egg3_normal)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_tilthead_01")
+show_fixture_emoticon(839,Emoticons.emo_hatena,0,1.5)
+text("レンくん、計算に興味あるぴょん？")
+wait_click()
+
+-- 
+
+label("レン")
+voice("talk", "partvoice_mysekai_23_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile_sad)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_02r, 0)
+text("えへへ。杏や彰人よりできるようになれたら、\nちょっとかっこいいかなって思って。\n……こんな理由じゃダメかな？")
+wait_click()
+
+-- 
+
+label("みみっち")
+fixture_voice("partvoice_13_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_smile)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_talk_01")
+change_fixture_timeline(839, "tl_egg3_idle_02",5.0)
+text("ううん、全然ダメじゃないぴょん！\nレンくんがかっこよくなれるように、頑張って教えるぴょん！")
+wait_click()
+
+-- 

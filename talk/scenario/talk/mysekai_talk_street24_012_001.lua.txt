@@ -1,0 +1,52 @@
+-- シナリオID : mysekai_talk_street24_012_001
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_street24_012_001_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_tilthead_02r, 0)
+text("君は、自分らしくない行動を\nしてしまったことはあるだろうか？")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_street24_012_001_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_sad)
+change_npc_eye(Characters.Toya, EyePresets.normal_sad,2.5)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,2.5)
+change_animation(Characters.Toya, Motions.m_cool_sad_01, 0,0.9)
+change_animation(Characters.Toya, Motions.m_normal_tilthead_05r, 2.5)
+text("……俺はこの前したところだ。\n熱のある状態で、無理にイベントに出演してな")
+wait_click()
+
+-- ２行目苦笑
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_street24_012_001_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal,0)
+change_npc_eye(Characters.Toya, EyePresets.normal,1.8)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_normal_tilthead_02r, 0)
+text("冷静に考えれば、無理をするべきではなかったが……\nでも、そうする意義はあったと思う")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_street24_012_001_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_eye(Characters.Toya, EyePresets.close_normal,0.8)
+change_npc_eye(Characters.Toya, EyePresets.normal,1.4)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_normal_nod_02r, 0)
+text("全力でぶつかりあうことでしか、見えないものがある——\nそのことを実感する、いい機会になったからな")
+wait_click()
+
+-- 

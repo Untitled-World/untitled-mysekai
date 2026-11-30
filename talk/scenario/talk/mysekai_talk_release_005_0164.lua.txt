@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_005_0164
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.6)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0164_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_adult_tilthead_03r, 0)
+text("ハッピーエブリデイって知ってる？\nバラエティ番組に出てた時に、愛莉ちゃんがやってたんだ！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0164_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.normal,4.5)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_joy_01, 0)
+text("ものすごく大変なことにも体当たりで挑戦して——\n失敗しちゃう時もあったけど、\n成功するまで何度もがんばって……かっこよかったなあ")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0164_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.trouble)
+change_npc_mouth(Characters.Minori, LipSyncPresets.hawawa)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 0)
+emoticon(Characters.Minori, Emoticons.emo_sweat,0,2.7)
+text("そんな愛莉ちゃんと同じグループでアイドルやってるなんて、\nあの頃のわたしが知ったら、ほっぺが赤くなるまでつねってるかも")
+wait_click()
+
+
+

@@ -1,0 +1,68 @@
+-- シナリオID : mysekai_talk_egg_012_003
+
+-- look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_fixture(Characters.Toya)
+look_at_to_npc(839,Characters.Toya, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_egg_012_003_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_02r, 0)
+text("みみっちは計算ドリルを解くのが好きと聞いたが、\n普段からよく解いているのか？")
+wait_click()
+
+-- 
+
+label("みみっち")
+fixture_voice("partvoice_12_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_normal)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_nod_01")
+text("毎日やってるぴょん！\n楽しすぎて、あっというまに１冊終わっちゃうぴょん")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_egg_012_003_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_nod_02r, 0)
+change_animation(Characters.Toya, Motions.m_adult_tilthead_02r, 5.0)
+text("それはすごいな。\nあまり勉強をしたがらない白石や彰人には、\nぜひ見習ってほしいが……")
+wait_click()
+
+-- 
+
+label("みみっち")
+change_fixture_character_eye(839, EyePresets.egg3_smile)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_joy_01")
+text("楽しく解ける計算ドリルだったら、\nふたりも勉強するかもしれないぴょん！")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_egg_012_003_05_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_normal_nod_02r, 0)
+change_animation(Characters.Toya, Motions.m_normal_tilthead_02r, 5.5)
+text("たしかに、それならあのふたりも\n勉強への意欲がわくかもしれないな。\nその計算ドリル、ぜひ持って来てくれないだろうか？")
+wait_click()
+
+-- 
+
+label("みみっち")
+fixture_voice("test01", 839)
+change_fixture_character_eye(839, EyePresets.egg3_angry)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_nod_02")
+show_fixture_emoticon(839,Emoticons.emo_kirakira)
+text("わかったぴょん！\nいっぱいあるから全部持ってくるぴょん！")
+wait_click()
+
+-- 

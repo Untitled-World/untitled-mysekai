@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_055_0157
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_01_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_smart_tilthead_02l, 0)
+text("やあ。今日は、君の話を聞きに来たんだ")
+wait_click()
+
+
+
+label("KAITO")
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_smart_nod_02, 0)
+text("うん。いつもは、僕の話を聞いてもらってばっかりだからね。\nそれに——")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_06_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile02)
+change_animation(Characters.WnsKAITO, Motions.m_cool_nod_01, 0)
+text("僕も、君のことをもっと知りたいって思うんだ。\nどんなことでもいいから、ぜひ君のことを教えてほしいな")
+wait_click()
+
+

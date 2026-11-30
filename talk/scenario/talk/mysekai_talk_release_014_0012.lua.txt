@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_014_0012
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.6)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0012_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_adult_nod_01, 0)
+text("あたしね、最近いろんな本を読むようにしてるんだ！")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0012_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry,6.0)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_03r, 0)
+text("難しい言葉もたくさんあって、\nむむむ〜ってなることもあるけど……\n夢を叶えるためにも、がんばらなきゃ！")
+wait_click()
+
+
+

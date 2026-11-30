@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_005garage_013_002
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_005garage_013_002_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_02r, 0)
+text("ほう、この車はオブジェなのか！\n自由に乗ってみていいとは、おもしろいな")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_005garage_013_002_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.uniq1_tsukasa, 0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02)
+change_animation(Characters.Tsukasa, Motions.m_happy_doya_01r, 0)
+emoticon(Characters.Tsukasa, Emoticons.emo_kirakira, 0 , 3 ,false)
+text("オレは当然、運転席に乗るぞ！\nなにせ、スターだからな！")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_005garage_013_002_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_angry)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_r, 0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("……いやまてよ。\nスターはむしろ、自ら運転しないのか？")
+wait_click()
+
+-- 

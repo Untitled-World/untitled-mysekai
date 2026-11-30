@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_003thunder_002_002
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_003thunder_002_002_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 0)
+text("あ、お茶屋さんとかでよく見る傘とベンチだ")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_003thunder_002_002_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_05, 0)
+text("こういうところでお茶を飲んだりお菓子を食べたりする時って、\nお上品にしなきゃってイメージ、ちょっとあるよね")
+wait_click()
+
+-- 

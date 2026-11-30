@@ -1,0 +1,34 @@
+-- シナリオID : mysekai_talk_sanrio_027_001
+
+look_at_body(Characters.Player, Characters.LonMiku, 0.5)
+look_at_body(Characters.LonMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.normal01)
+change_animation(Characters.LonMiku, Motions.w_cute_tilthead_04r, 0)
+text("あれ、このバルーンの子って……キティだっけ？")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_adult_nod_02, 0)
+text("咲希達から聞いたんだ。この子達に会いに行ける場所があって、\n記念写真とかも撮ったみたい")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_cool_tilthead_02, 0)
+text("そういえば、キティはピアノが上手いんだっけ？\nもし会えたら、セッションしてみたいな")
+wait_click()
+
+-- 

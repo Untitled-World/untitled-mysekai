@@ -1,0 +1,79 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_016
+
+-- look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Saki, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_016_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal, 0)
+change_npc_eye(Characters.Saki, EyePresets.close_normal, 6.8)
+change_npc_eye(Characters.Saki, EyePresets.normal_l, 10)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,0)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_01, 0)
+change_animation(Characters.Saki, Motions.w_normal_tilthead_05, 6.8)
+text("はるかちゃん達のセカイにはいっぱいステージがあって、\nアタシのところは学校で、ここは……うーん、原っぱ？")
+wait_click()
+
+-- 
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_shgate_099_016_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal, 0)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01,0)
+change_animation(Characters.Haruka, Motions.w_normal_nod_02, 0)
+text("ひと言でいうのは難しいかもね。\n砂浜とか花畑とか、いろんな場所があるみたいだし")
+change_npc_eye(Characters.Saki, EyePresets.close_normal, 2)
+change_npc_eye(Characters.Saki, EyePresets.normal, 2.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,2)
+change_animation(Characters.Saki, Motions.w_normal_idl_01, 2)
+wait_click()
+
+-- ユーザーに
+
+label("遥")
+voice("talk", "voice_mysekai_talk_shgate_099_016_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal, 0)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal, 1.8)
+change_npc_eye(Characters.Haruka, EyePresets.hohoemi, 4)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01,0)
+change_animation(Characters.Haruka, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Haruka, Motions.w_silent_joy_13, 4)
+text("なんていうかここは、いろいろなものがあるのがいい——\nそんな場所な気がする")
+wait_click()
+
+-- 
+
+ 
+label("遥")
+voice("talk", "voice_mysekai_talk_shgate_099_016_04_006", Characters.Haruka)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Haruka, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01,0)
+change_animation(Characters.Haruka, Motions.w_normal_idl_01, 0)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03l, 1.2)
+text("あ、ごめんね。\nあなたのセカイなのに、勝手に……")
+wait_time_on_auto_mode(1.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+change_npc_eye(Characters.Saki, EyePresets.normal, 1.5)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,1.5)
+change_animation(Characters.Saki, Motions.w_normal_idl_01, 1.5)
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_016_05_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal, 0)
+change_npc_eye(Characters.Saki, EyePresets.smile, 5.2)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,0)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 0)
+change_animation(Characters.Saki, Motions.w_cute_fun_01, 5.2)
+emoticon(Characters.Saki,Emoticons.emo_happy, 5.5)
+text("でも、はるかちゃんの言いたいこと\nなんとなくわかる気がする！\nこれからも、ここがどんな風になってくのか楽しみだな♪")
+wait_click()

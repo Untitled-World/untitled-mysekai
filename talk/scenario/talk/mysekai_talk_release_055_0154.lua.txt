@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_release_055_0154
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_35_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal01)
+change_animation(Characters.WnsKAITO, Motions.m_normal_notice_01, 0)
+emoticon(Characters.WnsKAITO,Emoticons.emo_bikkuri,0,1.5)
+text("え、僕が疲れてそう？\nあはは……そんなにわかりやすかったかな……")
+wait_click()
+
+
+
+label("KAITO")
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile_sad)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_adult_tilthead_01, 0)
+text("実は、ミクと一緒に新しいアクロバットの練習をしてるんだけど、\nこれがなかなかハードでね")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_05_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_normal_nod_01, 0)
+text("でも……おもしろいショーにするためにも、\n成功させたいなって思うんだ")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_15_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile02)
+change_animation(Characters.WnsKAITO, Motions.m_adult_nod_02r, 0)
+text("応援してくれるのかい？　ありがとう、頑張るよ！")
+wait_click()
+
+

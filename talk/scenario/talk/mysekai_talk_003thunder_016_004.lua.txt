@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_003thunder_016_004
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_003thunder_016_004_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_nod_03l, 0)
+text("風情のある池だね。\nところで、水質はどうやって管理しているんだい？")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_003thunder_016_004_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02l, 0)
+text("光合成によって植物プランクトンが増殖して\n緑だったり茶色だったり、濁っていってしまいそうだけれど……")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_003thunder_016_004_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.close_normal,9.0)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_animation(Characters.Rui, Motions.m_smart_tilthead_01, 0)
+text("……いや、ここはセカイだし、そういう心配はいらない？\nだとしたら、かなり特殊な水質をしているのか？\nいや、そもそも水に見えているだけで水ではない可能性も……")
+wait_click()
+
+-- 

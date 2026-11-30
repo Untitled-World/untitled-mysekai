@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_005_0094
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0094_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile03)
+change_animation(Characters.Minori, Motions.w_adult_joy_01, 0)
+text("こういう、『ぽや～』っとした明かり、\n見てるだけで落ちつくよね")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0094_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile03)
+change_animation(Characters.Minori, Motions.w_silent_joy_13, 0)
+text("今日はこの明かりで、\nゆっくり本とか読みたいな……")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0094_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_04r, 0)
+text("……ちょっと、目が悪くなっちゃいそうだけど")
+wait_click()
+
+
+

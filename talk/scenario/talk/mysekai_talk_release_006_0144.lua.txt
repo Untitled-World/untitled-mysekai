@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_006_0144
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.6)
+look_at_body(Characters.Haruka, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0144_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_02r,0)
+text("好きな食べ物？\nケーキとかシュークリームとか、甘いものならなんでも好きかな")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0144_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_nod_01,0)
+text("食事制限してるから普段は食べないようにしてるんだけど、\nチートデーの時は自分へのご褒美もかねて\n我慢しないで食べるようにしてるよ")
+wait_click()
+
+

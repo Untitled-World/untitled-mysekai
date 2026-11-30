@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_japanstyle_018_001
+
+look_at_body(Characters.Player, Characters.Mafuyu, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_japanstyle_018_001_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_03, 0)
+text("……こういうお土産屋、修学旅行でいくつか行ったよ")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_japanstyle_018_001_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_07, 0)
+change_animation(Characters.Mafuyu, Motions.w_silent_joy_09, 4.8)
+text("知り合いと回ったから、かなりの人数だったけど……\nみんな、楽しそうだったな")
+wait_click()
+
+-- まふゆ自身も「悪くなかった」と感じていると思うので、普段よりやや柔らかめに

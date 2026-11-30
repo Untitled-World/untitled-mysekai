@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_tutorial_003_002
+
+
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_tutorial_003_002_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_02r, 0)
+text("何か困ってることはない？\nわたしでよければ、なんでも手伝うよ")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_tutorial_003_002_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_02l, 0)
+text("……天体望遠鏡の使い方？\n大丈夫、知ってるよ")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_tutorial_003_002_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_joy_04, 0)
+text("じゃあ、出来上がったらピントを合わせたりするの手伝うね。\n……うん、任せて！")
+wait_click()
+
+

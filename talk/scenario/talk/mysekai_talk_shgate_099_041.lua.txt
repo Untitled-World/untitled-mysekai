@@ -1,0 +1,71 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_041
+
+-- look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+-- ユーザーに
+-- 
+-- 
+label("こはね")
+voice("talk", "voice_mysekai_talk_shgate_099_041_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal, 0)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01,0)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_04r, 0)
+text("そういえば、あの時のミュージックプレイヤーって\nまだ使ってる？")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_041_02_004", Characters.Shiho)
+look_at_body(Characters.Shiho, Characters.Kohane, 0.5)
+change_npc_eye(Characters.Shiho, EyePresets.normal, 0)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01,0)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_02, 0)
+text("ミュージックプレイヤー？")
+wait_time_on_auto_mode(1)
+look_at_body(Characters.Kohane, Characters.Shiho, 0.5)
+change_animation(Characters.Kohane, Motions.w_normal_idl_01, 0)
+wait_click()
+
+-- ユーザーに
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_shgate_099_041_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal, 0)
+change_npc_eye(Characters.Kohane, EyePresets.smile, 4.8)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01,0)
+change_animation(Characters.Kohane, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_04l, 4.8)
+text("うん。私達が初めてここに来た時、作ってもらったの。\nみんなで一緒に歌いたくて")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_041_04_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal, 0)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal, 1)
+change_npc_eye(Characters.Shiho, EyePresets.normal, 1.5)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,4)
+change_animation(Characters.Shiho, Motions.w_cool_nod_01, 0)
+text("ああ……。言われてみれば、見たことあるかも。\nあれ、そういう経緯でできたんだね")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_shgate_099_041_05_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal, 0)
+change_npc_eye(Characters.Kohane, EyePresets.smile, 4)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01,0)
+change_animation(Characters.Kohane, Motions.w_silent_joy_13, 0)
+change_animation(Characters.Kohane, Motions.w_cute_joy_01, 4)
+text("うん。だから、ちょっと思い入れがあるんだ。\nよければ、これからも使ってくれたら嬉しいな")
+wait_time_on_auto_mode(4)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_click()

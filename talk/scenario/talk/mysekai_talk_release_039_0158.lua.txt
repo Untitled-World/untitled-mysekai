@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_039_0158
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_63_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal_angry)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_happy_joy_01, 0)
+text("オレ、最近歌とDJをめちゃくちゃ頑張ってるんだ！")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal_angry)
+change_npc_eye(Characters.VbsLen, EyePresets.close_angry,1.0)
+change_npc_eye(Characters.VbsLen, EyePresets.normal_angry,1.3)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_happy_doya_01l, 0)
+text("こはね達も、世界っていう目標に向けていろいろやってるし\nオレももっと成長しなくちゃって思って！")
+wait_click()
+
+

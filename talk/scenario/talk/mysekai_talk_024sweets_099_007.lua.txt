@@ -1,0 +1,50 @@
+-- シナリオID : mysekai_talk_024sweets_099_007
+
+-- look_at_body(Characters.Player, Characters.LonMiku, 0.5)
+look_at_body(Characters.LonMiku, Characters.Player, 0.6)
+look_at_body(Characters.LonLuka, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_34_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+text("チョコレートの噴水、すごいな……")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.normal01)
+text("あ、でも……。せっかくなら\nベンチとかブランコがあってもいいかも")
+wait_click()
+
+-- 
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_38_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+text("ベンチ？　どこかに座って食べたい、ってことかしら")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_40_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+text("あ……ううん。チョコレートで作ったベンチとかブランコがあれば\nチョコレートの公園ができるのに、と思って")
+wait_click()
+
+-- 
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_21_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.smile)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+text("あら……。ふふ、そうね。\nとっても甘い香りの公園になりそうだわ")
+wait_click()
+
+-- 

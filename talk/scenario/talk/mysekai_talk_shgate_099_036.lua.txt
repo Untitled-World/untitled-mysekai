@@ -1,0 +1,54 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_036
+
+-- look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Mizuki, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shgate_099_036_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal, 0)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01,0)
+change_animation(Characters.Mizuki, Motions.w_adult_tilthead_03l, 0)
+change_animation(Characters.Mizuki, Motions.w_adult_nod_02, 3.3)
+text("ここには芝生があっていいなあ。\nボク達がいるセカイにも欲しいくらいだよ")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_036_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal, 0)
+change_npc_eye(Characters.Honami, EyePresets.smile, 3.2)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,0)
+change_animation(Characters.Honami, Motions.w_silent_nod_04, 0)
+change_animation(Characters.Honami, Motions.w_silent_tilthead_02, 3.2)
+text("草の香りにはリラックス効果もありますし、\n癒やされそうですね")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shgate_099_036_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile, 0)
+change_npc_eye(Characters.Mizuki, EyePresets.smile_sad, 1.5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01,0)
+change_animation(Characters.Mizuki, Motions.w_cute_nod_01, 0)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_01, 1.5)
+text("そうそう！　いやでも居心地よすぎて\nセカイに入り浸っちゃうか……")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_036_04_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal, 0)
+change_npc_eye(Characters.Honami, EyePresets.smile_sad, 1.4)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,1.4)
+change_animation(Characters.Honami, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Honami, Motions.w_silent_joy_13, 1.4)
+text("あ……それはさすがに困っちゃいますね")
+wait_click()

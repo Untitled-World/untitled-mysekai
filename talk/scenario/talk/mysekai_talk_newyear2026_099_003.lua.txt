@@ -1,0 +1,72 @@
+-- シナリオID : mysekai_talk_newyear2026_099_003
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_newyear2026_099_003_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+text("あけましておめでとう！")
+wait_click()
+
+-- 
+
+label("遥・ミク")
+voice("talk", "voice_mysekai_talk_newyear2026_099_003_02_090", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_nod_02, 0)
+
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_joy_01, 0)
+text("『おめでとう！』\n『おめでとう♪』")
+wait_click()
+
+-- ！：遥
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_newyear2026_099_003_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 0)
+text("わたし達、このあと初詣に行くんだ")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_newyear2026_099_003_04_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_normal_nod_02, 0)
+text("お参りの前に、しっかり今年の目標を考えておかないとね")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_newyear2026_099_003_05_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_fun_01, 0)
+emoticon(Characters.Minori, Emoticons.emo_joy, 0 , 3 ,false)
+text("うん！　神様に見ててくださいってお願いして、\n絵馬も書いて、おみくじをひいて、\nそれから屋台で美味しい物を食べて……！")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_joy_02, 0)
+text("ふふ。早速やりたいことがたくさんで、\n楽しい１年の始まりになりそうだね！")
+wait_click()
+
+-- 

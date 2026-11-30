@@ -1,0 +1,49 @@
+-- シナリオID : mysekai_talk_wlnight2_019_0001
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_wlnight02_019_0001_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.normal_l,0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_adult_tilthead_01, 0)
+text("暗闇の中にいた感覚、か……")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_wlnight02_019_0001_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile03)
+change_animation(Characters.Ena, Motions.w_normal_nod_03, 0)
+text("ああ、ごめん。\n……昔、父親が言ってた言葉を思い出してたんだ")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_wlnight02_019_0001_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile03)
+change_animation(Characters.Ena, Motions.w_silent_tilthead_04, 0)
+text("前にちょっと変な夢を見たんだけど、\nあれが、暗闇にいるような感覚なのかなって思ったの")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_wlnight02_019_0001_04_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad)
+change_npc_eye(Characters.Ena, EyePresets.smile_sad,4.0)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile03)
+change_animation(Characters.Ena, Motions.w_adult_joy_01,0,0,0.8)
+text("……私、本当に奏の曲に出会えてよかったな")
+wait_click()
+
+-- 

@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_001_0160
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.6)
+look_at_body(Characters.Ichika, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0160_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_02r, 0)
+text("次の曲のアイディア出しのために、\n今までのLeo/needの曲を聴き返してたんだけど……")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0160_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_adult_nod_01, 0)
+text("咲希の曲は、『お客さんに笑顔になってもらいたい』とか\n『この曲で楽しんでもらいたい』とか、\nそういう優しい気持ちがたくさん込められてるんだよね")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0160_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.smile)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_silent_joy_08, 0)
+text("改めて、いい曲だなって思って、\n咲希の新曲が楽しみになっちゃった")
+wait_click()
+
+
+

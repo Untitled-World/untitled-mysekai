@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_016_0157
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0157_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03, 2)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_01, 0)
+text("部屋の掃除？\n……定期的にやろうとはしているよ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0157_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 0)
+text("でも、どこに何があるかはちゃんと把握してるからね。\n掃除なんてしなくても、日常生活に支障はないよ")
+wait_click()
+
+

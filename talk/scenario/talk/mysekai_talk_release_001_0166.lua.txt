@@ -1,0 +1,45 @@
+﻿-- シナリオID : mysekai_talk_release_001_0166
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.6)
+look_at_body(Characters.Ichika, Characters.Player, 0.6)
+wait_time(0.5)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0166_01_001", Characters.Ichika)
+change_animation(Characters.Ichika,Motions.w_silent_lookaway_01, 0)
+change_npc_mouth(Characters.Ichika,LipSyncPresets.smile01)
+
+change_npc_eye(Characters.Ichika,EyePresets.close_normal)
+change_npc_eye(Characters.Ichika,EyePresets.normal_r, 0.3)
+change_npc_eye(Characters.Ichika,EyePresets.close_normal, 1.2)
+change_npc_eye(Characters.Ichika,EyePresets.normal_l, 1.5)
+change_npc_eye(Characters.Ichika,EyePresets.close_normal, 2.4)
+change_npc_eye(Characters.Ichika,EyePresets.normal, 2.7)
+
+change_animation(Characters.Ichika,Motions.w_silent_joy_05, 2.4)
+text("ここ、すごく物が増えてきたね")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0166_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03r, 0)
+text("初めて来た時も素敵な場所だなって思ったけど、\n今の景色も、私は好きだな")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0166_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.smile)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03)
+change_animation(Characters.Ichika, Motions.w_adult_joy_01, 0)
+text("これからも、きっと変わっていくんだよね。\n……どんな風になるのか楽しみだな")
+wait_click()
+
+

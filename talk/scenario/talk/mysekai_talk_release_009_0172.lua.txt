@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_009_0172
+
+
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0172_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal)
+change_npc_eye(Characters.Kohane, EyePresets.normal_sad,0.2)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_tilthead_05, 0)
+text("……あのね、私少し前まで臆病で夢とかもなくて、\n頑張ってる人達をいいなって思いながら見てたんだ")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0172_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_joy_02, 0)
+text("でも、杏ちゃんやストリートの音楽と出会って、\n大げさかもしれないけど、世界が変わったんだ")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0172_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_tilthead_03r, 0)
+text("あなたは、世界が変わっちゃうような出会いってしたことある？\nよかったら、あなたの話も聞きたいな")
+wait_click()
+
+
+

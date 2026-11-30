@@ -1,0 +1,54 @@
+﻿-- シナリオID : mysekai_talk_release_012_0086
+
+
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0086_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_smart_notice_01, 0)
+text("まさかセカイにクレーンゲームがあるとは……")
+wait_click()
+
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0086_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_01, 0)
+text("ふむ……この配置、一見取りやすそうに見えるが\nぬいぐるみの重心が、どこにあるかによるかもしれないな")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0086_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_happy_tilthead_01, 0)
+text("となると、持ちあげるのではなく転がすほうが……")
+wait_click()
+
+
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0086_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.surprise)
+change_npc_eye(Characters.Toya, EyePresets.close_normal,2.0)
+change_npc_eye(Characters.Toya, EyePresets.normal,2.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,1.0)
+change_animation(Characters.Toya, Motions.m_adult_nod_01, 0)
+emoticon(Characters.Toya, Emoticons.emo_talk, 0 , 1.5)
+text("あ……。……すまない。\nつい、どう景品をとるかを考えてしまった")
+wait_click()
+
+

@@ -1,0 +1,49 @@
+﻿-- シナリオID : mysekai_talk_tutorial_020_001
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_tutorial_020_001_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02)
+change_animation(Characters.Mizuki, Motions.w_normal_nod_02, 0)
+text("やっほー、ボクは暁山瑞希！\nここにいるみんなとは音楽サークルやってて、\nMVの動画を担当してるんだ♪")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_tutorial_020_001_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_04r, 0)
+text("ところで、ここがキミのセカイって本当？")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_tutorial_020_001_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01,1.5)
+change_animation(Characters.Mizuki, Motions.w_cool_nod_01, 0)
+text("ふむふむ……。そっか、\nいろいろ作ってる途中なんだね！")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_tutorial_020_001_04_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02)
+change_animation(Characters.Mizuki, Motions.w_normal_joy_01, 0)
+emoticon(Characters.Mizuki, Emoticons.emo_happy)
+text("レイアウト考えたりするの楽しそうだなあ！\nねえ！　よかったら、どんな風にやってるか後で見せてよ♪")
+wait_click()

@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_010_0049
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0049_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_nod_01, 0)
+text("この車よりもっと小さい車なら、持ってたよ。\n多分、何かのおまけでついてきて……。\nほら、ちょっと後ろに引いて、手を離したら走ってくやつ")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0049_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_silent_fun_01, 0)
+text("凪さんと、どっちの車が速いかとか、\nどっちが長く走れるとか、いろんな競走をしたよ")
+wait_click()
+
+

@@ -1,0 +1,61 @@
+-- シナリオID : mysekai_talk_egg_004_003
+
+-- look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_fixture(Characters.Shiho)
+look_at_to_npc(839,Characters.Shiho, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_egg_004_003_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_03l, 0)
+text("……合唱、うまくいったんだって？\nよかったね")
+wait_click()
+
+-- 
+
+label("みみっち")
+fixture_voice("partvoice_11_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_smile)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_nod_01")
+text("志歩ちゃん達のおかげだぴょん！\n本当にありがとうだぴょん")
+wait_click()
+
+-- 
+
+label("みみっち")
+change_fixture_character_eye(839, EyePresets.egg3_normal)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_talk_01")
+change_fixture_timeline(839, "tl_egg3_idle_02",5.0)
+text("何かお礼をさせてほしいぴょん！\nなんでも言ってほしいぴょん！")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_egg_004_003_04_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal_l,5.0)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_02, 0)
+--change_animation(Characters.Shiho, Motions.w_adult_nod_01, 2.5)
+text("なんでも……。\nじゃあ、みみっちを膝の上に——")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_egg_004_003_05_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_sad)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad,2.0)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,2.0)
+change_animation(Characters.Shiho, Motions.w_cool_shakehead_01, 0)
+emoticon(Characters.Shiho,Emoticons.emo_sweat,0,2.7)
+text("なっ、なんでもない！\n友達として、力になれてよかった")
+wait_click()
+
+-- 

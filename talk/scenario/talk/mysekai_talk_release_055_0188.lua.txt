@@ -1,0 +1,36 @@
+﻿-- シナリオID : mysekai_talk_release_055_0188
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_21_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_smart_tilthead_02l, 0)
+text("ふわふわ浮いている風船を見ると\nつい、自分達がいるセカイを思い出すよ")
+wait_click()
+
+
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_smart_nod_02, 0)
+text("前にも話したかもしれないけど、僕達がいるセカイは遊園地でね。\nこういう風船があちこちにあるんだ")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_10_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_cool_nod_01, 0)
+text("風船は人気があって、ぬいぐるみ達がよく欲しがるから、\n配り歩くこともあるよ")
+wait_click()
+
+

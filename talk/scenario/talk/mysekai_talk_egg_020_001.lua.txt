@@ -1,0 +1,72 @@
+-- シナリオID : mysekai_talk_egg_020_001
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.Mizuki)
+look_at_to_npc(837,Characters.Mizuki, 0.5)
+wait_time(0.5, false)
+
+label("まめっち")
+fixture_voice("partvoice_09_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_smile)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_nod_01")
+text("……ステキですね！\n自分でかわいい洋服を作れてしまうなんて")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_egg_020_001_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_adult_nod_01, 0)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_03r, 3.4)
+text("作るって言っても、アレンジを加えるくらいだよ。\nあ、リボンとかブローチなら自分で作ることもあるけど")
+
+change_fixture_character_eye(837, EyePresets.egg1_normal,1.0)
+
+wait_click()
+
+-- 
+
+label("まめっち")
+change_fixture_character_eye(837, EyePresets.egg1_close_normal)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_normal01)
+change_fixture_timeline(837, "tl_egg1_tilthead_01")
+text("リボン……")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_02_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_talk_01")
+change_fixture_timeline(837, "tl_egg1_idle_02",5.0)
+text("よければ、瑞希さんが思うかわいいリボンが\nどんな物か教えてもらえませんか？")
+wait_click()
+
+-- 
+
+label("まめっち")
+--fixture_voice("test01", 837)
+change_fixture_character_eye(837, EyePresets.egg1_smile)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_nod_01")
+text("実はままめっちと妹のちゃまめっちが\nリボンをつけているんですが、誕生日にプレゼントしたら、\n喜んでもらえるかもって思いまして！")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_egg_020_001_06_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.surprise)
+change_npc_eye(Characters.Mizuki, EyePresets.smile,2.5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02)
+change_animation(Characters.Mizuki, Motions.w_normal_joy_01, 0)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_02, 2.2)
+text("お、いいね！\nボクでよければ、喜んで教えちゃうよ！")
+wait_click()
+
+-- 

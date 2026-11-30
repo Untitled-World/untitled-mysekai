@@ -1,0 +1,17 @@
+﻿-- シナリオID : mysekai_talk_release_001_0099
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0099_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.smile_sad)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile02)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03l, 0)
+text("食べ物の屋台って、\nなんだか、すごく惹かれるよね……")
+wait_click()

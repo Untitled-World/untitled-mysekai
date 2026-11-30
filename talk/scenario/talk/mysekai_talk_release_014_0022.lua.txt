@@ -1,0 +1,31 @@
+﻿-- シナリオID : mysekai_talk_release_014_0022
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.6)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0022_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_sad)
+change_npc_mouth(Characters.Emu, LipSyncPresets.normal02)
+change_animation(Characters.Emu, Motions.w_cute_sad_01, 0)
+text("ぐるぐる〜……")
+wait_click()
+
+
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0022_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.trouble)
+change_npc_mouth(Characters.Emu, LipSyncPresets.hawawa)
+change_animation(Characters.Emu, Motions.w_cute_lookaway_01, 0)
+emoticon(Characters.Emu,Emoticons.emo_piyopiyo,0,6.0)
+text("う〜……服が回ってるところを見てたら、\n目が回っちゃった〜！\nあなたのことも、ぐにゃぐにゃして見えるよ〜……")
+wait_click()
+
+
+

@@ -1,0 +1,68 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_020
+
+-- look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Saki, 0.5)
+wait_time(0.5,false)
+-- 
+-- 
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_020_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile, 0)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,0)
+change_animation(Characters.Saki, Motions.w_happy_fun_01, 0)
+emoticon(Characters.Saki,Emoticons.emo_joy, 0)
+text("もうすぐ、ポリポリチップスの新商品が発売されるんだ〜♪")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_shgate_099_020_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal, 0)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,0)
+change_animation(Characters.Toya, Motions.m_smart_joy_01, 0)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_02r, 3)
+text("たしか、咲希さんの好きなお菓子ですよね。\n様々な味があるそうですが、新商品はどんな味なんですか？")
+wait_click()
+
+-- ユーザーに
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_020_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal, 0)
+change_npc_eye(Characters.Saki, EyePresets.smile, 7)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,0)
+change_animation(Characters.Saki, Motions.w_happy_joy_01, 0)
+change_animation(Characters.Saki, Motions.w_cute_joy_02, 6)
+text("『肉まん味』と『フルーツポンチ味』だよ！\n肉まんはジューシーで、フルーツポンチは\nフルーティな感じなんだろうなあ")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_shgate_099_020_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal, 0)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,0)
+change_animation(Characters.Toya, Motions.m_normal_tilthead_02r, 0)
+change_animation(Characters.Toya, Motions.m_normal_nod_02r, 5)
+text("肉まんに、フルーツポンチ……。\nどんな風味になるのか、想像がつきませんね")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_020_05_002", Characters.Saki)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+change_npc_eye(Characters.Saki, EyePresets.normal, 0)
+change_npc_eye(Characters.Saki, EyePresets.smile, 3.7)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,0)
+change_animation(Characters.Saki, Motions.w_normal_joy_01, 0)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02, 3.2)
+text("あなたも気になってきたでしょ？\n発売されたら、みんなで食べようね♪")
+wait_time_on_auto_mode(1.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+change_npc_eye(Characters.Toya, EyePresets.normal, 0)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,0)
+change_animation(Characters.Toya, Motions.m_normal_idl_01, 0)
+wait_click()

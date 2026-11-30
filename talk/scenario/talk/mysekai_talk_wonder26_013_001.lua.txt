@@ -1,0 +1,106 @@
+-- シナリオID : mysekai_talk_wonder26_013_001
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_wonder26_013_001_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile_angry,6.9)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry,7.4)
+
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal02)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,0.7)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,1.4)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01,2.1)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,2.8)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01,3.5)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal02,4.2)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01,4.9)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,6.0)
+
+
+change_animation(Characters.Tsukasa, Motions.m_normal_angry_02, 0)
+change_animation(Characters.Tsukasa, Motions.m_normal_tilthead_03l, 0.7)
+change_animation(Characters.Tsukasa, Motions.m_normal_tilthead_03r, 1.4)
+change_animation(Characters.Tsukasa, Motions.m_normal_angry_02, 2.1)
+change_animation(Characters.Tsukasa, Motions.m_normal_tilthead_03l, 2.8)
+change_animation(Characters.Tsukasa, Motions.m_normal_tilthead_03r, 3.5)
+change_animation(Characters.Tsukasa, Motions.m_normal_angry_02, 4.2)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_04, 4.9)
+change_animation(Characters.Tsukasa, Motions.m_happy_doya_01r, 6.1)
+
+text("——ぱ！　ぺ！　ぴ！　ぷ！　ぺ！　ぽ！　ぱ！　ぽ！\nよし！　声がよく出ているぞ～！！")
+wait_click()
+
+-- 
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_wonder26_013_001_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal,0.3)
+change_npc_eye(Characters.Tsukasa, EyePresets.surprise,1.2)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_sad,2.4)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad,2.7)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal02,1.0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,2.3)
+change_animation(Characters.Tsukasa, Motions.m_cool_tilthead_02r, 0)
+change_animation(Characters.Tsukasa, Motions.m_normal_surprise_01, 1.2)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_02r, 2.4)
+
+emoticon(Characters.Tsukasa,Emoticons.emo_odoroki,1.2,1.0)
+
+text("……ん？　はっ、もしやうるさかったか？")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_wonder26_013_001_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_normal_tilthead_02r, 0)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_02r, 4.2)
+text("実は前の公演の役作りで、暗い気持ちになってしまってな。\nその気分を弾き飛ばすために、発声していたのだ！")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_wonder26_013_001_04_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal,0.3)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile,3.0)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry,4.0)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile_angry,10.4)
+
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal02,4.7)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,5.4)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,6.1)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01,6.8)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,7.7)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01,8.4)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal02,9.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,9.8)
+
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_01, 0)
+change_animation(Characters.Tsukasa, Motions.m_normal_fun_01, 3.0)
+
+change_animation(Characters.Tsukasa, Motions.m_normal_angry_02, 4.7)
+change_animation(Characters.Tsukasa, Motions.m_normal_tilthead_03l, 5.4)
+change_animation(Characters.Tsukasa, Motions.m_normal_tilthead_03r, 6.1)
+change_animation(Characters.Tsukasa, Motions.m_normal_angry_02, 6.8)
+change_animation(Characters.Tsukasa, Motions.m_normal_tilthead_03l, 7.7)
+change_animation(Characters.Tsukasa, Motions.m_normal_tilthead_03r, 8.4)
+change_animation(Characters.Tsukasa, Motions.m_normal_angry_02, 9.3)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_04, 9.8)
+
+
+text("よかったら一緒にやろうではないか！\nいくぞ！　あ！　え！　い！　う！　え！　お！　あ！　お！")
+wait_click()
+
+-- 

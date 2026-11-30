@@ -1,0 +1,43 @@
+﻿-- シナリオID : mysekai_talk_release_010_0076
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0076_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_adult_tilthead_03l, 0)
+text("実は今日、アイス２個も食べちゃったんだ。\nちょっと運動したほうがいいかな")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0076_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_sad)
+change_npc_eye(Characters.An, EyePresets.normal_sad, 5.1)
+change_npc_mouth(Characters.An, LipSyncPresets.normal01, 0)
+change_npc_mouth(Characters.An, LipSyncPresets.hawawa, 5.1)
+change_animation(Characters.An, Motions.w_cool_tilthead_02, 0)
+change_animation(Characters.An, Motions.w_cool_surprise_01, 5.1)
+emoticon(Characters.An,Emoticons.emo_odoroki,5.1,6.1)
+text("えっと、アイス２個分のカロリーを消費するには……。\nげっ、１時間くらいこがないといけないの！？")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0076_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal_sad)
+change_npc_eye(Characters.An, EyePresets.smile_sad,8.0)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_silent_joy_08, 0)
+text("……けど、歌の練習たくさんしたし！\nバイクこがなくても、きっと消費できてるよね！　あはは……")
+wait_click()
+
+

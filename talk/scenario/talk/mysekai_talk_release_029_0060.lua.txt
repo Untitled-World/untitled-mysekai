@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_029_0060
+
+
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_48_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.normal01)
+change_animation(Characters.VbsMiku, Motions.w_cool_tilthead_01, 0)
+text("へえ、こんなにたくさんの花がこのセカイにはあるんだ……")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.VbsMiku, EyePresets.close_normal,0.5)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal,0.9)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_normal_nod_01, 0)
+text("私達がいるセカイはコンクリートだらけだから、\n花ってちょっと珍しいんだよね")
+wait_click()
+
+

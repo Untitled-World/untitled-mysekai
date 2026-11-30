@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_008_0069
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.6)
+look_at_body(Characters.Shizuku, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0069_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_02, 0)
+text("いい香り……アロマキャンドルを焚いてるのね")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0069_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_03l, 0)
+text("香りで癒やされるのもいいし、揺らめいてる火を見て\nゆっくり過ごすのもいいと思うの")
+wait_click()
+
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0069_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.hohoemi)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_02l, 0)
+text("温かいお茶でも飲みながら、そうしてみない？\nリラックスして過ごしましょう")
+wait_click()
+
+
+

@@ -1,0 +1,59 @@
+-- シナリオID : mysekai_talk_christmas2025_099_004
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_body(MmjMiku, Characters.Player, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク・リン")
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_nod_01, 0)
+
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_joy_01, 0)
+text("『メリークリスマス♪』")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_02, 0)
+text("こんなに素敵なツリーを用意してるなんて、\nクリスマスの準備はバッチリみたいだね")
+wait_click()
+
+-- 
+
+label("リン")
+voice("talk", "partvoice_mysekai_43_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_normal_joy_01, 0)
+text("わたし達も負けてられないね。\nあ、セカイのステージを全部クリスマスカラーにしちゃおうよ！")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.close_normal)
+change_npc_eye(Characters.MmjMiku, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.normal02)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_03r, 0)
+text("ぜ、全部？　今から準備するのはちょっと大変そうだけど……")
+wait_click()
+
+-- 
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_fun_01, 0)
+text("でも、赤と緑に輝くステージは絶対に綺麗だよ！\n戻ったら、カイトくんにも相談してみようよ！")
+wait_click()
+
+-- 

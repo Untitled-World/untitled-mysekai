@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_008_0129
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0129_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_nod_04, 0)
+text("小さい頃、しぃちゃんと\n幼馴染の咲希ちゃんと司くんっていう子で、\nこういうランプを持って夜の山に行ったことがあるの")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0129_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal)
+change_npc_eye(Characters.Shizuku, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile03)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_01, 0)
+text("でも、暗い中だったから、\n司くんの持っていたランプにたくさん虫が寄ってきちゃって……")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0129_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile_sad)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile03)
+change_animation(Characters.Shizuku, Motions.w_cute_tilthead_03r, 0)
+text("叫び声をあげた司くんの声が、山にこだまして響いて……\nなんだか大変なことになっちゃったのよね")
+wait_click()
+
+

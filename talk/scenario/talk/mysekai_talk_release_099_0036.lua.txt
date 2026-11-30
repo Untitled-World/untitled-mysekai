@@ -1,0 +1,55 @@
+﻿-- シナリオID : mysekai_talk_release_099_0036
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Airi, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0036_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_normal_nod_01, 0)
+text("水筒って便利よね。\n冷たい飲み物やあったかい飲み物をすぐ飲めて")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_099_0036_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_02, 0)
+text("ええ！　練習のあとに飲むと、温かくてほっとするのよね")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0036_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_normal_tilthead_03, 0)
+text("わたしは練習のあとは、味噌汁よりも\n冷たい飲み物のほうがいいけど……")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0036_04_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal)
+change_npc_eye(Characters.Airi, EyePresets.normal,0.3)
+change_npc_eye(Characters.Airi, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Airi, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cool_nod_02, 0)
+
+change_npc_eye(Characters.Shizuku, EyePresets.smile, 2)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_02, 2)
+text("まあ、それも人それぞれかしらね")
+wait_click()
+
+

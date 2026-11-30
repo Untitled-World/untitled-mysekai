@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_015_0148
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.6)
+look_at_body(Characters.Nene, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0148_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene,EyePresets.close_sad)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad_r,0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile03)
+change_animation(Characters.Nene, Motions.w_cute_tilthead_04r, 0)
+text("ショーとか稽古でいろんな場所に行くようになったけど、\n人通りの多い場所は、やっぱり苦手だな")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0148_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene,EyePresets.close_sad)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile03)
+change_animation(Characters.Nene, Motions.w_silent_nod_02, 0)
+text("ぶつからないように歩いたりしてると、\n普段より時間がかかったりするから\nいつもよりすごく疲れるんだよね……")
+wait_click()
+
+
+

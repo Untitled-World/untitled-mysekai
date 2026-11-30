@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_011_0175
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0175_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_smart_tilthead_01, 0)
+text("……流れ星にお願い？　するわけねえだろ。\n望みがあるなら、オレは自分で叶える")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0175_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.surprise, 0.2)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal02)
+change_animation(Characters.Akito, Motions.m_happy_tilthead_02l, 0)
+text("……は、テストのこと？\n学校のか？")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0175_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.uniq1_akito, 0.5)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal04)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_01, 0)
+text("…………。\n……ヤマ勘当たりますようにって、願っておくか")
+wait_click()
+
+
+

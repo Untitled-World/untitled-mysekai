@@ -1,0 +1,69 @@
+-- シナリオID : mysekai_talk_egg_010_004
+
+-- look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_fixture(Characters.An)
+look_at_to_npc(840,Characters.An, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_egg_010_004_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_joy_02, 0)
+text("また会えて嬉しいよ、めめっち！")
+wait_click()
+
+-- 
+
+label("めめっち")
+fixture_voice("partvoice_08_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_smile)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_pose_01")
+show_fixture_emoticon(840,Emoticons.emo_happy)
+text("あたしもよ、杏ちゃん！\nふふ、装置を改良してくれたまめっちに感謝しなくちゃ！")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_egg_010_004_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_adult_tilthead_03r, 0)
+change_animation(Characters.An, Motions.w_adult_nod_02, 3.5)
+text("あ、その話聞いたよ！\nまたセカイで迷子にならないように、いろいろ考えてくれたって")
+wait_click()
+
+-- 
+
+label("めめっち")
+change_fixture_character_eye(840, EyePresets.egg4_normal)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile01)
+change_fixture_timeline(840, "tl_egg4_nod_02")
+text("そうなの！　また会えるだけでも嬉しいのに、\n何度でも遊びに来られるなんて！")
+wait_click()
+
+-- 
+
+label("めめっち")
+fixture_voice("partvoice_12_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_normal_angry)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_angry_01")
+text("さあ、思う存分おしゃべりするわよ！\n杏ちゃんも、いい？")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_egg_010_004_06_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile_angry)
+change_npc_eye(Characters.An, EyePresets.normal_angry,2.6)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_normal_joy_01,0)
+change_animation(Characters.An, Motions.w_normal_tilthead_01, 2.6)
+text("もちろん！　せっかくだし、みんなでしゃべりまくっちゃおう！")
+wait_click()
+
+-- 

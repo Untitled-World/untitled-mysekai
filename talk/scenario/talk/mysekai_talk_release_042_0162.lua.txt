@@ -1,0 +1,45 @@
+﻿-- シナリオID : mysekai_talk_release_042_0162
+
+
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_01_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_02l, 0)
+text("このあいだ、咲希からもらったいろいろな味のポリポリチップスを\nみんなと食べていたんだけれど……")
+wait_click()
+
+
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_02r, 0)
+text("突然、カイトが早足で教室を出ていったの。\nどうしたのかと思ったら——")
+wait_click()
+
+
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_23_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.smile_sad	)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_cool_joy_01, 0)
+text("カイトが食べたポリポリチップス、\n『超激辛ハバネロ味』だったのよね")
+wait_click()
+
+
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.normal_sad)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile03)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_01, 0)
+text("あんなに取り乱すカイトは、久しぶりに見たわ")
+wait_click()
+
+

@@ -1,0 +1,44 @@
+﻿-- シナリオID : mysekai_talk_release_013_0168
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0168_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_angry)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal02)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("う〜〜〜〜む…………")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0168_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_animation(Characters.Tsukasa, Motions.m_adult_tilthead_01, 0)
+text("いや、このセカイが魅力的なために\nつい何回も来てしまっているが……\nもしお前に迷惑をかけていたらどうしようかと思ってな……")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0168_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_angry, 0)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_02r, 0)
+
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal,3.0)
+change_npc_eye(Characters.Tsukasa, EyePresets.sparkling, 3.2)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02, 3.0)
+change_animation(Characters.Tsukasa, Motions.m_happy_angry_01, 3.0)
+emoticon(Characters.Tsukasa,Emoticons.emo_kirakira,3.0)
+text("……むしろ来てくれて嬉しい？\n本当か！　それならば、毎日でも来よう！")
+wait_click()
+
+

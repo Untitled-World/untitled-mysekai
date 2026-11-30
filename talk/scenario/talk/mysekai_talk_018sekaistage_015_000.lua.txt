@@ -1,0 +1,27 @@
+-- シナリオID : mysekai_talk_018sekaistage_015_000
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_018sekaistage_015_000_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03r, 0)
+text("このキラキラしたの、\nわたし達がいるセカイで飛んでるのと似てる気がする")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_018sekaistage_015_000_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01,2.8)
+change_animation(Characters.Nene, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03l, 2.8)
+text("前にカイトさんに聞いたんだよね。\nえっと……想いの光、だったかな？")
+wait_click()
+
+-- 

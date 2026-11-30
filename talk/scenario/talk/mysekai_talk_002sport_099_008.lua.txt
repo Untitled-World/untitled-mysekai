@@ -1,0 +1,39 @@
+-- シナリオID : mysekai_talk_002sport_099_008
+
+label("リン")
+voice("talk", "partvoice_mysekai_34_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.sparkling, 0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+text("わあ……！　わたし達、上手にできてるよね！")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_44_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+text("うん♪　こんなにラリーできるなんて思わなかったな。\n……あ、そうだ！")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile02)
+text("スマッシュにも挑戦してみようよ。\nリンちゃん、打ってみて？")
+wait_click()
+
+-- 
+
+label("リン")
+voice("talk", "partvoice_mysekai_25_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.normal_angry, 0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+text("いいの？　よーし！\nじゃあ、いくよ！")
+wait_click()
+
+-- セリフ後、スマッシュ

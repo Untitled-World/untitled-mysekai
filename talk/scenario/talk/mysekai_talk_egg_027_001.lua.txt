@@ -1,0 +1,58 @@
+-- シナリオID : mysekai_talk_egg_027_001
+
+-- look_at_body(Characters.Player, Characters.LonMiku, 0.5)
+look_at_fixture(Characters.LonMiku)
+look_at_to_npc(837,Characters.LonMiku, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_normal_nod_01, 0)
+text("キミがまめっちだよね？\nはじめまして、ミクだよ")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_01_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_eye(837, EyePresets.egg1_close_normal,0.7)
+change_fixture_character_eye(837, EyePresets.egg1_normal,1.5)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_bow_01")
+text("はじめまして！\nえっと、一歌さん達のバンドの先輩のミクさん——ですよね！")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_adult_tilthead_02l, 0)
+text("あ、私のこと、みんなから聞いてたんだね")
+wait_click()
+
+-- 
+
+label("まめっち")
+change_fixture_character_eye(837, EyePresets.egg1_smile)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_nod_02")
+text("はい！　とっても優しくて、かっこよくて\nすごく頼りになる先輩とうかがいました！")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_35_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal)
+change_npc_eye(Characters.LonMiku, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_adult_notice_01, 0)
+emoticon(Characters.LonMiku,Emoticons.emo_sweat,0,2.7)
+text("え？　それ、誰が言ったの？\nそこまで持ち上げられるのは、さすがに恥ずかしいな……")
+wait_click()
+
+-- 

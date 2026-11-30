@@ -1,0 +1,17 @@
+-- シナリオID : mysekai_talk_019romantic_014_003
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_019romantic_014_003_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_eye(Characters.Emu, EyePresets.smile,0.8)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_nod_01, 0)
+emoticon(Characters.Emu,Emoticons.emo_joy)
+text("わあ、池だー！\nいいなあ、うちにもこんな池や噴水あったらいいのに")
+wait_click()
+
+-- 

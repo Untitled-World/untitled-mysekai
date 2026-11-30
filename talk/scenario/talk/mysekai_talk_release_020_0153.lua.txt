@@ -1,0 +1,49 @@
+﻿-- シナリオID : mysekai_talk_release_020_0153
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0153_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02)
+change_animation(Characters.Mizuki, Motions.w_cute_fun_01, 0)
+text("ねえ、聞いて聞いて！\n今日ちゃんと学校行ったんだよ、偉くない？")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0153_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.sparkling,0.7)
+change_npc_eye(Characters.Mizuki, EyePresets.smile,4.1)
+change_npc_eye(Characters.Mizuki, EyePresets.sad,6)
+
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal02)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02,3.5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.hawawa,6)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal02,7)
+
+emoticon(Characters.Mizuki, Emoticons.emo_odoroki,0,1.5)
+
+change_animation(Characters.Mizuki, Motions.w_cute_surprise_01, 0)
+change_animation(Characters.Mizuki, Motions.w_cute_nod_01, 3.5)
+change_animation(Characters.Mizuki, Motions.w_normal_tilthead_05, 5.8)
+text("……えっ！　本当に褒めてくれたー！\nありがとう！　絵名なんて、『それで？』って感じで\nすっごい冷めててさー！")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0153_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02)
+change_animation(Characters.Mizuki, Motions.w_normal_tilthead_01, 0)
+text("よーし、学校行った日はここに来て\nキミに褒めてもらっちゃおうかな♪")
+wait_click()
+
+

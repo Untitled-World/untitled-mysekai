@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_019_0034
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0034_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04l, 0)
+text("急須か……。\n緑茶も飲むことあるし、食器棚のどこかにはあると思う")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0034_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.uniq2_ena,0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal02)
+change_animation(Characters.Ena, Motions.w_normal_tilthead_05, 0)
+text("……何？\n別に手伝ってないからわからないとかじゃないから")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0034_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_angry)
+change_npc_eye(Characters.Ena, EyePresets.normal_angry,0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_normal_nod_03, 0)
+text("私は紅茶のほうがよく飲むの。\nだから、ガラスポットの場所のほうがわかるっていうだけ")
+wait_click()
+
+
+

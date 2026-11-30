@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_001_0064
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.6)
+look_at_body(Characters.Ichika, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0064_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03)
+change_animation(Characters.Ichika, Motions.w_cool_tilthead_01, 0)
+text("バンドはじめたての時、\nシンセサイザーとキーボードの違いがよくわかってなくて……")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0064_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal_sad)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03)
+change_animation(Characters.Ichika, Motions.w_normal_tilthead_05, 0)
+text("普通に鍵盤押しても音が出ないから、\n壊れてるのかなって不安になったよ")
+wait_click()
+
+
+

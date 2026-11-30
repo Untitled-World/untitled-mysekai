@@ -1,0 +1,48 @@
+-- シナリオID : mysekai_talk_street21_009_0001
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_street21_009_0001_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal)
+change_npc_eye(Characters.Kohane, EyePresets.sparkling,0.3)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile02)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_02, 0)
+text("この前、すごいイベントを見たんだ……！")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_street21_009_0001_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal)
+change_npc_eye(Characters.Kohane, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile02)
+change_animation(Characters.Kohane, Motions.w_cute_nod_01, 0)
+text("世界中からアーティストが集まるイベントでね。\nどのステージも熱くて、ドキドキが止まらなかったよ……！")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_street21_009_0001_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile03)
+change_animation(Characters.Kohane, Motions.w_cute_joy_01, 0)
+text("あのイベントを見れて、本当によかったな")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_street21_009_0001_04_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_eye(Characters.Kohane, EyePresets.smile,0.7)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile02)
+change_animation(Characters.Kohane, Motions.w_adult_nod_02, 0)
+text("『世界を獲る』ってどういうことなのか、\nわかった気がするんだ！")
+wait_click()
+
+-- 

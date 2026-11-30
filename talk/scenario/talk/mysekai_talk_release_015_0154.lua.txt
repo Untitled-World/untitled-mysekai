@@ -1,0 +1,33 @@
+﻿-- シナリオID : mysekai_talk_release_015_0154
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.6)
+look_at_body(Characters.Nene, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0154_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile03)
+change_animation(Characters.Nene, Motions.w_silent_nod_04, 0)
+
+change_npc_eye(Characters.Nene, EyePresets.close_normal, 4.9)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad, 5.2)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01, 4.9)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_05, 4.9)
+text("歌うことは、小さい頃から好きだったんだ。\nいろいろあって、人前で歌うことが\n怖くなっちゃった時期もあったけど……")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0154_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile03)
+change_animation(Characters.Nene, Motions.w_silent_joy_13, 0)
+text("でも、歌が好きって気持ちだけは\nずっと変わらなかったな")
+wait_click()
+
+
+

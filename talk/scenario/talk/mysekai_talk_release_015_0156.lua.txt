@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_015_0156
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0156_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal02)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_02r, 0)
+text("え……わたし、鼻歌歌ってた？")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0156_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_nod_01, 0)
+text("えっと……行きたかったミュージカルのチケットが\n取れたんだよね。小さい頃からDVDでは見てたけど、\n生で見るのは初めてで……")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0156_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_cute_tilthead_03l, 0)
+
+change_npc_eye(Characters.Nene, EyePresets.smile_sad,4.6)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile03, 4.6)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_06, 4.6)
+text("それで、ちょっと気分がよかったっていうか……\nな、なんか恥ずかしいな……")
+wait_click()
+
+
+

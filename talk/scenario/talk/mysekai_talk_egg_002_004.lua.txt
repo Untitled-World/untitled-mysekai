@@ -1,0 +1,62 @@
+-- シナリオID : mysekai_talk_egg_002_004
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.Saki)
+look_at_to_npc(840,Characters.Saki, 0.5)
+wait_time(0.5, false)
+
+label("めめっち")
+fixture_voice("partvoice_02_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_normal)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile01)
+change_fixture_timeline(840, "tl_egg4_tilthead_01")
+show_fixture_emoticon(840,Emoticons.emo_hatena,0,1.5)
+text("ねえ、咲希ちゃん。くせっ毛で悩んでるって聞いたけど、\nいっそぐるぐるヘアーにしてみるのはどう？")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_egg_002_004_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_04r, 0)
+change_animation(Characters.Saki, Motions.w_adult_nod_02, 3.7)
+text("あっ、ちょっと興味あるかも！\nお出かけの日とか、少し巻いてみたりするし")
+wait_click()
+
+-- 
+
+label("めめっち")
+change_fixture_character_eye(840, EyePresets.egg4_smile)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_joy_01")
+show_fixture_emoticon(840,Emoticons.emo_happy)
+text("そうだったのね！\nよかったら、あたしおすすめの巻き方を教えるわ！")
+wait_click()
+
+-- 
+
+label("めめっち")
+fixture_voice("partvoice_12_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_normal_angry)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_angry_01")
+text("どう巻けば最高のぐるぐるになるか、\n毎日研究してるから、自信あるの！")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_egg_002_004_05_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.sparkling,0.2)
+change_npc_eye(Characters.Saki, EyePresets.smile,5.0)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 0)
+change_animation(Characters.Saki, Motions.w_normal_joy_01, 5.0)
+emoticon(Characters.Saki,Emoticons.emo_kirakira)
+text("おおー！　どんな感じのぐるぐるになるんだろ！\nぜひ伝授してください！")
+wait_click()
+
+-- 

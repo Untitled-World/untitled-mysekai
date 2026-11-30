@@ -1,0 +1,31 @@
+function motion_joy1_hawawa_cute()
+  -- 表情と口を変更
+  change_npc_eye(Characters.HanasastoMinori, EyePresets.normal, 0)
+  change_npc_mouth(Characters.HanasastoMinori, LipSyncPresets.surprise01, 0)
+
+  change_npc_eye(Characters.HanasastoMinori, EyePresets.smile, 0.6)
+  change_npc_mouth(Characters.HanasastoMinori, LipSyncPresets.smile01, 0.6)
+
+  -- アニメーション
+  change_animation(Characters.HanasastoMinori, Motions.Joy1, 0)
+    change_animation(Characters.HanasastoMinori, Motions.Joy2, 0.6)
+end
+
+function show_fixture_timeline(characterId, masterFixtureActionTimelineId)
+    coroutine.yield(command.ShowFixtureTimeline(characterId, masterFixtureActionTimelineId))
+end
+
+-- タイムラインのフラグの状態を変更
+function change_fixture_timeline_loop_flag(characterId, flag_state)
+    command.ChangeFixtureTimelineLoopFlag(characterId, flag_state)
+end
+
+
+---------------------------------------------------------------
+--エンドモーションを呼び待機モーションに移行する
+---------------------------------------------------------------
+--エンドモーションを呼び待機モーションに移行する
+function end_change_animation(label,animationName,time)
+    change_animation(label, animationName,time,1,false)
+    wait_time(0.5)
+end

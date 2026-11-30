@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_026classroom_016_001
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_026classroom_016_001_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+text("僕の通う高校では、抜き打ちで持ち物検査があってね。\n机の中をあらためられることもあるんだ")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_026classroom_016_001_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02l, 0)
+text("もちろん、僕はおかしなものなんて\n机の中には入れていないよ")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_026classroom_016_001_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 0)
+
+change_npc_eye(Characters.Rui, EyePresets.close_normal, 2.6)
+change_npc_eye(Characters.Rui, EyePresets.uniq1_rui, 2.9)
+text("隠すなら机よりも、もっといい場所があるからね")
+wait_click()
+
+-- にこっ

@@ -1,0 +1,34 @@
+-- シナリオID : mysekai_talk_025marche_027_002
+
+look_at_body(Characters.Player, Characters.LonMiku, 0.5)
+look_at_body(Characters.LonMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_48_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_adult_nod_02, 0)
+text("可愛いデザインのワゴンだね。\nアイスクリームも、いろんな味があるんだ")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_cute_tilthead_04l, 0)
+text("そういえば、アイスは夏の暑い日に食べるのもいいけど\n冬に部屋を暖かくして食べるのもいいって聞いたことがあるよ")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_cute_tilthead_04r, 0)
+text("キミは夏と冬、どっちに食べるアイスの方が好き？")
+wait_click()
+
+-- 

@@ -1,0 +1,87 @@
+﻿-- シナリオID : mysekai_talk_release_099_0135
+
+
+
+
+look_at_body(Characters.Kanade, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Kanade, 0.5)
+wait_time(0.5, false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_099_0135_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_joy_03, 0)
+text("……なんだか、弾きやすい。\nこのシンセのキーボード、いいやつなのかな")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_099_0135_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cool_tilthead_02, 0)
+text("さあ？　でも、聴いてるこっちも、\nなんだかすごくいい音だなって思うよ")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_099_0135_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_nod_01, 0)
+text("あとは、弾いてる人の腕の良さもあるんじゃない？")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_099_0135_04_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_02, 0)
+text("そうかな……")
+
+change_npc_eye(Characters.Mizuki, EyePresets.normal, 0.5)
+change_animation(Characters.Mizuki, Motions.w_normal_idl_01, 0.5)
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_099_0135_05_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_nod_04, 0)
+
+
+text("——はい、終わり")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_099_0135_06_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_clap_01, 0)
+
+change_animation(Characters.Mizuki, Motions.w_normal_joy_01, 1.7)
+
+text("ひゅー、最高！\nアンコール♪　アンコール♪")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_099_0135_07_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal02)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01,2.0)
+change_animation(Characters.Kanade, Motions.w_silent_notice_01, 0)
+text("え、じゃあ……１曲だけ")
+wait_click()
+
+

@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_wlshuffle02_013_001
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_wlshuffle02_013_001_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02)
+change_animation(Characters.Tsukasa, Motions.m_happy_joy_03, 0)
+text("聞いてくれ！\n実は、セカイを持つ者同士で顔を合わせる機会があってな！")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_wlshuffle02_013_001_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_02r, 0)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 3.3)
+text("それぞれのセカイにいるリンやレンも集まって、\nそれはもう賑やかだったぞ！")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_wlshuffle02_013_001_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_04, 0)
+text("いずれは他のセカイのバーチャル・シンガー達も集めて、\n全員で話したいものだ")
+wait_click()
+
+-- 

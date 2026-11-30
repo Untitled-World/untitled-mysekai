@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_sanrio_030_001
+
+look_at_body(Characters.Player, Characters.WnsMiku, 0.5)
+look_at_body(Characters.WnsMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_37_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_happy_joy_01, 0)
+text("あっ！　ミク、この子知ってるよ！\nキティちゃんっていうんだよね！")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "voice_mysekai_talk_sanrio_030_001_02_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_cute_tilthead_02, 0)
+text("えむちゃんから教えてもらったんだ☆\nとっても上手にピアノが弾けるんだよ！")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_happy_fun_01, 0)
+text("司くんもピアノ上手だし、\nふたりで弾いてるところ見てみたいなー！")
+wait_click()
+
+-- 

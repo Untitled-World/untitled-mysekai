@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_030_0117
+
+
+
+look_at_body(Characters.Player, Characters.WnsMiku, 0.5)
+look_at_body(Characters.WnsMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_happy_nod_01, 0)
+text("えへへ……キミのセカイ、何回も来てるのに全然回りきれないね！")
+wait_click()
+
+
+
+
+label("ミク")
+
+change_npc_eye(Characters.WnsMiku, EyePresets.normal)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.normal01)
+change_animation(Characters.WnsMiku, Motions.w_cute_tilthead_03r, 0)
+text("え、嬉しそう……？")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_12_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.close_normal)
+change_npc_eye(Characters.WnsMiku, EyePresets.sparkling,0.3)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_happy_fun_01, 0)
+text("うんっ！　だって、次はどこに行こうかな〜？って\nわくわくな気持ちでここに来れるんだもんっ☆")
+wait_click()
+
+

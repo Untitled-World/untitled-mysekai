@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_tutorial_010_003
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_tutorial_010_003_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_normal_nod_02, 0)
+text("まるでイベントみたいに盛り上がったね！\nすっごく楽しかったよ")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_tutorial_010_003_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_eye(Characters.An, EyePresets.smile,4.0)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02,3.7)
+change_animation(Characters.An, Motions.w_adult_nod_02, 0)
+change_animation(Characters.An, Motions.w_cool_joy_01, 3.7)
+text("急にここに来ちゃったり、\n君に会った時はびっくりしたけど、\nお互い、いい思い出になったね！")
+wait_click()
+
+

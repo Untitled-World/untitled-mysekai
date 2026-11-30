@@ -1,0 +1,54 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_081
+
+-- look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.An, 0.5)
+wait_time(0.5,false)
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_shgate_099_081_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal, 0)
+change_npc_mouth(Characters.An, LipSyncPresets.normal01,0)
+change_animation(Characters.An, Motions.w_cute_tilthead_04r, 0)
+emoticon(Characters.An,Emoticons.emo_hatena, 0,1.7)
+text("セカイって、想いの欠片から生まれたりするんだよね。\nここもそうなのかな？")
+wait_click()
+
+-- ユーザーに
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_shgate_099_081_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal, 0)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01,0)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02r, 0)
+text("あー……木が生えてるセカイで会ったメイコさんも\nたしかに、そんなこと言ってたな")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_shgate_099_081_03_010", Characters.An)
+look_at_body(Characters.An, Characters.Player, 0.5)
+change_npc_eye(Characters.An, EyePresets.normal, 0)
+change_npc_eye(Characters.An, EyePresets.smile, 3.7)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01,0)
+change_animation(Characters.An, Motions.w_silent_joy_03, 0)
+change_animation(Characters.An, Motions.w_silent_joy_13, 3.2)
+text("セカイが生まれる瞬間ってね、\nすっごいあったかくて、キラキラしてるんだよ")
+wait_time_on_auto_mode(2)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01,0)
+change_animation(Characters.Akito, Motions.m_normal_idl_01, 0)
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_shgate_099_081_04_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal, 0)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01,0)
+change_animation(Characters.Akito, Motions.m_adult_joy_01, 0)
+text("こことか、オレ達のセカイも\nそういう風にできたのかもな")
+wait_click()

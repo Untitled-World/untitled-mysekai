@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_005_0004
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0004_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_silent_joy_05, 0)
+text("このラグ、気持ちいいね。\nまるで芝生の上にいるみたい")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0004_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02)
+change_animation(Characters.Minori, Motions.w_adult_tilthead_03l, 0)
+text("……って、あれ？\n芝生はチクチクするから、こんなに気持ちよくない、かも？")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0004_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile_sad)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 0)
+change_npc_eye(Characters.Minori, EyePresets.normal, 3)
+change_npc_eye(Characters.Minori, EyePresets.close_normal, 3.8)
+change_npc_eye(Characters.Minori, EyePresets.normal, 4.2)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 3)
+emoticon(Characters.Minori,Emoticons.emo_sweat,0,1.2)
+text("あはは……たとえは失敗しちゃったけど、\nこのラグは本当に気持ちよくて、最高です！")
+wait_click()
+
+

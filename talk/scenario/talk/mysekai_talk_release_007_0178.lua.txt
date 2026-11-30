@@ -1,0 +1,29 @@
+-- シナリオID : mysekai_talk_release_007_0178
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.6)
+look_at_body(Characters.Airi, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0178_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal02)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_03r, 0)
+text("今の、ちょっと近いかもしれないわね。\nあなたも、今日は用心して過ごしてね")
+wait_click()
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0178_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_angry)
+change_npc_eye(Characters.Airi, EyePresets.angry,2.8)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02,2.8)
+change_animation(Characters.Airi, Motions.w_normal_tilthead_01, 0)
+text("じゃないと……雷さまがおへそを取りにくるかもしれないわよ〜？")
+wait_click()
+
+
+

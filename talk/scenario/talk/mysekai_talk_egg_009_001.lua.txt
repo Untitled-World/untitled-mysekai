@@ -1,0 +1,75 @@
+-- シナリオID : mysekai_talk_egg_009_001
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.Kohane)
+look_at_to_npc(837,Characters.Kohane, 0.5)
+wait_time(0.5, false)
+
+label("まめっち")
+fixture_voice("partvoice_01_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_smile)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_nod_02")
+text("こはねさんというんですね！\nはじめまして、まめっちです")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_egg_009_001_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_eye(Characters.Kohane, EyePresets.smile,1.8)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_nod_04, 0)
+change_animation(Characters.Kohane, Motions.w_silent_joy_03, 1.8)
+text("はじめまして。\nふふ、めめっちのお友達に会えるなんて嬉しいな")
+wait_click()
+
+-- 
+
+label("まめっち")
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_nod_01")
+text("ぼくも皆さんのお話をめめっちから聞いていたので、\n会えて嬉しいです")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_02_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_talk_01")
+change_fixture_timeline(837, "tl_egg1_idle_02",5.0)
+text("皆さんのセカイには、素敵なカフェがあるんですよね！\nぼくも行ってみたいです")
+
+change_npc_eye(Characters.Kohane, EyePresets.normal,1.0)
+
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_egg_009_001_05_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_eye(Characters.Kohane, EyePresets.smile,3.8)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Kohane, Motions.w_adult_tilthead_03l, 3.8)
+text("来てくれたら、メイコさん達も喜ぶと思うな！\nランチもデザートもすごく美味しいから、食べてみてほしいし")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_09_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_close_normal)
+change_fixture_character_eye(837, EyePresets.egg1_sparkling,0.5)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile02)
+change_fixture_timeline(837, "tl_egg1_joy_01")
+show_fixture_emoticon(837,Emoticons.emo_kirakira)
+text("わあ！　ますます行くのが楽しみになりました！\n他のみんなにも聞いてみますね！")
+wait_click()
+
+-- 

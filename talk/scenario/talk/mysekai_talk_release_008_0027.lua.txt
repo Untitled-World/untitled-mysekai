@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_008_0027
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0027_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_02, 0)
+text("このあいだ、レンジで作るケーキのレシピを\n見つけたの。よかったら一緒に作ってみない？")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0027_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.normal02,7.0)
+change_animation(Characters.Shizuku, Motions.w_cute_joy_01, 0)
+text("今レシピを出すから少し待ってね。\nたしかスマホに……あら？")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0027_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal_sad)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.normal02)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_02l, 0)
+emoticon(Characters.Shizuku,Emoticons.emo_sweat,0,1.2)
+text("……もう少し待ってね。絶対に保存したはずなの。\n絶対あるはずだから……")
+wait_click()
+
+

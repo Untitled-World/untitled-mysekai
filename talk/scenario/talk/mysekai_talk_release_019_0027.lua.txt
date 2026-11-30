@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_019_0027
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0027_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04l, 0)
+text("そういえば、歯ブラシで絵が描けるって知ってる？")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0027_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_nod_02, 0)
+text("スパッタリングって言うんだけど、\n茶こしとかあく取りとかに絵の具をぬって\n歯ブラシでこすると、細かい飛沫が飛ぶの")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0027_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.smile)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_joy_02, 0)
+emoticon(Characters.Ena, Emoticons.emo_joy , 0 )
+text("筆とは違うぼかしを表現できたり、\n綺麗な星空が描けたり、結構楽しいよ")
+wait_click()
+
+
+

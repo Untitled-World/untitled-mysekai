@@ -1,0 +1,68 @@
+-- シナリオID : mysekai_talk_egg_011_004
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.Akito)
+look_at_to_npc(840,Characters.Akito, 0.5)
+wait_time(0.5, false)
+
+label("めめっち")
+fixture_voice("partvoice_02_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_normal_angry)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile01)
+change_fixture_timeline(840, "tl_egg4_angry_01")
+text("また会えたわね！\n元気にしてた？")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_egg_011_004_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_nod_02, 0)
+text("ああ。みんな、合唱がどうなったのか気にしてたぞ")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_egg_011_004_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02r, 0)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_01, 3.0)
+text("で、どうだったんだ？\nまあ、その顔見ればなんとなくわかるけどな")
+wait_click()
+
+-- 
+
+label("めめっち")
+change_fixture_character_eye(840, EyePresets.egg4_smile_angry)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_pose_01")
+show_fixture_emoticon(840,Emoticons.emo_happy)
+text("ふふ。みんなにあれだけしっかり教えてもらったしね。\n当然、あたし達の班がクラスで一番だったわ！")
+wait_click()
+
+-- 
+
+label("めめっち")
+fixture_voice("partvoice_14_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_smile)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_nod_02")
+text("いろいろ本当にありがとう！\n特に、彰人くんは変に気をつかわないで\n正直な意見とか感想とかくれて、助かったわ")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_egg_011_004_06_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_adult_joy_01, 0)
+change_animation(Characters.Akito, Motions.m_normal_nod_03r, 3.9)
+text("結果が出たのは、めげずに練習した成果だ。\nだから、自分を褒めてやれよ")
+wait_click()
+
+-- 

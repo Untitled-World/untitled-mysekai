@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_tutorial_028_001
+
+
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+emoticon(Characters.MmjMiku, Emoticons.emo_joy)
+label("ミク")
+voice("talk", "partvoice_24_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_02, 0)
+text("こんにちは、初音ミクだよ♪\nリンちゃんと一緒に、セカイでアイドルをやってるの")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_05, 0)
+text("まさか、セカイとセカイが繋がるなんてね！")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_nod_02, 0)
+text("すごくびっくりだけど、せっかく出会えたんだし\n仲良くしてくれたら嬉しいな")
+wait_click()
+
+

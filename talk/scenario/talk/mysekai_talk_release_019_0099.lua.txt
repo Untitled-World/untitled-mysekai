@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_019_0099
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0099_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.Ena, LipSyncPresets.angry)
+change_animation(Characters.Ena, Motions.w_adult_tilthead_02r, 0)
+text("うわー、難しそうな星の本がたくさん……。\nこれもしかして、全部読んだの？")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0099_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.normal,0.2)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cool_nod_02, 0)
+text("……雰囲気出すために用意したんだとしても、\n相当いい本を集めたんだね")
+wait_click()
+
+

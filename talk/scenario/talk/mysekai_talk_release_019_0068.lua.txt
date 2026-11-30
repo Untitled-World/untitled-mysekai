@@ -1,0 +1,44 @@
+﻿-- シナリオID : mysekai_talk_release_019_0068
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0068_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.surprise,0.2)
+change_npc_eye(Characters.Ena, EyePresets.close_normal,2.3)
+change_npc_eye(Characters.Ena, EyePresets.uniq2_ena,2.6)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal02)
+change_animation(Characters.Ena, Motions.w_cute_surprise_01, 0)
+change_animation(Characters.Ena, Motions.w_normal_tilthead_01, 2.5)
+emoticon(Characters.Ena, Emoticons.emo_bikkuri , 0 ,1.5)
+text("え、ぺんぴょん！？\n……これ見てると、あの時の悔しさが……")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0068_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_angry ,0)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_normal_nod_01, 0)
+text("実は前にね、このペンギンのぬいぐるみが欲しくて、\n何度もクレーンゲームに挑戦したことがあるの。\nけど、全然とれなくて……")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0068_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_normal_tilthead_05, 0)
+text("結局、こういうのが得意な\n弟の相棒くんにとってもらったんだよね")
+wait_click()
+
+
+

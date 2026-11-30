@@ -1,0 +1,16 @@
+-- シナリオID : mysekai_talk_016resort_016_004
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_016resort_016_004_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02r, 0)
+change_animation(Characters.Rui, Motions.m_normal_nod_02l, 4.2)
+text("ゆったり過ごすことも、時には必要だからね。\n君も、休める時はしっかり休んだ方がいいよ")
+wait_click()
+
+-- 

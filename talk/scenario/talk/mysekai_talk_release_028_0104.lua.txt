@@ -1,0 +1,36 @@
+﻿-- シナリオID : mysekai_talk_release_028_0104
+
+
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_nod_01, 0)
+text("みのりちゃんは、ずっとずっとまっすぐなんだよ")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_nod_01)
+text("何度失敗しても前を向いて——\n今では、ファンのみんなだけじゃなくて、\nいろんな人に希望を届けられているの")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_06_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_joy_02, 0)
+text("わたしも、みのりちゃんを見てると\nもっともっとアイドルとしてがんばりたいなって思うんだ♪")
+wait_click()
+
+

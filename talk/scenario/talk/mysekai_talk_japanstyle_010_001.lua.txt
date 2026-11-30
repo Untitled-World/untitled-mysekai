@@ -1,0 +1,28 @@
+-- シナリオID : mysekai_talk_japanstyle_010_001
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_japanstyle_010_001_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_eye(Characters.An, EyePresets.normal,2.5)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_silent_fun_02, 0)
+text("いい感じの甘味処だね。\nお団子とか、あんみつとかってある？")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_japanstyle_010_001_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_eye(Characters.An, EyePresets.smile,3.8)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_adult_nod_02, 0)
+change_animation(Characters.An, Motions.w_normal_tilthead_05, 3.3)
+text("私、あんみつだったらクリームあんみつが好きなんだ。\nラムレーズンアイスをのせても美味しいんだよね！")
+wait_click()
+
+-- 

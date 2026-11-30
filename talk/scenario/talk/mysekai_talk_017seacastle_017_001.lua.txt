@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_017seacastle_017_001
+
+look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_017seacastle_017_001_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_joy_07, 0)
+text("なんていうか……豪華なデザインのベッドだね。\nお城とかにありそう")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_017seacastle_017_001_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01,1.0)
+change_animation(Characters.Kanade, Motions.w_silent_joy_01, 0)
+text("あ……。だから、上のところに\n王冠みたいな飾りがついてるのかな")
+wait_click()
+
+-- 

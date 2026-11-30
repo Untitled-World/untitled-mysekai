@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_099_0101
+
+label("ミク")
+voice("talk", "partvoice_mysekai_59_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+text("彰人、メイコがパンケーキ焼いたから、\n食べにおいでってさっき言ってたよ")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_099_0101_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+text("は？　ありがてえが、なんか急だな……")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_34_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.close_normal)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+text("彰人が、こっちに練習しに行くって言って\n全然帰ってこないからでしょ。\n休憩しろってことなんじゃない？")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_099_0101_04_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal,2.5)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01,2.5)
+text("なるほどな……。\nそんなにガッツリ練習してたわけじゃねえけど、\nパンケーキがあるなら、カフェにも戻らねえとな")
+wait_click()
+
+

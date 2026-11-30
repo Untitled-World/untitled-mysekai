@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_039_0065
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_02_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_nod_03l, 0)
+text("お、ダンベル！\nこんなカラフルでオシャレな感じのもあるのか")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_tilthead_04, 0)
+text("んー。見た目がオシャレってだけでも\nちょっとやる気出るんだから、やっぱデザインって大事なんだな")
+wait_click()
+
+

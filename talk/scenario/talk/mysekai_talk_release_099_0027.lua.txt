@@ -1,0 +1,44 @@
+﻿-- シナリオID : mysekai_talk_release_099_0027
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_099_0027_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+
+text("ここは広いし、おもしろいものもたくさんあるから\n散歩してるだけでも、あっという間に時間がすぎるな")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_47_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+
+text("うん。前に来た時はなかったものを\n見つけたりするのも楽しいね")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_099_0027_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.smile)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03)
+
+text("ふふ。さっきのミクがそうだったね。\n『あれ、この前はなかったよね！？』って目を丸くしてて、\n可愛かったな")
+wait_click()
+
+
+
+label("ミク")
+
+change_npc_eye(Characters.LonMiku, EyePresets.surprise)
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal,1.2)
+change_npc_eye(Characters.LonMiku, EyePresets.normal_sad,1.5)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.normal03)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile03,1.5)
+
+text("そ、そう？\nなんだか、恥ずかしいな……")
+wait_click()
+
+

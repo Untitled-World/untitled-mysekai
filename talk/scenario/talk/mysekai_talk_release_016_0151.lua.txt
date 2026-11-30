@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_016_0151
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0151_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_eye(Characters.Rui, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02r, 0)
+text("この前、学校の屋上で機械をいじっていたら、\n急に爆発してしまってね")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0151_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal_sad)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03)
+change_animation(Characters.Rui, Motions.m_happy_tilthead_01, 0)
+text("そこまで大きな爆発ではなかったんだけど、\n毛先が少し巻き込まれて……\nその日は放課後まで、心なしか焦げ臭かったな")
+wait_click()
+
+

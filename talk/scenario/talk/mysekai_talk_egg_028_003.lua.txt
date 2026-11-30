@@ -1,0 +1,65 @@
+-- シナリオID : mysekai_talk_egg_028_003
+
+-- look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_fixture(Characters.MmjMiku)
+look_at_to_npc(839,Characters.MmjMiku, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.normal01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_04r, 0)
+text("たしかみみっち達は、合唱で上手く歌えるようになりたくて、\nまめっちが作った睡眠学習装置を使ったんだよね")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.normal01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_04l, 0)
+text("でも、お手本と全然違う歌が聞こえてきて、\nいつの間にかセカイに来てたんだっけ？")
+wait_click()
+
+-- 
+
+label("みみっち")
+fixture_voice("partvoice_12_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_smile)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_nod_02")
+text("そうだぴょん！\nみみっちは、かっこいいバンドの演奏を聞いたぴょん！")
+wait_click()
+
+-- 
+
+label("みみっち")
+change_fixture_character_eye(839, EyePresets.egg3_normal)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_nod_01")
+text("セカイの子達に、楽器もちょっと触らせてもらったぴょん")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_14_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_nod_02, 0)
+text("楽器かあ、いいね！　できたらすごくかっこよさそうだし、\n歌って踊れて演奏もできちゃうアイドルを目指してみようかな？")
+wait_click()
+
+-- 
+
+label("みみっち")
+fixture_voice("partvoice_09_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_sparkling)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal03)
+change_fixture_timeline(839, "tl_egg3_sad_01")
+show_fixture_emoticon(839,Emoticons.emo_kirakira)
+text("それ、とってもステキだぴょん！\nなんでもやっちゃうアイドル、みみっちも見てみたいぴょん！")
+wait_click()
+
+-- 

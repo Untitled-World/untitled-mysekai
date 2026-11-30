@@ -1,0 +1,33 @@
+﻿-- シナリオID : mysekai_talk_release_003_0029
+
+
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0029_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_nod_04, 0)
+
+change_npc_eye(Characters.Honami, EyePresets.close_normal,5.6)
+change_npc_eye(Characters.Honami, EyePresets.normal_sad,5.9)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile03,5.9)
+change_animation(Characters.Honami, Motions.w_adult_nod_03r, 5.9)
+text("わたしの家は、掃除しやすいように\n廊下に掃除機を置いてるんだけど……\n人を呼ぶ時、ちょっと恥ずかしいんだ")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0029_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal)
+change_npc_eye(Characters.Honami, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_nod_01, 0)
+text("でも、こういう小さな掃除機なら、\n手軽に部屋に置いておけるから、いいよね")
+wait_click()
+
+

@@ -1,0 +1,46 @@
+-- シナリオID : mysekai_talk_halloween2025_099_015
+
+-- look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Mafuyu, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Ena, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_halloween2025_099_015_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cute_nod_01, 0)
+text("このお菓子、好きに食べていいんだって。\nまふゆはいらないかもしれないけど")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_halloween2025_099_015_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_03, 0)
+text("……そうだね。\n欲しければ私の分もあげるよ")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_halloween2025_099_015_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.uniq1_ena)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_normal_tilthead_05, 0)
+text("もう、そんなつもりで話したわけじゃないってば。\n教えないと不公平だと思ったから教えただけ！")
+wait_click()
+
+-- 話した：はなした
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_halloween2025_099_015_04_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_02, 0)
+text("……そういうところ、律義だね")
+wait_click()
+
+-- 

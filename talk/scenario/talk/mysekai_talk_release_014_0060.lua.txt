@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_014_0060
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.6)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0060_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu,EyePresets.smile_sad)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_02, 0)
+text("開けたらピョーンって飛び出してきて、\nびっくりしちゃったよ〜！")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0060_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu,EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_04l, 0)
+text("あ、司くんなら、もっともーっとびっくりするかも！\nもし見かけたらどんな風にびっくりしてたか、教えてね☆")
+wait_click()
+
+
+

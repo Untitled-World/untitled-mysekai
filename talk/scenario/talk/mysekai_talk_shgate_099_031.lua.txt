@@ -1,0 +1,67 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_031
+
+-- look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Emu, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_031_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal, 0)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01,0)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_02, 0)
+text("ねえねえ、穂波ちゃん！\nここってときどき、流れ星が降るの知ってる！？")
+wait_click()
+
+-- キラキラ
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_031_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal, 0)
+change_npc_eye(Characters.Honami, EyePresets.smile, 2.5)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,0)
+change_animation(Characters.Honami, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_03l, 2.5)
+text("うん、見たことあるよ。\n実は……初めてここに来た時、みんなで天体観測をしたの")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_031_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Emu, EyePresets.surprise, 0.2)
+change_npc_eye(Characters.Emu, EyePresets.smile, 2.5)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02,0)
+change_animation(Characters.Emu, Motions.w_cute_forward_01, 0)
+change_animation(Characters.Emu, Motions.w_cute_joy_01, 2.5)
+emoticon(Characters.Emu,Emoticons.emo_kirakira, 0)
+text("ええーっ、そうなんだ！\nあたしも今度、穂波ちゃんとお星さま見たいなあ〜☆")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_031_04_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal, 0)
+change_npc_eye(Characters.Honami, EyePresets.smile, 4.5)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,0)
+change_animation(Characters.Honami, Motions.w_adult_joy_02, 0)
+change_animation(Characters.Honami, Motions.w_adult_joy_01, 4)
+text("それじゃあ次の流れ星の時、みんなで集まろっか。\n咲希ちゃん達も誘って")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_031_05_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal, 0)
+change_npc_eye(Characters.Emu, EyePresets.smile, 0.5)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02,0)
+change_animation(Characters.Emu, Motions.w_happy_joy_02, 0)
+change_animation(Characters.Emu, Motions.w_happy_fun_01, 2.2)
+emoticon(Characters.Emu,Emoticons.emo_happy, 0.5)
+text("やった〜☆\nお願いごと、いーっぱい考えておくねっ！")
+wait_click()

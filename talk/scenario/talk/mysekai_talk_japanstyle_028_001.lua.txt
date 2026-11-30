@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_japanstyle_028_001
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_nod_01, 0.0)
+text("お土産といえば……\nみのりちゃん達が、よくロケのお土産に\nいろんなものを持ってきてくれるんだよ")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_02, 0)
+emoticon(Characters.MmjMiku,Emoticons.emo_joy)
+text("そうだ！　今日はいつものお礼に、\nわたしからお土産を渡しちゃおうかな♪")
+wait_click()
+
+-- 

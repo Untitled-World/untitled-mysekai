@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_tutorial_033_003
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_02_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_02, 0)
+text("あ、お庭見たよ！\n本当に素敵な場所になってたね！")
+wait_click()
+
+
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile03)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_03l, 0)
+text("……ふふ、大げさなんかじゃないよ。\nそう思えるくらい、キミが頑張ってくれたんだもん")
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_15_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_adult_nod_01, 0)
+emoticon(Characters.MmjRin,Emoticons.emo_kirakira)
+text("お疲れさま！")
+wait_click()
+
+

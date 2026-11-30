@@ -1,0 +1,20 @@
+﻿-- シナリオID : mysekai_talk_release_019_0063
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0063_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Ena, EyePresets.surprise, 0.2)
+change_npc_mouth(Characters.Ena, LipSyncPresets.hawawa)
+change_animation(Characters.Ena, Motions.w_cute_surprise_01, 0)
+emoticon(Characters.Ena, Emoticons.emo_odoroki , 0 ,1.5)
+text("え、これで筋トレしてるの？\n私なんて、普通に腹筋するのもきついのに……")
+wait_click()
+
+
+

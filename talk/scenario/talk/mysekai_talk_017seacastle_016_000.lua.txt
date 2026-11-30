@@ -1,0 +1,39 @@
+-- シナリオID : mysekai_talk_017seacastle_016_000
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_017seacastle_016_000_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02r, 0)
+text("セカイというのは本当に素晴らしいね！\nこんな、水中のような空間が存在するなんて……！")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_017seacastle_016_000_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 0)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_01, 3.6)
+text("ここで泳いでいる魚達は捕まえてみたかい？\nいや、そもそも実体がないようにも見えるけれど、\n触れることはできるんだろうか……")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_017seacastle_016_000_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_eye(Characters.Rui, EyePresets.normal,5.5)
+change_npc_eye(Characters.Rui, EyePresets.smile,6.3)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02r, 0)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02r, 5.5)
+text("魚が泳ぎまわる水中のようで、\n濡れることなく、息もできる空間……\nフフフ。ぜひとも、いろいろと試してみたいねえ")
+wait_click()
+
+-- 

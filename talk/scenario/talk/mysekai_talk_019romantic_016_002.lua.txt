@@ -1,0 +1,16 @@
+-- シナリオID : mysekai_talk_019romantic_016_002
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_019romantic_016_002_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.smile,4.6)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_01, 0)
+text("なかなか迫力のある石像だ。\n司くん達が見たら、さぞかし興奮するだろうね")
+wait_click()
+
+-- 

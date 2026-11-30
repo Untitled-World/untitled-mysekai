@@ -1,0 +1,63 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_102
+
+-- look_at_body(Characters.Player, Characters.Mafuyu, 0.5)
+-- 苦笑
+look_at_body(Characters.Mafuyu, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Mafuyu, 0.5)
+wait_time(0.5,false)
+-- 
+-- 
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_shgate_099_102_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.hl_normal, 0)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01,0)
+change_animation(Characters.Mafuyu, Motions.w_adult_tilthead_03l, 0)
+emoticon(Characters.Mafuyu,Emoticons.emo_hatena, 0,1.7)
+text("天馬さん、どうしたんですか？\nなんだかすごく疲れてるような……")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_102_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_sad, 0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01,0)
+change_animation(Characters.Tsukasa, Motions.m_normal_sad_01, 0)
+emoticon(Characters.Tsukasa,Emoticons.emo_bless, 0.4)
+text("それがな、ミクがアクロバットの練習がしたいというから\n安全のために付き合ったんだが……")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_102_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad, 0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01,0)
+change_animation(Characters.Tsukasa, Motions.m_smart_tilthead_02r, 0)
+change_animation(Characters.Tsukasa, Motions.m_adult_nod_02r, 5.5)
+text("途中から着地用のマットがないところにも\nぴょんぴょん跳び始めてな。\nオレがマットを引きずって移動する羽目になったんだ")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_shgate_099_102_04_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.hl_surprise, 0)
+change_npc_eye(Characters.Mafuyu, EyePresets.hl_close_normal, 1.5)
+change_npc_eye(Characters.Mafuyu, EyePresets.hl_hohoemi, 2)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.smile01,2)
+change_animation(Characters.Mafuyu, Motions.w_adult_surprise_01, 0)
+change_animation(Characters.Mafuyu, Motions.w_adult_tilthead_03r, 2)
+text("それは……。\nふふ、大変でしたね")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_102_05_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad, 0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,0)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("まったくだ。朝比奈さんのところのミクの大人しさを\n少し分けてもらった方がいいかもしれん")
+wait_click()

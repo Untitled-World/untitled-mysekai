@@ -1,0 +1,58 @@
+-- シナリオID : mysekai_talk_egg_011_001
+
+-- look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_fixture(Characters.Akito)
+look_at_to_npc(837,Characters.Akito, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_egg_011_001_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02r, 0)
+text("……へえ。じゃあ、お前が睡眠学習装置を作ったのか")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_egg_011_001_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01,5.0)
+change_animation(Characters.Akito, Motions.m_cool_nod_02, 0)
+text("ロボットみたいな機械に強いセンパイが知り合いにいるが、\n本当にそんなもん作れるんだな")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_03_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_talk_01")
+change_fixture_timeline(837, "tl_egg1_idle_02",5.0)
+text("仕組み的には、そんなに難しくはないですよ")
+wait_click()
+
+-- 
+
+label("まめっち")
+change_fixture_character_eye(837, EyePresets.egg1_smile)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_nod_01")
+text("学習したい内容は繰り返し再生ですし、\n流すタイミングも、脳波を測定すればいいだけなので")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_egg_011_001_06_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_01, 0)
+change_animation(Characters.Akito, Motions.m_normal_nod_03r, 4.7)
+text("そう動くように装置を作るにも、あれこれ考えるんだろ？\nやっぱすげえよ")
+wait_click()
+
+-- 

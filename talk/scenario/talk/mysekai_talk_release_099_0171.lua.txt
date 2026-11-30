@@ -1,0 +1,63 @@
+﻿-- シナリオID : mysekai_talk_release_099_0171
+
+
+
+
+look_at_body(Characters.Rui, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Rui, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_099_0171_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_01, 0)
+text("……昔は、よく一緒に砂場でお城なんかを作ったものだね")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_099_0171_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_cute_tilthead_03r, 0)
+text("一緒にっていうか……類が黙々と作ってただけでしょ。\nお城だけかと思ってたら、\n周りにも建物とかいろいろ作り始めて……")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_099_0171_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_sad)
+change_npc_eye(Characters.Nene, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_cute_tilthead_03l, 0)
+text("最終的には、砂場いっぱいになんか芸術的な街ができちゃって、\nちょっとした話題になってたよね")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_099_0171_04_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02r, 0)
+
+change_npc_eye(Characters.Rui, EyePresets.normal, 5.2)
+change_animation(Characters.Rui, Motions.m_adult_joy_01  , 5.2)
+text("フフ。ちゃんと人々の生活を考えた設計にしたからね。\n水路として作った溝に、水を流せれば完璧だったんだけれど……")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_099_0171_05_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_02, 0)
+text("類のお母さんに止められてたね。\nまあ、ホースで思いきり水入れようとしてたから、当たり前だけど")
+wait_click()
+
+

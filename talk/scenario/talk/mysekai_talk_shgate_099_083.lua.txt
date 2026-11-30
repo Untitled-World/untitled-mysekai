@@ -1,0 +1,66 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_083
+
+-- look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Nene, 0.5)
+wait_time(0.5,false)
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_shgate_099_083_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal, 0)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01,0)
+change_animation(Characters.Nene, Motions.w_silent_nod_04, 0)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_02, 3.3)
+text("まさかここで白石さんに会えるなんてね。\n最初、見間違いかと思っちゃった")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_shgate_099_083_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile, 0)
+change_npc_eye(Characters.An, EyePresets.normal, 1.2)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01,0)
+change_animation(Characters.An, Motions.w_normal_nod_02, 0)
+change_animation(Characters.An, Motions.w_cute_tilthead_04l, 1.2)
+text("私も！　ていうか、草薙さんと\n学校以外で会うのって結構新鮮かも")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_shgate_099_083_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01,0)
+change_animation(Characters.Nene, Motions.w_silent_joy_03, 0)
+text("お互い練習とかで忙しいもんね")
+wait_click()
+
+-- ２行目、ユーザーに
+
+label("杏")
+voice("talk", "voice_mysekai_talk_shgate_099_083_04_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile, 0)
+change_npc_eye(Characters.An, EyePresets.normal, 3.2)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01,0)
+change_animation(Characters.An, Motions.w_cool_joy_02, 0)
+change_animation(Characters.An, Motions.w_cute_tilthead_04r, 3.2)
+text("でも、これからはもっと会いやすくなるよね！\nせっかくだし、一緒に歌ったりしようよ！")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_shgate_099_083_05_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.smile, 0)
+change_npc_eye(Characters.Nene, EyePresets.normal, 2.5)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01,0)
+change_animation(Characters.Nene, Motions.w_silent_joy_13, 0)
+change_animation(Characters.Nene, Motions.w_silent_fun_02, 2.5)
+text("ふふ、もちろん。\nその時は、あなたにも声をかけるね")
+wait_time_on_auto_mode(2.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_click()

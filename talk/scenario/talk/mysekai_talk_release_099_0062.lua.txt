@@ -1,0 +1,76 @@
+﻿-- シナリオID : mysekai_talk_release_099_0062
+
+
+
+
+look_at_body(Characters.Kohane, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Kohane, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0062_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_nod_01, 0)
+
+change_npc_eye(Characters.Kohane, EyePresets.close_normal, 2.5)
+change_npc_eye(Characters.Kohane, EyePresets.normal_sad, 2.8)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_03r, 2.8)
+text("この上着かっこいいね。\nでも、コーディネートが難しそうだな……")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_099_0062_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_nod_01, 0)
+
+change_npc_eye(Characters.Kohane, EyePresets.close_sad,0.7)
+change_npc_eye(Characters.Kohane, EyePresets.normal,1)
+change_animation(Characters.Kohane, Motions.w_cute_idl_01, 1)
+text("そうでもねえぞ。服の素材や色、形とかで、\n何を合わせるのがいいか、セオリーみたいなもんがあるんだよ")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_099_0062_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02l, 0)
+text("この上着なら、シルエット的に下は細身のパンツなら\nだいたい合いそうだし")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_099_0062_04_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_adult_joy_03, 0)
+text("色でいえば、上着を引き立たせる色のシャツを\n中に着るのがいいだろうな")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0062_05_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_nod_01, 0)
+text("へえ……！　じゃあ、そのセオリーをわかっていれば、\n服に合うコーディネートができるんだね！")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_099_0062_06_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_01, 0)
+text("まあな。個性をめちゃくちゃ出してえってわけじゃねえなら、\nそれで十分だと思うぞ")
+wait_click()
+
+

@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_014_0153
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0153_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_adult_nod_02, 0)
+text("初めてワンダーステージで見たショーは、\n今でもはっきり覚えてるよ！")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0153_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.sparkling)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_cute_joy_01, 0)
+emoticon(Characters.Emu,Emoticons.emo_kirakira)
+text("おじいちゃんが隣でいっぱいニコニコしてて、\n周りの人もみ～んなニコニコしてて……！\nすっごくキラキラ～ってしてたんだ！")
+wait_click()
+
+

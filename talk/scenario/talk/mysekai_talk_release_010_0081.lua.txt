@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_010_0081
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0081_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.An, LipSyncPresets.normal02)
+change_animation(Characters.An, Motions.w_cool_surprise_01, 0)
+text("え、これゲームセンターで見るやつじゃん。\nもしかして……遊び放題？")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0081_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.sparkling,0.2)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_normal_joy_01, 0)
+emoticon(Characters.An,Emoticons.emo_kirakira)
+text("……本当に！？　最高じゃん！\n並ばなくていいし、次の人とか気にせず何度でも練習できるし！")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0081_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cute_tilthead_04l, 0)
+emoticon(Characters.An, Emoticons.emo_joy, 0 )
+text("どうしよう、私しばらくここに入り浸っちゃうかもな")
+wait_click()
+
+

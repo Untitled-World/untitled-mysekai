@@ -1,0 +1,46 @@
+-- シナリオID : mysekai_talk_shuffle57_013_0001
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_shuffle57_013_0001_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_cool_nod_02, 0)
+text("縁というのは、本当に不思議なものだな")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_shuffle57_013_0001_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_01, 0)
+text("実は、猫の友との出会いから\nある遊園地のフィナーレを飾るショーに協力することになったのだ")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_shuffle57_013_0001_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+text("思いがけない出来事だったが、\n少しでも力になれたことを嬉しく思っている")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_shuffle57_013_0001_04_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02)
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_02, 0)
+emoticon(Characters.Tsukasa, Emoticons.emo_kirakira, 0 , 3 ,false)
+text("たくさんの人々を笑顔にしてきた遊園地に相応しい、\n素晴らしいフィナーレだったぞ！")
+wait_click()
+
+-- 

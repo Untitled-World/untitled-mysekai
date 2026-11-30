@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_014space_016_001
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+--look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_014space_016_001_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02l, 0)
+text("ふむ、この幌の部分が覆うのは上半身あたりまでかな")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_014space_016_001_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_nod_01, 0)
+text("……なるほど。寝る時は星の映像が流れて、\n朝起きる際には自然光のような明かりが灯って目が覚める、と")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_014space_016_001_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.smile,2.8)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_fun_01, 0)
+text("シンプルながらもいい機能だね。\n僕も一度、試してみたいな")
+wait_click()
+
+-- 

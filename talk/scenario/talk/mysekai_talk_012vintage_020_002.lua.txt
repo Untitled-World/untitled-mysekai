@@ -1,0 +1,30 @@
+-- シナリオID : mysekai_talk_012vintage_020_002
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_012vintage_020_002_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cool_nod_01, 0)
+text("へえ、めちゃくちゃ整理整頓されてるじゃん")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_012vintage_020_002_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_sad)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,3.9)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cool_tilthead_02, 0)
+change_animation(Characters.Mizuki, Motions.w_cool_angry_01, 4.45)
+emoticon(Characters.Mizuki,Emoticons.emo_hirameki,3.8,1.0)
+text("平積みになってる本があるの、ちょっと気になるけど……。\nこれはアレだね！　何かこだわりがあると見た！")
+wait_click()
+
+-- 

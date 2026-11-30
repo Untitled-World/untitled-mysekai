@@ -1,0 +1,16 @@
+-- シナリオID : mysekai_talk_003thunder_007_005
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_003thunder_007_005_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal)
+change_npc_eye(Characters.Airi, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile03)
+change_animation(Characters.Airi, Motions.w_silent_joy_03, 0)
+text("綺麗な池と、そこにかかる橋……風情があるわね")
+wait_click()
+
+-- 

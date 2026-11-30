@@ -1,0 +1,57 @@
+-- シナリオID : mysekai_talk_egg_007_004
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.Airi)
+look_at_to_npc(840,Characters.Airi, 0.5)
+wait_time(0.5, false)
+
+label("めめっち")
+fixture_voice("partvoice_11_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_normal)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile01)
+change_fixture_timeline(840, "tl_egg4_nod_01")
+text("……へえ！　愛莉ちゃんの友達にも\nメイクに詳しい子がいるのね！")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_egg_007_004_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_adult_nod_02, 0)
+text("ええ。自分の魅力を引き出すためのメイクのコツは、\nその子に教えてもらったの")
+wait_click()
+
+-- 
+
+label("めめっち")
+change_fixture_character_eye(840, EyePresets.egg4_smile)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile01)
+change_fixture_timeline(840, "tl_egg4_pose_01")
+text("そうだったのね！　いいなあ。\nあたしも自分で自分を輝かせるためのメイク、\nできるようになるかな？")
+show_fixture_emoticon(840,Emoticons.emo_happy)
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_egg_007_004_04_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_eye(Characters.Airi, EyePresets.smile,1.0)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cool_nod_01, 0)
+text("メイクには慣れも必要だから、続けてみるのが大事よ")
+wait_click()
+
+-- 
+
+label("めめっち")
+fixture_voice("partvoice_12_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_normal)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile01)
+change_fixture_timeline(840, "tl_egg4_nod_02")
+text("なるほど……。メイクもヘアケアと同じで、\n毎日の努力が大事なのね")
+wait_click()
+
+-- 

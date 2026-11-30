@@ -1,0 +1,39 @@
+-- シナリオID : mysekai_talk_016resort_006_002
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_016resort_006_002_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_cool_nod_01, 0)
+text("素敵なプールだね。\n遊ぶには十分な広さだし")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_016resort_006_002_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal,2.7)
+change_npc_eye(Characters.Haruka, EyePresets.normal_l,5)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.normal01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03l, 0)
+change_animation(Characters.Haruka, Motions.w_cool_tilthead_02, 2.7)
+text("え、私だったら？\nんー、やっぱり25メートルはほしいな。\nコースも２レーンくらい——")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_016resort_006_002_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal)
+change_npc_eye(Characters.Haruka, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_cute_tilthead_04l, 0)
+text("……あ、ごめん。\n聞きたかったのはこういうことじゃないよね")
+wait_click()
+
+-- 苦笑

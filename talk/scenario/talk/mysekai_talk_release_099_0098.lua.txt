@@ -1,0 +1,47 @@
+﻿-- シナリオID : mysekai_talk_release_099_0098
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+text("まさか、他のセカイに来られるなんてね")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_14_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+text("ええ。セカイについて、少しは知っているつもりだったけど、\nこんな不思議なことも起こるのね")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+text("想いは成長したり、変化していくものだからね")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_34_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.close_normal)
+change_npc_eye(Characters.VbsMiku, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+text("私達の想像なんて、簡単に超えていっちゃうんだよ")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_21_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+text("ふふ。本当にそうね")
+wait_click()
+
+

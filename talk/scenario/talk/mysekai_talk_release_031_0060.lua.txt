@@ -1,0 +1,17 @@
+﻿-- シナリオID : mysekai_talk_release_031_0060
+
+
+
+look_at_body(Characters.Player, Characters.NigMiku, 0.5)
+look_at_body(Characters.NigMiku, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_54_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.hohoemi)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.smile03)
+change_animation(Characters.NigMiku, Motions.w_silent_nod_05, 0)
+text("これ、お花みたいな傘がついてる……。\nとってもかわいい")
+wait_click()
+
+

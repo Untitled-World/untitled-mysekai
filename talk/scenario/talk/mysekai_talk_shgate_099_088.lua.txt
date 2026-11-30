@@ -1,0 +1,55 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_088
+
+-- look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Emu, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_088_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal, 0)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01,0)
+change_animation(Characters.Emu, Motions.w_happy_joy_01, 0)
+text("あっ！　彰人くんも、たい焼き食べる？")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_shgate_099_088_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Akito, EyePresets.surprise, 0.2)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01,0)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02r, 0)
+text("は？　たい焼き？")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_088_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile, 0)
+change_npc_eye(Characters.Emu, EyePresets.normal, 6.2)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01,0)
+change_animation(Characters.Emu, Motions.w_happy_nod_01, 0)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_02, 3)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_01, 6.2)
+text("うんっ！　いろんな味いーっぱい買ってきたから、\nみんなにわけっこしてたんだ☆\nチョコとカスタードと、イチゴとあんことホイップと……")
+change_npc_eye(Characters.Akito, EyePresets.close_normal, 1.5)
+change_npc_eye(Characters.Akito, EyePresets.normal, 1.8)
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_shgate_099_088_04_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad, 2.2)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01,2.2)
+change_animation(Characters.Akito, Motions.m_adult_angry_01, 0)
+change_animation(Characters.Akito, Motions.m_normal_nod_03l, 2.2)
+text("いや買いすぎだろ。\n……ま、ちょうど小腹もすいてたし、ひとつもらうか")
+wait_click()

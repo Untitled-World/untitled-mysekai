@@ -1,0 +1,73 @@
+-- シナリオID : mysekai_talk_egg_001_004
+
+look_at_fixture(Characters.Ichika)
+look_at_to_npc(840,Characters.Ichika, 0.5)
+
+change_fixture_timeline(840, "tl_egg4_idle_02")
+
+wait_time(0.5, false)
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_egg_001_004_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_silent_nod_04, 0)
+text("こんにちは。えっと、めめっちだよね？")
+wait_click()
+
+-- 
+
+label("めめっち")
+fixture_voice("partvoice_12_178_egg",840)
+change_fixture_character_eye(840, EyePresets.egg4_smile)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_pose_01")
+show_fixture_emoticon(840,Emoticons.emo_happy)
+text("正解よ！　もしかして、誰かから聞いたの？")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_egg_001_004_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.smile)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_silent_joy_13, 0)
+text("うん、みみっちから。\n目が大きくてキラキラしてる子がめめっち、って教えてもらったよ")
+wait_click()
+
+-- 
+
+label("めめっち")
+change_fixture_character_eye(840, EyePresets.egg4_smile)
+change_fixture_character_eye(840, EyePresets.egg4_normal,1.2)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_nod_02")
+text("みみっちってば、そんな風に話してくれてたのね！\n目はチャームポイントのひとつだし、嬉しいわ！")
+wait_click()
+
+-- 
+
+label("めめっち")
+fixture_voice("partvoice_02_178_egg",840)
+change_fixture_character_eye(840, EyePresets.egg4_normal)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile01)
+change_fixture_timeline(840, "tl_egg4_tilthead_04")
+text("ねえ、よかったら一歌ちゃんのチャームポイントも教えて？\nやっぱり、そのストレートのロングヘア？")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_egg_001_004_06_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01,6.1)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03l, 0)
+change_animation(Characters.Ichika, Motions.w_adult_nod_02, 6.1)
+text("私？　たしかに、一番特徴あるのは\nこの髪だと思うから、そうなのかも")
+wait_click()
+
+-- 

@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_004rainbow_010_003
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_004rainbow_010_003_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_nod_02, 0)
+text("こういう背もたれがないイス、学校でよく見るよね。\n美術室とか家庭科室とか")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_004rainbow_010_003_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.normal01)
+change_animation(Characters.An, Motions.w_cute_tilthead_04r, 0)
+text("そういうイスを使うのって、\n何か理由とかあるのかな？")
+wait_click()
+
+-- 

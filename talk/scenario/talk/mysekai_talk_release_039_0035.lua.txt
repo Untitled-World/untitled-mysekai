@@ -1,0 +1,17 @@
+﻿-- シナリオID : mysekai_talk_release_039_0035
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_21_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_nod_03r, 0)
+text("ちゃぶ台って、ちょっと可愛い響きだよな。\n意外と重さもあるし、もっとどっしりした名前でもいいのに")
+wait_click()
+
+

@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_020_0067
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0067_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cool_nod_01, 0)
+text("……昔、うちにもバランスボールあって、\nぼーっとしながらぽよんぽよん跳ねてたことあったな")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0067_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile_sad)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_adult_tilthead_03l, 0)
+text("今思うと、何してたんだろって笑っちゃうけど、\n頭空っぽにして、何も考えたくない時ってやっぱあるんだよね")
+wait_click()
+
+

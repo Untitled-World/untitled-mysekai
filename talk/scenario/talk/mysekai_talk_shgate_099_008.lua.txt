@@ -1,0 +1,69 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_008
+
+-- look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Ichika, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("一歌")
+voice("talk", "voice_mysekai_talk_shgate_099_008_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal, 0)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01,0)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03r, 0)
+text("司さんのセカイって、花が歌ったり、\nしゃべったりするんですよね？")
+wait_click()
+
+-- 
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_shgate_099_008_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Ichika, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01,0)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03l, 0)
+text("いいな……。私が育ててるサボテンとも、\n話をしたり、一緒に歌ったりできたらいいのに")
+wait_click()
+
+-- 
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_008_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal, 0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01,0)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("うーむ、それを叶えてやることはできんが……")
+change_npc_eye(Characters.Ichika, EyePresets.close_normal, 2)
+change_npc_eye(Characters.Ichika, EyePresets.normal, 2.3)
+change_animation(Characters.Ichika, Motions.w_silent_idl_01, 2)
+wait_click()
+
+-- 
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_008_04_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 0)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile, 6.5)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,0)
+change_animation(Characters.Tsukasa, Motions.m_happy_joy_03, 0)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_04, 5.8)
+text("お前の想いは本人……いや、本サボテンには伝わっているはずだ。\nこれからも、大事にしてやってくれ")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_shgate_099_008_05_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.surprise, 0)
+change_npc_eye(Characters.Ichika, EyePresets.smile, 1.8)
+change_npc_eye(Characters.Ichika, EyePresets.hohoemi, 2.5)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01,1.6)
+change_animation(Characters.Ichika, Motions.w_silent_fun_02, 0)
+change_animation(Characters.Ichika, Motions.w_silent_joy_13, 2.5)
+text("あ……ふふ。\nはい、綺麗な花を咲かせてもらえるように、大切に育てます")
+wait_click()

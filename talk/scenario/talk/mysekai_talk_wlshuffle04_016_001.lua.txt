@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_wlshuffle04_016_001
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_wlshuffle04_016_001_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 0)
+text("セカイを持っている者同士で顔合わせをした話、\nもう誰かから聞いているかな？")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_wlshuffle04_016_001_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02r, 0)
+text("各セカイのカイトさん達も集まってくれたんだけれど、\n実にみんな個性的でね")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_wlshuffle04_016_001_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_nod_02, 0)
+text("最後の最後に会えた他のセカイのカイトさんも\n刺激的な性格で興味深かったよ")
+wait_click()
+
+-- 

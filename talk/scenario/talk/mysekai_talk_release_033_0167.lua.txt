@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_release_033_0167
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_01_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_04l, 0)
+text("この前、ミクちゃん達と、\n『わたし達、グループっていうわけじゃないけど\nすごくバランスとれてるよね』って話をしたの")
+wait_click()
+
+
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_silent_joy_03, 0)
+text("みんなかわいくてかっこいいし、\nステージの上だけじゃなくて、アイディアを考える時にも\nちゃんとフォローしあえるし——")
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_22_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_eye(Characters.MmjRin, EyePresets.smile,0.5)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_cute_joy_01, 0)
+emoticon(Characters.MmjRin,Emoticons.emo_joy)
+text("わたし、ミクちゃん達と一緒にアイドルができて\n本当に楽しいんだ♪")
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_21_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.hohoemi)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_02, 0)
+text("これからもみんなで、\nずーっと仲良く楽しくライブやっていきたいなあ……")
+wait_click()
+
+

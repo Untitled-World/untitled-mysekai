@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_007_0029
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0029_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_adult_tilthead_02l, 0)
+text("夏のドライヤーは地獄よね。\n特にわたしは髪が長いから、お風呂でさっぱりしたのに\nまた汗をかくってこともしょっちゅうだもの")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0029_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_normal_tilthead_05, 0)
+text("そういう時は、髪の短い遥が羨ましいなって思うわ……")
+wait_click()
+
+

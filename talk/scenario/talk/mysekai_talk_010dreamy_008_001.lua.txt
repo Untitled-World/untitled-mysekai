@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_010dreamy_008_001
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_010dreamy_008_001_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_tilthead_02, 0)
+text("私は覚えてないんだけど、ベビーベッドをしぃちゃんと一緒に\n使っていた時期があるみたいなの")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_010dreamy_008_001_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_nod_04, 0)
+text("私としぃちゃんのどっちかがぐずった時、\n隣にもうひとりを寝かせると、すぐに落ち着いたそうよ")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_010dreamy_008_001_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_13, 0)
+emoticon(Characters.Shizuku,Emoticons.emo_kirakira)
+text("ふふ。きっと物心つく前から、仲良し姉妹だったのね")
+wait_click()
+
+-- 
