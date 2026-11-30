@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_008_0088
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0088_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_nod_04, 0)
+text("水筒は私も普段からよく使ってるわ")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0088_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_03, 0)
+text("中身も、日によって違うの。\n昨日はお豆腐と大根で、今日はなめことわかめなのよ")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0088_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_03r)
+text("あ……お茶じゃなくて、お味噌汁を入れてるの")
+wait_click()
+
+

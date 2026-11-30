@@ -1,0 +1,41 @@
+-- シナリオID : mysekai_talk_birthday2026_020_004
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_birthday2026_020_004_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal02)
+change_animation(Characters.Mizuki, Motions.w_cool_notice_01, 0)
+emoticon(Characters.Mizuki, Emoticons.emo_odoroki, 0 , 3 ,false)
+text("ボ、ボク専用のイス？\nそんなすごいものまで用意してくれてたの！？")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_birthday2026_020_004_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_angry, 0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cool_joy_02, 0)
+text("それはもう絶対座らなきゃね！")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_birthday2026_020_004_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_angry)
+change_npc_eye(Characters.Mizuki, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_04l, 0)
+
+change_npc_eye(Characters.Mizuki, EyePresets.smile, 2.5)
+text("座ったらどんな感じなんだろ？\nえへへ、ドキドキしてきた！")
+wait_click()
+
+-- 

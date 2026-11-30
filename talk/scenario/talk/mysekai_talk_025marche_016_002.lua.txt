@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_025marche_016_002
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_025marche_016_002_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+text("こういうアイスクリームワゴンを見ると、\nトルコアイスを思い出すよ")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_025marche_016_002_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02l, 0)
+text("あの独特なパフォーマンスで、\nお客さんに楽しい思い出を作ってもらう……")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_025marche_016_002_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03)
+change_animation(Characters.Rui, Motions.m_normal_nod_02l, 0)
+text("フフ、あれも立派なひとつのショーなのさ")
+wait_click()
+
+-- 

@@ -1,0 +1,62 @@
+-- シナリオID : mysekai_talk_egg_019_002
+
+-- look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_fixture(Characters.Ena)
+look_at_to_npc(838,Characters.Ena, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_egg_019_002_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_03r, 0)
+text("……へえ。くちぱっちもきょうだい、いるんだ")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+fixture_voice("partvoice_12_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_smile)
+change_fixture_timeline(838, "tl_egg2_nod_01")
+text("ふたごの弟だっち！\nとってもかわいいだっち！")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_egg_019_002_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad,0.3)
+change_npc_eye(Characters.Ena, EyePresets.close_angry,4.5)
+change_npc_eye(Characters.Ena, EyePresets.uniq2_ena,6.8)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal03,4.4)
+--change_animation(Characters.Ena, Motions.w_cute_tilthead_03l, 0)
+change_animation(Characters.Ena, Motions.w_adult_nod_01)
+change_animation(Characters.Ena, Motions.w_adult_shakehead_01, 4.8)
+
+text("いいなあ。うちも弟がいるんだけど、\n生意気でぜんっぜん可愛くなくって")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_egg_019_002_04_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_sad)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad_l,0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_adult_tilthead_01, 0)
+text("ひとつ違いじゃなくて、\nもうちょっと歳の差があったら、何か変わるのかな？")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+fixture_voice("partvoice_13_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_normal)
+change_fixture_timeline(838, "tl_egg2_tilthead_03")
+text("うーん。でも、ちょっとやんちゃな\nきょうだいと遊ぶのも楽しそうだっち♪")
+wait_click()
+
+-- 

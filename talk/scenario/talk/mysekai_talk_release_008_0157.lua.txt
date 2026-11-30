@@ -1,0 +1,32 @@
+﻿-- シナリオID : mysekai_talk_release_008_0157
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0157_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_01, 0)
+text("私は単位制のクラスなの。\nお仕事で授業が受けられない時は、\n自分で教科書を見て勉強しなきゃいけないの")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0157_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_01)
+
+change_npc_eye(Characters.Shizuku, EyePresets.smile, 8.5)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile02, 8.5)
+change_animation(Characters.Shizuku, Motions.w_silent_tilthead_02, 8.5)
+
+text("少し大変だけど……愛莉ちゃんが同じクラスだから\n時間が合う時は一緒に勉強しているのよ。\nお互い得意なところを教え合いっこしたりして、とても楽しいわ")
+wait_click()
+
+

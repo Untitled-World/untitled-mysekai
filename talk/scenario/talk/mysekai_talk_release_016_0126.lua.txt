@@ -1,0 +1,32 @@
+﻿-- シナリオID : mysekai_talk_release_016_0126
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0126_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_01, 0)
+text("君はアルコールランプで炎色反応の実験を\nやったことはあるかな？")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0126_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.close_normal, 9.7)
+change_npc_eye(Characters.Rui, EyePresets.uniq1_rui, 10)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile02, 9.7)
+change_animation(Characters.Rui, Motions.m_adult_nod_02r, 0)
+change_animation(Characters.Rui, Motions.m_adult_talk_01, 4.5)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02r, 9.7)
+text("焚火でやると、よりダイナミックな炎色反応を楽しめるんだ。\n緑、青、黄色、そして七色——\nほら、やりたくなってきただろう？")
+wait_click()
+
+

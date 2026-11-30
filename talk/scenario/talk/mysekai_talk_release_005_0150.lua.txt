@@ -1,0 +1,47 @@
+﻿-- シナリオID : mysekai_talk_release_005_0150
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.6)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0150_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_04l, 0)
+change_npc_eye(Characters.Minori, EyePresets.sad_r,5.8)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_01, 5)
+
+text("腕の動きは優しくして、ステップは細かく丁寧に……。\n……うーん、なんか違うなあ")
+wait_click()
+
+
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0150_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_sad)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+text("実はわたし、振り付けを覚えるのは得意なんだけど\n感情や想いをのせるのが、まだまだ苦手で……。\n今も、どうやったら気持ちをのせられるかなって考えてたんだ")
+wait_click()
+
+
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0150_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_joy_01, 0)
+text("……応援してくれるの？　ありがとう！\nよーし、気合いを入れてがんばるね！")
+wait_click()
+
+

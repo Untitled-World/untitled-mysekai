@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_002sport_001_002
+
+look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_002sport_001_002_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_adult_nod_01, 0)
+text("狙ったところにボールを蹴るの、難しいよね")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_002sport_001_002_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal_sad)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_cute_tilthead_03r, 0)
+text("体育でサッカーしたことあるけど、\n思ってたのと違う方に転がっちゃうんだ")
+wait_click()
+
+-- 

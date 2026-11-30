@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_011musichall_017_002
+
+look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_011musichall_017_002_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_joy_13, 0)
+text("マリンバの音、いいよね。\nあたたかくて、優しい感じがあって")
+wait_click()
+
+-- ※汎用モーション無
+
+label("奏")
+voice("talk", "voice_mysekai_talk_011musichall_017_002_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_joy_03, 0)
+text("クラシックでは、よく使われてるけど……\n音だけだと、なんとなく絵本みたいな感じがするんだ")
+wait_click()
+
+-- 

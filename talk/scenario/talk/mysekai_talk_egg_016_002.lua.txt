@@ -1,0 +1,75 @@
+-- シナリオID : mysekai_talk_egg_016_002
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.Rui)
+look_at_to_npc(838,Characters.Rui, 0.5)
+wait_time(0.5, false)
+
+label("くちぱっち")
+fixture_voice("partvoice_01_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_normal)
+change_fixture_timeline(838, "tl_egg2_talk_01")
+change_fixture_timeline(838, "tl_egg2_idle_02",5.0)
+text("みんなにまた会えて嬉しいだっち！\n元気にしてただっち？")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_egg_016_002_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.smile,6.1)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_nod_02l, 0)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02l, 5.2)
+text("ああ、元気だったとも。\n合唱がどうなったか、みんな気にかけていたよ。\nもちろん、僕もね")
+wait_click()
+
+
+
+
+
+-- 
+
+label("くちぱっち")
+change_fixture_character_eye(838, EyePresets.egg2_smile)
+change_fixture_timeline(838, "tl_egg2_nod_02")
+show_fixture_emoticon(838,Emoticons.emo_joy_egg2)
+text("えへへ。合唱はうまくいっただっち！\n先生もいっぱい褒めてくれて、\nほかの班のみんなも、たくさん拍手してくれただっち！")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_egg_016_002_04_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_eye(Characters.Rui, EyePresets.normal,1.8)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_smart_nod_02, 0)
+text("それはよかった。\n特に寧々は気にしていてね")
+
+change_fixture_character_eye(838, EyePresets.egg2_normal,1.0)
+
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_egg_016_002_05_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02l)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 5.2)
+text("別れた後も、『あれも教えればよかった』\n『こう教えたらよかったかも』と\nいろいろ考えていたみたいなんだ")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+fixture_voice("partvoice_10_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_normal)
+change_fixture_timeline(838, "tl_egg2_tilthead_03")
+text("そうなんだっち？　じゃあ、寧々ちゃんに会ったら\nいっぱいありがとうって伝えるだっち！")
+wait_click()
+
+-- 

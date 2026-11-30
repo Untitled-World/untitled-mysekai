@@ -1,0 +1,44 @@
+-- シナリオID : mysekai_talk_birthday2026_042_003
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "voice_mysekai_talk_birthday2026_042_003_01_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_nod_01, 0)
+
+change_npc_eye(Characters.LonLuka, EyePresets.smile,4.2)
+text("こんなにも素敵な時間を過ごせるなんて……\nとっても楽しかったわ")
+wait_click()
+
+-- 
+
+label("ルカ")
+voice("talk", "voice_mysekai_talk_birthday2026_042_003_02_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_02l, 0)
+text("あなたにも、同じように思ってもらえていれば嬉しいわ")
+wait_click()
+
+-- 
+
+label("ルカ")
+voice("talk", "voice_mysekai_talk_birthday2026_042_003_03_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.smile)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_joy_01, 0)
+
+change_npc_eye(Characters.LonLuka, EyePresets.normal,2.8)
+change_animation(Characters.LonLuka, Motions.w_normal_nod_01, 4.8)
+text("今日は本当にありがとう。また遊びに来るから、\nその時も、今日に負けないくらい素敵な１日にしましょうね")
+wait_click()
+
+-- 
+change_npc_eye(Characters.LonLuka, EyePresets.smile)
+change_animation(Characters.LonLuka, Motions.w_cool_shakehand_01, 0)
+hide_talk_window()
+wait_time(3, false)

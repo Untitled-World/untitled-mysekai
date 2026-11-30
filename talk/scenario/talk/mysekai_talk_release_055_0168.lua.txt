@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_055_0168
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_11_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_tilthead_01, 0)
+text("この前、作業しようと思ってステージ裏に行ったら、\n床でルカが寝ていてね")
+wait_click()
+
+
+
+label("KAITO")
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_normal)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_normal_nod_01, 0)
+text("曲がり角を曲がったすぐのところだったから、\n危うく蹴っちゃうところだったんだ")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_31_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile_sad)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_normal_tilthead_01, 0)
+text("気持ちよく眠れてるのはいいことなんだけど……\nできれば、もう少し安全な場所で寝てほしいな")
+wait_click()
+
+

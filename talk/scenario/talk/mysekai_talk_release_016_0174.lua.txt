@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_016_0174
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0174_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_nod_01, 0)
+text("抜けるような青空とは、このことだね")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0174_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_eye(Characters.Rui, EyePresets.normal, 4.1)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+change_animation(Characters.Rui, Motions.m_smart_tilthead_02l, 4.1)
+text("空気も澄んでいて、とても清々しい……。\n少し深呼吸して頭をすっきりさせてから、\n次の構想を練ろうかな")
+wait_click()
+
+

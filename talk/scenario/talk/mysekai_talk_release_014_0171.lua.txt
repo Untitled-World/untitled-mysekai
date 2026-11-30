@@ -1,0 +1,18 @@
+﻿-- シナリオID : mysekai_talk_release_014_0171
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0171_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+emoticon(Characters.Emu, Emoticons.emo_kirakira)
+change_animation(Characters.Emu, Motions.w_cute_joy_01, 0)
+text("あたし、夜のショーも好きなんだ〜！\nいつものキラキラが、もーっとぴかぴかキラキラに見えるから☆")
+wait_click()
+
+

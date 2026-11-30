@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_011musichall_019_001
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_011musichall_019_001_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_01, 0)
+text("打楽器っていろいろあるけど、\n形も音の響きも、結構違うよね")
+wait_click()
+
+-- ※汎用モーション有
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_011musichall_019_001_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,4.8)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04r, 4.8)
+text("ティンパニは——どんな感じの音だっけ？\n……ね、ちょっと叩いてみてもいいかな")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_011musichall_019_001_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.smile)
+change_npc_eye(Characters.Ena, EyePresets.normal,1.8)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_nod_02, 0)
+text("ありがと。\nじゃあ……いくね")
+wait_click()
+
+-- セリフ後、モーション

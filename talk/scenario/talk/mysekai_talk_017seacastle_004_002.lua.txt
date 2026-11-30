@@ -1,0 +1,28 @@
+-- シナリオID : mysekai_talk_017seacastle_004_002
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_017seacastle_004_002_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_adult_nod_02, 0)
+text("このフロアランプ、綺麗だね。\nクラゲがぼんやり光ってて")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_017seacastle_004_002_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,6.0)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad,6.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,6.0)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_02, 0)
+text("光るクラゲって実際にいるんだっけ。\n見てる分には綺麗だろうけど、すごい毒とかありそうだな……")
+wait_click()
+
+-- 

@@ -1,0 +1,19 @@
+﻿-- シナリオID : mysekai_talk_release_029_0081
+
+
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_48_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_eye(Characters.VbsMiku, EyePresets.close_normal,1)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal,1.4)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_cool_nod_01, 0)
+text("へえ、ちょっとした隠れ家みたいで、\nなんかいいね")
+wait_click()
+
+

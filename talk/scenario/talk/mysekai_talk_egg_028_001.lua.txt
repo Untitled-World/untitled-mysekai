@@ -1,0 +1,55 @@
+-- シナリオID : mysekai_talk_egg_028_001
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.MmjMiku)
+look_at_to_npc(837,Characters.MmjMiku, 0.5)
+wait_time(0.5, false)
+
+label("まめっち")
+fixture_voice("partvoice_01_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_nod_01")
+text("あなたがアイドルのミクさんですね！\nぼく、まめっちといいます！")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_47_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_silent_nod_04, 0)
+text("はじめまして、まめっち！\nまめっちもアイドル知ってるんだね")
+wait_click()
+
+-- 
+
+label("まめっち")
+change_fixture_character_eye(837, EyePresets.egg1_smile)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_nod_02")
+text("はい！　アイドルをしているたまともがいるので！\nその子のライブはとてもキラキラしていて、\nいっぱい元気をもらいました")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_03l, 0)
+text("ふふ。その子もとっても素敵なアイドルなんだね！\nよければ、わたしやリンちゃんのステージも見ていく？")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_05_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_sparkling)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile02)
+change_fixture_timeline(837, "tl_egg1_joy_01")
+show_fixture_emoticon(837,Emoticons.emo_kirakira)
+text("いいんですか！？　ぜひよろしくお願いします！")
+wait_click()
+
+-- 

@@ -1,0 +1,63 @@
+﻿-- シナリオID : mysekai_talk_release_099_0069
+
+
+
+
+look_at_body(Characters.Akito, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Akito, 0.6)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_099_0069_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_nod_01, 0)
+text("へえ、いろんなジャンルのCDを持ってんだな")
+wait_click()
+
+
+
+label("レン")
+voice("talk", "partvoice_mysekai_51_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_tilthead_03l, 0)
+text("本当だ！　んー……オレも、好きなのばっかじゃなくて、\nもっといろんなジャンルを聴かなくちゃダメかな")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_099_0069_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_01, 0)
+
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01,1)
+change_animation(Characters.VbsLen, Motions.m_normal_idl_01, 1)
+text("ダメってわけじゃねえけど……。\n違うジャンルの曲を聴くと、\n別の視点を持てるってのはあるかもな")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_099_0069_04_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_sad)
+change_npc_eye(Characters.Akito, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_adult_joy_03, 0)
+text("試しに、ここにあるヤツ借りて聴いてみるか？")
+wait_click()
+
+
+
+label("レン")
+voice("talk", "partvoice_mysekai_09_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_joy_01, 0)
+text("せっかくなら、おすすめがいいな。\nふたりで、おすすめの曲はどれって教えてもらおうよ")
+wait_click()
+
+

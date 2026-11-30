@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_009_0071
+
+
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0071_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_04l, 0)
+text("おもしろい形のテーブルだね。\n足の形がすごく凝ってるっていうか")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0071_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.normal01)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_04r, 0)
+text("でも、足を伸ばしたくなる人は困っちゃうかもしれないね、\nあ、横向きに座れば伸ばせなくはないのかな……")
+wait_click()
+
+

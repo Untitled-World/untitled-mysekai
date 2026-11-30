@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_055_0127
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_48_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_normal_nod_02r, 0)
+text("へえ、ここにいろいろな道具をしまっているんだね")
+wait_click()
+
+
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_adult_nod_02r, 0)
+text("ショーもそうだけど、道具の管理は大事だよ。\nいざという時、必要な時に必要なものがどこにあるのか\nわからないと困ってしまうからね")
+wait_click()
+
+

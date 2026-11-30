@@ -1,0 +1,63 @@
+﻿-- シナリオID : mysekai_talk_release_099_0149
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_099_0149_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+text("ここも、ちょっとずつ賑やかになってきてるね")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_12_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.close_normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.smile01)
+text("……なんだか、わたし達がいるセカイに似てる")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_099_0149_03_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal)
+change_npc_eye(Characters.Kanade, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+text("え？")
+wait_click()
+
+
+
+change_npc_eye(Characters.Kanade, EyePresets.close_normal)
+change_npc_eye(Characters.Kanade, EyePresets.normal,1.0)
+
+
+label("ミク")
+
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.smile01)
+text("最初は、わたしとまふゆだけだったけど……。\n今は、みんながいる")
+wait_click()
+
+
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_099_0149_05_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+text("ミク……")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_099_0149_06_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal)
+change_npc_eye(Characters.Kanade, EyePresets.hohoemi, 0.3)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+text("うん……そうだね")
+wait_click()
+
+

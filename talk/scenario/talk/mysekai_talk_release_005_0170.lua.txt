@@ -1,0 +1,61 @@
+﻿-- シナリオID : mysekai_talk_release_005_0170
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.6)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0170_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_adult_nod_02, 0)
+text("ここはおもしろいね！\nお天気もいろいろ変わるし！")
+wait_click()
+
+
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0170_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal01)
+change_animation(Characters.Minori, Motions.w_adult_tilthead_03l, 0)
+change_npc_eye(Characters.Minori, EyePresets.close_normal,3.2)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad,4.2)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02,4.2)
+
+text("……わたしが一番好きな天気？\nんー、晴れかなあ。\nわたし、でかけたらよく雨になっちゃうし……")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0170_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 0)
+change_npc_eye(Characters.Minori, EyePresets.close_normal,5.5)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal01,5.5)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_01, 5.5)
+text("あ、でも虹が見れることもあるから\n雨も悪いことばっかりじゃないか……。\nうーん、でもキラキラした太陽と青空は元気が出るし……")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0170_04_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_joy_01, 0)
+emoticon(Characters.Minori, Emoticons.emo_kirakira , 0 )
+text("……決まりました！　一番好きなのは晴れ！\nでも、他のお天気もみんな好きです！")
+wait_click()
+
+
+
+

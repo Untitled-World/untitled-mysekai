@@ -1,0 +1,33 @@
+﻿-- シナリオID : mysekai_talk_release_099_0024
+
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_59_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+
+text("穂波、散歩はどうだったかしら？")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_099_0024_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+
+text("思ったより広くて見てまわるの大変でしたけど、\nすごく楽しかったです")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_099_0024_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_eye(Characters.Honami, EyePresets.normal_sad,6.5)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile03)
+
+text("ここに、しばおを連れて来れたら、\nきっと大喜びで走り回るだろうな。\nいいダイエットになりそうなのに、残念です")
+wait_click()
+
+

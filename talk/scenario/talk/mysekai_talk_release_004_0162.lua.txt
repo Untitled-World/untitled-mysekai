@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_004_0162
+
+
+
+look_at_body(Characters.Player, Characters.Shiho, 0.6)
+look_at_body(Characters.Shiho, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0162_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_02, 0)
+text("最近忙しくて、部屋の掃除が後回しになっててさ。\n穂波に掃除のコツを聞いたんだけど……")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0162_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho,EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_normal_nod_03, 0)
+text("『物をなるべく増やさない』とか、\n『隙間時間にさっとハタキをかける』とか……")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0162_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho,EyePresets.normal_sad)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_silent_tilthead_05, 0)
+text("……できてたら、部屋汚れてないでしょ")
+wait_click()
+
+
+

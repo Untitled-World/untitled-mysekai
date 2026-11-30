@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_019_0046
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0046_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_nod_02, 0)
+text("あ……。なんかいい香りがするなって思ったら、\n香水使ってたんだ")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0046_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_silent_joy_03, 0)
+text("……ほんのりとした甘さと、すーっとしたさわやかさがあって、\nあとは、ウッディーな感じもあるかも")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0046_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal02)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_02, 0)
+emoticon(Characters.Ena, Emoticons.emo_sweat , 0,2.7)
+text("ああ、待って！　答え言わないで！\nなんかもうちょっとでわかる気がするから")
+wait_click()
+
+
+

@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_029_0024
+
+
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_14_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_normal_nod_02, 0)
+text("暇な時や、ちょっと休憩したい時には\nこういうベンチが便利だね")
+wait_click()
+
+
+
+label("ミク")
+
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile03)
+change_animation(Characters.VbsMiku, Motions.w_adult_tilthead_03r, 0)
+text("ここに座って、目を閉じて風を感じるだけでも\nリラックスできそうでしょ？")
+wait_click()
+
+

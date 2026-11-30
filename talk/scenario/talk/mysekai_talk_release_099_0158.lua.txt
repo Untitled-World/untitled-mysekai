@@ -1,0 +1,64 @@
+﻿-- シナリオID : mysekai_talk_release_099_0158
+
+look_at_body(Characters.LonMiku, Characters.LonLuka, 0.6)
+look_at_body(Characters.LonLuka, Characters.LonMiku, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_34_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_adult_nod_02, 0)
+text("あった！　これが獅子座じゃない？\nやっと見つけられた")
+wait_click()
+
+
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_21_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_nod_03l, 0)
+text("私達が知っている星座の形とは逆向きだし、\n意外と時間がかかったわね")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_silent_joy_05, 0)
+text("うん。……あ、そうだ。\nこれを使って、星座探し大会とかできるんじゃない？")
+wait_click()
+
+
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.LonLuka, EyePresets.normal_sad,1.5)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile03)
+change_animation(Characters.LonLuka, Motions.w_cool_nod_02, 0)
+text("そうね。でも、きっと穂波が一番になるでしょうね")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal)
+change_npc_eye(Characters.LonMiku, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_normal_nod_02, 0)
+text("大丈夫。穂波は出る方じゃなくて、\n出題と解説をやってもらうから")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.smile)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_normal_tilthead_04, 0)
+text("大好きな星のこと、たくさん話してもらおうよ")
+wait_click()
+
+

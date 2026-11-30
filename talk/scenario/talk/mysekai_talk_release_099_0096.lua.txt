@@ -1,0 +1,47 @@
+﻿-- シナリオID : mysekai_talk_release_099_0096
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_099_0096_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+text("メイコさんって、どういう時に新メニュー思いつくんすか？")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_41_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.normal01)
+text("だいたいは季節について考える時かしら。\n旬の食べ物とか、クリスマスみたいなイベント事もあるし")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_21_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+text("あとは、挑戦してみたいレシピを見つけた時ね")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_099_0096_04_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01,2.0)
+text("挑戦か……。あんなにいろいろ料理できるメイコさんでも、\nそういう時があるんすね")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_44_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+text("ええ。料理に関しては、まだまだだもの。\nこれからも、どんどん新しいレシピに挑戦していきたいわ")
+wait_click()
+
+

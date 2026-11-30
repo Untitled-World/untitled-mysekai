@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_033_0149
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_41_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile03)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_04l, 0)
+text("遥ちゃんに、きれいなポーズをとる方法を聞いたら、\n体幹を鍛えるといいよって言われて……")
+wait_click()
+
+
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.normal_sad)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile03)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_01, 0)
+text("教えてもらった『腹筋100回、プランク３分５セット』を\nがんばってみたんだけど……")
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_31_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.trouble)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.hawawa)
+emoticon(Characters.MmjRin, Emoticons.emo_sweat, 0,2.7)
+change_animation(Characters.MmjRin, Motions.w_cute_sad_01, 0)
+text("ううっ……\n息するだけで、おなかがズキズキするよ……")
+wait_click()
+

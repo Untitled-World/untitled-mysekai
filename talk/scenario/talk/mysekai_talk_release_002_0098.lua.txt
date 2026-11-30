@@ -1,0 +1,33 @@
+-- シナリオID : mysekai_talk_release_002_0098
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0098_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_joy_01, 0)
+text("このきつね、かわいいね！\n神様の使いなんだっけ？")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0098_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_eye(Characters.Saki, EyePresets.close_normal,6.0)
+change_npc_eye(Characters.Saki, EyePresets.normal_l,6.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Saki, LipSyncPresets.normal01,6.0)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_01, 6.0)
+text("あ、犬や猫も神様の使いって言われることあるよね。\nじゃあ、ペンギンやクジラは？\nあと、ウサギとかハムスターとかカバとか、えっと、えっと……")
+wait_click()
+
+

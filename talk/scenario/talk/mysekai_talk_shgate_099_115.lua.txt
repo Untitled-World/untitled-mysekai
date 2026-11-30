@@ -1,0 +1,57 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_115
+
+-- look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Mafuyu, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Ena, 0.5)
+wait_time(0.5,false)
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_115_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_sad, 0)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01,0)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_01, 0)
+text("ねえ、私達以外の人とも会うようになっちゃったけど、\nまふゆは大丈夫なの？")
+wait_click()
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_shgate_099_115_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal, 0)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01,0)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_04, 0)
+text("……それ、他の人にも聞かれた")
+wait_click()
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_115_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Ena, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,3.3)
+change_animation(Characters.Ena, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04r, 3.3)
+text("……じゃあ、話変える。\n数学でつまづいてるとこあるんだけど、教えてくれない？")
+wait_click()
+-- ※お泊りイベにて
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_shgate_099_115_04_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal, 0)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01,0)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_07, 0)
+text("私には教えてほしくないんじゃないの")
+wait_click()
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_115_05_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_angry, 0)
+change_npc_eye(Characters.Ena, EyePresets.uniq2_ena, 0.2)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01,0)
+change_animation(Characters.Ena, Motions.w_normal_tilthead_05, 0)
+change_animation(Characters.Ena, Motions.w_normal_nod_03, 4.8)
+text("は？　ちょっと、そんな昔の話まだ覚えてるの！？\nていうか気を遣ってるんだから、合わせなさいよ！")
+wait_click()

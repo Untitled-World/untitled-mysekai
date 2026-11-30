@@ -1,0 +1,27 @@
+-- シナリオID : mysekai_talk_019romantic_008_002
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_019romantic_008_002_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal)
+change_npc_eye(Characters.Shizuku, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.normal02)
+change_animation(Characters.Shizuku, Motions.w_adult_notice_01, 0, 0.8)
+emoticon(Characters.Shizuku, Emoticons.emo_talk, 0 , 3 ,false)
+text("まあ！　このお馬さん、ちっとも動かないし\nずいぶんおとなしい子だと思っていたけど、像だったのね")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_019romantic_008_002_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_cute_tilthead_03r, 0)
+text("ふふ。遠くから見た時は全然気がつかなかったわ")
+wait_click()
+
+-- 

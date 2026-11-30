@@ -1,0 +1,56 @@
+-- シナリオID : mysekai_talk_halloween2025_099_002
+
+-- look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Shiho, 0.7)
+look_at_body(Characters.Shiho, Characters.LonLuka, 0.5)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_11_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_cute_tilthead_04r, 0)
+text("そういえば、志歩達はハロウィン用のお菓子、\n用意してあるの？")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_halloween2025_099_002_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_tilthead_05, 0)
+text("まあ、一応。\nどうせ咲希がイタズラしようとすると思うので")
+wait_click()
+
+-- 
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_nod_02, 0)
+text("そういえば、咲希が楽しそうに\nリンと内緒話をしているのを見かけたわね")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_halloween2025_099_002_04_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_nod_02, 0)
+text("あ、そのふたりが話してるの私も見ました。\nあれ、絶対イタズラの相談ですよ")
+wait_click()
+
+-- 
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_22_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.smile)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_silent_fun_02, 0)
+text("やっぱりそうなのね。\n気になるし、わざとお菓子を渡さないで\nふたりにイタズラされてみようかしら？")
+wait_click()
+
+-- 

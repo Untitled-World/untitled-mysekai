@@ -1,0 +1,62 @@
+-- シナリオID : mysekai_talk_egg_018_002
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.Mafuyu)
+look_at_to_npc(838,Characters.Mafuyu, 0.5)
+wait_time(0.5, false)
+
+label("くちぱっち")
+fixture_voice("partvoice_10_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_normal)
+change_fixture_timeline(838, "tl_egg2_talk_01")
+change_fixture_timeline(838, "tl_egg2_idle_02",5.0)
+text("……あ、もしかしてまふゆちゃんだっち？\n瑞希ちゃんと絵名ちゃんからいろいろ聞いてるだっち！")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+change_fixture_character_eye(838, EyePresets.egg2_normal)
+change_fixture_timeline(838, "tl_egg2_nod_01")
+text("えっと『頭良いいし、歌詞いっつもセンスいいよね』とか、\n『いいけど、平然とやられるからむかつく』とか\nいろいろ教えてくれただっち！")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_egg_018_002_03_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_03, 0)
+text("……それ、私には言わないほうがいい話だと思うよ")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+--fixture_voice("test01", 838)
+change_fixture_character_eye(838, EyePresets.egg2_normal)
+change_fixture_timeline(838, "tl_egg2_tilthead_03")
+show_fixture_emoticon(838,Emoticons.emo_hatena_egg2,0,1.5)
+text("へ？　ふたりともまふゆちゃんのことを\nいっぱい褒めてるのにだっち？")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_egg_018_002_05_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_05, 0)
+text("瑞希はともかく、絵名は嫌がると思う")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+change_fixture_character_eye(838, EyePresets.egg2_normal)
+change_fixture_timeline(838, "tl_egg2_tilthead_02")
+text("そうなんだっち？\n友達の話をしてるだけなのに、不思議だっち")
+wait_click()
+
+-- 

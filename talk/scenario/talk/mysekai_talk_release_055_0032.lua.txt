@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_055_0032
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_26_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal01)
+change_animation(Characters.WnsKAITO, Motions.m_smart_tilthead_01, 0)
+text("……砂場って、トンネルを作る以外に\nどうやって遊んだらいいんだろう？")
+wait_click()
+
+
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_normal)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_happy_tilthead_01, 0)
+text("実は、ミクに砂場で一緒に遊びたいって誘われたんだけど、\nどうしたら楽しんでもらえるのかわからなくて……")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_02_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_sad)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal,0.3)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_joy_01, 0)
+text("もしいい遊び方を知っていたら、教えてほしいな")
+wait_click()
+
+

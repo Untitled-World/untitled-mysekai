@@ -1,0 +1,51 @@
+﻿-- シナリオID : mysekai_talk_release_015_0161
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.6)
+look_at_body(Characters.Nene, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0161_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_cute_tilthead_04r, 0)
+text("司？　最初に会った時は、とにかくうるさいって思ったな。\nまあ、今でもうるさいのは相変わらずだけどね")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0161_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_sad)
+change_npc_eye(Characters.Nene, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_nod_02, 0)
+text("でも今はそれだけじゃなくて……司が役者として\n成長してる姿を見てると、自分も負けられないなって思うんだよね")
+wait_click()
+
+
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0161_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03l, 0)
+
+change_npc_eye(Characters.Nene, EyePresets.close_normal, 3.6)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad, 3.9)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile03, 3.6)
+
+change_npc_eye(Characters.Nene, EyePresets.close_normal, 8.3)
+change_npc_eye(Characters.Nene, EyePresets.normal, 9.3)
+change_animation(Characters.Nene, Motions.w_silent_joy_05, 9.3)
+text("え、ライバル……？\nなんかそう言うとちょっと恥ずかしい気もするけど……\nでも……うん。そうかもね")
+wait_click()
+
+
+

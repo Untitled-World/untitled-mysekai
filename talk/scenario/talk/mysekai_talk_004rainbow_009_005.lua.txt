@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_004rainbow_009_005
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_004rainbow_009_005_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_nod_02, 0)
+text("絵の具を見てて思い出したんだけど、ビビッドストリートには\n色の名前がついてるライブハウスがいっぱいあるの")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_004rainbow_009_005_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_04r, 0)
+text("REDやUltramarine、Crawl Green——")
+wait_click()
+
+-- RED：レッド
+--Ultramarine：ウルトラマリン
+--Crawl Green
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_004rainbow_009_005_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_nod_01, 0)
+text("レッドは赤だし、\nウルトラマリンもそういう名前の青色があるよね。\nこの棚にもあるかな？")
+wait_click()
+
+-- 

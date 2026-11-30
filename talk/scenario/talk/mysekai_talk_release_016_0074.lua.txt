@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_016_0074
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0074_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_01, 0)
+text("クレーンゲームの遊びかたには、性格が表れそうだね")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0074_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02r, 0)
+text("たとえば、司くんやえむくんは\n常に人形のど真ん中をつかもうとしそうだし、\n寧々は、テクニックで景品を落とそうとするだろう")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0074_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_eye(Characters.Rui, EyePresets.surprise,0.2)
+change_npc_eye(Characters.Rui, EyePresets.close_normal,1.5)
+change_npc_eye(Characters.Rui, EyePresets.hohoemi,6)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03,1.5)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02r, 0)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 6)
+text("僕？　僕はそうだな……\nまずは、アームを改造するところから始めるだろうね")
+wait_click()
+
+

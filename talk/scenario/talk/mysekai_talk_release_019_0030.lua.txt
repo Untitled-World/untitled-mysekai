@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_019_0030
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0030_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_adult_tilthead_02l, 0)
+text("順調だったのになかったことにされたり、振出しに戻ることを\nちゃぶ台返しって言ったりするけど……")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0030_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_adult_tilthead_02r, 0)
+emoticon(Characters.Ena, Emoticons.emo_hatena , 0 ,1.5)
+text("アニメか何かが元ネタなんだっけ？\n瑞希に聞いたらわかるかな")
+wait_click()
+
+
+

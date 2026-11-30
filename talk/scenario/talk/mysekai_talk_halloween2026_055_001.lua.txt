@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_halloween2026_055_001
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_51_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_normal_nod_01, 0)
+text("なんだか怪しげな感じがするアーチだね")
+wait_click()
+
+-- 
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_joy_01, 0)
+text("このアーチの奥にたたずむのは、一軒の古いお屋敷。\n誰も住んでいないのに、窓に人影が映るという噂が——")
+wait_click()
+
+-- 
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_50_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_normal)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_tilthead_02r, 0)
+text("……って、君はこういうお話は大丈夫だったかな？\n怖がらせてしまっていたらごめんね")
+wait_click()
+
+-- 

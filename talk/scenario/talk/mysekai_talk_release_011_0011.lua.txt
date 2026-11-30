@@ -1,0 +1,17 @@
+﻿-- シナリオID : mysekai_talk_release_011_0011
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0011_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_fun_01, 0)
+text("広くて使いやすそうだが……。\nここまでシンプルだと、レイアウトの腕の見せ所だな")
+wait_click()
+
+

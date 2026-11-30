@@ -1,0 +1,51 @@
+-- シナリオID : mysekai_talk_019romantic_099_002
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_019romantic_099_002_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+text("ここにいると、なんだかお嬢様になったような気分ですね！")
+wait_click()
+
+-- 
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_21_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.smile)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+text("ふふ、そうね。\nあとは、紅茶とケーキがあれば完璧かしら？")
+wait_click()
+
+-- 
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+text("でも咲希は、おやつならポリポリチップスがいいんじゃない？")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_019romantic_099_002_04_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+
+change_npc_eye(Characters.Saki, EyePresets.normal,2.9)
+
+change_npc_eye(Characters.Saki, EyePresets.close_normal,5.6)
+
+text("えへへ、当たりです！　だけど、今日はせっかくなので\nお上品にお紅茶とおケーキをいただきます♪")
+wait_click()
+
+-- 
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_21_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.smile)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+text("あら、お可愛いこと")
+wait_click()
+
+-- 咲希に乗っかって

@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_tutorial_003_003
+
+
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_tutorial_003_003_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal)
+change_npc_eye(Characters.Honami, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile03)
+change_animation(Characters.Honami, Motions.w_adult_nod_03l, 0)
+text("やっぱり、星を見るのって楽しいな。\n特に、みんなと見る星はすごく綺麗で……")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_tutorial_003_003_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_cute_tilthead_03l, 0)
+text("ふふ。あなたにも\n楽しんでもらえたみたいでよかった")
+wait_click()
+
+

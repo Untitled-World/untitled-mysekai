@@ -1,0 +1,53 @@
+-- シナリオID : mysekai_talk_019romantic_099_009
+
+-- look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+look_at_body(Characters.WnsMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_019romantic_099_009_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile03)
+text("こうやって、のんびり静かに過ごすの\nすごく落ち着くな")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "voice_mysekai_talk_019romantic_099_009_02_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.trouble)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.normal04)
+emoticon(Characters.WnsMiku,Emoticons.emo_sweat,0,2.7)
+text("……！\n………………")
+wait_click()
+
+-- はっ、2行目・目バッテン＞＜
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_019romantic_099_009_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+emoticon(Characters.Nene,Emoticons.emo_hatena,0,1.5)
+text("……ミク？\nもしかして、わたしのためにしゃべるの我慢してる？")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_019romantic_099_009_04_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.smile)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+text("ふふっ、ごめん。\n普通にしゃべってくれていいよ")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_32_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal_sad)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01)
+text("……ほんと？　よかったぁ～。\nミク、静かにするには息止めないと無理だから\nどうしようかと思っちゃった☆")
+wait_click()
+
+-- 

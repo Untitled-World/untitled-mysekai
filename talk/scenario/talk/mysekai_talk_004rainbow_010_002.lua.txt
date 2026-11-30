@@ -1,0 +1,15 @@
+-- シナリオID : mysekai_talk_004rainbow_010_002
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_004rainbow_010_002_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_adult_nod_01, 0)
+text("へえ。この扉に描いてあるの、花だよね？\nこういう感じのデザインも可愛いな")
+wait_click()
+
+-- 

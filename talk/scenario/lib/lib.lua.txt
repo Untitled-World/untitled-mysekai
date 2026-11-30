@@ -1,0 +1,211 @@
+require 'xlua.util'
+local command = CS.Sekai.Mysekai.Talk.MySekaiTalkEngine
+local animation_blend_time = 0.5
+
+function text(content, ...)
+    command.Text(content, isWait)
+end
+
+function wait_click()
+    coroutine.yield(command.WaitClick())
+end
+
+function log(str)
+    CS.UnityEngine.Debug.Log(str)
+end
+
+function change_animation(label, anim_name, delay, animation_speed, play_end_motion, animationBlendTime, motionType)
+    -- モーションタイプが指定されているときは、単体モーション再生
+    if(motionType ~= nil)then
+        change_animation_with_suffix(label, anim_name, delay, animation_speed, play_end_motion, animationBlendTime, motionType)
+        return
+    end
+
+    if(play_end_motion == nil) then
+        play_end_motion = false
+    end
+    if(animationBlendTime == nil) then
+        animationBlendTime = animation_blend_time
+    end
+    if(animation_speed == nil) then
+        animation_speed = 1
+    end
+    command.ChangeAnimation(label, anim_name, delay, animation_speed, play_end_motion, animationBlendTime)
+end
+
+-- サフィックスを指定してモーション再生
+function change_animation_with_suffix(label, anim_name, delay, animation_speed, play_end_motion, animation_blend_time, motionType)
+        command.ChangeAnimationWithSuffixAsync(label, anim_name, delay, animation_speed, play_end_motion, animation_blend_time, motionType)
+end
+
+function label(str)
+    command.Label(str)
+end
+
+function wait_look_at_body(label, target_label, time)
+    coroutine.yield(command.WaitLookAtBody(label, target_label, time))
+end
+
+function look_at_body(label, target_label, time)
+    command.LookAtBody(label, target_label, time)
+end
+
+function effect(label, effect_label)
+    command.Effect(label, effect_label)
+end
+
+function wait_rotate(label, value, time)
+    coroutine.yield(command.WaitRotate(label, value, time))
+end
+
+function wait_time(time, enable_skip_click)
+    if(enable_skip_click == nil) then
+        enable_skip_click = true
+    end
+    coroutine.yield(command.WaitTime(time, enable_skip_click))
+end
+
+function alone_wait_time(label, time)
+    coroutine.yield(command.WaitTime(label, time))
+end
+
+function rotate(label, value, time)
+    command.Rotate(label, value, time)
+end
+
+function voice(assetName, unitName, character_id)
+    command.PlayVoice(assetName, unitName, character_id)
+end
+
+function se(label)
+    command.PlaySe(label)
+end
+
+function bgm(label)
+    command.PlayBgm(label)
+end
+
+function change_npc_eye(label, index, time)
+    command.ChangeNPCEye(label, index, time)
+end
+
+function change_npc_mouth(label, index, time)
+    command.ChangeNPCMouth(label, index, time)
+end
+
+function emoticon(label, name, time, showing_time, not_play_se)
+    command.ShowEmoticon(label, name, time, not_play_se)
+    
+    if(showing_time ~= nil) then
+        hide_emoticon(label, time + showing_time)
+    end
+end
+
+function hide_emoticon(label, time)
+    command.HideEmoticon(label, time)
+end
+
+function show_talk_window()
+    command.ShowTalkWindow()
+end
+
+function hide_talk_window()
+    command.HideTalkWindow()
+end
+
+function play_animation(label, animationName, delay, animation_speed, animationBlendTime)
+    -- アニメーションスピードの指定がなかったら1に
+    if(animation_speed == nil) then
+        animation_speed = 1
+    end
+    -- アニメーションブレンドのデフォルト値
+    if(animationBlendTime == nil) then
+        animationBlendTime = animation_blend_time
+    end
+    command.PlayAnimation(label, animationName, delay, animation_speed, animationBlendTime)
+end
+
+-- 対象の家具のギミックを再生する
+function play_fixture_gimmick(gimmickName)
+    command.PlayFixtureGimmick(gimmickName)
+end
+
+-- 対象の家具のギミックを停止する
+function stop_fixture_gimmick(gimmickName, delay)
+    command.StopFixtureGimmick(gimmickName, delay)
+end
+
+-- 家具の方を指定された秒数向く
+function look_at_fixture(characterUnitId, time)
+    command.LookAtFixture(characterUnitId, time)
+end
+
+-- 非同期で家具の方を指定された秒数向く
+function wait_look_at_fixture(characterUnitId, time)
+    coroutine.yield(command.WaitLookAtoFixture(characterUnitId, time))
+end
+
+-- 指定したエフェクトを家具の中から検索して再生する
+function show_fixture_effect(label)
+    command.ShowFixtureEffect(label, 0)
+end
+
+-- 指定したエフェクトを家具の中から検索して再生する
+function hide_fixture_effect(label)
+    command.HideFixtureEffect(label, 0)
+end
+
+-- オートモード時は一定の時間を確定で待ち、通常時はタップスキップ可能
+function wait_time_on_auto_mode(time)
+    coroutine.yield(command.WaitTimeOnAutoMode(time))
+end
+
+-- 家具のtimelineを変更する
+function change_fixture_timeline(fixtureId,textureName, time)
+    command.ChangeFixtureTimeline(fixtureId,textureName, time)
+end
+
+-- 家具のキャラクターの目を変更する
+function change_fixture_character_eye(fixtureId,textureName, time)
+    command.ChangeFixtureCharacterEye(fixtureId,textureName, time)
+end
+
+-- 家具のキャラクターの口を変更する
+function change_fixture_character_mouth(fixtureId,textureName, time)
+    command.ChangeFixtureCharacterMouth(fixtureId,textureName, time)
+end
+
+-- 家具にエモティコンを表示
+function show_fixture_emoticon(fixtureId,emoticonName, delay, showingTime, noPlaySe)
+    command.ShowFixtureEmoticon(fixtureId,emoticonName, delay, noPlaySe)
+    
+    if(showingTime ~= nil) then
+        hide_fixture_emoticon(fixtureId, delay + showingTime)
+    end
+end
+
+-- 家具エモティコンを非表示
+function hide_fixture_emoticon(fixtureId, time)
+    command.HideFixtureEmoticon(fixtureId, time)
+end
+
+-- 家具キャラのボイスを再生
+function fixture_voice(cueName, fixtureId)
+    command.PlayFixtureVoice(cueName, fixtureId)
+end
+
+-- 家具をプレイヤーの方に向かせる
+function look_at_to_player(fixtureId, time)
+    command.LookAtToPlayer(fixtureId, time)
+end
+
+-- 家具をNPCの方に向かせる
+function look_at_to_npc(fixtureId, unitId, time)
+    command.LookAtToNpc(fixtureId, unitId, time)
+end
+
+-- 家具の向きをリセットする
+function reset_direction(fixtureId, time)
+    command.ResetDirection(fixtureId, time)
+end
+

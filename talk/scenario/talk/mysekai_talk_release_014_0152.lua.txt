@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_014_0152
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0152_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_adult_nod_02, 0)
+text("司くんと寧々ちゃんと類くんは、同じ学校なんだよ！")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0152_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_normal)
+change_npc_eye(Characters.Emu, EyePresets.normal_sad,0.3)
+change_npc_eye(Characters.Emu, EyePresets.close_sad,3.8)
+change_npc_eye(Characters.Emu, EyePresets.normal,4.1)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_04l, 0)
+text("みんなと違う学校なのは、ちょっとだけ寂しいけど……\n放課後にみんなの学校にお迎えに行くのは、\n楽しいから好きなんだ〜☆")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0152_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile_sad)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_happy_tilthead_01, 0)
+text("司くんとか寧々ちゃんには、\n先生に見つかったらどうするのって怒られちゃうんだけどね")
+wait_click()
+
+

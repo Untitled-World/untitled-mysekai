@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_003_0179
+
+
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0179_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_nod_01, 0)
+text("雪を踏みしめた時のきゅっきゅって音、\nなんだか楽しい気持ちになれるよね")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0179_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_joy_04, 0)
+text("だから雪の日は、まだ誰も歩いていないところを\n歩いちゃうの")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0179_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile03)
+change_animation(Characters.Honami, Motions.w_adult_joy_01, 0)
+text("ふふっ、あなたも同じ？\nそれじゃ一緒に、まだ歩いていない道を散歩してみない？")
+wait_click()
+
+

@@ -1,0 +1,46 @@
+﻿-- シナリオID : mysekai_talk_release_099_0150
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_099_0150_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+text("……ミク、楽しそうだね")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_22_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.smile01)
+text("うん……。\nこのセカイ、見たことのない景色ばかりだし……。\n知らなかったものもたくさんあるから")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_099_0150_03_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+text("そう……")
+wait_click()
+
+
+
+label("ミク")
+
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.smile01)
+text("……そうだ。まふゆに見せたい場所があって……。\n後で、一緒に来てくれる？")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_099_0150_05_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+text("わかった")
+wait_click()
+
+

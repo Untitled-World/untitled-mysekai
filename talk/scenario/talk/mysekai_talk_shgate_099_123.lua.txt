@@ -1,0 +1,66 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_123
+
+-- look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_123_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal, 0)
+change_npc_eye(Characters.Rui, EyePresets.close_normal, 3)
+change_npc_eye(Characters.Rui, EyePresets.normal, 3.3)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02l, 0)
+change_animation(Characters.Rui, Motions.m_normal_nod_02l, 2)
+text("おや、君か。\n……ふむ。僕達が話していたのが珍しかったのかな？")
+wait_click()
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_123_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile, 0)
+change_npc_eye(Characters.Minori, EyePresets.normal, 3.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01,0)
+change_animation(Characters.Minori, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_04l, 3.3)
+text("学校は違うけど、いろいろお世話になってるんだ！\n今はね、前に神代さんが見せてくれたロボットの\nわんちゃんのこと聞いてたの")
+change_npc_eye(Characters.Rui, EyePresets.normal, 1.5)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,1.5)
+change_animation(Characters.Rui, Motions.m_normal_idl_01, 1.5)
+wait_click()
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_123_03_005", Characters.Minori)
+look_at_body(Characters.Minori, Characters.Rui, 0.5)
+change_npc_eye(Characters.Minori, EyePresets.normal, 0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01,0)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_04r, 0)
+text("それで、あの子は元気にしてますか？")
+wait_time_on_auto_mode(1)
+look_at_body(Characters.Rui, Characters.Minori, 0.5)
+wait_click()
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_123_04_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal, 0)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+text("ああ。母親が気に入ったみたいだから、\n最近は僕のガレージじゃなくて家の方にいることが多いよ")
+wait_click()
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_123_05_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile, 0)
+change_npc_eye(Characters.Minori, EyePresets.normal, 1.8)
+change_npc_eye(Characters.Minori, EyePresets.smile, 4.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01,0)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+change_animation(Characters.Minori, Motions.w_cute_joy_01, 3.8)
+text("そうなんですね！　よかったら、また会わせてください。\nわたしも、サモちゃんを連れて行きます！")
+wait_click()

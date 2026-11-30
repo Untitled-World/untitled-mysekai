@@ -1,0 +1,43 @@
+-- シナリオID : mysekai_talk_wlidol02_008_001
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_wlidol02_008_001_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_01, 0)
+text("最近ちょっと変わった夢を見たの。\n私は“完璧な自分”を演じたまま、モデルの道に進んでて……")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_wlidol02_008_001_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_sad)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_cute_tilthead_03r, 0)
+
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 4.2)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_01, 4.2)
+text("少し、息苦しい夢だったけど……\nおかげで、今の私をもっと大切にしようと思ったわ")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_wlidol02_008_001_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_01, 0)
+
+change_npc_eye(Characters.Shizuku, EyePresets.normal,4.7)
+
+change_npc_eye(Characters.Shizuku, EyePresets.smile,7.4)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_02, 7.4)
+text("ありのままの私でも届けられるものがある——\nそう信じさせてくれたみんなには、\n感謝してもしきれないわね")
+wait_click()
+
+-- 

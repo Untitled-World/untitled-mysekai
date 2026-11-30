@@ -1,0 +1,34 @@
+-- シナリオID : mysekai_talk_003thunder_055_001
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_48_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_nod_02r, 0)
+text("立派な太鼓だね。\nショーで使ったら、見栄えもいいだろうな")
+wait_click()
+
+-- 
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_tilthead_02r, 0)
+text("試しに叩いてみてもいいかい？")
+wait_click()
+
+-- 
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_15_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_smart_nod_01, 0)
+text("ありがとう！　あ、演奏はあまり自信がないから、\nそんなに期待しないでおいてもらえると助かるよ")
+wait_click()
+
+-- 

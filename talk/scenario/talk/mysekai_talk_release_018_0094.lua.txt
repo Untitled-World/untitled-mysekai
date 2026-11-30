@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_release_018_0094
+
+look_at_body(Characters.Player, Characters.Mafuyu, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0094_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_06, 0)
+text("……この池って、深さはどれくらいなの？")
+wait_click()
+
+-- 豆腐：首傾げ（どうして？）
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0094_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_05, 0)
+text("奏やミクが落ちたら困ると思って")
+wait_click()
+
+-- 豆腐：！？
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0094_03_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_joy_06, 0)
+text("……でも、そんなに深くはなさそう。\nこれなら落ちても大丈夫だね")
+wait_click()
+
+-- 

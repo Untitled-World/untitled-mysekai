@@ -1,0 +1,24 @@
+-- シナリオID : mysekai_talk_halloween2026_042_001
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_37_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_01, 0)
+text("なんだか怪しげな雰囲気の門ね。\nボロボロの洋館が奥にあって、中に入った人は……")
+wait_click()
+
+-- 
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.smile)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_silent_fun_01, 0)
+text("ふふ、そういうお話がいろいろ作れてしまいそうね")
+wait_click()
+
+-- 

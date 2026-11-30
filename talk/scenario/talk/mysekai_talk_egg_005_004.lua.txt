@@ -1,0 +1,73 @@
+-- シナリオID : mysekai_talk_egg_005_004
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.Minori)
+look_at_to_npc(840,Characters.Minori, 0.5)
+
+change_fixture_timeline(840, "tl_egg4_idle_02")
+
+wait_time(0.5, false)
+
+label("めめっち")
+fixture_voice("partvoice_10_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_normal)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_talk_01")
+change_fixture_timeline(840, "tl_egg4_idle_02",5.0)
+text("あなたがみのりちゃんね。\nアイドルって聞いたわよ")
+wait_click()
+
+-- 
+
+label("めめっち")
+change_fixture_character_eye(840, EyePresets.egg4_normal_angry)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_angry_01")
+text("だったら、もちろんしてるわよね？")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_egg_005_004_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_04r, 0)
+emoticon(Characters.Minori,Emoticons.emo_hatena,0,1.7)
+text("してるって、何を？\nもしかして、筋トレとかボイトレとか——")
+wait_click()
+
+-- 
+
+label("めめっち")
+fixture_voice("partvoice_08_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_smile_angry)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_nod_02")
+text("当然、ヘアケアよ！\n綺麗であろうとするのも、アイドルの仕事みたいなものでしょ？")
+wait_click()
+
+-- 
+
+label("めめっち")
+change_fixture_character_eye(840, EyePresets.egg4_smile)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_tilthead_04")
+show_fixture_emoticon(840,Emoticons.emo_happy)
+text("だから、あたしが知らないケアの仕方とか\n聞けたらいいなって思って")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_egg_005_004_06_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_eye(Characters.Minori, EyePresets.close_normal,2.0)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad_r,2.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02)
+change_animation(Characters.Minori, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_01, 2.0)
+text("な、なるほど……。\nヘアケアはしてるけど、特別なこと何かしてたっけ？")
+wait_click()
+
+-- 

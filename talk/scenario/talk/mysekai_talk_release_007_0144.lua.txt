@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_007_0144
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.6)
+look_at_body(Characters.Airi, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0144_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_03r, 0)
+text("いろいろがんばってるわね")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0144_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cool_tilthead_01, 0)
+text("すごいけど、ちゃんと休みは取ってる？\nうちのグループにもストイックな子がいるから、\nちょっと気になっちゃって……")
+wait_click()
+
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0144_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_silent_joy_04, 0)
+text("……そう、よかった！\nどんなにタフな人でも休みは必要だものね")
+wait_click()
+
+

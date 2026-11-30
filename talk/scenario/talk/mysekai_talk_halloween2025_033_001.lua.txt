@@ -1,0 +1,34 @@
+-- シナリオID : mysekai_talk_halloween2025_033_001
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_37_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_04l, 0)
+
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal,3)
+change_npc_eye(Characters.MmjRin, EyePresets.normal_r, 3.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.normal01,3)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_01, 3)
+text("ハロウィン用のお菓子、いっぱいあるね！\nっていうことは、これが全部なくならないと\nイタズラできないんだ……")
+wait_click()
+
+-- 
+
+label("リン")
+voice("talk", "voice_mysekai_talk_halloween2025_033_001_02_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.close_sad)
+change_npc_eye(Characters.MmjRin, EyePresets.normal_sad,1.5)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_shakehead_01, 0)
+
+change_npc_eye(Characters.MmjRin, EyePresets.smile,3)
+change_animation(Characters.MmjRin, Motions.w_cute_nod_01, 3)
+text("あ、なんでもないよ！\nじゃあ、お菓子がなくなる頃に……じゃなくて、\nまた後で遊びに来るね♪")
+wait_click()
+
+-- 

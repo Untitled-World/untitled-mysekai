@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_012_0155
+
+
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0155_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_tilthead_02l, 0)
+text("俺達のチームは俺も含め４人いるんだが、\nそれぞれ性格も考えかたもまったく違う")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0155_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_sad_01, 0)
+text("だが歌は、\n全員が胸を張って誇れるものとして共通している")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0155_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile03)
+change_animation(Characters.Toya, Motions.m_adult_nod_02l, 0)
+text("俺と彰人、小豆沢と白石が出会えたのも、\n俺達がチームを組むことになったのも、歌のおかげなんだ")
+wait_click()
+
+

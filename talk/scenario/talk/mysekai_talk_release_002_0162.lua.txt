@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_002_0162
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.6)
+look_at_body(Characters.Saki, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0162_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal_sad)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile03)
+change_animation(Characters.Saki, Motions.w_silent_tilthead_04, 0)
+text("今、次のライブで演奏する曲を作ってるんだけど、\nちょっとうまくいかなくて……")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0162_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal_angry)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_happy_nod_01, 0)
+text("……でも、気晴らしにここにきたら、\nちょっとヒントがもらえた気がする！")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0162_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal_angry)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+emoticon(Characters.Saki, Emoticons.emo_meramera,0,3)
+change_animation(Characters.Saki, Motions.w_normal_joy_02, 0)
+text("なんだか力がわいてきたよ！\n今ならいい曲作れるかも……！")
+wait_click()
+
+
+

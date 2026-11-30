@@ -1,0 +1,31 @@
+﻿-- シナリオID : mysekai_talk_release_001_0048
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.6)
+look_at_body(Characters.Ichika, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0048_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.surprise,0.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal02)
+emoticon(Characters.Ichika, Emoticons.emo_talk,0,1.5)
+change_animation(Characters.Ichika, Motions.w_adult_surprise_01, 0)
+text("わ、昔の電話だ……！")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0048_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03r, 0)
+text("……ちょっと、触ってみてもいい？\nでも、あんまり触ると、どこかにかかっちゃうかな……")
+wait_click()
+
+
+

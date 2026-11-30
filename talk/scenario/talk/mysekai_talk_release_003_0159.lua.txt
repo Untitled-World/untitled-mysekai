@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_003_0159
+
+
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0159_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_nod_04, 0)
+text("今日、スタジオで新曲の練習があったんだけど、\n一歌ちゃんのギター、すごく上達してたんだ")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0159_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01)
+change_animation(Characters.Honami, Motions.w_adult_nod_01, 0)
+text("一歌ちゃんは歌も練習しなくちゃいけなくて大変なのに、\nギターもちゃんと仕上げてくるなんて、すごいよね")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0159_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal)
+change_npc_eye(Characters.Honami, EyePresets.normal_angry,0.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_joy_04, 0)
+text("わたしも頑張らなきゃ、って思ったよ")
+wait_click()
+
+

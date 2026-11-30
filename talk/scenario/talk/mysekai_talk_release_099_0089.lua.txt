@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_release_099_0089
+
+label("レン")
+voice("talk", "partvoice_mysekai_02_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal01)
+text("そういえば、夜にこのセカイに来た時、\n突然、茂みからカサカサって音が聞こえてきたんだ")
+wait_click()
+
+
+
+label("レン")
+voice("talk", "partvoice_mysekai_05_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal)
+change_npc_eye(Characters.VbsLen, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+text("風の音かと思って最初は気にしなかったんだよね。\nけど、オレを呼ぶ声まで聞こえてきてさ")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_099_0089_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.normal_sad,0.2)
+change_npc_mouth(Characters.An, LipSyncPresets.angry)
+text("え……！？\nそ、それってまさか幽霊……")
+wait_click()
+
+
+
+label("レン")
+voice("talk", "partvoice_mysekai_45_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+text("ううん、ミクだった。茂みに服が引っ掛かって、\n無理に動いたら枝を折っちゃうからって動けなくなってたみたい")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_099_0089_05_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile_sad)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+text("な、なーんだ、そうだったんだ……。\nよかったあ、ここに来るの怖くなっちゃうところだったよ")
+wait_click()
+
+

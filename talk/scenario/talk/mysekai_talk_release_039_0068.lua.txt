@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_039_0068
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_21_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_nod_02, 0)
+text("ベース、いいよな！\n音がいいよな、ジワリと響く重低音って感じで！")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_tilthead_02r, 0)
+text("ベースは目立たないって言う人がたまにいるけど、\nあるのとないのとじゃ聴こえ方が全然違うし、\nバンドには欠かせないよな！")
+wait_click()
+
+

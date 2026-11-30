@@ -1,0 +1,15 @@
+-- シナリオID : mysekai_talk_020onsen_018_002
+
+look_at_body(Characters.Player, Characters.Mafuyu, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_020onsen_018_002_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_02, 0)
+text("観光地だと、こうやって温泉たまごを作ってるところがあるね。\n美味しいのかは、私にはわからないけど")
+wait_click()
+
+-- 

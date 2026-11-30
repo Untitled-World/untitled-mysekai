@@ -1,0 +1,58 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_096
+
+-- look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Toya, 0.5)
+wait_time(0.5,false)
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_shgate_099_096_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal, 0)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,0)
+change_animation(Characters.Toya, Motions.m_adult_tilthead_02r, 0)
+text("ここに来ると、何故か友人の家に\n来たような気分になるんです")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_096_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal, 0)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02l, 0)
+change_animation(Characters.Rui, Motions.m_cool_nod_01, 2.4)
+text("自分の家やセカイとは違う、\n特有の空気感がそう思わせるのかもしれないね")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_shgate_099_096_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal, 0)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,1.6)
+change_animation(Characters.Toya, Motions.m_normal_nod_02r, 0)
+text("なるほど……たしかに、彰人や司先輩の家も\nそれぞれ俺の家とは違う空気がありました")
+wait_click()
+
+-- 苦笑い
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_shgate_099_096_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal, 0)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,0)
+change_animation(Characters.Toya, Motions.m_adult_nod_02r, 0)
+text("それでいうと、ここはなんだか落ち着く感じがしますね")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_096_05_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile, 0)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_smart_nod_02, 0)
+text("そうだね。居心地がよくて、\nつい長居してしまいそうになるよ")
+wait_click()

@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_wlshuffle03_042_001
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_01_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_03l, 0)
+text("もう穂波から聞いたかしら？\nこの前、別のセカイの私達と会ってきたのよ")
+wait_click()
+
+-- 
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.smile)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_nod_02, 0)
+text("みんな個性的で面白かったわ。\n時間があったら、きっといつまででも\n話していられたんじゃないかしら")
+wait_click()
+
+-- 
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_35_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_eye(Characters.LonLuka, EyePresets.smile,2.5)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_03r, 0)
+text("どんなことを話すのかって？\n……ふふ、それはナイショにしておくわ")
+wait_click()
+
+-- 

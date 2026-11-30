@@ -1,0 +1,44 @@
+﻿-- シナリオID : mysekai_talk_release_007_0127
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0127_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal02)
+emoticon(Characters.Airi, Emoticons.emo_hatena,0,2)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_03l, 0)
+text("この火、あなたがおこしたの？")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0127_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_eye(Characters.Airi, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Airi, EyePresets.normal,1.5)
+change_npc_eye(Characters.Airi, EyePresets.close_normal,4.7)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad,5.0)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile03,4.7)
+change_animation(Characters.Airi, Motions.w_normal_nod_01)
+change_animation(Characters.Airi, Motions.w_silent_tilthead_04,5.0)
+text("そうなのね。わたしも、ロケの企画で\n火おこしをしたことがあるの。\nみのりとふたりで、すっごく原始的な方法でね……")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0127_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_normal_nod_03, 0)
+text("火おこしは大変だったけど……\nま、みのりの成長も見れたし、あれもいい思い出ね")
+wait_click()
+
+

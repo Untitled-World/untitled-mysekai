@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_001_0165
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.6)
+look_at_body(Characters.Ichika, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0165_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_normal_nod_02, 0)
+text("この前Ｂ組に行ったら、\n志歩がフェニーくんのぬいぐるみを持って固まってたんだ")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0165_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03,6.0)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03r, 0)
+text("あ、フェニーくんっていうのは\n遊園地のマスコットなんだけど……\n同じクラスの子にもらったんだって")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0165_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.smile)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_cute_tilthead_04l, 0)
+text("志歩っていつも冷静なのに、小さい動物とか\nフェニーくんを前にすると、取り乱すことがあって……\nちょっと可愛いんだよね")
+wait_click()
+
+
+

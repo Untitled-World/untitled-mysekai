@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_010dreamy_005_002
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_010dreamy_005_002_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_adult_tilthead_03r, 0)
+emoticon(Characters.Minori,Emoticons.emo_hatena,0,1.5)
+text("……このひつじさんの絵本、かわいい絵だけど\n怪物とか出てきたりしない？")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_010dreamy_005_002_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_adult_nod_02, 0)
+text("昔、そういう絵本があったんだよね。\n３匹のヤギさんのお話なんだけど……")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_010dreamy_005_002_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_05, 0)
+text("表紙のヤギさん達、すっごく楽しそうだったのに、\n途中で怪物が出てきて食べられそうになるの！\n初めて読んだ時びっくりしたなあ")
+wait_click()
+
+-- 

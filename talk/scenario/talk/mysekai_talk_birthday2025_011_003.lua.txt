@@ -1,0 +1,39 @@
+-- シナリオID : mysekai_talk_birthday2025_011_003
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_birthday2025_011_003_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_normal_nod_03r, 0)
+text("今日はいろいろありがとな。\n結構楽しかった")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_birthday2025_011_003_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_01, 0)
+text("……ところでお前、何かしてほしいこととかあるか？")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_birthday2025_011_003_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_nod_02, 0)
+text("もらいっぱなしっていうのも悪いからな。\n今日の礼として、そのうちなんかさせろよ")
+wait_click()
+
+-- 
+
+hide_talk_window()
+change_animation(Characters.Akito, Motions.m_other_greeting_01, 0)
+wait_time(2, false)

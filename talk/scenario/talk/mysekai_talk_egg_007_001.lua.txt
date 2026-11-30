@@ -1,0 +1,73 @@
+-- シナリオID : mysekai_talk_egg_007_001
+
+-- look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_fixture(Characters.Airi)
+look_at_to_npc(837,Characters.Airi, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_egg_007_001_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_normal_nod_01, 0)
+text("それにしてもびっくりね。\n他の星からのお客さんに出会えるなんて")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_11_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_smile)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_nod_01")
+text("ぼくも、最初に睡眠学習装置を使った時はびっくりしました！\n素敵な歌だなってふらふらしていたら、ミクさんに会って！")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_egg_007_001_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal01)
+change_animation(Characters.Airi, Motions.w_silent_joy_08, 0)
+text("そういえばまめっちの友達は、\nみんな別々のセカイに迷い込んじゃったって言ってたわね")
+
+change_fixture_character_eye(837, EyePresets.egg1_normal,1.0)
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_egg_007_001_04_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad,0.3)
+change_npc_eye(Characters.Airi, EyePresets.close_sad,1.0)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad,1.5)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cool_nod_02, 0)
+text("残念だわ。わたし達もセカイで歌の練習をしてたら\nみんなと会って、セカイを案内できたのに")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_15_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_talk_01")
+change_fixture_timeline(837, "tl_egg1_idle_02",5.0)
+text("愛莉さん達のセカイに行けなかったのはぼくも残念ですが\nこうやってお話できています！")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_egg_007_001_06_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_adult_tilthead_02l)
+change_animation(Characters.Airi, Motions.w_adult_nod_01, 3.5)
+text("ふふ、それもそうね。\nせっかく会えたんだし、たくさんおしゃべりしましょ！")
+wait_click()
+
+-- 

@@ -1,0 +1,27 @@
+-- シナリオID : mysekai_talk_013bubble_007_003
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_013bubble_007_003_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_adult_nod_02, 0)
+text("お気に入りの香りを選んでお風呂に入るのが、\nわたしの楽しみのひとつなのよ")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_013bubble_007_003_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_eye(Characters.Airi, EyePresets.smile,3.7)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_04r, 0)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_04l, 3.7)
+text("この石鹸は、どんな香りがするのかしら。\nふふっ、今度教えてちょうだいね！")
+wait_click()
+
+-- 

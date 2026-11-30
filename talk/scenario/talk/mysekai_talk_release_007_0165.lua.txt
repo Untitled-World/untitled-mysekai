@@ -1,0 +1,52 @@
+﻿-- シナリオID : mysekai_talk_release_007_0165
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.6)
+look_at_body(Characters.Airi, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0165_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_normal_nod_01,0)
+text("遥のチートデーに合わせて、\n今度みんなでスイーツを食べに行く予定なの")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0165_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_adult_nod_01,0)
+
+text("それでね、たまには遥にならって、\n約束の日までスイーツを我慢してみようと思ってるのよ")
+wait_click()
+
+
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0165_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_03l,0)
+text("体形維持にもいいし、我慢すればした分だけ\n食べた時の感動が大きくなるでしょ？")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0165_04_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_silent_fun_01,0)
+emoticon(Characters.Airi, Emoticons.emo_happy)
+text("ふふ。みんなでスイーツを食べに行く日が、待ち遠しいわ！")
+wait_click()
+

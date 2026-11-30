@@ -1,0 +1,68 @@
+-- シナリオID : mysekai_talk_egg_033_001
+
+-- look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_fixture(Characters.MmjRin)
+look_at_to_npc(837,Characters.MmjRin, 0.5)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_31_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_01, 0)
+text("……睡眠学習装置か、いいなあ。\nそれを使って、ダンスの振り付け覚えられないかな？")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_02_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_normal01)
+change_fixture_timeline(837, "tl_egg1_tilthead_01")
+show_fixture_emoticon(837,Emoticons.emo_hatena,0,1.7)
+text("リンさんは、振り付けを覚えるのが苦手なんですか？")
+wait_click()
+
+-- 
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.close_sad)
+change_npc_eye(Characters.MmjRin, EyePresets.normal_sad,1.5)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_shakehead_01, 0)
+text("苦手っていうほどじゃないよ。\nでも、たまに右と左を逆で覚えちゃって、\n直すのに時間かかったりするの")
+wait_click()
+
+-- 
+
+label("リン")
+voice("talk", "partvoice_mysekai_06_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal_sad)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_nod_01, 0)
+text("だから、その時間をダンスの完成度をあげたり、\n歌の練習に使えたらいいのになって")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_11_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_angry)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_angry_01")
+text("なるほど！　よりいいパフォーマンスにするために、\n寝てる間も練習したいということですね！\nリンさん、かっこいいです……！")
+wait_click()
+
+-- 
+
+label("リン")
+voice("talk", "partvoice_mysekai_41_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.smile_sad)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_04r, 0)
+text("そ、そう？　ふふ、なんか照れちゃうなあ")
+wait_click()
+
+-- 

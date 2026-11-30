@@ -1,0 +1,31 @@
+-- シナリオID : mysekai_talk_017seacastle_005_000
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_017seacastle_005_000_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_eye(Characters.Minori, EyePresets.smile,4.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.Minori, Motions.w_adult_nod_02, 3.5)
+
+text("水の中でも普通におしゃべりできるなんて\nセカイって本当に不思議だね！")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_017seacastle_005_000_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.surprise)
+change_npc_eye(Characters.Minori, EyePresets.smile,2.4)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01,2.4)
+change_animation(Characters.Minori, Motions.w_cute_notice_01, 0)
+change_animation(Characters.Minori, Motions.w_happy_fun_01, 2.2)
+text("あっ、大きい魚がいる！\n背中に乗せてもらえたりしないかな！？")
+wait_click()
+
+-- 

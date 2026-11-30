@@ -1,0 +1,66 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_080
+
+-- look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Emu, 0.5)
+wait_time(0.5,false)
+
+-- 歌
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_080_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile, 0)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01,0)
+change_animation(Characters.Emu, Motions.w_happy_fun_01, 0)
+emoticon(Characters.Emu,Emoticons.emo_joy_loop, 0,5)
+text("ふんふんふ～ん♪\nハピハッピ～で、らんらんら～ん♪")
+wait_click()
+
+-- ２行目からユーザーにも向けて
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_shgate_099_080_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile, 0)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01,0)
+change_animation(Characters.Kohane, Motions.w_silent_fun_02, 0)
+text("ふふ、えむちゃん楽しそうだね")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_080_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile, 0)
+change_npc_eye(Characters.Emu, EyePresets.normal, 1.4)
+change_npc_eye(Characters.Emu, EyePresets.smile, 4.7)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01,0)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_02, 0)
+change_animation(Characters.Emu, Motions.w_cute_joy_02, 3.5)
+text("えへへっ！　ここでもこはねちゃんに会えて、\nすーっごく嬉しいんだ♪")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_shgate_099_080_04_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile, 0)
+change_npc_eye(Characters.Kohane, EyePresets.normal, 1.8)
+change_npc_eye(Characters.Kohane, EyePresets.smile, 5.9)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01,0)
+change_animation(Characters.Kohane, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Kohane, Motions.w_silent_joy_03, 1.4)
+change_animation(Characters.Kohane, Motions.w_silent_joy_13, 5.1)
+text("私もだよ。\nよかったら今度、ここでお弁当とか食べない？\n３人で一緒に")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_080_05_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.sparkling, 0)
+change_npc_eye(Characters.Emu, EyePresets.smile, 3.4)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02,0)
+change_animation(Characters.Emu, Motions.w_cute_forward_01, 0)
+change_animation(Characters.Emu, Motions.w_happy_nod_01, 2.9)
+emoticon(Characters.Emu,Emoticons.emo_kirakira, 0)
+text("わあ！　食べたーい！\nピクニックみたいで楽しそうだねっ♪")
+wait_click()

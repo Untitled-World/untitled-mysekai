@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_016_0164
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0164_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_nod_01, 0)
+text("司くんはワンダーランズ×ショウタイムの仲間であり、\n今はクラスメイトでもあるんだ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0164_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.smile, 4)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02l, 0)
+change_animation(Characters.Rui, Motions.m_normal_nod_02l, 4)
+text("クラス発表を見た時は驚いたけれど……\nおかげで、楽しい学校生活を送れているよ")
+wait_click()
+
+

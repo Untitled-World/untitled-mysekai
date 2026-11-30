@@ -1,0 +1,33 @@
+﻿-- シナリオID : mysekai_talk_release_099_0123
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_099_0123_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+text("まさか、別のセカイに来れるようになるなんてね")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_099_0123_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.close_normal	,3)
+change_npc_eye(Characters.Rui, EyePresets.uniq1_rui	,3.2)
+
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal03)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile02,5.8)
+text("ああ。こうしてる間も、\n知的好奇心をどんどん刺激されて、じっとしていられないよ")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_099_0123_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal	)
+change_npc_eye(Characters.Nene, EyePresets.uniq1_nene,0.2)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+text("えっと……頑張ってじっとしててくれる？\nなんかいろいろ危なそうだから")
+wait_click()
+
+

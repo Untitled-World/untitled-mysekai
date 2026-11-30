@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_031_0175
+
+
+
+look_at_body(Characters.Player, Characters.NigMiku, 0.5)
+look_at_body(Characters.NigMiku, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_normal_lookup_02, 0)
+wait_time(1, false)
+label("ミク")
+
+change_npc_eye(Characters.NigMiku, EyePresets.close_normal)
+change_npc_eye(Characters.NigMiku, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.surprise,0.2)
+voice("talk", "partvoice_mysekai_52_021_night", Characters.NigMiku)
+text("すごい……星が、いっぱい落ちてくる")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_joy_06, 0)
+text("あ、お願い……お願いを３回しないと")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_23_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_joy_07, 0)
+text("えっと……どんなことをお願いしよう？")
+wait_click()
+
+

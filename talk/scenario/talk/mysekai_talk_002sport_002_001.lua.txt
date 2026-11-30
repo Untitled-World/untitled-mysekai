@@ -1,0 +1,30 @@
+-- シナリオID : mysekai_talk_002sport_002_001
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_002sport_002_001_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_notice_01, 0)
+emoticon(Characters.Saki, Emoticons.emo_talk, 0 , 1.5 ,false)
+text("あ、バスケットボールがある！")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_002sport_002_001_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 0)
+
+change_npc_eye(Characters.Saki, EyePresets.smile, 8.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02, 8.3)
+change_animation(Characters.Saki, Motions.w_normal_tilthead_01, 8.3)
+text("はる……同じクラスだった子が、バスケ上手だったから\n体育の時によくコツを聞いてたんだ♪\nだから、ちょっと自信あるよ！")
+wait_click()
+
+-- はるかちゃん、と言いかけて

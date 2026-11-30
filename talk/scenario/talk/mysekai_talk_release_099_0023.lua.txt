@@ -1,0 +1,46 @@
+﻿-- シナリオID : mysekai_talk_release_099_0023
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_099_0023_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+
+text("えへへ。ルカさんの隣♪")
+wait_click()
+
+
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_36_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile03)
+
+text("あら、隣に座るのそんなに嬉しい？")
+
+change_npc_eye(Characters.Saki, EyePresets.normal,0.5)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,0.5)
+
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_099_0023_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+
+text("はい♪　アタシ、よく家のソファでも\n家族と一緒に座るんですけど、\n隣に誰かいるのって、すごく安心するんです")
+wait_click()
+
+
+
+label("ルカ")
+
+change_npc_eye(Characters.LonLuka, EyePresets.smile)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile03)
+
+text("ふふ。じゃあ、咲希の気が済むまで、\n隣にいてあげるわ")
+wait_click()
+
+

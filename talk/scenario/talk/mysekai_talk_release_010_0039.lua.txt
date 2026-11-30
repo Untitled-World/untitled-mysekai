@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_010_0039
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0039_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cute_tilthead_03l, 0)
+text("……急須か、懐かしいなあ")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0039_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_adult_nod_01, 0)
+text("うちにあったやつ、ちょっと大きめで重くてさ。\n湯飲みにお茶をいれる時も、\n小さい頃の私はイスに立たないと持てなかったんだ")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0039_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_tilthead_01, 0)
+text("今考えると、だいぶ行儀悪いよね。\nでも、父さんも母さんも手伝いたいっていう私の気持ちを\n優先してくれたのかな")
+wait_click()
+
+

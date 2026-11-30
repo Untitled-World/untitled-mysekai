@@ -1,0 +1,56 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_119
+
+-- look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Akito, 0.5)
+wait_time(0.5,false)
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_shgate_099_119_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal, 0)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01,0)
+change_animation(Characters.Akito, Motions.m_cool_nod_02, 0)
+text("そういや、望月や花里がセカイを持ってるってわかって、\n聞きたかったことがあるんだよな")
+wait_click()
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_shgate_099_119_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal, 0)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01,0)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02r, 0)
+text("……セカイって、動物は連れてこれんのか？")
+wait_click()
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_119_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal, 0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01,0)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_02l, 0)
+text("え？　ここでしばおとお散歩できたらいいな\nって考えたことはありますが……")
+change_npc_eye(Characters.Akito, EyePresets.close_normal, 1.5)
+change_npc_eye(Characters.Akito, EyePresets.normal, 1.8)
+change_animation(Characters.Akito, Motions.m_cool_idl_01, 1.5)
+wait_click()
+-- ひとりごちて
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_119_04_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Honami, EyePresets.normal_r, 1.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01,0)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_01, 0)
+text("うーん、抱っこしてたら意外とできたりして……")
+wait_click()
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_shgate_099_119_05_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.surprise, 0)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal03,0)
+change_animation(Characters.Akito, Motions.m_normal_surprise_01, 0)
+emoticon(Characters.Akito,Emoticons.emo_odoroki, 0,1.5)
+text("あ、待て待て！　試すなよ！？\n連れてこなくていいからな！")
+wait_click()

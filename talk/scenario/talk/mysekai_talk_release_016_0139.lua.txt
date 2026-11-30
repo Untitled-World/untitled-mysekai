@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_016_0139
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0139_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02r, 0)
+text("僕が知っているセカイとはずいぶん違うけれど……\nここも、素晴らしいセカイだね")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0139_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_02r, 0)
+text("こんなにもこの場所に興味がわくのは、\nここが君の想いでできているから、なのかな")
+wait_click()
+
+
+

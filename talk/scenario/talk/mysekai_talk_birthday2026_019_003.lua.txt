@@ -1,0 +1,58 @@
+-- シナリオID : mysekai_talk_birthday2026_019_003
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_birthday2026_019_003_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.hohoemi, 0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_joy_01, 0)
+
+change_npc_eye(Characters.Ena, EyePresets.smile, 5.8)
+text("パーティー、すごく楽しかったな。\nいろいろ準備してくれて、本当にありがと！")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_birthday2026_019_003_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cute_nod_01, 0)
+text("……よし。元気も、もらったし\n帰ったらまた絵の課題やろっと")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_birthday2026_019_003_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04r, 0)
+
+change_animation(Characters.Ena, Motions.w_silent_joy_05, 4.7)
+text("あなたも、もし応援してほしいこととかあったら教えてよ。\n私でよければ応援するから")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_birthday2026_019_003_04_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cute_shakehand_01, 0)
+
+change_npc_eye(Characters.Ena, EyePresets.smile,1)
+text("それじゃあ、またね")
+wait_click()
+
+-- 
+change_npc_eye(Characters.Ena, EyePresets.smile)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+hide_talk_window()
+wait_time(3, false)
+
+

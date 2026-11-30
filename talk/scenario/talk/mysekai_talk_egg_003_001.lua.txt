@@ -1,0 +1,57 @@
+-- シナリオID : mysekai_talk_egg_003_001
+
+-- look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_fixture(Characters.Honami)
+look_at_to_npc(837,Characters.Honami, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_egg_003_001_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_tilthead_02, 0)
+text("……それじゃあ、まめっちが睡眠学習装置を改良して、\nここで会えるようにしてくれたんだね")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_11_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_nod_01")
+text("はい！　ここなら迷子にならないし、\n皆さんにも会えるとミクさんが教えてくれたんです！")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_egg_003_001_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_nod_04, 0)
+change_animation(Characters.Honami, Motions.w_adult_nod_03r, 3.0)
+text("そうだったんだ。\nふふ、他のお友達に会うの楽しみだな")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_egg_003_001_04_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_joy_02, 0)
+text("あ、ここを借りてピクニックするのもいいかも。\nいろいろ話せて、仲良くなれると思うし")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_05_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_smile)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile02)
+change_fixture_timeline(837, "tl_egg1_joy_01")
+text("わあ、楽しそうです！　ぜひやりましょう！")
+wait_click()
+
+-- 

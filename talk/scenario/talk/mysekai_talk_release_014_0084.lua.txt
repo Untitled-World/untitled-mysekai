@@ -1,0 +1,20 @@
+﻿-- シナリオID : mysekai_talk_release_014_0084
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0084_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_happy_fun_01, 0)
+emoticon(Characters.Emu,Emoticons.emo_happy,0)
+text("おっふとんふっかふか、あたしもにっこにこ〜♪")
+wait_click()
+
+

@@ -1,0 +1,57 @@
+﻿-- シナリオID : mysekai_talk_release_015_0158
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("寧々")
+
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.lip01)
+change_npc_mouth(Characters.Nene, LipSyncPresets.lip03,0.8)
+emoticon(Characters.Nene, Emoticons.emo_joy_loop, 0, 3)
+change_animation(Characters.Nene, Motions.u_nene_sing_01, 0)
+text("♪——　♪——")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0158_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad)
+change_npc_eye(Characters.Nene, EyePresets.close_sad, 0.7)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad, 1)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03l, 0)
+text("あ……ごめん、うるさかったよね……")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0158_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_sad)
+change_npc_eye(Characters.Nene, EyePresets.normal,0.2)
+change_npc_eye(Characters.Nene, EyePresets.close_normal, 3.2)
+change_npc_eye(Characters.Nene, EyePresets.hohoemi, 3.5)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01, 3.2)
+change_animation(Characters.Nene, Motions.w_cute_tilthead_04r, 0)
+text("え、もっと聴きたい？　そ、そう……")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0158_04_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal, 0.4)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile03)
+change_animation(Characters.Nene, Motions.w_adult_nod_02, 0)
+text("じゃあ、もうちょっとだけ歌うね。\nあとで感想聞かせてくれたら、嬉しいな")
+wait_click()
+
+
+

@@ -1,0 +1,18 @@
+﻿-- シナリオID : mysekai_talk_release_042_0122
+
+
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_01_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.normal01)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_02l, 0)
+text("外でご飯を作るのって大変そうだけれど……\n何かコツとかあるのかしら？")
+wait_click()
+
+
+

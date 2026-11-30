@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_049_0015
+
+
+
+look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_14_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.normal01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_tilthead_03r, 0)
+text("使いやすそうなチェストね。\nでも、ひとり用とはいえ少し小さくないかしら？")
+wait_click()
+
+
+
+label("MEIKO")
+
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_tilthead_03l, 0)
+text("服をぎゅうぎゅうに詰めてしまっていない？\n無理に入れると服が型崩れしてしまうから気をつけて")
+wait_click()
+
+

@@ -1,0 +1,60 @@
+-- シナリオID : mysekai_talk_egg_003_002
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.Honami)
+look_at_to_npc(838,Characters.Honami, 0.5)
+wait_time(0.5, false)
+
+label("くちぱっち")
+fixture_voice("partvoice_03_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_normal)
+
+change_fixture_timeline(838, "tl_egg2_nod_01")
+text("穂波ちゃんは、料理が上手って聞いただっち！\nどんな料理が得意なんだっち？")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_egg_003_002_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_eye(Characters.Honami, EyePresets.smile,4.1)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_01, 0)
+change_animation(Characters.Honami, Motions.w_adult_joy_01, 4.1)
+text("和食を作る機会が多いから和食とアップルパイかな。\nアップルパイは大好きだから、よく自分でも作るの")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+change_fixture_character_eye(838, EyePresets.egg2_smile)
+change_fixture_timeline(838, "tl_egg2_cheeks_01")
+show_fixture_emoticon(838,Emoticons.emo_happy_egg2)
+text("わあ……！\n大好きなものを自分で作れるなんて、最高だっち！")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_egg_003_002_04_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_eye(Characters.Honami, EyePresets.normal,4.0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_tilthead_02, 0)
+change_animation(Characters.Honami, Motions.w_silent_nod_04, 4.0)
+text("ふふ。実は、今度の休みも作る予定なの。\nよかったら、おすそ分けするよ")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+fixture_voice("partvoice_09_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_sparkling)
+change_fixture_timeline(838, "tl_egg2_talk_01")
+change_fixture_timeline(838, "tl_egg2_idle_02",5.0)
+show_fixture_emoticon(838,Emoticons.emo_kirakira_egg2)
+text("ほ、ほんとだっち！？\nじゃあ、その日のおやつはアップルパイで決まりだっち！")
+wait_click()
+
+-- 

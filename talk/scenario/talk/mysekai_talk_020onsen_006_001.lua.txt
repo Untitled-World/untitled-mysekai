@@ -1,0 +1,40 @@
+-- シナリオID : mysekai_talk_020onsen_006_001
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_020onsen_006_001_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_cool_tilthead_02, 0)
+text("露天風呂か……。ツアーとかで全国を回ってた時に、\n泊まってた旅館で何度か入ったよ")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_020onsen_006_001_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03l, 0)
+
+change_animation(Characters.Haruka, Motions.w_adult_nod_02, 4.6)
+text("でも、一般のお客さんに見つかるわけにいかないでしょ？\nだから、貸し切りができるところだったり、\nほとんどお客さんがいないような深夜に入ったりしてたな")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_020onsen_006_001_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal)
+change_npc_eye(Characters.Haruka, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_cute_tilthead_04r, 0)
+
+change_animation(Characters.Haruka, Motions.w_silent_tilthead_01, 8.9)
+text("あ、一度だけ、他のメンバーと一緒にウィッグをかぶったり、\n分厚い眼鏡をかけたりして、昼間の露天風呂に入ったことあるけど\nバレないか心配で、全然温泉を楽しめなかったな")
+wait_click()
+
+-- 苦笑

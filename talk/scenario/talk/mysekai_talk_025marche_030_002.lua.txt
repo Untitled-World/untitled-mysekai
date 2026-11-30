@@ -1,0 +1,27 @@
+-- シナリオID : mysekai_talk_025marche_030_002
+
+look_at_body(Characters.Player, Characters.WnsMiku, 0.5)
+look_at_body(Characters.WnsMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_happy_talk_02, 0)
+change_animation(Characters.WnsMiku, Motions.w_happy_nod_01, 5.0)
+emoticon(Characters.WnsMiku, Emoticons.emo_joy_loop,0,5.0)
+text("ふかふかなのは～♪　焼きたてパン～♪\nでもでも～ぬいぐるみさんもふっかふか～♪")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile,0.5)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_cute_tilthead_05, 0)
+text("えへへ、これ？　『ふっかふかソング』だよ☆\nキミも一緒に歌っちゃおうっ♪")
+wait_click()
+
+-- 

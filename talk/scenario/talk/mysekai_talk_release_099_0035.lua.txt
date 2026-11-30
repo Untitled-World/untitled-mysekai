@@ -1,0 +1,52 @@
+﻿-- シナリオID : mysekai_talk_release_099_0035
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Shizuku, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_099_0035_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal)
+change_npc_eye(Characters.Shizuku, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.normal01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_03r, 0)
+text("あら？　このテレビ、音は出るのに映像がつかないわ。\nもしかして、壊れちゃったのかしら……")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_099_0035_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.normal01)
+change_animation(Characters.Haruka, Motions.w_cool_tilthead_01, 0)
+change_animation(Characters.Shizuku, Motions.w_cute_idl_01, 1.2)
+text("ほんとだ。さっきまでついてたんだけど……\n何か不具合かも。ちょっと調べてみるね")
+wait_click()
+
+
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_099_0035_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_02l, 0)
+text("……あ、映像用のコードが抜けてたみたい。\nこれをつないだら、映るはずだよ")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_099_0035_04_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_02, 0)
+text("まあ！　さすが遥ちゃんね！\n壊れているわけじゃなくてよかったわ")
+wait_click()
+
+

@@ -1,0 +1,59 @@
+-- シナリオID : mysekai_talk_egg_006_003
+
+-- look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_fixture(Characters.Haruka)
+look_at_to_npc(839,Characters.Haruka, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_egg_006_003_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_silent_tilthead_02, 0)
+change_animation(Characters.Haruka, Motions.w_silent_nod_04, 6.0)
+text("……へえ。それじゃあ、まめっちが作った睡眠学習装置で\n夢を見ると、ここに来られるんだね")
+wait_click()
+
+-- 
+
+label("みみっち")
+fixture_voice("partvoice_12_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_normal)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_nod_02")
+text("そうだぴょん！　だけど、最初はみんなバラバラの\nセカイに行っちゃって迷子になっちゃったぴょん")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_egg_006_003_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.surprise)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.normal01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03r, 0)
+text("え、大丈夫だった？")
+wait_click()
+
+-- 
+
+label("みみっち")
+change_fixture_character_eye(839, EyePresets.egg3_smile)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_nod_01")
+text("うん！　セカイで会った子達がとっても親切で、\n一緒に過ごせて楽しかったぴょん！")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_egg_006_003_05_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal)
+change_npc_eye(Characters.Haruka, EyePresets.normal,0.3)
+change_npc_eye(Characters.Haruka, EyePresets.smile,2.7)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03l, 0)
+change_animation(Characters.Haruka, Motions.w_silent_joy_13, 2.0)
+text("そっか。いい人達に会えて、よかったね")
+wait_click()
+
+-- 

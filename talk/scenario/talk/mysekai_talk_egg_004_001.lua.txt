@@ -1,0 +1,73 @@
+-- シナリオID : mysekai_talk_egg_004_001
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.Shiho)
+look_at_to_npc(837,Characters.Shiho, 0.5)
+wait_time(0.5, false)
+
+label("まめっち")
+fixture_voice("partvoice_01_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_nod_01")
+text("あなたが志歩さんですね！\nはじめまして！　ぼく、まめっちといいます！")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_egg_004_001_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.surprise)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal02)
+change_animation(Characters.Shiho, Motions.w_cool_notice_01, 0)
+text("かっ……")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_egg_004_001_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal,2.0)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03,5.4)
+change_animation(Characters.Shiho, Motions.w_cool_fun_01, 0)
+change_animation(Characters.Shiho, Motions.w_normal_nod_01, 2.0)
+text("……はじめまして。\n私は日野森志歩。よろしく")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_egg_004_001_04_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_03l, 0)
+text("……ねえ、ただの興味なんだけど、たまごっち星って\nまめっちやみみっちみたいな子達しかいないの？")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_03_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_tilthead_01")
+text("えっと、まめ族とかぱっち族とかの違いはありますが、\nみ～んなたまごっちですよ")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_egg_004_001_06_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,5.0)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad_l,5.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,5.0)
+change_animation(Characters.Shiho, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Shiho, Motions.w_silent_tilthead_07, 5.0)
+text("へえ、そうなんだ。\n…………行ってみたいな")
+wait_click()
+
+-- 

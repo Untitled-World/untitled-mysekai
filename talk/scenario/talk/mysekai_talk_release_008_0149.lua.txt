@@ -1,0 +1,32 @@
+﻿-- シナリオID : mysekai_talk_release_008_0149
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0149_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_eye(Characters.Shizuku, EyePresets.smile,4.1)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_01, 0)
+text("しぃちゃんがこのセカイを見たら、なんて言うかしら。\nふふっ、想像するだけで可愛いわね")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0149_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_eye(Characters.Shizuku, EyePresets.smile,4.0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_01, 0)
+
+text("しぃちゃんっていうのは私の妹なの。\nとっても可愛くて、かっこよくて、優しい……世界一の妹よ")
+wait_click()
+
+
+
+

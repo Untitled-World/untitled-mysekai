@@ -1,0 +1,56 @@
+﻿-- シナリオID : mysekai_talk_release_005_0070
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0070_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_silent_tilthead_04, 0)
+text("普通の腹筋ならそこそこできるんだけど、\n腹筋ローラーは苦手なんだ")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0070_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_sad)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02)
+change_animation(Characters.Minori, Motions.w_cute_sad_01, 0)
+text("『こっちのほうが負荷が大きいからかもね』って\n遥ちゃんは言ってたから、まだ鍛え方が足りないってことかな")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0070_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad)
+change_npc_eye(Characters.Minori, EyePresets.close_sad, 0.3)
+
+change_npc_eye(Characters.Minori, EyePresets.normal_sad,1.6)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal04)
+change_animation(Characters.Minori, Motions.w_cute_shakehead_01, 0)
+text("……苦手って言ってるだけじゃ、何も変わらないよね！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0070_04_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_angry)
+change_npc_eye(Characters.Minori, EyePresets.normal_angry,0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal04)
+change_animation(Characters.Minori, Motions.w_normal_joy_02, 0)
+
+
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02, 4.5)
+change_animation(Characters.Minori, Motions.w_cute_fun_01, 4.3)
+text("よし！　今日から腹筋ローラー克服作戦を始めます！\nえいえい、おー！")
+wait_click()
+
+

@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_015_0145
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0145_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_cute_tilthead_04r, 0)
+text("好きな食べもの？　グレープフルーツかな。\nあの苦味が独特でいいなって思うし")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0145_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_joy_02, 0)
+text("……ネネロボの腕から出てくるグレープフルーツジュース、\nまた飲みたいな")
+wait_click()
+

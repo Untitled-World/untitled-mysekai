@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_015_0149
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.6)
+look_at_body(Characters.Nene, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0149_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.Nene, Motions.w_adult_nod_02, 6.9)
+text("ゲーセン？　まあ、人より行く機会は多いかも。\nシューティングゲームとか結構得意だし、\n気になるゲームが入ったら、試しにやりに行ったりしてるしね")
+wait_click()
+
+
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0149_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene,EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.surprise,0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal02)
+change_animation(Characters.Nene, Motions.w_adult_surprise_01, 0)
+
+change_npc_eye(Characters.Nene,EyePresets.close_normal,3)
+change_npc_eye(Characters.Nene, EyePresets.normal, 3.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01, 3)
+change_animation(Characters.Nene, Motions.w_silent_fun_02, 3)
+
+text("え、い、一緒に……？\n別にいいけど……手加減はしないからね")
+wait_click()
+
+
+

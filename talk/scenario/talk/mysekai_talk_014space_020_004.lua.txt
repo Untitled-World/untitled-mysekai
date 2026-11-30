@@ -1,0 +1,40 @@
+-- シナリオID : mysekai_talk_014space_020_004
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_014space_020_004_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_nod_01, 0)
+text("前にニーゴのみんなで見たSF映画があるんだけど——\n操縦席にいた宇宙船のキャプテンが、\n最初にエイリアンに襲われちゃうんだ")
+wait_click()
+
+-- ※瑞希はエイリアン呼び
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_014space_020_004_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_sad)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,6.0)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal03)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal01,6.0)
+change_animation(Characters.Mizuki, Motions.w_cute_sad_01, 0)
+text("かわいそうだったなあ。キャプテンとして\nクルーを守らなきゃって思って行動してたのに、\n天井から現れたエイリアンに頭から……")
+wait_click()
+
+-- しくしく（半分冗談で）
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_014space_020_004_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_angry)
+change_npc_eye(Characters.Mizuki, EyePresets.smile,5.2)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal03)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01,5.2)
+change_animation(Characters.Mizuki, Motions.w_cute_nod_01, 0)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_02, 4.7)
+text("キミも、頭からペロッといかれないように\n操作する時は天井に気をつけてね！\n——あはは、なんてね♪")
+wait_click()
+
+-- 

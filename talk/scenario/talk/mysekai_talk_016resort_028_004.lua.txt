@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_016resort_028_004
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_51_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.close_normal)
+change_npc_eye(Characters.MmjMiku, EyePresets.sparkling,0.3)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_joy_02, 0)
+text("これヤシの木なんだね！\nじゃあ、大きくなったらヤシの実ができて、\nココナッツジュースが飲めるかもしれないんだ")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.close_normal)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_02, 0)
+text("あ、えっと……。愛莉ちゃんが貸してくれたアイドルの写真集に\nココナッツにストローをさして\nジュースを飲んでる写真があって……")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_10_021_idol", Characters.MmjMiku)
+emoticon(Characters.MmjMiku, Emoticons.emo_shy , 0 )
+change_npc_eye(Characters.MmjMiku, EyePresets.smile_sad)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_tilthead_03r, 0)
+text("わたしも、ちょっとやってみたいなって")
+wait_click()
+
+-- 照れ

@@ -1,0 +1,39 @@
+-- シナリオID : mysekai_talk_idol24_006_001
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_idol24_006_001_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03r, 0)
+text("少し前に、いろんなアイドルグループと一緒に\nイベントを企画する機会があったんだけど")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_idol24_006_001_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_eye(Characters.Haruka, EyePresets.smile,5.8)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03l, 0)
+change_animation(Characters.Haruka, Motions.w_adult_nod_02, 5.0)
+text("みんなの『目の前の人に希望を届けたい』っていう\n想いを感じて……すごく嬉しかったんだ")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_idol24_006_001_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_eye(Characters.Haruka, EyePresets.smile,3.0)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Haruka, Motions.w_silent_joy_13, 2.3)
+text("アイドルって、いいなって——\n改めて思えた時間だったよ")
+wait_click()
+
+-- 

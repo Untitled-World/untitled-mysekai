@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_007_0153
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.6)
+look_at_body(Characters.Airi, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0153_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_adult_nod_01, 0)
+text("少し前に、ラジオのワンコーナーに出させてもらったんだけど、\nそのラジオ、公開収録だったのよね")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0153_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.hohoemi)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_silent_joy_04, 0)
+text("ブースに入る時、ちらっと外を見たら\n何人かわたし達のファンが来てくれてて、\n『頑張れ！』って書いた紙を振ってくれてたわ")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0153_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+emoticon(Characters.Airi,Emoticons.emo_happy)
+change_animation(Characters.Airi, Motions.w_adult_joy_01, 0)
+text("配信で告知したわけじゃないのに、\n駆けつけてくれるなんて……。本当に嬉しかったわ")
+wait_click()
+

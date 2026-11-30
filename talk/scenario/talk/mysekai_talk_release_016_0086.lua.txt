@@ -1,0 +1,21 @@
+﻿-- シナリオID : mysekai_talk_release_016_0086
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0086_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.smile, 4.7)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_01, 0)
+change_animation(Characters.Rui, Motions.m_happy_tilthead_02r, 4.7)
+text("へえ……このお弁当、君が作ったのかい？\n僕は事情があってご相伴にはあずかれないけれど、\n色のバランスは素晴らしいねえ")
+wait_click()
+
+

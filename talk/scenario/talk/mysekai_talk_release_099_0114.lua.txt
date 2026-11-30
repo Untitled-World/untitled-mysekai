@@ -1,0 +1,60 @@
+﻿-- シナリオID : mysekai_talk_release_099_0114
+
+look_at_body(Characters.Tsukasa, Characters.WnsMiku, 0.5)
+look_at_body(Characters.WnsMiku, Characters.Tsukasa, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_099_0114_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal02)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("そうだ、ミク。\nさっきお菓子を食べていたが、ちゃんと歯はみがいたか？")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_35_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.close_normal)
+change_npc_eye(Characters.WnsMiku, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.normal04)
+change_animation(Characters.WnsMiku, Motions.w_happy_notice_01, 0)
+text("あ、まだだった！\nちゃんと歯磨きしないと、バイ菌が悪さするんだよね！")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_099_0114_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_01, 0)
+text("ああ、ミュータンス菌というやつだな")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_09_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.close_normal)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01)
+change_animation(Characters.WnsMiku, Motions.w_happy_joy_01, 0)
+text("え、そういう名前なんだ！？\n司くんすごーい☆　物知り～♪")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_099_0114_05_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02)
+change_animation(Characters.Tsukasa, Motions.m_happy_joy_02, 0)
+
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry,1.4)
+change_animation(Characters.Tsukasa, Motions.m_happy_joy_03, 1.4)
+text("はっはっはっ！　小学校の頃、\n学校の歯磨き習慣をPRするためのショーで、\nミュータンス菌を演じたからな。しっかりと覚えているぞ！")
+wait_click()
+
+

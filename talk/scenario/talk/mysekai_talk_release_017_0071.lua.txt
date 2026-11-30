@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_017_0071
+
+
+
+look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0071_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile03)
+change_animation(Characters.Kanade, Motions.w_silent_nod_03, 0)
+text("あなたも音楽をよく聴くみたいだね")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0071_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_07, 0)
+text("……わたし？　そうだね、流行ってる曲とか\n気になるアーティストの曲はなるべく聴くようにしてるよ")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0071_03_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile03)
+change_animation(Characters.Kanade, Motions.w_silent_joy_03, 0)
+text("多くの人達にわたし達の曲を届けたいから、\n少しでも参考にできればと思って")
+wait_click()
+
+

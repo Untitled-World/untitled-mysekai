@@ -1,0 +1,31 @@
+﻿-- シナリオID : mysekai_talk_release_004_0056
+
+
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0056_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03)
+change_animation(Characters.Shiho, Motions.w_normal_tilthead_05, 0)
+text("腹筋、私は自信ないかな")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0056_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_sad)
+change_npc_eye(Characters.Shiho, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_01, 0)
+text("Leo/needの中なら、一歌が一番強いかも？")
+wait_click()
+
+

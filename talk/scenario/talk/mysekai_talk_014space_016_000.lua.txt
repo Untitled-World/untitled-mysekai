@@ -1,0 +1,45 @@
+-- シナリオID : mysekai_talk_014space_016_000
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_014space_016_000_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+text("迫力のある景色だね。\n空気のない宇宙にでも行かない限り、見ることができないものだ")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_014space_016_000_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02l, 0)
+text("しかし、僕達はこうして呼吸をしているし、\n空気がないわけじゃない……")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_014space_016_000_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02l, 0)
+text("そして、ここがセカイということを鑑みると、\nあれも本物の宇宙ではないんだろうね")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_014space_016_000_04_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_nod_01, 0)
+text("つまり、この光景も想いや記憶から生まれたものと\n考えるのが自然かな")
+wait_click()
+
+-- 

@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_033_0048
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_37_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.sparkling,0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.normal01)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02,0.8)
+change_animation(Characters.MmjRin, Motions.w_cute_joy_02, 0)
+text("あっ……これって、茶柱かな！？")
+wait_click()
+
+
+
+label("リン")
+
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_cute_fun_01, 0)
+emoticon(Characters.MmjRin, Emoticons.emo_happy, 0 )
+text("今日はいいことありそうだね♪")
+wait_click()
+
+

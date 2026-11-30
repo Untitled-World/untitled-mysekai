@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_039_0159
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_23_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal)
+change_npc_eye(Characters.VbsLen, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_smart_nod_02, 0)
+text("たまにリンと、\nカフェの残ったデザートの取り合いになるんだ")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.close_sad,0.7)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_smart_tilthead_01, 0)
+text("だいたいジャンケンで決めるんだけど、\nちょっと負けが続いてるんだよなあ")
+wait_click()
+
+
+
+label("レン")
+voice("talk", "partvoice_mysekai_41_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal_sad)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal03)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_01, 0)
+text("んー、ジャンケンじゃなくて、\n今回はリンだけど、次はオレみたいな感じで\n交代制にしたほうが、食べられる回数増えるのかな？")
+wait_click()
+
+

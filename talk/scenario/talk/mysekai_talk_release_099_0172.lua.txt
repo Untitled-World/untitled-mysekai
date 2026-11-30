@@ -1,0 +1,60 @@
+﻿-- シナリオID : mysekai_talk_release_099_0172
+
+
+
+
+look_at_body(Characters.WnsMiku, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.WnsMiku, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.normal01)
+change_animation(Characters.WnsMiku, Motions.w_cute_tilthead_02
+, 0)
+text("ねえねえ、えむちゃん。\n葉っぱでお船作ったことある？")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0172_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_nod_01, 0)
+text("うん！　笹船なら作ったことあるよ☆")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_09_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.close_normal)
+change_npc_eye(Characters.WnsMiku, EyePresets.sparkling, 0.3)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01)
+change_animation(Characters.WnsMiku, Motions.w_happy_joy_01, 0)
+text("本当！？　じゃあお船作って、\n噴水の一番上から流して遊ぼうよ♪")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0172_04_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_joy_02, 0)
+text("わあっ☆　たのしそーう！\nそれじゃあ笹か、船を作れそうな葉っぱ探そっか！")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_43_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01)
+change_animation(Characters.WnsMiku, Motions.w_normal_joy_02, 0)
+text("はーいっ☆")
+wait_click()
+
+

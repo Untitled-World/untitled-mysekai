@@ -1,0 +1,63 @@
+﻿-- シナリオID : mysekai_talk_release_099_0032
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0032_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_angry)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal04)
+text("みのり、フラついてるわよ！\nしっかり背筋を伸ばして、視線は下じゃなくて前よ！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0032_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal_angry)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal04)
+text("……背筋を伸ばして、視線は前！")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0032_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal)
+change_npc_eye(Characters.Airi, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+text("そうそう！　いいじゃない、その調子よ！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0032_04_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+
+change_npc_eye(Characters.Minori, EyePresets.surprise,2)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal04,2)
+
+text("えへへ、やったー……って、おっとっと！")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0032_05_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_angry)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal04)
+text("ほら、気を抜かない。\nしっかりバランスとって！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0032_06_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.normal_angry,0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal04)
+text("はい！　頑張ります！")
+wait_click()
+
+

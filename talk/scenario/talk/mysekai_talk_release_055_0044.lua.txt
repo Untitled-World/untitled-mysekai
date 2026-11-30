@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_055_0044
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_48_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_normal)
+change_npc_eye(Characters.WnsKAITO, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal01)
+change_animation(Characters.WnsKAITO, Motions.m_normal_nod_02r, 0)
+text("ずいぶんレトロな電話が置いてあるね。\nすごいな……")
+wait_click()
+
+
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_normal)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal,0.3)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_normal_tilthead_02r, 0)
+text("これ、触ってみてもいいかな？\n僕、見たことはあるけど実際に使ってみたことがなくて")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_15_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_nod_02r, 0)
+text("……ありがとう！\nじゃあ試しにダイヤルも回してみようかな")
+wait_click()
+
+

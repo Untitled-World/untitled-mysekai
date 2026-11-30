@@ -1,0 +1,52 @@
+﻿-- シナリオID : mysekai_talk_release_020_0174
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0174_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_03r, 0)
+text("キミって、同じデザインの色違いの服で\nどっちにしようか迷ったことある？")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0174_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_adult_nod_01, 0)
+text("ボクはあるよ。つい昨日ね。\n１時間くらい悩んで、それでも決めきれなくて……")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0174_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal02,4.5)
+change_animation(Characters.Mizuki, Motions.w_cool_tilthead_01, 0)
+change_animation(Characters.Mizuki, Motions.w_normal_joy_01, 4.5)
+text("他のお店を見てから戻ってこようって思って、\n戻ってきたら——片方売れてなくなっちゃってたんだ！！")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0174_04_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad)
+change_npc_eye(Characters.Mizuki, EyePresets.close_sad,2.5)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,6.0)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal04)
+change_animation(Characters.Mizuki, Motions.w_normal_tilthead_05, 0)
+text("残ってたほうをソッコーで買ったけど、\nなんか……なんかさ、言葉にできない悔しさがあったなあ")
+wait_click()
+
+

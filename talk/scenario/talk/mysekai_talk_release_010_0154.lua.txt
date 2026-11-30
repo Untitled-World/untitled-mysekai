@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_010_0154
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0154_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile, 0)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_cool_joy_02, 0)
+text("最近、英語の勉強が前より楽しく感じるんだよね！")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0154_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal, 0)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_cool_tilthead_02, 0)
+text("現地の人ともっといろいろ話したい！っていう気持ちが\n強くなってるからかな")
+wait_click()
+
+
+

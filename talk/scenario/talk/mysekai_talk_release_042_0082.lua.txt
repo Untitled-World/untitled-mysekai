@@ -1,0 +1,18 @@
+﻿-- シナリオID : mysekai_talk_release_042_0082
+
+
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_15_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.smile)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_silent_nod_04, 0)
+emoticon(Characters.LonLuka,Emoticons.emo_joy)
+text("ジュース、少しいただいたわ。\nこれもあなたの手作りだなんて、すごいわね")
+wait_click()
+
+

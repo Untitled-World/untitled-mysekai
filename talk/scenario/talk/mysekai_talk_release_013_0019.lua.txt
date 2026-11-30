@@ -1,0 +1,31 @@
+﻿-- シナリオID : mysekai_talk_release_013_0019
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0019_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_joy_01, 0)
+
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 3)
+change_animation(Characters.Tsukasa, Motions.m_cool_nod_01, 3)
+text("おお、ツタが元気に育っているな！\n夏休みにアサガオの世話をした思い出が、\n鮮明に蘇ってくるようだ……")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0019_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_normal_joy_01, 0)
+emoticon(Characters.Tsukasa, Emoticons.emo_kirakira , 0 )
+text("優しい言葉をかけると花が元気に育つと先生が言っていたから、\n毎朝激励の言葉をかけ続けていたのだが、\nとてもたくましく立派に育ったぞ！")
+wait_click()
+
+

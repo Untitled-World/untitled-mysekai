@@ -1,0 +1,49 @@
+-- シナリオID : mysekai_talk_sanrio_012_001
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_sanrio_012_001_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_tilthead_02r, 0)
+text("まさか、ここで出会えるとは……")
+wait_click()
+
+-- 懐かしい
+
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_sanrio_012_001_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_smart_idl_01, 0)
+change_animation(Characters.Toya, Motions.m_smart_nod_01, 1.8)
+text("ああ、すまない。\n友人のことを少し思い出していた")
+wait_click()
+
+-- ユーザーの方を向いて
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_sanrio_012_001_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_normal_talk_01, 0)
+change_animation(Characters.Toya, Motions.m_normal_idl_01, 6.2)
+text("とても元気な子で、\n秘密の花畑のことやスケートボードの遊び方も教えてくれたんだ")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_sanrio_012_001_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile03)
+change_animation(Characters.Toya, Motions.m_smart_joy_01, 0)
+text("今はどうしているかわからないが……。\nきっと、どこかの野原を元気に駆け回っているんだろうな")
+wait_click()
+
+-- セリフ後、スケートボードに乗って少し走る

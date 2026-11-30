@@ -1,0 +1,31 @@
+﻿-- シナリオID : mysekai_talk_release_006_0161
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.6)
+look_at_body(Characters.Haruka, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0161_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_normal_nod_01)
+text("他のアイドルグループのことは勉強してるつもりだけど、\n愛莉の知識量にはかなわないな")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0161_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal,0.7)
+change_npc_eye(Characters.Haruka, EyePresets.normal,1.0)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_normal_nod_03)
+text("やっぱり、もともとアイドルが大好きなんだろうね。\nいつもすごく楽しそうに分析してるよ")
+wait_click()
+
+

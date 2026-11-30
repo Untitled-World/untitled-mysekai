@@ -1,0 +1,27 @@
+-- シナリオID : mysekai_talk_japanstyle_016_001
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_japanstyle_016_001_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_smart_tilthead_02l, 0)
+text("修学旅行で京都に行った時、\nみんなでこういう土産屋を見て回ったんだ")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_japanstyle_016_001_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.smile,4.6)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02l, 0)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 3.9)
+text("大人数で土産を選ぶなんて初めてだったけれど、\n……とても賑やかで、楽しい思い出になったよ")
+wait_click()
+
+-- 

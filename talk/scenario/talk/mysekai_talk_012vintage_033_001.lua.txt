@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_012vintage_033_001
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_01_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_03r, 0)
+text("ねえねえ、キミは鏡の前でひとりファッションショーとかする？")
+wait_click()
+
+-- 
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_05, 0)
+text("わたしは、次のライブの衣装どうしよう？って考える時、\n衣装を着て鏡に向かってかわいいポーズとかやったりするよ")
+wait_click()
+
+-- 
+
+label("リン")
+voice("talk", "partvoice_mysekai_21_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_fun_01, 0)
+emoticon(Characters.MmjRin,Emoticons.emo_kirakira)
+text("ライブごとに、その時の一番かわいいわたしを\nみんなに見てほしいからね♪")
+wait_click()
+
+-- 

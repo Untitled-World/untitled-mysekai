@@ -1,0 +1,40 @@
+-- シナリオID : mysekai_talk_005garage_008_002
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_005garage_008_002_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_01, 0)
+text("あら、こんにちは。\n今ね、このバイクを見させてもらっていたの")
+wait_click()
+
+-- じっとバイクを見てる
+
+label("雫")
+voice("talk", "voice_mysekai_talk_005garage_008_002_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal)
+change_npc_eye(Characters.Shizuku, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.normal02)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_02r, 0)
+emoticon(Characters.Shizuku, Emoticons.emo_talk, 0 , 3 ,false)
+text("え、これはオブジェなの？")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_005garage_008_002_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_01, 0)
+
+change_npc_eye(Characters.Shizuku, EyePresets.smile, 5.7)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_01, 5.7)
+text("急に動き出したら大変、と思って\n見るだけにしていたんだけど……。\nそれなら、触ったり乗ったりしても大丈夫ね")
+wait_click()
+
+-- にこにこ

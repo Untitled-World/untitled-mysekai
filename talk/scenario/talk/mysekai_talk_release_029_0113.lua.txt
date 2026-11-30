@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_029_0113
+
+
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_02_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_adult_nod_01, 0)
+text("カフェの手伝いは、別に私じゃなくてもいいんだろうけど、\nなんか好きなんだよね、手伝い")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_silent_joy_04, 0)
+text("特に、コーヒーや紅茶をいれる時に\nお店に広がる香りがいいんだ。\nあの香りだけで、気分がうきうきしてくるからね")
+wait_click()
+
+

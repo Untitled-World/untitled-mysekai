@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_008_0163
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0163_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_eye(Characters.Shizuku, EyePresets.normal,1.2)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_02r, 0)
+text("ふふ、遥ちゃんってペンギンが大好きなのよ。\nモアモアハウスにも、遥ちゃんが持ってきたぬいぐるみが\nたくさん置いてあるの")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0163_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile01)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_01, 0)
+text("なんだか、行くたびにペンギンが増えてるような気がして、\n毎回新しいペンギンを探すのが楽しみなの")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0163_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_fun_01, 0)
+text("次は、どこにどんな子が増えているかしら？")
+wait_click()
+
+
+
+

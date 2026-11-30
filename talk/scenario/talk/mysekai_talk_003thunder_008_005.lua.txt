@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_003thunder_008_005
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_003thunder_008_005_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_notice_01, 0)
+emoticon(Characters.Shizuku,Emoticons.emo_talk,0,2.0)
+text("あ、ひょっとこのお面があるわ")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_003thunder_008_005_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_eye(Characters.Shizuku, EyePresets.smile,6.0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_02r, 0)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_01, 6.0)
+text("前に愛莉ちゃんと一緒にお祭りに行った時、\n私がひょっとこのお面をつけたら\nすごく笑ってくれたの")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_003thunder_008_005_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.sparkling)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile02)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_01, 0)
+text("もう一度つけたら、\nまたいっぱい笑ってくれるかしら？")
+wait_click()
+
+-- 

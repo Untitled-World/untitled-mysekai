@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_019romantic_019_005
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_019romantic_019_005_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_tilthead_03r, 0)
+text("ねえ、糸杉をモチーフにしていろんな絵を描いた、\n世界的に有名な画家がいるの知ってる？")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_019romantic_019_005_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_nod_02, 0)
+text("本当に有名な人だから、あなたも多分わかるよ。\nあ、ひまわりの絵の方が知名度高いだろうから、\nそっちなら知ってるかもね")
+wait_click()
+
+-- 

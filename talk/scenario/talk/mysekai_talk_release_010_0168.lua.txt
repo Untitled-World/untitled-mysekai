@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_010_0168
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0168_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.normal01)
+change_animation(Characters.An, Motions.w_adult_tilthead_02r, 0)
+text("そういえば、凪さんのことってどこまで話したっけ？")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0168_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_eye(Characters.An, EyePresets.close_normal,5.0)
+change_npc_eye(Characters.An, EyePresets.hohoemi,5.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_silent_joy_08, 0)
+text("小さい頃はずっと一緒で、\n遊んでくれたり、歌を教えてくれたり——\n家族みたいな人で、私の憧れで……")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0168_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_silent_joy_04, 0)
+text("本当に、すごく大切な人なんだ。\n昔も今も、これからもずっとね！")
+wait_click()
+
+

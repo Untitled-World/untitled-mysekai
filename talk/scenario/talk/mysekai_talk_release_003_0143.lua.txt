@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_003_0143
+
+
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0143_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal)
+change_npc_eye(Characters.Honami, EyePresets.normal_l,0.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_01, 0)
+text("今週の献立、どうしようかな……")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0143_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal)
+change_npc_eye(Characters.Honami, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_nod_01, 0)
+text("あ、わたし、家事代行のアルバイトをやってて、\nアルバイト先の人に毎週お料理を作ってるんだ")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0143_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_02r, 0)
+text("あなたは好きな食べ物とかある？\n……献立を考えるヒントをもらえたら嬉しいな")
+wait_click()
+
+

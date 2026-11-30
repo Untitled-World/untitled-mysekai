@@ -1,0 +1,42 @@
+-- シナリオID : mysekai_talk_004rainbow_014_005
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_004rainbow_014_005_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.normal01)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_02, 0)
+
+change_npc_eye(Characters.Emu, EyePresets.close_angry, 6.2)
+text("えっと、青と赤と緑と水色……。\nん～～～～")
+wait_click()
+
+-- ※パレットに出ている絵の具の色から
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_004rainbow_014_005_02_014", Characters.Emu)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_happy_idl_01, 0)
+change_animation(Characters.Emu, Motions.w_cute_nod_01, 0.6)
+text("あ、今ね、なんの絵を描いてるところか、\n色からわからないかなって思って考えてたんだ！")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_004rainbow_014_005_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_adult_tilthead_03r, 0)
+
+change_npc_eye(Characters.Emu, EyePresets.smile, 6)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02, 6)
+text("青と水色があるから、空と海の絵かな？\nでも、赤と緑もあるから、紅葉で真っ赤な山の絵も描けそうだね！")
+wait_click()
+
+-- 紅葉：もみじ

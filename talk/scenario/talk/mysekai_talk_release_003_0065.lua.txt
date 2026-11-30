@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_003_0065
+
+
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0065_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_nod_01, 0)
+text("紅茶って、自分の気分にあわせて\n茶葉や香りを選べるのがおもしろいよね")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0065_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile03)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_02l, 0)
+text("あなたは、どんな紅茶が好きなの？")
+wait_click()
+
+

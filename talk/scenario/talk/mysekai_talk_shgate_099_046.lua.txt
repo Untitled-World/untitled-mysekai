@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_046
+
+-- look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Airi, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shgate_099_046_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01,0)
+change_animation(Characters.Airi, Motions.w_normal_tilthead_05, 0)
+text("雫ってば、ここでいろんな子に会えるってわかってから、\nだいぶフラフラしてるわね")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shgate_099_046_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad, 0)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01,0)
+change_animation(Characters.Airi, Motions.w_normal_nod_03, 0)
+change_animation(Characters.Airi, Motions.w_cool_tilthead_02, 3)
+text("一番会いたいのは志歩ちゃんとか言ってたけど……。\n家で会えるのに、なんでわざわざここで探すのよ")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_046_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile_sad, 0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01,0)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_04l, 0)
+text("あはは……。\nそれだけ一緒にいたいってことなのかも")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shgate_099_046_04_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_sad, 0)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal01,0)
+change_animation(Characters.Airi, Motions.w_cool_sad_01, 0)
+text("まったく……。\n志歩ちゃん、困ってないといいけど")
+wait_click()

@@ -1,0 +1,15 @@
+-- シナリオID : mysekai_talk_020onsen_028_001
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_04l, 0)
+text("温泉って、ただあっためただけのお湯とは違うんだよね？\nどう違うのか、ちょっと気になるなあ")
+wait_click()
+
+-- 

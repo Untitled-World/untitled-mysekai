@@ -1,0 +1,70 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_058
+
+-- look_at_body(Characters.Player, Characters.Haruka, 0.5)
+-- ※チュートリアルでの様子
+look_at_body(Characters.Haruka, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Haruka, 0.5)
+wait_time(0.5,false)
+-- 
+-- 
+label("遥")
+voice("talk", "voice_mysekai_talk_shgate_099_058_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal, 0)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01,0)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03l, 0)
+text("——そっか、鳳さん達もセカイにできた扉から、\nここに来たんだね")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_058_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile, 0)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01,0)
+change_animation(Characters.Emu, Motions.w_happy_nod_01, 0)
+text("うん！　ミクちゃん達と一緒に、なんだろこれーって\n開けてみたんだっ☆")
+change_animation(Characters.Haruka, Motions.w_normal_idl_01, 2)
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_058_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal, 0)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry, 1.8)
+change_npc_eye(Characters.Emu, EyePresets.close_normal, 6)
+change_npc_eye(Characters.Emu, EyePresets.normal, 6.3)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01,0)
+change_npc_mouth(Characters.Emu, LipSyncPresets.normal01,1.8)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01,5.8)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_02, 0)
+change_animation(Characters.Emu, Motions.w_normal_tilthead_01, 1.8)
+change_animation(Characters.Emu, Motions.w_cute_nod_01, 5.8)
+text("でも司くんはね、\n『変なもの見つけたせいで、変なとこに来ちゃったー！』って、\n最初は怒ってたんだ")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_shgate_099_058_04_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.smile, 0)
+change_npc_eye(Characters.Haruka, EyePresets.normal, 2.9)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01,0)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03r, 0)
+change_animation(Characters.Haruka, Motions.w_adult_nod_02, 2.9)
+text("ふふ、なんとなく想像できるな。\nだけど、きっと今は楽しんでるんだよね")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_058_05_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile, 0)
+change_npc_eye(Characters.Emu, EyePresets.normal, 4.5)
+change_npc_eye(Characters.Emu, EyePresets.smile, 5.8)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01,0)
+change_animation(Characters.Emu, Motions.w_cute_fun_01, 0)
+change_animation(Characters.Emu, Motions.w_cute_joy_01, 4.5)
+emoticon(Characters.Emu,Emoticons.emo_joy, 0)
+text("えへへ。咲希ちゃんと一緒に遊びに来たいって言ってたよ！\nあたしも、会えるの楽しみにしてるんだー！")
+wait_click()

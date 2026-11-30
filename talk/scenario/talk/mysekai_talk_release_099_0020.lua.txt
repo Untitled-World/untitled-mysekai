@@ -1,0 +1,63 @@
+﻿-- シナリオID : mysekai_talk_release_099_0020
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_099_0020_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.sparkling,0.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+
+text("ねえねえ、知ってた？\nここって、みんなでピクニックし放題なんだよ！")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_099_0020_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+
+text("え？　まあ、広い庭あるしね")
+
+change_npc_eye(Characters.Saki, EyePresets.close_normal,0.7)
+change_npc_eye(Characters.Saki, EyePresets.normal,1.0)
+
+
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_099_0020_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile_angry)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+
+text("というわけで、みんなが集まったら、\n第１回ピクニック大作戦について相談しよーう♪")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_099_0020_04_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+
+text("別にいいけど、ここは私達のセカイじゃないんだから、\nちゃんと許可もらわないとダメだからね")
+
+change_npc_eye(Characters.Saki, EyePresets.normal,1.2)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,1.2)
+
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_099_0020_05_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+
+text("もっちろん！　そこはしっかりやりまーす！")
+wait_click()
+
+

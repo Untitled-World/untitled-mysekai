@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_009_0157
+
+
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0157_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_nod_04, 0)
+text("私、杏ちゃんと歌うことになって、\n初めて人前で歌ったのが路上ライブだったの")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0157_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_joy_03, 0)
+text("最初はすごく緊張してたけど、\nお客さん達が手拍子してくれたり、乗ってくれたりしたおかげで\nだんだん自然に歌えるようになったんだ")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0157_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_04r, 0)
+text("えへへ、あの時のお客さんに会えたら、\n成長した今の私の歌を聴いてもらいたいな")
+wait_click()
+
+
+

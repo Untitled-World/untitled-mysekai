@@ -1,0 +1,43 @@
+﻿-- シナリオID : mysekai_talk_release_010_0097
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0097_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cute_tilthead_04l, 0)
+text("盆栽っていうと、ちょっと強面のおじいちゃんが、\n庭先でやってるっていうイメージわいちゃうよね")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0097_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal_angry)
+change_npc_eye(Characters.An, EyePresets.smile_sad,5.7)
+change_npc_mouth(Characters.An, LipSyncPresets.smile03)
+change_animation(Characters.An, Motions.w_normal_joy_01, 0)
+change_animation(Characters.An, Motions.w_cool_tilthead_01, 5.7)
+text("で、野球の球やサッカーボールとかがとんできて、ぱりーん！\n……って、アニメや漫画の見過ぎかな？")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0097_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal_sad)
+change_npc_eye(Characters.An, EyePresets.close_sad, 0.5)
+change_npc_eye(Characters.An, EyePresets.normal, 2)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_cool_shakehead_01, 0)
+text("あ、大丈夫大丈夫！\n君の盆栽を台無しになんかしないから、安心して育てて！")
+wait_click()
+
+

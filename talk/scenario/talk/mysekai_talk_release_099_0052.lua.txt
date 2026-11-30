@@ -1,0 +1,51 @@
+﻿-- シナリオID : mysekai_talk_release_099_0052
+
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0052_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.normal,1.2)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01,1.2)
+emoticon(Characters.Minori,Emoticons.emo_bless)
+text("ふ～、ちょっと休憩っと……")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0052_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal, 0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+text("そういえば、リンちゃん達は\nあのセカイで休憩する時ってどうしてるの？")
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_02_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+text("ステージ横の控室とかに、こうやって座れる場所があるから\nそこを使うことが多いかな")
+wait_click()
+
+
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+text("でも、お花畑に行けるようになってからは、\nそっちで休憩することも多いよ。\n広くて、景色もとってもいいし♪")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0052_05_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+text("うんうん！　そういうところで休憩できると、\nすっごくリフレッシュできるよね！")
+wait_click()
+
+

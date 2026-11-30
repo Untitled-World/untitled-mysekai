@@ -1,0 +1,18 @@
+﻿-- シナリオID : mysekai_talk_release_011_0138
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0138_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_cool_nod_01, 0)
+text("ここは天気まで変わるのか。\nオレ達がいるセカイとはだいぶ違うんだな")
+wait_click()
+
+
+

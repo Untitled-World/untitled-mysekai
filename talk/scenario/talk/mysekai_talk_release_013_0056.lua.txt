@@ -1,0 +1,32 @@
+﻿-- シナリオID : mysekai_talk_release_013_0056
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0056_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Tsukasa, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.hawawa)
+change_animation(Characters.Tsukasa, Motions.m_happy_surprise_01, 0)
+emoticon(Characters.Tsukasa,Emoticons.emo_odoroki,0,1.5)
+text("しまった！\n明日提出しなければならん宿題があるのを、\nすっかり忘れていたぞ！")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0056_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad, 0.3)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_sad, 2.7)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad, 4.6)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal03)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("今からやれば間に合うだろうか……\nう〜む。残念だが今日は、\nこのセカイに長くはいられなさそうだな……")
+wait_click()
+
+

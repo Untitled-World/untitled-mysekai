@@ -1,0 +1,45 @@
+-- シナリオID : mysekai_talk_026classroom_013_002
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_026classroom_013_002_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_01, 0)
+text("おお！　これもお前が作ったのか？")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_026classroom_013_002_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_r, 0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("……こういう机があれば、昔の咲希も\n少しは学校にいる気分になれたのだろうか……？")
+wait_click()
+
+-- 独り言
+
+label("司")
+voice("talk", "voice_mysekai_talk_026classroom_013_002_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.surprise,0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal02)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_02r, 0)
+
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal, 0.9)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 1.2)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01, 0.9)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_02r, 3.4)
+
+change_npc_eye(Characters.Tsukasa, EyePresets.smile, 6.4)
+
+text("……ん？　ああ、いや何でもないぞ！\nセカイでも学校の気分を味わえそうで、いい机だな")
+wait_click()
+
+-- 笑顔

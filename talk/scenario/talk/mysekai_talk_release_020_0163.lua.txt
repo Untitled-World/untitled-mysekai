@@ -1,0 +1,51 @@
+﻿-- シナリオID : mysekai_talk_release_020_0163
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0163_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_nod_01, 0)
+text("この前、ファミレスに新作メニューが出てたんだ。\nその名も——『辛旨フライドポテト』！")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0163_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cool_nod_01, 0)
+text("『辛旨』ってことは、食べられない辛さじゃないだろうって\n注文したんだけど——")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0163_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_tilthead_05, 0)
+text("思ったより、しっかり辛くてさ。\n奏と絵名は１本しか食べなかったよ")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0163_04_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_sad)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_nod_03, 0)
+text("ボクはナシではないかな～って感じだったけど……。\n普通のをみんなでわけて食べたほうが、楽しいよね")
+wait_click()
+
+

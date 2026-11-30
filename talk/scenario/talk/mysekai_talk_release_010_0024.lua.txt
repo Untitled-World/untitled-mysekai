@@ -1,0 +1,55 @@
+﻿-- シナリオID : mysekai_talk_release_010_0024
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0024_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_adult_nod_01, 0)
+text("私の憧れの人、凪さんっていうんだけど\n小さい頃、一緒に滑り台で遊んだことがあるの")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0024_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_tilthead_01, 0)
+text("凪さんってば、私と一緒に滑ろうとしたんだけど、\n服が滑り台の端っこに引っかかって、動けなくなっちゃって！")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0024_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile_sad, 0)
+change_npc_eye(Characters.An, EyePresets.normal_sad, 2.7)
+change_npc_mouth(Characters.An, LipSyncPresets.normal02)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01, 2.7)
+change_animation(Characters.An, Motions.w_normal_joy_01, 0)
+change_animation(Characters.An, Motions.w_normal_tilthead_01, 2.7)
+text("『どうしよう！　どうしよう！』ってバタバタするから\n『動いちゃダメ！』って私が怒って、\n服引っ張ってはずしてあげたんだよね")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0024_04_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_eye(Characters.An, EyePresets.normal,4.5)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02,4.5)
+change_animation(Characters.An, Motions.w_adult_tilthead_02l, 0)
+change_animation(Characters.An, Motions.w_silent_joy_08, 4.5)
+text("いつもかっこいいのに、たまにうっかりしてて……。\n一緒にいて、すごく楽しかったな")
+wait_click()
+
+
+

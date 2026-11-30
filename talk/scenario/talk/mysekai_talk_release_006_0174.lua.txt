@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_006_0174
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.6)
+look_at_body(Characters.Haruka, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0174_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.normal01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_02r, 0)
+text("雨、なかなかやまないね。\nこんな時は何をして過ごすのがいいかな")
+wait_click()
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0174_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_02l, 0)
+text("読書や勉強もいいけど、ストレッチや軽い筋トレはどう？\n雨の日って体がだるく、重たく感じることもあるから\n軽く体を動かしてみるのもおすすめだよ")
+wait_click()
+
+
+

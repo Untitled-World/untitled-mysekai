@@ -1,0 +1,41 @@
+-- シナリオID : mysekai_talk_019romantic_014_002
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_019romantic_014_002_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_02, 0)
+text("お馬さんの像だ！\nこれ横に階段がついてるけど、乗ってもいいの？")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_019romantic_014_002_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_normal)
+change_npc_eye(Characters.Emu, EyePresets.sparkling,0.2)
+change_npc_eye(Characters.Emu, EyePresets.smile,1.0)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02,1.0)
+change_animation(Characters.Emu, Motions.w_normal_joy_01, 0)
+change_animation(Characters.Emu, Motions.w_happy_joy_02, 1.0)
+change_animation(Characters.Emu, Motions.w_happy_nod_01, 2.2)
+emoticon(Characters.Emu,Emoticons.emo_kirakira,1.5)
+text("……ほんと！？　やったー！\nじゃあ、レースの帽子をかぶって、お姫様ごっこしようかな！")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_019romantic_014_002_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_happy_fun_01, 0)
+text("それとも、カッコイイ帽子と縄を持って来て\nカウボーイごっこしようかな？")
+wait_click()
+
+-- 

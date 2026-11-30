@@ -1,0 +1,68 @@
+-- シナリオID : mysekai_talk_egg_028_002
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.MmjMiku)
+look_at_to_npc(838,Characters.MmjMiku, 0.5)
+wait_time(0.5, false)
+
+label("くちぱっち")
+fixture_voice("partvoice_01_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_smile)
+change_fixture_timeline(838, "tl_egg2_talk_01")
+change_fixture_timeline(838, "tl_egg2_idle_02",5.0)
+text("ミクちゃん、こんにちはだっち！\n愛莉ちゃんにおやつもらったから、一緒に食べようだっち！")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_51_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_04r, 0)
+text("わたしも、もらっちゃっていいの？\nありがとう、くちぱっち！")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+change_fixture_character_eye(838, EyePresets.egg2_smile)
+change_fixture_timeline(838, "tl_egg2_nod_02")
+text("どういたしましてだっち。\nぼく、仲間ができてとっても嬉しいんだっち")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_02, 0)
+emoticon(Characters.MmjMiku,Emoticons.emo_hatena,0,1.7)
+text("え、なんだろう？\nわたし、なんの仲間になれたの？")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+fixture_voice("partvoice_04_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_smile)
+change_fixture_timeline(838, "tl_egg2_tilthead_03")
+show_fixture_emoticon(838,Emoticons.emo_happy_egg2)
+text("えへへ。食いしんぼう仲間だっち！")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_eye(Characters.MmjMiku, EyePresets.surprise,2.5)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.lip12,2.5)
+change_animation(Characters.MmjMiku, Motions.w_cute_nod_01, 0)
+change_animation(Characters.MmjMiku, Motions.w_normal_surprise_01, 2.5)
+emoticon(Characters.MmjMiku,Emoticons.emo_odoroki,2.5,4.0)
+text("そっか、食いしん坊——\n……って、ええーーーっ！？")
+wait_click()
+
+-- 

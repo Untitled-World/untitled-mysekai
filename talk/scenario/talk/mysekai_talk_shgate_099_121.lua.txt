@@ -1,0 +1,67 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_121
+
+-- look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+-- ユーザー（豆腐）に気づいて
+
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_121_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal, 0)
+change_npc_eye(Characters.Emu, EyePresets.smile, 3.7)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01,0)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_02, 0)
+change_animation(Characters.Emu, Motions.w_normal_joy_01, 3.2)
+text("あ、そうだ！　知ってる？\nあたし達クラスメイトなんだー！")
+wait_click()
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_121_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,0)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_02, 0)
+text("そんな改まって言うことでもないと思うけど……")
+wait_click()
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_121_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal, 0)
+change_npc_eye(Characters.Emu, EyePresets.close_angry, 0.3)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry, 1.8)
+change_npc_eye(Characters.Emu, EyePresets.smile_angry, 8.7)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01,0)
+change_animation(Characters.Emu, Motions.w_cute_shakehead_01, 0)
+change_animation(Characters.Emu, Motions.w_normal_joy_02, 8.2)
+emoticon(Characters.Emu,Emoticons.emo_happy, 8.7)
+text("ううん、とーーーっても大事なことだよ！\nだって、もっといっぱいあたし達のこと知ってもらって、\n仲良くなりたいもん！")
+change_npc_eye(Characters.Shiho, EyePresets.close_normal, 1.5)
+change_npc_eye(Characters.Shiho, EyePresets.normal, 1.8)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,1.5)
+change_animation(Characters.Shiho, Motions.w_cool_idl_01, 1.5)
+wait_click()
+--
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_121_04_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal, 0)
+change_npc_eye(Characters.Emu, EyePresets.smile, 5)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01,0)
+change_animation(Characters.Emu, Motions.w_happy_joy_01, 0)
+change_animation(Characters.Emu, Motions.w_happy_nod_01, 4.5)
+text("ねえねえ、ここに来る人であなたが仲良しなのは誰？\nよかったら教えてほしいな！")
+wait_click()
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_121_05_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal, 0)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,0)
+change_animation(Characters.Shiho, Motions.w_normal_nod_01, 0)
+text("それ聞くなら、私と鳳さんはナシにしないとね。\nじゃないと、忖度が入るかもしれないし")
+wait_click()

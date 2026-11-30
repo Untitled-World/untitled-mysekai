@@ -1,0 +1,50 @@
+-- シナリオID : mysekai_talk_shuffle62_019_001
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shuffle62_019_001_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_01, 0)
+emoticon(Characters.Ena,Emoticons.emo_hatena,0,1.5)
+text("ねえ、あなたって普段インプットとかしてる？")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shuffle62_019_001_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_eye(Characters.Ena, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Ena, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cool_nod_01, 0)
+text("ここでいろいろ作ってるし、\n何か参考にしてるものがあるのかなって思って")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shuffle62_019_001_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_silent_joy_13, 0)
+text("私はこの前、世界観の勉強のために\n個展の手伝いをしてきたんだ")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shuffle62_019_001_04_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_eye(Characters.Ena, EyePresets.smile,4.0)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Ena, Motions.w_silent_nod_04, 3.5)
+text("求められてるものを表現するのは大変だったけど、\n貴重な経験ができたし、参加できてよかったな")
+wait_click()
+
+-- 

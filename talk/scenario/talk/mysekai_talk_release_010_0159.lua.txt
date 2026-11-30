@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_010_0159
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0159_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_shakehand_01, 0)
+change_animation(Characters.An, Motions.w_adult_nod_02, 1.5)
+text("こんにちは！　また遊びに来ちゃった")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0159_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_joy_01, 0)
+emoticon(Characters.An, Emoticons.emo_joy , 0 )
+text("あはは。そんなに喜んでくれるなら、毎日来ちゃおうかな！")
+wait_click()
+
+

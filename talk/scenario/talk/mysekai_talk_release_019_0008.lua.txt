@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_019_0008
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0008_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_normal_nod_02, 0)
+text("このゲートっていうのをくぐれば\nいつでもここに来られるんだよね")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0008_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_adult_tilthead_03r, 0)
+text("けど、あなたはいいの？　私達みたいな知らないやつが\n自分のセカイをうろうろしてるなんて……")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0008_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_nod_02, 0)
+emoticon(Characters.Ena, Emoticons.emo_joy , 0 )
+text("……ふーん、お客さんは大歓迎ってわけ？\nそれなら私が気にしなくてもいっか")
+wait_click()
+
+
+

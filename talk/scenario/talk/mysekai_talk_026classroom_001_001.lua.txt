@@ -1,0 +1,28 @@
+-- シナリオID : mysekai_talk_026classroom_001_001
+
+look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_026classroom_001_001_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_adult_nod_02, 0)
+text("学校の購買にも、こういうパンは売ってるよ。\nどれも美味しくて人気なんだ")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_026classroom_001_001_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_silent_tilthead_02, 0)
+
+change_npc_eye(Characters.Ichika, EyePresets.close_normal,4.5 )
+change_npc_eye(Characters.Ichika, EyePresets.normal_sad,4.8 )
+text("私も買ってみようって思うんだけど……\n結局、いつも焼きそばパンにしちゃうんだよね")
+wait_click()
+
+-- 苦笑

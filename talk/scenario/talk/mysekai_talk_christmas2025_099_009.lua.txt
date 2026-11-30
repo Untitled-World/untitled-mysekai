@@ -1,0 +1,65 @@
+-- シナリオID : mysekai_talk_christmas2025_099_009
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_christmas2025_099_009_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_nod_01, 0)
+text("やっほー！　楽しいクリスマスは過ごせてる？")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_christmas2025_099_009_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal)
+change_npc_eye(Characters.Kanade, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_05, 0)
+text("この時期、街に人が多すぎて歩きにくくなるから\nわたしは苦手だな")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_christmas2025_099_009_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.uniq1_ena, 0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_normal_tilthead_05, 0)
+text("わかる。特にカップルとかめちゃくちゃ多いし。\nクリスマスだからってはしゃいじゃって")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_christmas2025_099_009_04_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_02, 0)
+text("絵名もさっき、クリスマス限定ケーキが買えたって\n私達に写真を送ってはしゃいでたね")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_christmas2025_099_009_05_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.normal_angry, 0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal03)
+change_animation(Characters.Ena, Motions.w_normal_tilthead_01, 0)
+
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_03, 0.4)
+
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_03l, 0.8)
+text("それとこれとは別！\n私はクリスマスじゃなくて、ケーキを喜んでたの！")
+wait_click()
+
+-- 瑞希（笑う）、奏は苦笑

@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_024sweets_028_001
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_40_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile,2.0)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_04r, 0)
+text("わたあめの……木？\nふふ、こういうのもあるんだね！")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_nod_02, 0)
+text("そういえば前に、みのりちゃんが\nパチパチするわたあめを教えてくれたんだ")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_04l, 0)
+text("この木のわたあめは、パチパチするのかな？")
+wait_click()
+
+-- 

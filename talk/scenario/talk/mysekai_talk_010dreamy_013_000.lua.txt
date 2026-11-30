@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_010dreamy_013_000
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_010dreamy_013_000_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.angry)
+change_animation(Characters.Tsukasa, Motions.m_happy_surprise_01, 0)
+emoticon(Characters.Tsukasa,Emoticons.emo_odoroki,0,1.7)
+text("何！？　この白いふわふわしたものは雲だと！？\nまるで高い山の上にいるような光景ではないか！")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_010dreamy_013_000_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.surprise)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.angry)
+change_animation(Characters.Tsukasa, Motions.m_happy_joy_03, 0)
+text("はっ！　つまりここでトレーニングをすれば、\n高地トレーニングと同じ効果が——")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_010dreamy_013_000_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad,1.5)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_animation(Characters.Tsukasa, Motions.m_happy_shakehead_01, 0)
+text("……いや、ここの標高が変わったわけではないのだから、\nさすがに意味はないか")
+wait_click()
+
+-- 

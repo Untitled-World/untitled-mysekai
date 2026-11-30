@@ -1,0 +1,17 @@
+﻿-- シナリオID : mysekai_talk_release_016_0001
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0001_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_01, 0)
+text("おや、可愛らしい形のチェストだね。\nこの部屋の雰囲気に、とても合っていると思うよ")
+wait_click()
+
+

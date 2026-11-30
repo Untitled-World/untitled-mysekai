@@ -1,0 +1,58 @@
+﻿-- シナリオID : mysekai_talk_release_010_0139
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("杏")
+
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.lip07)
+change_npc_mouth(Characters.An, LipSyncPresets.lip05,0.5)
+change_animation(Characters.An, Motions.w_silent_joy_05, 0)
+emoticon(Characters.An,Emoticons.emo_joy)
+text("♪————")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0139_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cute_tilthead_04l, 0)
+text("あ、ごめんごめん。\nここの空気が気持ちよくってつい！")
+wait_click()
+
+
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0139_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_sad)
+change_npc_eye(Characters.An, EyePresets.normal,0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cute_tilthead_04r, 0)
+text("……もっと聴きたいの？\nオッケー！　じゃあ特別だよ？")
+wait_click()
+
+
+
+label("杏")
+
+change_npc_eye(Characters.An, EyePresets.smile_angry)
+change_npc_mouth(Characters.An, LipSyncPresets.lip08)
+change_npc_mouth(Characters.An, LipSyncPresets.lip06,0.5)
+change_animation(Characters.An, Motions.w_cool_joy_02, 0)
+emoticon(Characters.An,Emoticons.emo_joy_loop,0,5)
+text("♪————！　♪————！")
+wait_click()
+
+
+
+
+

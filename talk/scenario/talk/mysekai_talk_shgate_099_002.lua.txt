@@ -1,0 +1,59 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_002
+
+-- look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Honami, 0.5)
+wait_time(0.5,false)
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_002_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal, 0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,0)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_03l, 0)
+text("一歌ちゃん、聞いた？\n宵崎さん達も、時々このセカイに来てるんだって")
+wait_click()
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_shgate_099_002_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal, 0)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01,0)
+change_animation(Characters.Ichika, Motions.w_silent_nod_04, 0)
+change_animation(Characters.Ichika, Motions.w_silent_joy_03, 3.6)
+text("うん。あんまり外出しないって聞いてたから\nちょっと意外だったな")
+wait_click()
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_shgate_099_002_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal, 0)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01,0)
+change_animation(Characters.Ichika, Motions.w_silent_fun_02, 0)
+emoticon(Characters.Ichika,Emoticons.emo_hatena, 0,1.5)
+text("でも、どんなふうに過ごしてるんだろ？\nここでも曲のこと考えてそうだけど……")
+wait_click()
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_002_04_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal, 0)
+change_npc_eye(Characters.Honami, EyePresets.smile, 3.5)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,0)
+change_animation(Characters.Honami, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Honami, Motions.w_adult_nod_05, 2.8)
+text("インスピレーションをもらったりしてるのかも。\nここって、面白いものがいろいろあるから")
+wait_click()
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_shgate_099_002_05_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal, 0)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal, 1)
+change_npc_eye(Characters.Ichika, EyePresets.normal, 1.5)
+change_npc_eye(Characters.Ichika, EyePresets.smile, 7.0)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01,0)
+change_animation(Characters.Ichika, Motions.w_cool_nod_01, 0)
+change_animation(Characters.Ichika, Motions.w_adult_nod_04r, 6.5)
+text("なるほど……。私も、奏さんを見習ってみようかな。\nもっといろんな雰囲気の曲、作れるようになりたいし")
+wait_click()

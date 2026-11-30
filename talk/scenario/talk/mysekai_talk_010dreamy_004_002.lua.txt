@@ -1,0 +1,40 @@
+-- シナリオID : mysekai_talk_010dreamy_004_002
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_010dreamy_004_002_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_silent_joy_13, 0)
+text("……可愛いね、これ")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_010dreamy_004_002_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_silent_joy_03, 0)
+text("え？　撫でていいし、乗ってもいい？")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_010dreamy_004_002_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal_angry,0.3)
+change_npc_eye(Characters.Shiho, EyePresets.close_angry,3.3)
+change_npc_eye(Characters.Shiho, EyePresets.angry_r,3.6)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_cool_angry_01, 0)
+text("高校生にもなって乗るわけないでしょ。\n……撫でるだけにしておく")
+wait_click()
+
+-- 

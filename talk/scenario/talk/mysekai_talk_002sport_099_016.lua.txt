@@ -1,0 +1,49 @@
+-- シナリオID : mysekai_talk_002sport_099_016
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_002sport_099_016_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+text("いい感じでラリーできてるぞ。\n苦手意識もちょっとはなくなったか？")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_002sport_099_016_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+text("少しはな。だが、彰人が打ちやすい場所に\n返してくれているのが大きいようにも感じる")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_002sport_099_016_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+text("そんなことができるほど上手くねえよ")
+wait_click()
+
+-- セリフニュアンス・苦笑
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_002sport_099_016_04_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_sad)
+change_npc_eye(Characters.Akito, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+text("ラストはスマッシュで締めるか。\n打ってきていいぞ")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_002sport_099_016_05_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+text("わかった。やってみよう")
+wait_click()
+
+-- セリフ後、スマッシュ

@@ -1,0 +1,77 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_107
+
+-- look_at_body(Characters.Player, Characters.Ena, 0.5)
+-- ※白紙の設計図：実際のアイテム名
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+-- ユーザーに
+-- 話してたんだ：はなしてたんだ
+-- 
+-- 
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_107_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal, 0)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,0)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.Ena, Motions.w_adult_nod_02, 1)
+text("あ、お邪魔してるよ")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_107_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal, 0)
+change_npc_eye(Characters.Emu, EyePresets.smile, 3.7)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01,0)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_04r, 0)
+change_animation(Characters.Emu, Motions.w_adult_nod_04r, 3.2)
+emoticon(Characters.Emu,Emoticons.emo_joy, 4)
+text("今ね、このお庭におっきな紙をしいて、\nみんなでお絵かきしたら楽しそうだねって話してたんだっ☆")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_107_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal, 0)
+change_npc_eye(Characters.Emu, EyePresets.close_normal, 2.2)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry, 2.5)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01,0)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_05, 0)
+change_animation(Characters.Emu, Motions.w_happy_joy_01, 2.2)
+text("ねえねえ、紙って作れる？\nおっっっっっきな紙！")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_107_04_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal, 0)
+change_npc_eye(Characters.Ena, EyePresets.close_normal, 1)
+change_npc_eye(Characters.Ena, EyePresets.normal, 1.5)
+change_npc_eye(Characters.Ena, EyePresets.close_normal, 4)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad, 4.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,4)
+change_animation(Characters.Ena, Motions.w_cool_nod_01, 0)
+change_animation(Characters.Ena, Motions.w_cool_tilthead_02, 4)
+text("……ふーん、白紙の設計図とかならあるんだ？\nでも、それってそんな大きくない紙だよね")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_107_05_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile_sad, 0)
+change_npc_eye(Characters.Emu, EyePresets.normal, 1.7)
+change_npc_eye(Characters.Emu, EyePresets.smile, 5)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01,0)
+change_animation(Characters.Emu, Motions.w_happy_tilthead_01, 0)
+change_animation(Characters.Emu, Motions.w_happy_nod_01, 1.7)
+change_animation(Characters.Emu, Motions.w_silent_joy_13, 5)
+text("ざんね～ん……。でも、もしおっっっっっきな紙を\n作る時は、あたし達に教えてほしいなー！")
+wait_click()

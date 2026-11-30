@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_079
+
+-- look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Kohane, 0.5)
+wait_time(0.5,false)
+
+-- そわっ
+-- 
+label("こはね")
+voice("talk", "voice_mysekai_talk_shgate_099_079_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Kohane, EyePresets.normal_angry, 0.3)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.normal01,0)
+change_animation(Characters.Kohane, Motions.w_cute_joy_01, 0)
+text("あの……！　司さん達のセカイでは、\nミクちゃん達とショーをしてるって聞いたんですけど……\n本当ですか？")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_079_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,0)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+text("ああ、やっているぞ。ミク達だけでなく、\n喋るぬいぐるみとすることもあるな")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_shgate_099_079_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile, 0)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01,0)
+change_animation(Characters.Kohane, Motions.w_adult_joy_02, 0)
+emoticon(Characters.Kohane,Emoticons.emo_kirakira, 0,2)
+text("そうなんですね……！\n見てみたいなあ……")
+wait_click()

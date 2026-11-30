@@ -1,0 +1,81 @@
+﻿-- シナリオID : mysekai_talk_release_099_0136
+
+
+
+
+look_at_body(Characters.Mafuyu, Characters.Ena, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_099_0136_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_tilthead_03l, 0)
+text("へえ、ちゃんとメイク道具そろってるんだ……")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_099_0136_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_nod_02, 0)
+text("あ、新作とかもあるじゃん。\nしかもこのファンデ、ちょっと試してみたかったやつだし")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_099_0136_03_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_02, 0)
+text("…………")
+wait_click()
+
+
+
+look_at_body(Characters.Ena, Characters.Mafuyu, 0.5)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_099_0136_04_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal02)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04r, 0)
+text("何？　もしかして興味あるの？")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_099_0136_05_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04l, 0)
+text("それなら、ちょっとメイクしてみる？\nそんな時間もかからないだろうし、\nちょうどあんたに合いそうな色も——")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_099_0136_06_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.close_normal)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal, 2.5)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_shakehead_01, 0)
+text("別に、興味はないから大丈夫")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_099_0136_07_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.uniq1_ena, 0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal04)
+change_animation(Characters.Ena, Motions.w_normal_tilthead_05, 0)
+text("はあ？\nあんたねえ……人がせっかく……")
+wait_click()
+
+

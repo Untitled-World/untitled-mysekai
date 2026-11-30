@@ -1,0 +1,42 @@
+-- シナリオID : mysekai_talk_025marche_020_002
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_025marche_020_002_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.surprise,0.2)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal,1.2)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_happy_joy_01, 0)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_04l, 1.5)
+emoticon(Characters.Mizuki, Emoticons.emo_talk, 0,1.5)
+text("お、アイスだ！　アイス食べるときって、\nコーンにするかカップにするかちょっと悩まない？")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_025marche_020_002_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad_r,0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_01, 0)
+text("いつもコーンにするんだけど、\nカップの方が食べやすいなとは思うし……")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_025marche_020_002_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cool_tilthead_02, 0)
+text("ねえ、キミはコーンとカップ、どっち派？")
+wait_click()
+
+-- 

@@ -1,0 +1,22 @@
+﻿-- シナリオID : mysekai_talk_release_027_0023
+
+
+
+look_at_body(Characters.Player, Characters.LonMiku, 0.5)
+look_at_body(Characters.LonMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_31_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal_angry)
+change_npc_eye(Characters.LonMiku, EyePresets.close_angry,0.3)
+change_npc_eye(Characters.LonMiku, EyePresets.normal_angry,1.8)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.normal01)
+change_animation(Characters.LonMiku, Motions.w_adult_shakehead_01, 0)
+emoticon(Characters.LonMiku,Emoticons.emo_shy,0,2)
+text("……別に、乗りたいとか思ってないよ。\nブランコって小さい子が遊ぶものだし")
+wait_click()
+
+

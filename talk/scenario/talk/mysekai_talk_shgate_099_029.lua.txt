@@ -1,0 +1,58 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_029
+
+-- look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Kohane, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("こはね")
+voice("talk", "voice_mysekai_talk_shgate_099_029_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal, 0)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal, 4)
+change_npc_eye(Characters.Kohane, EyePresets.normal_sad, 4.3)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01,0)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_04r, 0)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_04l, 4)
+text("ここって、お昼に来ても夜空が見えたりするよね。\n周りが暗いと、『こんばんは』がいいのかな？って\n一瞬考えちゃうんだ")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_029_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Honami, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,0)
+change_animation(Characters.Honami, Motions.w_silent_joy_13, 0)
+text("わかるな、わたし達のセカイもそうだから")
+change_npc_eye(Characters.Kohane, EyePresets.close_normal, 1.5)
+change_npc_eye(Characters.Kohane, EyePresets.normal, 1.8)
+change_animation(Characters.Kohane, Motions.w_normal_idl_01, 1.5)
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_029_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Honami, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,5.8)
+change_animation(Characters.Honami, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Honami, Motions.w_adult_nod_02, 5.5)
+text("でも、芸能界だといつでも『おはようございます』を\n使うみたいだから、その感覚でいるといいのかも")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_shgate_099_029_04_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal, 0)
+change_npc_eye(Characters.Kohane, EyePresets.smile, 5.5)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01,0)
+change_animation(Characters.Kohane, Motions.w_silent_nod_04, 0)
+change_animation(Characters.Kohane, Motions.w_silent_joy_13, 5)
+text("そうなんだ……！\nたしかに、そういうルールがあるなら\n迷わなくてすむね")
+wait_click()

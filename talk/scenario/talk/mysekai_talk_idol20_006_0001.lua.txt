@@ -1,0 +1,49 @@
+-- シナリオID : mysekai_talk_idol20_006_0001
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_idol20_006_0001_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal)
+change_npc_eye(Characters.Haruka, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03)
+change_animation(Characters.Haruka, Motions.w_silent_tilthead_07, 0)
+text("……実は、お世話になっていた人に言われた言葉で\n少し悩んでた時があったんだ")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_idol20_006_0001_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal_sad)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03)
+change_animation(Characters.Haruka, Motions.w_silent_joy_03, 0)
+text("どうしたらいいのかわからなくて、\nついひとりで考えこんじゃったんだけど……")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_idol20_006_0001_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_sad)
+change_npc_eye(Characters.Haruka, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_nod_02, 0)
+text("ルカが話を聞いてくれて、\n迷いが吹っ切れたんだ")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_idol20_006_0001_04_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_eye(Characters.Haruka, EyePresets.smile,3.0)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03l, 0)
+change_animation(Characters.Haruka, Motions.w_cool_nod_01, 3)
+text("こういう時、セカイがあってくれて——\nルカみたいな頼れる人がいてくれて、本当によかったって思うよ")
+wait_click()
+
+-- 

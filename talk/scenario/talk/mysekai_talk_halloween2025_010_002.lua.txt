@@ -1,0 +1,39 @@
+-- シナリオID : mysekai_talk_halloween2025_010_002
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_halloween2025_010_002_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.normal03)
+change_animation(Characters.An, Motions.w_cool_tilthead_02, 0)
+text("この枯れ木、なんか妙にリアルじゃない？\nそこまで張り切って用意しなくても……")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_halloween2025_010_002_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_sad)
+change_npc_eye(Characters.An, EyePresets.normal_angry, 0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.normal03)
+change_animation(Characters.An, Motions.w_normal_tilthead_01, 0)
+text("あ、言っておくけど、さすがに怖くないからね。\n怖くないけど、なんていうかこう——")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_halloween2025_010_002_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_angry)
+change_npc_eye(Characters.An, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.normal03)
+change_animation(Characters.An, Motions.w_cool_angry_01, 0)
+emoticon(Characters.An, Emoticons.emo_sweat, 0 , 3 ,false)
+text("ちゃんと“そういう”雰囲気を醸し出してて、\nすごいなーって思っただけだから")
+wait_click()
+
+-- 

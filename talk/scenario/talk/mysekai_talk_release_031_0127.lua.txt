@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_031_0127
+
+
+
+look_at_body(Characters.Player, Characters.NigMiku, 0.5)
+look_at_body(Characters.NigMiku, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ミク")
+emoticon(Characters.NigMiku, Emoticons.emo_hatena, 0 , 1.5)
+voice("talk", "partvoice_mysekai_38_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_tilthead_06, 0)
+text("この箱は、何に使うの？")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_nod_05, 0)
+text("……そっか、キャンプの道具をしまうんだね")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_35_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.surprise)
+change_animation(Characters.NigMiku, Motions.w_silent_joy_07, 0)
+text("……え、お皿もお鍋もポットも全部？\nこれに、本当に全部入るの？　")
+wait_click()
+
+

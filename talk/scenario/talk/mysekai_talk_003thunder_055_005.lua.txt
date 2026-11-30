@@ -1,0 +1,24 @@
+-- シナリオID : mysekai_talk_003thunder_055_005
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_55_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_normal_nod_02l, 0)
+text("綺麗な池と橋だね。\n僕達がいるセカイにも、こういうセットがほしいな")
+wait_click()
+
+-- 
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal01)
+change_animation(Characters.WnsKAITO, Motions.m_normal_tilthead_02l, 0)
+text("んー、書き割りや大道具で再現できそうだけど……。\n今度、類くんに聞いてみよう")
+wait_click()
+
+-- 

@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_016_0025
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0025_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_01, 0)
+text("オーブンレンジは、本当に優秀な家電だよね。\n僕もよくお世話になっているよ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0025_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02r, 0)
+text("ただ……さらに便利になるように、\nもっといろいろな機能をつけようかと思っているんだ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0025_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 0)
+emoticon(Characters.Rui, Emoticons.emo_joy , 0 )
+text("よければ、君のレンジも改造しようか？\n温める時の光の色が、少し賑やかになるかもしれないけれど……\n今まで以上に便利な生活になることは約束するよ")
+wait_click()
+
+
+

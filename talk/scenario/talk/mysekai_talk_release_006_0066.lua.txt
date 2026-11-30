@@ -1,0 +1,47 @@
+﻿-- シナリオID : mysekai_talk_release_006_0066
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0066_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_normal_nod_02, 0)
+text("筋トレにしろダイエットにしろ、\n目標を立てて、それに向けて頑張るっていいことだよね")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0066_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03r, 0)
+text("特に、自分でやろうと決めて続けてる人は、\n体だけじゃなくて\nメンタル面でも自信がついて強くなれるだろうし")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0066_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03l, 0)
+text("ちなみに、ダンベルは上半身のトレーニングだけじゃなくて、\n下半身のトレーニングにも使えるから、本当に便利だよ")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0066_04_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.smile)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_silent_joy_05, 0)
+text("いつでもおすすめのトレーニングを教えるから、\n興味があったら聞いてね")
+wait_click()
+
+

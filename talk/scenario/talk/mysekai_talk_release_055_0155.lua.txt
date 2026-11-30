@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_055_0155
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_01_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_adult_joy_01, 0)
+text("ああ、こんにちは……って、\nそういえば何回も来させてもらってるけど、\nこんなに来るのは迷惑じゃないかい？")
+wait_click()
+
+
+
+label("KAITO")
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_tilthead_01, 0)
+text("え、むしろ嬉しい……？\nそっか、そう言ってもらえて安心したよ")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_16_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile02)
+change_animation(Characters.WnsKAITO, Motions.m_adult_nod_02r, 0)
+text("うん、ありがとう。\nそれじゃ、お言葉に甘えてゆっくりさせてもらうね")
+wait_click()
+
+

@@ -1,0 +1,15 @@
+-- シナリオID : mysekai_talk_014space_028_002
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_48_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_04r, 0)
+text("なんだかシューティングゲームの画面みたいだね。\nもしかして、遊べたりするの？")
+wait_click()
+
+-- 

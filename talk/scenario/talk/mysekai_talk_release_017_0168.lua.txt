@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_017_0168
+
+
+
+look_at_body(Characters.Player, Characters.Kanade, 0.6)
+look_at_body(Characters.Kanade, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0168_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+emoticon(Characters.Kanade,Emoticons.emo_zzz)
+change_animation(Characters.Kanade, Motions.w_silent_sad_01, 0)
+text("すう……すう……")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0168_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal)
+change_npc_eye(Characters.Kanade, EyePresets.normal,4.8)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+change_animation(Characters.Kanade, Motions.w_silent_fun_01, 0)
+change_animation(Characters.Kanade, Motions.w_silent_notice_01,4.5)
+text("…………ん。……あ……")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0168_03_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal)
+change_npc_eye(Characters.Kanade, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile03)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_05, 0)
+text("……えっと、ごめん、寝てたみたい。\n昨日、徹夜で曲を仕上げてたから、つい……")
+wait_click()
+
+
+

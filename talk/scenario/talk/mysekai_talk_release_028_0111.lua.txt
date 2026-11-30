@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_028_0111
+
+
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_silent_joy_11, 0)
+text("衣装は、わたしをアイドルとして\n輝かせてくれるものなんだ♪")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_nod_02, 0)
+text("だから、衣装を着ると\n今日のステージもがんばろう！って気が引き締まるな")
+wait_click()
+
+

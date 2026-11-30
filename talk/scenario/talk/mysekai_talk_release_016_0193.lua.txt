@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_016_0193
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0193_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_nod_03l, 0)
+text("ずいぶん賑やかに飾り付けられているね")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0193_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 0)
+text("よければ、僕の家にある引っ張ると面白いことが起きる装置も\n持ってきてここに設置しようか？")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0193_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_eye(Characters.Rui, EyePresets.uniq1_rui, 2.8)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_nod_02, 0)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02r, 2.1)
+text("フフ、何が起きるかは設置してのお楽しみだよ")
+wait_click()
+
+

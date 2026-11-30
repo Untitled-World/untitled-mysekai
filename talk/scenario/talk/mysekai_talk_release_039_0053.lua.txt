@@ -1,0 +1,36 @@
+﻿-- シナリオID : mysekai_talk_release_039_0053
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_41_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal03)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_01, 0)
+text("こういう白黒の模様を使った旗ってあったよな？\n……ほら、ゴールでぶんぶん振るやつ")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_nod_02r, 0)
+text("んー。……あ、思い出した！\nチェッカーフラッグだ！")
+wait_click()
+
+
+
+label("レン")
+voice("talk", "partvoice_mysekai_21_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_normal_nod_01, 0)
+text("な～んか見たことある模様だと思ってたんだ。\n思い出せてすっきりしたー！")
+wait_click()
+
+

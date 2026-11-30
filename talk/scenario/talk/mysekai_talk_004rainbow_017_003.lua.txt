@@ -1,0 +1,30 @@
+-- シナリオID : mysekai_talk_004rainbow_017_003
+
+look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_004rainbow_017_003_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_joy_03, 0)
+text("なんだか楽しそうな雰囲気の絵だね。\n何を表現してるのか気になるな")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_004rainbow_017_003_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal)
+change_npc_eye(Characters.Kanade, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal02)
+change_animation(Characters.Kanade, Motions.w_silent_nod_04, 0)
+
+change_npc_eye(Characters.Kanade, EyePresets.close_normal, 3.5)
+change_npc_eye(Characters.Kanade, EyePresets.normal, 3.8)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01, 3.5)
+text("……これ、まだ完成じゃないんだ？\nじゃあ、できあがるまでの間、\nテーマとかモチーフとか考えてみるよ")
+wait_click()
+
+-- 

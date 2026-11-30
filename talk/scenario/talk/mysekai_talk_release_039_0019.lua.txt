@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_039_0019
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_39_023_street", Characters.VbsLen)
+emoticon(Characters.VbsLen, Emoticons.emo_hatena, 0 , 1.5)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal01)
+change_animation(Characters.VbsLen, Motions.m_cool_tilthead_02l, 0)
+text("はしごなんて、何に使うんだ？\n窓の掃除か何かか？")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_nod_01, 0)
+text("ま、いいか。\nオレ、こう見えて結構身軽だし、気が向いたら手伝うよ")
+wait_click()
+
+

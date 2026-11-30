@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_005_0056
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0056_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_adult_nod_02, 0)
+text("こういうゲーム、よく弟と遊んだよ。\nどのゲームも、最初はわたしのほうが上手だったんだけど……")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0056_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_adult_tilthead_03r, 0)
+text("でも、弟がどんどんうまくなっていって、\n気がついたら手加減されてたっけ")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0056_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile_sad)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal04)
+change_animation(Characters.Minori, Motions.w_normal_joy_01, 0)
+text("弟は『練習なんてしてない』って言ってたけど、\nあれ絶対、こっそり練習してたんだよ！")
+wait_click()
+
+

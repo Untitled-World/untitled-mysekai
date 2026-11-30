@@ -1,0 +1,69 @@
+-- シナリオID : mysekai_talk_birthday2026_003_003
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_birthday2026_003_003_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_nod_04r, 0)
+
+change_npc_eye(Characters.Honami, EyePresets.smile, 2.8)
+text("今日は誕生日パーティーを開いてくれて、本当にありがとう！")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_birthday2026_003_003_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_joy_01, 0)
+
+change_npc_eye(Characters.Honami, EyePresets.smile, 2)
+
+change_npc_eye(Characters.Honami, EyePresets.normal, 4.3)
+change_animation(Characters.Honami, Motions.w_adult_nod_02, 4.4)
+text("たくさん写真も撮れて、すごく楽しかったよ。\nお礼に、今度お菓子を差し入れさせてほしいな")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_birthday2026_003_003_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_joy_03, 0)
+
+change_npc_eye(Characters.Honami, EyePresets.smile, 4.8)
+change_animation(Characters.Honami, Motions.w_silent_joy_05, 4.2)
+text("だいたいのお菓子は作れると思うから、\n食べたいものをリクエストしてもらって大丈夫だよ")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_birthday2026_003_003_04_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_joy_02, 0)
+
+change_npc_eye(Characters.Honami, EyePresets.normal, 2.8)
+
+change_npc_eye(Characters.Honami, EyePresets.smile, 3.9)
+change_animation(Characters.Honami, Motions.w_adult_shakehand_01, 3.6)
+
+text("ふふ、よかったら考えておいて？\nそれじゃあ、またね")
+wait_click()
+
+-- 
+
+hide_talk_window()
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile02)
+wait_time(3, false)
+
+--
+

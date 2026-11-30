@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_016_0123
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0123_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_01, 0)
+text("テントで寝る時、地面の石やゴツゴツした感じが\n気になるという人がいるけど、僕はおそらく気にしないな")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0123_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.close_normal, 6.3)
+change_npc_eye(Characters.Rui, EyePresets.normal, 7.7)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01, 5.8)
+change_animation(Characters.Rui, Motions.m_smart_tilthead_02r, 0)
+change_animation(Characters.Rui, Motions.m_adult_shakehead_01, 5.8)
+emoticon(Characters.Rui,Emoticons.emo_hatena,0,1.5)
+text("……ん？　テントを設営する前に、しっかり石を拾っておくから？\nいやいや、拾っても拾わなくても変わらないよ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0123_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 0)
+text("なにせ、僕の部屋はどこで寝ても、工具やらボルトやら、\n物であふれているからね。\n背中にちょっと違和感があったくらいじゃ、起きないのさ")
+wait_click()
+
+

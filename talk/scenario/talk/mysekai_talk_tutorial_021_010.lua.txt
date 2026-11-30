@@ -1,0 +1,19 @@
+﻿-- シナリオID : mysekai_talk_tutorial_021_010
+
+
+
+look_at_body(Characters.Player, Characters.Miku, 0.5)
+look_at_body(Characters.Miku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_piapro", Characters.Miku)
+change_npc_eye(Characters.Miku, EyePresets.normal)
+change_npc_mouth(Characters.Miku, LipSyncPresets.smile01)
+change_animation(Characters.Miku, Motions.w_cute_tilthead_03l, 0)
+text("ベッドはどの辺りに置くか決めた？\n少し大きめだから、工夫して置かないとね")
+wait_click()
+
+

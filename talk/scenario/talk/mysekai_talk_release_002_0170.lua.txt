@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_002_0170
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0170_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 0)
+text("家具があったり、いろんなものが飾ってあったり……。\nあなたのセカイ、すっごくすてきだよね！")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0170_04_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_fun_01, 0)
+emoticon(Characters.Saki, Emoticons.emo_joy , 0, 3 )
+text("どんな風になるのか、楽しみだな！")
+wait_click()
+
+
+

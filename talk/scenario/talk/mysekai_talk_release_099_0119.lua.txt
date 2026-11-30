@@ -1,0 +1,61 @@
+﻿-- シナリオID : mysekai_talk_release_099_0119
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_099_0119_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+text("司、こっちでも声出しとかランニングしてるんだね")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_099_0119_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+text("ああ。これほど広くて、自然あふれる場所で\n稽古ができるというのは、気持ちがいいからな")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_099_0119_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal,2)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+text("それ、わかるな。わたしも最近、\nここで歌の練習するのにちょっとはまってるし")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_099_0119_04_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_angry)
+change_npc_eye(Characters.Tsukasa, EyePresets.uniq1_tsukasa	,2.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+text("ふっ。ちなみにオレはこのあとまだ稽古をするぞ")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_099_0119_05_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.uniq1_nene,0.2)
+change_npc_eye(Characters.Nene, EyePresets.close_normal,3.2)
+change_npc_eye(Characters.Nene, EyePresets.normal,3.4)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01,3.4)
+text("ドヤ顔で言うこと？\n……ま、わたしもまだまだするつもりだったけどね")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_099_0119_06_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.lip01)
+text("（司にだって、負けたくないしね）")
+wait_click()
+
+

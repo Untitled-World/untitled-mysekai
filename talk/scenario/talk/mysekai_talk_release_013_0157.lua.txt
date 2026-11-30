@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_013_0157
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0157_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_animation(Characters.Tsukasa, Motions.m_cool_nod_01, 0)
+text("ここは、天気もいろいろと変わるのだな……\n実に不思議だ")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0157_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal02)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01,3.0)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("何？　もっと驚くと思った……？\nいや、もちろん驚きはしているのだが……")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0157_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_cool_tilthead_01, 0)
+text("あいつらと一緒にいる時間が長くなるにつれ、\nオレも、並大抵のことでは\n動じなくなってきたのかもしれないな……")
+wait_click()
+
+

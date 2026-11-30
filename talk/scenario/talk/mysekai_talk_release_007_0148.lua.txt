@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_007_0148
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.6)
+look_at_body(Characters.Airi, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0148_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_angry)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_cool_joy_02,0)
+text("——『今日の自分に明日も勝つ！！』\nわたしが大切にしているスローガンよ。\n自分で書いて、部屋にも飾ってあるの")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0148_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_normal_nod_02,0)
+text("何かひとつでも自分のがんばりかたを決めておくと、\n１日１日、大切に活動できる気がするのよね")
+wait_click()
+
+

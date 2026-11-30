@@ -1,0 +1,41 @@
+-- シナリオID : mysekai_talk_019romantic_099_006
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_01_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+text("このガゼボっていうの、わたし達のセカイにあるのと似てるね！\nもしかしておそろい？")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_019romantic_099_006_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+text("そうだったら素敵ね。\nでも、ガゼボってだいたいこういう感じのデザインみたいよ")
+wait_click()
+
+-- 
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.normal02)
+
+change_npc_eye(Characters.MmjRin, EyePresets.smile, 1.5)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01, 1.5)
+text("そうなんだ！？\n『おそろいだよ！　すごーい！』ってはしゃぐ前に\n聞いておいてよかったあ")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_019romantic_099_006_04_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+text("あら、ガゼボが庭にあるのって珍しいイメージあるし、\nそういう意味じゃ、ちゃんとおそろいだと思うわ")
+wait_click()
+
+-- 

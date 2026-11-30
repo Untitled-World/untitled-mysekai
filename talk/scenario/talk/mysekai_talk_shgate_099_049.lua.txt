@@ -1,0 +1,63 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_049
+
+-- look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Minori, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_049_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal, 0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01,0)
+change_animation(Characters.Minori, Motions.w_adult_nod_02, 0)
+text("杏ちゃん達もここのこと、知ってたんだね！")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_shgate_099_049_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal, 0)
+change_npc_eye(Characters.An, EyePresets.close_normal, 1)
+change_npc_eye(Characters.An, EyePresets.normal, 1.5)
+change_npc_eye(Characters.An, EyePresets.smile, 3.5)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01,0)
+change_npc_mouth(Characters.An, LipSyncPresets.smile03,3.5)
+change_animation(Characters.An, Motions.w_cool_nod_01, 0)
+change_animation(Characters.An, Motions.w_cool_tilthead_02, 3.5)
+text("まあね。……セカイのこともそうだけど、\n内緒にしてること、お互いまだいろいろあったりして？")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_049_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.surprise, 0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02,0)
+change_animation(Characters.Minori, Motions.w_cute_surprise_01, 0)
+emoticon(Characters.Minori,Emoticons.emo_odoroki, 0,1.5)
+text("ぎ、ぎくっ……")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_049_04_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_sad, 0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.hawawa,0)
+change_animation(Characters.Minori, Motions.w_normal_sad_01, 0)
+emoticon(Characters.Minori,Emoticons.emo_donyori, 0,3)
+text("……ご、ごめんなさい！\n昨日うっかり、弟のプリン食べちゃいました！")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_shgate_099_049_05_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal_sad, 0)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01,0)
+change_animation(Characters.An, Motions.w_cool_notice_01, 0)
+text("え？　冗談だったんだけど……。\nというか、それは弟さんに謝ったほうがいいんじゃない？")
+wait_click()

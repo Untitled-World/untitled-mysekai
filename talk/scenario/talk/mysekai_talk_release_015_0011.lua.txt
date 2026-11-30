@@ -1,0 +1,19 @@
+﻿-- シナリオID : mysekai_talk_release_015_0011
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0011_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_sad,0)
+change_npc_eye(Characters.Nene, EyePresets.sad, 3.5)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_animation(Characters.Nene, Motions.w_other_akubi_01)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_05, 3.5)
+text("ふぁ……。\n昨日、徹夜でゲームしちゃったから眠いな……")
+wait_click()
+
+

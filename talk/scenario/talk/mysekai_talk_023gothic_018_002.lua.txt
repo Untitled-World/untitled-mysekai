@@ -1,0 +1,28 @@
+-- シナリオID : mysekai_talk_023gothic_018_002
+
+look_at_body(Characters.Player, Characters.Mafuyu, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_023gothic_018_002_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_03, 0)
+text("この花も、あなたが育てたの？")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_023gothic_018_002_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_eye(Characters.Mafuyu, EyePresets.close_normal,3.1)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal,5.3)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Mafuyu, Motions.w_silent_joy_13, 2.9)
+text("やっぱりそうなんだ。\n……うん、大切に育てられたんだなって思ったよ")
+wait_click()
+
+-- 

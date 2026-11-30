@@ -1,0 +1,60 @@
+﻿-- シナリオID : mysekai_talk_release_099_0133
+
+
+
+
+look_at_body(Characters.Kanade, Characters.Mafuyu, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Kanade, 0.5)
+wait_time(0.5, false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_099_0133_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+change_animation(Characters.Kanade, Motions.w_silent_joy_03, 0)
+emoticon(Characters.Kanade,Emoticons.emo_hatena,0,1.5)
+text("そういえば、うちで紅茶を入れる時、\n緑茶を入れるのと同じ急須で紅茶を入れてるけど、いいんだっけ？")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_099_0133_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_02, 0)
+text("気にしなくていいと思うけど……。\n望月さんは何か言ってた？")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_099_0133_03_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal)
+change_npc_eye(Characters.Kanade, EyePresets.normal,2.0)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+change_animation(Characters.Kanade, Motions.w_silent_shakehead_01, 0)
+text("ううん、何も")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_099_0133_04_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_04, 0)
+text("それなら、大丈夫じゃない？")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_099_0133_05_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal02)
+change_animation(Characters.Kanade, Motions.w_silent_nod_06, 0)
+text("それもそうだね")
+wait_click()
+
+

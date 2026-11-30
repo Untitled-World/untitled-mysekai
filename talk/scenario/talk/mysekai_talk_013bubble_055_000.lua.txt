@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_013bubble_055_000
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_47_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_happy_nod_01, 0)
+text("ミク達が見たら、あのシャボン玉に乗ってみたいって\n言い出しそうだな")
+wait_click()
+
+-- 
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_normal)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal01)
+change_animation(Characters.WnsKAITO, Motions.m_happy_tilthead_02r, 0)
+text("でも、さすがに乗れたりはしない……よね？")
+wait_click()
+
+-- 
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_40_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_sad)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal_sad_l,0.3)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal01)
+change_animation(Characters.WnsKAITO, Motions.m_cool_tilthead_02r, 0)
+text("いやでも、セカイだからね。\n安全のためにも、乗れないことを確認しておくべきなのかな")
+wait_click()
+
+-- 

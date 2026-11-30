@@ -1,0 +1,31 @@
+﻿-- シナリオID : mysekai_talk_release_015_0172
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.6)
+look_at_body(Characters.Nene, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0172_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_nod_04, 0)
+text("綺麗な青空だね。\nいつもより声もよく響きそう……")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0172_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_animation(Characters.Nene, Motions.w_cute_tilthead_04l)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile03,3.5)
+change_animation(Characters.Nene, Motions.w_silent_joy_13,3.5)
+
+text("……え、歌を聴きたい？\nわ、わかった。じゃあ、ちょっとだけ……")
+wait_click()
+
+
+

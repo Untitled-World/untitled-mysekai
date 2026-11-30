@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_005garage_014_002
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_005garage_014_002_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_nod_01, 0)
+text("ライトがまん丸おめめに見えて、かわいいね！\n——って、寧々ちゃんに話したら、\n『ひとつ目の妖怪っぽくも見える』って言われたの")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_005garage_014_002_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_normal)
+change_npc_eye(Characters.Emu, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Emu, LipSyncPresets.normal04)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_02, 0)
+text("だから『じゃあ妖怪さんってことにしようよ』って\n言ったんだけど、絶対ダメって……")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_005garage_014_002_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal_sad)
+change_npc_mouth(Characters.Emu, LipSyncPresets.normal04)
+change_animation(Characters.Emu, Motions.w_adult_tilthead_02r, 0)
+text("うーん、なんでだろ？\n寧々ちゃん、妖怪さん苦手なのかな？")
+wait_click()
+
+-- 

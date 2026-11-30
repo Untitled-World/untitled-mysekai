@@ -1,0 +1,50 @@
+﻿-- シナリオID : mysekai_talk_release_009_0156
+
+
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0156_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile03)
+change_animation(Characters.Kohane, Motions.w_adult_tilthead_02l, 0)
+text("……眼鏡？　うん、かけてたことあるよ")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0156_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal_angry)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_joy_04, 0)
+text("でも、どうしても頑張りたいことがあったの")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0156_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_angry)
+change_npc_eye(Characters.Kohane, EyePresets.normal,3.2)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_joy_08, 0)
+text("それで、今の自分のままじゃダメだって\n思いきって髪も短くして、コンタクトにしたの")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0156_04_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_joy_02, 0)
+emoticon(Characters.Kohane, Emoticons.emo_joy)
+text("ふふ、杏ちゃんはすごくびっくりしてたけど、\nやってよかったなって思うよ")
+wait_click()
+
+
+

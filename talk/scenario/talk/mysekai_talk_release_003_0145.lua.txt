@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_003_0145
+
+
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0145_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_joy_04, 0)
+text("ここの景色、すごく綺麗だよね。\n絵にしたら映えそうだな……")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0145_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.surprise)
+change_npc_eye(Characters.Honami, EyePresets.close_normal,0.7)
+change_npc_eye(Characters.Honami, EyePresets.normal,1.0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal02)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,1.0)
+change_animation(Characters.Honami, Motions.w_adult_nod_01, 0)
+text("あ、わたしは全然絵がうまくないんだけど、\n知り合いにすごく上手な人がいるんだ")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0145_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile03)
+change_animation(Characters.Honami, Motions.w_adult_joy_02, 0)
+text("だから、その人が描いたらどんな風になるんだろうって思って。\n……ちょっと見てみたいな")
+wait_click()
+
+
+

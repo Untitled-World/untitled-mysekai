@@ -1,0 +1,53 @@
+-- シナリオID : mysekai_talk_idol27_006_001
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_idol27_006_001_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal)
+change_npc_eye(Characters.Haruka, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_silent_nod_06, 0)
+text("進むべき方向を決めるのって、難しいよね")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_idol27_006_001_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.surprise)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal,0.7)
+change_npc_eye(Characters.Haruka, EyePresets.normal_sad,1.0)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.normal02)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01,1.0)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03l, 0)
+--change_animation(Characters.Haruka, Motions.w_adult_nod_02, 4.0)
+text("あ……いきなりごめん。\n最近、ちょっと悩んでたことがあって")
+wait_click()
+
+-- 苦笑
+
+label("遥")
+voice("talk", "voice_mysekai_talk_idol27_006_001_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal)
+change_npc_eye(Characters.Haruka, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_silent_joy_03, 0)
+text("でも、もう大丈夫。\nちゃんと答えを見つけられたんだ")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_idol27_006_001_04_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal,0)
+change_npc_eye(Characters.Haruka, EyePresets.smile,3.9)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_silent_joy_13, 0)
+change_animation(Characters.Haruka, Motions.w_adult_nod_04r, 3.2)
+text("あとは、私を信じてくれる仲間と一緒に——\n精一杯ぶつかるだけだよ")
+wait_click()
+
+-- 

@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_011musichall_020_001
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_011musichall_020_001_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_happy_nod_01, 0)
+text("あ、トランペットじゃん！　いいなー、カッコいい！")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_011musichall_020_001_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_adult_nod_02, 0)
+text("演奏してるとこ、前にテレビでちょっと見たよ。\nマーチングバンド特集だったかな？")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_011musichall_020_001_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile_sad)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cool_angry_01, 0)
+text("あれ、衣装がすっごくカワイくてさー！\n最後のほうは、演奏よりもそっちに注目しちゃってたなあ")
+wait_click()
+
+-- 

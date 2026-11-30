@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_009_0154
+
+
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0154_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_nod_04, 0)
+text("うちにはパール伯爵っていう白いヘビがいるの")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0154_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_nod_01, 0)
+text("伯爵っていうと男の人のイメージがあるけど、\nパール伯爵は実は女の子なんだ")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0154_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile_sad)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_tilthead_02r, 0)
+text("ややこしいよね……。\nでも、伯爵っていう響きがかっこいいし、私は好きだよ")
+wait_click()
+
+
+

@@ -1,0 +1,36 @@
+﻿-- シナリオID : mysekai_talk_release_042_0143
+
+
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_01_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_normal_nod_03, 0)
+text("今日、リンのキーボードを弾かせてもらったの")
+wait_click()
+
+
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_cool_tilthead_01, 0)
+text("同じ楽器を使っているのに、\nリンの出す音と私の出す音は全然違ったわ")
+wait_click()
+
+
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_22_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.smile)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_nod_01, 0)
+text("あの跳ねるような音は、リンの性格がよく出ていて……\nリンじゃないと出せないものよね")
+wait_click()
+
+

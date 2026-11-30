@@ -1,0 +1,47 @@
+-- シナリオID : mysekai_talk_band20_004_0001
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_band20_004_0001_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_nod_02, 0)
+text("この前、前座だけど『スターアリーナ・東京』って会場で\nライブをさせてもらったんだ")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_band20_004_0001_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal,10.2)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03)
+change_animation(Characters.Shiho, Motions.w_silent_joy_13, 0)
+change_animation(Characters.Shiho, Motions.w_silent_joy_05, 10.2)
+text("……あの日、ステージから見た景色は一生忘れないだろうな。\nお客さんが私達の演奏に熱狂してくれて\n——最高に楽しかった")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_band20_004_0001_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_03l, 0)
+text("今回は前座だったけど、いつか必ず\n自分達の力でアリーナに立つって決めたから")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_band20_004_0001_04_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_cool_joy_01, 0)
+text("その時は、君も見に来てよ")
+wait_click()
+
+-- 

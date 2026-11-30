@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_014space_010_003
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_014space_010_003_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.normal01)
+change_animation(Characters.An, Motions.w_cool_tilthead_02, 0)
+emoticon(Characters.An,Emoticons.emo_hatena,0,1.7)
+text("この花瓶？か花壇？　変な形してるなーって思ったけど、\n上から光を当ててるんだね")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_014space_010_003_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cute_tilthead_01, 0)
+text("っていうことは、下は水がいっぱい入ってる感じ？")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_014space_010_003_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_eye(Characters.An, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.An, EyePresets.normal,1.5)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_nod_01, 0)
+text("なるほどね。こっちがお世話しなくても\n育ってくれるなんてめちゃくちゃ便利じゃん")
+wait_click()
+
+-- 

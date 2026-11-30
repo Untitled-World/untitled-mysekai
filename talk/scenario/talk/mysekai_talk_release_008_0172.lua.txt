@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_008_0172
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0172_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_02, 0)
+text("この前、ロケで湯葉のスイーツをいただいたの。\n湯葉を使ったクリームケーキみたいなものだったんだけど\n本当に美味しかったのよ")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0172_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile02)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_03l, 0)
+text("ほっぺたが落ちるって、ああいうことを言うのね。\nつい食レポを忘れちゃうくらい感動したわ")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0172_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.hohoemi)
+change_npc_eye(Characters.Shizuku, EyePresets.smile,3.0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_cute_tilthead_03l, 0)
+change_animation(Characters.Shizuku, Motions.w_cute_joy_01, 3.0)
+text("また食べたいわ……。今だったら、あのスイーツの美味しさを\n誰よりも上手に伝えられる気がするの……！")
+wait_click()
+
+
+
+

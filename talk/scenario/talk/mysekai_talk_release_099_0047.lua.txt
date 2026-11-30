@@ -1,0 +1,52 @@
+﻿-- シナリオID : mysekai_talk_release_099_0047
+
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0047_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+emoticon(Characters.Minori,Emoticons.emo_bless)
+text("ふへ～……")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0047_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal03)
+text("もう、休憩とはいえ、気を抜きすぎじゃない？")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0047_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.surprise)
+change_npc_eye(Characters.Minori, EyePresets.trouble,1.1)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal04)
+text("はっ！　ご、ごめんね！\nふかふかで気持ちよくて、つい……！")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0047_04_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal04)
+text("まったく……")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0047_05_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile_sad)
+change_npc_mouth(Characters.Airi, LipSyncPresets.lip06)
+text("（でも、みのりの気がゆるんじゃうのもわかるわ。\n座り心地がよくて、わたしもうっかり寝ちゃいそうだもの）")
+wait_click()
+
+
+

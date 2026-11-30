@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_026classroom_003_002
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_026classroom_003_002_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_cute_tilthead_04r, 0)
+text("小学校に入ったばかりの頃は、学校の掃除道具が\nすごく大きく見えたんだよね")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_026classroom_003_002_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal)
+change_npc_eye(Characters.Honami, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_joy_03, 0)
+text("ホウキを持っても上手く使えなくて、\n集めたゴミも、全然ちりとりに入らなくて……")
+wait_click()
+
+-- 苦笑
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_026classroom_003_002_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_fun_02, 0)
+text("ふふ、懐かしいな")
+wait_click()
+
+-- 微笑み

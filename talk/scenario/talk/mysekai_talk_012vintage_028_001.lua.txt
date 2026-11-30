@@ -1,0 +1,15 @@
+-- シナリオID : mysekai_talk_012vintage_028_001
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_43_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_nod_02, 0)
+text("このチェスト、素敵だね。\nなんだか大人っぽくて、シックな感じで")
+wait_click()
+
+-- 

@@ -1,0 +1,53 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_094
+
+-- look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Emu, 0.5)
+wait_time(0.5,false)
+-- 
+-- 
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_094_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal, 0)
+change_npc_eye(Characters.Emu, EyePresets.smile, 5.6)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01,0)
+change_animation(Characters.Emu, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Emu, Motions.w_silent_joy_13, 4.9)
+text("ここに来ると、小さい頃おじいちゃんと、\n原っぱでゴロゴローってしたの思い出すなあ")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_shgate_099_094_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal, 0)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01,0)
+change_animation(Characters.Toya, Motions.m_normal_tilthead_02r, 0)
+change_animation(Characters.Toya, Motions.m_normal_nod_02r, 3.5)
+text("そうなのか。俺はそういう遊びを\nあまりしたことがないから、よくわからないが……")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_094_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal, 0)
+change_npc_eye(Characters.Emu, EyePresets.smile, 1.5)
+change_npc_mouth(Characters.Emu, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01,1.2)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.Emu, Motions.w_cute_nod_01, 1.5)
+change_animation(Characters.Emu, Motions.w_happy_fun_01, 6.7)
+emoticon(Characters.Emu,Emoticons.emo_joy_loop, 7.2,5)
+text("そうなの？　じゃあ、今度冬弥くんも一緒にやろー！\n草と土がふわふわしてて、すっごく楽しいよ☆")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_shgate_099_094_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal, 0)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,0)
+change_animation(Characters.Toya, Motions.m_adult_nod_02r, 0)
+text("では今度、汚れてもいい服を着てくるとしよう")
+wait_click()

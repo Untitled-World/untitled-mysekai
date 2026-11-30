@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_039_0006
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+emoticon(Characters.VbsLen, Emoticons.emo_joy, 0)
+voice("talk", "partvoice_20_023", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_normal_joy_01, 0)
+text("やっぱ音楽はいいよな！\n気分をあげたい時もゆっくり休みたい時も、音楽がないと！")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal_angry)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_normal_fun_01, 0)
+text("あとは歌！\n気分にぴったりな歌があったら、口ずさめて最高だよな！")
+wait_click()
+
+

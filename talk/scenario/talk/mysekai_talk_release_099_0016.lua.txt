@@ -1,0 +1,33 @@
+﻿-- シナリオID : mysekai_talk_release_099_0016
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_099_0016_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+
+text("なんかこのセカイって、秘密基地みたいだね")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_099_0016_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+
+text("そういえば、アタシ達も小さい頃作ったよね。\n公園の隅っこに、みんなでレジャーシート持ってきて！")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_099_0016_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.smile)
+change_npc_eye(Characters.Ichika, EyePresets.normal_sad,1.4)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03,1.4)
+
+text("やったね。けど、どのレジャーシートも色が明るいっていうか、\n柄も入ってて、隠す気ゼロって感じだったけどね")
+wait_click()
+
+

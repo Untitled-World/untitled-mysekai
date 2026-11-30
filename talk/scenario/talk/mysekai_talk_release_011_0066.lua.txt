@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_011_0066
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0066_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_smart_tilthead_01, 0)
+text("この花、見たことあるな。\nたしか名前は……")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0066_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_happy_tilthead_01, 0)
+text("……アンスリウム？\nクソ、惜しかったな。なんとかニウムだと思ってた")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0066_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_01)
+
+change_npc_eye(Characters.Akito, EyePresets.close_normal, 5.5)
+change_npc_eye(Characters.Akito, EyePresets.normal, 7)
+change_animation(Characters.Akito, Motions.m_happy_shakehead_01, 5.5)
+text("他にもあるよな、なんとかニウムって花。\nどんなヤツだったか、全然思い出せねえけど……")
+wait_click()
+
+

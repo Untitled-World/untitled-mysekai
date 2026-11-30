@@ -1,0 +1,62 @@
+﻿-- シナリオID : mysekai_talk_release_099_0091
+
+label("レン")
+voice("talk", "partvoice_mysekai_02_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal02)
+text("ねえ冬弥。\nブラックコーヒーの魅力って、どういうところ？")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_099_0091_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+text("そうだな……。\n一番は、コーヒー本来の味を楽しめるところだろうか")
+wait_click()
+
+
+
+label("レン")
+voice("talk", "partvoice_mysekai_28_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal)
+change_npc_eye(Characters.VbsLen, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+text("本来の味か……。うーん、オレも\nそれをもっと楽しみたいんだけど、なかなかなあ……")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_099_0091_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+text("焦る必要はない。難しい曲を練習するのと同じで、\n覚えたり、慣れたりするのに時間と経験が必要なんだ")
+wait_click()
+
+
+
+label("レン")
+voice("talk", "partvoice_mysekai_51_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.close_sad)
+change_npc_eye(Characters.VbsLen, EyePresets.sparkling,0.2)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+text("おおー、なるほど！\nそっか、練習と同じなのか")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_099_0091_06_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+text("ああ。レンのペースで、\nじっくり慣れていってほしい")
+
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.VbsLen, EyePresets.normal,1.2)
+
+
+wait_click()
+
+

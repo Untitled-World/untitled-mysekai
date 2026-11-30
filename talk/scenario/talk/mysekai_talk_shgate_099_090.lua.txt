@@ -1,0 +1,63 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_090
+
+-- look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Rui, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_090_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal, 0)
+change_npc_eye(Characters.Rui, EyePresets.smile, 1.4)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 0)
+text("おや、ちょうどいいところに。\nふたりとも、ちょっと今いいかな？")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_shgate_099_090_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_angry, 0)
+change_npc_eye(Characters.Akito, EyePresets.normal_angry, 2)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01,0)
+change_animation(Characters.Akito, Motions.m_smart_shakehead_01, 0)
+text("無理です")
+wait_click()
+
+-- ２行目からユーザーに
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_090_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal_sad, 0)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02l, 0)
+change_animation(Characters.Rui, Motions.m_cool_nod_01, 4.8)
+text("そう警戒しないでほしいな。\n親の知り合いから頂いたチョコを\n貰ってほしいだけなんだ")
+wait_click()
+
+-- 困り
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_shgate_099_090_04_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_angry, 0)
+change_npc_eye(Characters.Akito, EyePresets.uniq1_akito, 0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01,0)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_01, 0)
+change_animation(Characters.Akito, Motions.m_normal_nod_03l, 2)
+text("は？　チョコ？\n……気を付けろ。\nなんか裏があるかもしれねえぞ")
+wait_time_on_auto_mode(2)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_090_05_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal_sad, 0)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02l, 0)
+text("野菜パウダーが練り込まれているから、\n代わりに食べてほしいだけなんだけどねえ……")
+wait_click()

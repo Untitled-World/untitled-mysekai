@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_street26_009_001
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_street26_009_001_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Kohane, Motions.w_adult_tilthead_03l, 4.4)
+text("この前、アメリカの音楽事務所を案内してもらったんだ。\nすごい設備のスタジオで\nレコーディングの体験をさせてもらったりして……")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_street26_009_001_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_joy_03, 0)
+text("本当、アメリカに来てから\n知らない景色をたくさん見られてるな")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_street26_009_001_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_eye(Characters.Kohane, EyePresets.smile,5.0)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_joy_13, 0)
+change_animation(Characters.Kohane, Motions.w_cute_joy_01, 4.6)
+text("いつか、自分達の力で新しい世界を切り拓けるように、\nもっともっと頑張っていかなくちゃ！")
+wait_click()
+
+-- 

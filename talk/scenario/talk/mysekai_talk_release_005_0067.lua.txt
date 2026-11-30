@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_005_0067
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0067_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_adult_tilthead_03r, 0)
+text("これが、あなたのメイクボックス？\nいろいろ充実してるし、きちんと整理されてるね！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0067_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_joy_01, 0)
+text("わたしも化粧品やメイク道具増えてきたし、\nこういう大きめのメイクボックス買ってみようかな")
+wait_click()
+
+

@@ -1,0 +1,43 @@
+-- シナリオID : mysekai_talk_birthday2025_003_001
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_birthday2025_003_001_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_cute_tilthead_04l, 0)
+text("せっかくの誕生日ケーキだし、\n一緒に写真を撮っておきたいな")
+wait_click()
+
+--
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_birthday2025_003_001_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_03l, 0)
+
+change_npc_eye(Characters.Honami, EyePresets.smile, 2.2)
+change_animation(Characters.Honami, Motions.w_adult_joy_02, 2.2)
+text("……え、もしかして撮ってくれるの？\nありがとう！")
+wait_click()
+
+--
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_birthday2025_003_001_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_nod_02, 0)
+
+change_npc_eye(Characters.Honami, EyePresets.close_normal,2.2)
+change_npc_eye(Characters.Honami, EyePresets.normal_l, 2.5)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01, 2.2)
+change_animation(Characters.Honami, Motions.w_silent_joy_03, 2.2)
+text("ちょっと待ってね。\nえっと、髪とか変なところないかな……")
+wait_click()
+
+--

@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_tutorial_010_002
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_tutorial_010_002_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_adult_tilthead_03r, 0)
+text("ひょっとして、ものすごくノリよかったりする？\nレンくんが歌おうって言った時も、\nノリノリでミュージックプレーヤー作るって言ってくれてたし")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_tutorial_010_002_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_adult_nod_02, 0)
+text("そういうノリの良さって、\n歌うこっちとしてもすごく嬉しいんだよね")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_tutorial_010_002_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_eye(Characters.An, EyePresets.smile,0.6)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_cool_joy_02, 0)
+text("……うん！　やっぱこういうのは、\n参加してるみんなで楽しまないと！")
+wait_click()
+
+

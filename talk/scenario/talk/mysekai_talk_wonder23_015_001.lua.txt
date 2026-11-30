@@ -1,0 +1,56 @@
+-- シナリオID : mysekai_talk_wonder23_015_001
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_wonder23_015_001_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_07, 0)
+text("ちょっと変なこと聞くけど……\n普段はできるはずのことが、緊張でできなくなったことってある？")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_wonder23_015_001_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad)
+change_npc_eye(Characters.Nene, EyePresets.close_sad,0.8)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad,1.3)
+change_npc_eye(Characters.Nene, EyePresets.close_sad,8.5)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad,9.0)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_nod_06, 0)
+change_animation(Characters.Nene, Motions.w_silent_joy_05, 7.8)
+text("わたしは、公演の稽古中にそういうことがあったんだ。\n思ったように演技ができなくて、すごく苦しかった")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_wonder23_015_001_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_sad)
+change_npc_eye(Characters.Nene, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01,0.6)
+change_animation(Characters.Nene, Motions.w_silent_fun_02, 0)
+change_animation(Characters.Nene, Motions.w_silent_joy_13, 6.0)
+text("あ、でも……本番では大丈夫だったよ。\nみんなのおかげで、調子を取り戻せたから")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_wonder23_015_001_04_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_eye(Characters.Nene, EyePresets.smile,5.8)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03l, 0)
+change_animation(Characters.Nene, Motions.w_adult_nod_02, 5.0)
+text("仲間に信じてもらえることが、あんなに力になるなんてね……。\n本当に嬉しかったな")
+wait_click()
+
+-- 

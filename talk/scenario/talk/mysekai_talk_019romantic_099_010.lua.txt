@@ -1,0 +1,39 @@
+-- シナリオID : mysekai_talk_019romantic_099_010
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_019romantic_099_010_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+text("ガゼボか……。こんなに風が通って爽やかで気持ちいいのに、\n濁点ばっかりの名前……発音？になったのか不思議だね")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_019romantic_099_010_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+text("名前の由来かもって言われてる、\nフランス語の『ク・セ・ボー』とはだいぶ印象が違うね")
+wait_click()
+
+-- 『なんて美しいんだろう！』
+--『Que c'est beau!』
+
+label("奏")
+voice("talk", "voice_mysekai_talk_019romantic_099_010_03_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+text("たしかに……。\nなんでそんなに音が変わったんだろう？")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_019romantic_099_010_04_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+text("さあ。『ク・セ・ボー』も由来かもって言われてるだけで、\n本当かどうかはわからないから")
+wait_click()
+
+-- 

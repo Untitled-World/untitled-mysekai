@@ -1,0 +1,39 @@
+-- シナリオID : mysekai_talk_014space_020_002
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_014space_020_002_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_eye(Characters.Mizuki, EyePresets.smile,2.0)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_nod_02, 0)
+text("ホログラムが出るテーブルだ！\nいいね！　SF映画の世界観に浸れちゃいそうだよ")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_014space_020_002_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_04l, 0)
+text("……え、SFの映画？\nめちゃくちゃ好きっていうほどじゃないけど——")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_014space_020_002_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_eye(Characters.Mizuki, EyePresets.smile,3.8)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_04r, 0)
+change_animation(Characters.Mizuki, Motions.w_adult_nod_02, 3.0)
+emoticon(Characters.Mizuki,Emoticons.emo_happy,3.8)
+text("でも、映画に出てきたような物が目の前にあったら\nやっぱりテンション上がっちゃうよ！！")
+wait_click()
+
+-- 

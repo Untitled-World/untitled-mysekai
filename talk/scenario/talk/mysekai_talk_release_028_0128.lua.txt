@@ -1,0 +1,52 @@
+﻿-- シナリオID : mysekai_talk_release_028_0128
+
+
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_37_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_notice_01, 0)
+text("あ……ちょうどいいところに！")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_tilthead_02l, 0)
+text("あのね、新しいダンスを練習してるんだけど、\nよかったらアドバイスをしてほしいなって思って")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_15_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal,2.6)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile,3.8)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal,4.8)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile,6.7)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal,7.3)
+change_npc_eye(Characters.MmjMiku, EyePresets.wink,8.0)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.lip07,5.1)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.lip08,6.7)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01,7.3)
+emoticon(Characters.MmjMiku, Emoticons.emo_joy,7.9)
+change_animation(Characters.MmjMiku, Motions.w_adult_nod_01, 0)
+change_animation(Characters.MmjMiku, Motions.w_adult_idl_01, 2.3)
+change_animation(Characters.MmjMiku, Motions.w_happy_angry_01, 3.5)
+change_animation(Characters.MmjMiku, Motions.w_cute_hawawa_01, 4.8)
+change_animation(Characters.MmjMiku, Motions.w_happy_joy_02, 6.2)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_05, 7.3)
+text("……ありがとう！\nそれじゃあ、踊ってみるね♪")
+wait_click()
+
+
+

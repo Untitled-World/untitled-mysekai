@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_015_0058
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0058_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_nod_04, 0)
+text("ストレッチはちゃんとやってるよ。\n練習前もそうだけど、お風呂上がりとかもね")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0058_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_eye(Characters.Nene, EyePresets.close_normal, 5.1)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad,5.4)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_nod_05, 0)
+change_animation(Characters.Nene, Motions.w_silent_fun_01, 5.1)
+text("だから、結構体は柔らかいほうだと思う。\n……まあ、えむほどじゃないけど")
+wait_click()
+
+

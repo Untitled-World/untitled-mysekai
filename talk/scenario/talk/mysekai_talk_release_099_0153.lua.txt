@@ -1,0 +1,141 @@
+﻿-- シナリオID : mysekai_talk_release_099_0153
+
+look_at_body(Characters.Player, Characters.Shiho, 0.6)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_099_0153_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_01, 0)
+text("このセカイにも、ジャングルジムがあるなんて")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_099_0153_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_cute_tilthead_03l, 0)
+
+change_npc_eye(Characters.Honami, EyePresets.normal, 2.8)
+change_animation(Characters.Honami, Motions.w_adult_nod_01, 2.8)
+
+change_npc_eye(Characters.Shiho, EyePresets.close_normal, 1)
+change_npc_eye(Characters.Shiho, EyePresets.normal, 1.3)
+change_animation(Characters.Shiho, Motions.w_cool_idl_01, 1)
+text("ふふ。小さい頃、よく遊んだあの公園のジャングルジムを\n思い出すね")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_099_0153_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.hohoemi, 0.3)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal, 4.1)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_silent_fun_01, 0)
+
+change_animation(Characters.Ichika, Motions.w_silent_joy_04, 4.1)
+
+change_animation(Characters.Honami, Motions.w_cute_idl_01, 0.8)
+text("登るの競争したり、流星群を見たり——\nいろいろあったな")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_099_0153_04_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.sparkling, 0.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_normal_understand_01, 0)
+
+change_npc_eye(Characters.Saki, EyePresets.smile, 3.5)
+change_animation(Characters.Saki, Motions.w_happy_nod_01, 3.5)
+
+change_npc_eye(Characters.Ichika, EyePresets.normal, 0.7)
+change_animation(Characters.Ichika, Motions.w_normal_idl_01, 1.3)
+text("……あ、そうだ！　このセカイのジャングルジムでも、\n思い出作りしようよ♪")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_099_0153_05_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_normal_joy_01, 0)
+
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 4)
+text("たとえば、ジャングルジムで鬼ごっこ、とか！\nほら、地面に足ついちゃいけないやつ！")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_099_0153_06_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_normal_nod_02, 0)
+
+change_npc_eye(Characters.Ichika, EyePresets.close_normal, 3.6)
+change_npc_eye(Characters.Ichika, EyePresets.normal_sad, 3.9)
+change_animation(Characters.Ichika, Motions.w_cool_tilthead_01, 3.6)
+
+change_animation(Characters.Saki, Motions.w_normal_idl_01, 1.3)
+text("ああ、あれね。覚えてるけど、あの頃みたいに\n枠を通り抜けたりできないんじゃないかな")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_099_0153_07_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_tilthead_05, 0)
+
+change_npc_eye(Characters.Shiho, EyePresets.close_sad,2.9)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad,5)
+change_animation(Characters.Shiho, Motions.w_cool_shakehead_01, 2.9)
+
+change_npc_eye(Characters.Ichika, EyePresets.close_sad,1)
+change_npc_eye(Characters.Ichika, EyePresets.normal, 1.3)
+change_animation(Characters.Ichika, Motions.w_normal_idl_01, 1)
+
+text("で、周りをぐるぐる周るしかなくなって、\n永遠に決着つかなそう")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_099_0153_08_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_fun_01, 0)
+
+change_npc_eye(Characters.Honami, EyePresets.normal, 2.5)
+change_animation(Characters.Honami, Motions.w_cute_tilthead_03l,2.5)
+text("ふふ。速さ勝負か、フェイント勝負になりそうだね")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_099_0153_09_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_joy_02, 0)
+
+change_npc_eye(Characters.Saki, EyePresets.normal, 2.5)
+
+change_npc_eye(Characters.Saki, EyePresets.smile, 3)
+change_animation(Characters.Saki, Motions.w_normal_joy_02, 3)
+text("それはそれで、おもしろそう！\nちょっと待って、ルールもうちょっとちゃんと考えるから！")
+wait_click()
+
+

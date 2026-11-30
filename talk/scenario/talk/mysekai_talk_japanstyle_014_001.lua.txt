@@ -1,0 +1,18 @@
+-- シナリオID : mysekai_talk_japanstyle_014_001
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_japanstyle_014_001_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02,5.4)
+change_animation(Characters.Emu, Motions.w_happy_nod_01, 0)
+change_animation(Characters.Emu, Motions.w_cute_hawawa_01, 5.3)
+emoticon(Characters.Emu,Emoticons.emo_kirakira,5.8)
+text("甘味処はお姉ちゃんとたまに行くよ！\nあんみつとか、お団子とか、全部すーっごく美味しいんだ☆")
+wait_click()
+
+-- 

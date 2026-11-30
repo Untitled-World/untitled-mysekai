@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_013bubble_013_000
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_013bubble_013_000_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("おお……なんとも幻想的な風景だな。\nこれは、シャボン玉か？")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_013bubble_013_000_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_animation(Characters.Tsukasa, Motions.m_adult_tilthead_01, 0)
+text("触ったら弾けてしまうのだろうか……。\n触れてみたいものだが……")
+wait_click()
+
+-- 

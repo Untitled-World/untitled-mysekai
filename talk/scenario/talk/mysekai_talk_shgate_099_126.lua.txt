@@ -1,0 +1,46 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_126
+
+-- look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Ena, 0.5)
+wait_time(0.5,false)
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_126_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,0)
+change_animation(Characters.Ena, Motions.w_silent_fun_02, 0)
+text("冬弥くんがいるってことは、\n彰人も一緒に来てたりする……？")
+wait_click()
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_shgate_099_126_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal, 0)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01,0)
+change_animation(Characters.Toya, Motions.m_normal_tilthead_02r, 0)
+text("……彰人もここで暁山に会った時\n似たようなことを考えたらしいですが、\nセカイで会うのはそんなに気まずいものですか？")
+wait_click()
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_126_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_sad, 0)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad, 2.1)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,2.3)
+change_animation(Characters.Ena, Motions.w_normal_tilthead_05, 0)
+text("気まずいっていうか……。\nどうせ家でも会うのにここでも会うなんて、\nなんか損してる感じになるの")
+wait_click()
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_shgate_099_126_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Toya, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,0)
+change_animation(Characters.Toya, Motions.m_normal_nod_02r, 0)
+text("なるほど……。\n俺にはわからない感覚ですが、そういうものなんですね")
+wait_click()

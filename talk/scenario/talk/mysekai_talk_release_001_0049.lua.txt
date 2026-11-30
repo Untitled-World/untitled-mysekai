@@ -1,0 +1,31 @@
+﻿-- シナリオID : mysekai_talk_release_001_0049
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.6)
+look_at_body(Characters.Ichika, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0049_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.normal_r,0.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01)
+change_animation(Characters.Ichika, Motions.w_cool_tilthead_01, 0)
+text("昔のドラマを見てると、\n和室に招き猫が置いてあることって多いけど……")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0049_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal02)
+emoticon(Characters.Ichika, Emoticons.emo_hatena,0,1.5)
+change_animation(Characters.Ichika, Motions.w_normal_tilthead_05, 0)
+text("昔の家って、本当に一家に一個——\nというか、一猫置いてあったのかな？")
+wait_click()
+
+
+

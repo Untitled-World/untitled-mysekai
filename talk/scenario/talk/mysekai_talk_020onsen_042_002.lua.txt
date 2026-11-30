@@ -1,0 +1,34 @@
+-- シナリオID : mysekai_talk_020onsen_042_002
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_37_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_03l, 0)
+text("あら、これが温泉で作るとろとろのゆで卵ね。\n温泉たまごっていう名前だったかしら？")
+wait_click()
+
+-- 
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_nod_02, 0)
+text("前に穂波が、白身と黄身の固まる温度が違うから\nっていう原理を説明してくれたの")
+wait_click()
+
+-- 
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_16_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_normal_nod_02, 0)
+text("その時は話を聞くだけだったけれど、実物が見れて嬉しいわ")
+wait_click()
+
+-- 

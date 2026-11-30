@@ -1,0 +1,15 @@
+-- シナリオID : mysekai_talk_halloween2025_014_002
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_halloween2025_014_002_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_happy_joy_01, 0)
+text("あ、ハロウィンのお菓子、ちゃんと用意してるー！\nあたしも忘れないように準備しなくっちゃ♪")
+wait_click()
+
+-- 

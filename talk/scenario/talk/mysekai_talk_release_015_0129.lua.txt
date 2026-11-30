@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_015_0129
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0129_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_animation(Characters.Nene, Motions.w_adult_nod_01, 0)
+text("……こういうランタン持って、\nゾンビから逃げる横スクロールのゲームあったな")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0129_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_fun_01, 0)
+text("落下ダメージとかあるクセに、ゾンビから逃げる主人公が\n平然と海の中とか雲の上を走ってて、\nなんだこれって思いながらクリアしたっけ")
+wait_click()
+
+

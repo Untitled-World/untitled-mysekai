@@ -1,0 +1,41 @@
+-- シナリオID : mysekai_talk_012vintage_002_001
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_012vintage_002_001_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 0)
+text("大きな鏡があるね！\nこれなら全身しっかり見れそう！")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_012vintage_002_001_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02, 0)
+text("あ、鏡といえば、\nうちのお兄ちゃんの部屋にある鏡が、ものすっごく大きいの！")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_012vintage_002_001_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_eye(Characters.Saki, EyePresets.close_normal,2.7)
+change_npc_eye(Characters.Saki, EyePresets.normal_angry,3.0)
+change_npc_eye(Characters.Saki, EyePresets.close_normal,6.0)
+change_npc_eye(Characters.Saki, EyePresets.normal_l,6.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_05, 0)
+change_animation(Characters.Saki, Motions.w_happy_joy_02, 2.5)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_01, 6.0)
+text("アタシなんて、腕広げてもジャンプしても\nすっぽり収まっちゃうくらい！\nお母さん達、あんなのどこで見つけてきたんだろ？")
+wait_click()
+
+-- 

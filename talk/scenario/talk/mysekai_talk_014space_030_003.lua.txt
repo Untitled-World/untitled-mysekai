@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_014space_030_003
+
+look_at_body(Characters.Player, Characters.WnsMiku, 0.5)
+look_at_body(Characters.WnsMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_51_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_happy_joy_01, 0)
+emoticon(Characters.WnsMiku,Emoticons.emo_kirakira)
+text("わあっ！　ミク知ってるよ！\nこれ、操縦席でしょ！？")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.WnsMiku, EyePresets.close_normal)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal_angry,0.5)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01,0.5)
+change_animation(Characters.WnsMiku, Motions.w_cute_tilthead_02, 0)
+text("宇宙船をグイーンって操縦したり、\nチュインチュインってビームを撃ったりできるんだよねっ☆")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_cute_tilthead_05, 0)
+text("えへへ。ビームを撃つボタンはどれかな～♪\nいろいろ押してみちゃおーっと！")
+wait_click()
+
+-- 

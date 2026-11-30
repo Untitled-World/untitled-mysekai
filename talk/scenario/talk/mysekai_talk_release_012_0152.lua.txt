@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_012_0152
+
+
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0152_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,2.5)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_01, 0)
+text("……よく聴く音楽か。\nヒップホップやEDMは勉強のためにもよく聴く")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0152_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_nod_02l, 0)
+text("だが偏りすぎもよくないからな、話題になっている曲や\nチームのメンバーが好きなアーティストの曲も\n聴くようにしているんだ")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0152_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.normal_sad,2.0)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile03)
+change_animation(Characters.Toya, Motions.m_adult_sad_01, 0)
+text("あとは……本当に気が向いた時になってしまうが、\nクラシック音楽を聴くこともある")
+wait_click()
+
+

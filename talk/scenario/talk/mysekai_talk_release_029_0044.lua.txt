@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_029_0044
+
+
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_33_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_adult_nod_01, 0)
+text("そういえば、杏はコーヒーよりも紅茶派なんだって。\n前に、濃くて美味しいミルクティーのいれかたを\n教えてもらったよ")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.VbsMiku, EyePresets.smile)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_silent_joy_04, 0)
+text("そうだ。よかったらいれてあげようか？\n牛乳ある？　なければメイコのカフェから持ってくるよ")
+wait_click()
+
+

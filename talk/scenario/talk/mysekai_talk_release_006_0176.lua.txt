@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_006_0176
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.6)
+look_at_body(Characters.Haruka, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0176_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka,EyePresets.normal)
+change_animation(Characters.Haruka,Motions.w_silent_joy_08,0)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile02)
+text("見て、流れ星だよ……！")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0176_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal)
+change_npc_eye(Characters.Haruka, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka,Motions.w_adult_tilthead_02l,0)
+text("せっかくだから、一緒にお願い事をしてみない？")
+wait_click()
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0176_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_eye(Characters.Haruka, EyePresets.smile,2.3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka,Motions.w_adult_tilthead_02r,0)
+text("願い事が決まらない……？\nふふっ、落ち着いて。ゆっくりで大丈夫だよ")
+wait_click()
+
+
+

@@ -1,0 +1,59 @@
+-- シナリオID : mysekai_talk_002sport_099_007
+
+look_at_body(Characters.Minori, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Minori, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_002sport_099_007_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_joy_01, 0)
+text("この前、体育の授業でやった“走っちゃいけないサッカー”、\n楽しかったね！")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_002sport_099_007_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_normal_nod_01, 0)
+
+change_npc_eye(Characters.Minori, EyePresets.normal, 0.8)
+change_animation(Characters.Minori, Motions.w_cute_idl_02, 0.8)
+text("サッカーはぶつかったり、転んだりしやすいスポーツだけど\nあのルールなら、ケガの心配もそんなにいらないしね")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_002sport_099_007_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.smile)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile02)
+change_animation(Characters.Haruka, Motions.w_cool_fun_01, 0)
+text("でもみんな、途中から走らないどころか\nスローモーションみたいな動きになっていって面白かったな")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_002sport_099_007_04_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_adult_joy_01, 0)
+text("ボールを呼ぶ時の声まで『ふぇい、ぷぁ～～～す』って\nスロー再生してる感じになっちゃってて、\nすっごく笑っちゃった！")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_002sport_099_007_05_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.smile)
+change_npc_eye(Characters.Haruka, EyePresets.normal, 1.3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_silent_fun_02, 0)
+text("ふふ。でも、みんなそっちをおもしろがっちゃって\n試合はどっちも０点で引き分けだったけどね")
+wait_click()
+
+-- 

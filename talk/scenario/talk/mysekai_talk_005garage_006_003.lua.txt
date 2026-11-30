@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_005garage_006_003
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_005garage_006_003_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_cool_tilthead_02, 0)
+text("……こういうペンキの缶を見ると、文化祭を思い出すな")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_005garage_006_003_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_nod_02, 0)
+text("アニマルカフェをやったことがあるんだけど、\nクラスの看板の隅にこっそりペンギンの親子を描いたんだ。\n誰にもバレないって思ったんだけど……")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_005garage_006_003_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03r, 0)
+
+change_npc_eye(Characters.Haruka, EyePresets.smile_sad, 4.9)
+text("クラスメイトに\n『これ絶対はるかちゃんでしょ！』って言われちゃって。\nふふ、ちょっと恥ずかしかったな")
+wait_click()
+
+-- 

@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_013_0174
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0174_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_cool_nod_01, 0)
+text("……闇夜を照らす一筋の光、か。\n満月の光こそまさに、スポットライト……\nお前も、そうは思わないか！？")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0174_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile_angry)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02)
+change_animation(Characters.Tsukasa, Motions.m_happy_joy_02, 0)
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_02, 3)
+emoticon(Characters.Tsukasa, Emoticons.emo_kirakira , 0.5 )
+text("ハーッハッハ！　そうだろう、そうだろう！\nさあ、もっと照らすがいい！\n未来のスターたるこのオレを！")
+wait_click()
+
+

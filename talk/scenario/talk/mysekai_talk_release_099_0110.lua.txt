@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_release_099_0110
+
+
+
+
+look_at_body(Characters.Emu, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Emu, 0.6)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0110_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_nod_01, 0)
+text("こういう車のおもちゃ、\nお兄ちゃん達からおさがりでもらったなあ")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0110_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_02, 0)
+text("あの頃は、あたし小さくて全然動かせなかったけど、\n今なら上手くできるかな？")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_19_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_nod_01, 0)
+text("きっとできると思うよ。\n僕でよければコツを教えられるけど、やってみるかい？")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0110_04_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_happy_nod_01, 0)
+text("いいのー！？　わーい！\nカイトお兄さん、お願いしまーすっ☆")
+wait_click()
+
+

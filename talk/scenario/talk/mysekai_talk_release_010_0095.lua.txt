@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_010_0095
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0095_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cute_tilthead_03r, 0)
+text("こういう目に優しい明かり、いいね。\n寝る時についてても、邪魔にならないっていうか")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0095_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_eye(Characters.An, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.An, EyePresets.normal,1.5)
+change_npc_mouth(Characters.An, LipSyncPresets.normal01)
+change_animation(Characters.An, Motions.w_cool_nod_02, 0)
+text("でも、さすがにこれだけだと夜、暗いね。\nだから、昔の人は暗くなるとすぐ寝ちゃってたって\n歴史の授業で聞いたなあ")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0095_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_tilthead_05, 0)
+text("真っ暗で何もできなくなるし、\n本当に寝るしかなかったんだろうな。\n夜ふかしできないなんて、私には考えられないよ")
+wait_click()
+
+

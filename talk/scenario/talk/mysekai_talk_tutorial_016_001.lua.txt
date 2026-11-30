@@ -1,0 +1,47 @@
+﻿-- シナリオID : mysekai_talk_tutorial_016_001
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_tutorial_016_001_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+text("はじめまして。僕は神代類。\nワンダーランズ×ショウタイムの演出家だ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_tutorial_016_001_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02l, 0)
+text("ところで、ここは君のセカイだと聞いたけど……")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_tutorial_016_001_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_nod_02l, 0)
+text("……なるほど。セカイとしてはまだ未完成で、\n君自身の手で、理想の姿にしていく必要があるんだね")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_tutorial_016_001_04_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02l, 0)
+text("フフ、なかなか壮大でおもしろそうじゃないか。\nぜひ頑張ってもらいたいな")
+wait_click()
+
+

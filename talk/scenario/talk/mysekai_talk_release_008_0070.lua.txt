@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_008_0070
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.6)
+look_at_body(Characters.Shizuku, Characters.Player, 0.7)
+wait_time(0.5)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0070_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_cute_tilthead_03r, 0)
+text("しぃちゃんも、こういうぬいぐるみが大好きなの")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0070_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile_sad)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile03,7.5)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_01, 0)
+text("きっと、こんな可愛いくまさんを見つけたら\nぎゅーって抱きしめてかわいがると思うわ。\n私の前では、なかなか見せてくれないけど……")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0070_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_02, 0)
+text("そうだわ。もし、しぃちゃんがここに来たら\nくまさんにどんな反応をしたかこっそり教えてくれない？")
+emoticon(Characters.Shizuku,Emoticons.emo_hirameki,0,3)
+wait_click()
+
+

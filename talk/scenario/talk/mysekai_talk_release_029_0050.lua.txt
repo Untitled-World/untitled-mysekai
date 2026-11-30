@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_029_0050
+
+
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_48_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_eye(Characters.VbsMiku, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal,1.5)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_cool_nod_02, 0)
+text("これもトレーニングの道具なんだね")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.normal01)
+change_animation(Characters.VbsMiku, Motions.w_cool_tilthead_01, 0)
+text("……私、使えるかな？\n自転車に乗る機会なんてなかったから、\n乗れるかわからないんだけど……")
+emoticon(Characters.VbsMiku,Emoticons.emo_hatena,0,1.5)
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_47_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_normal_nod_03, 0)
+text("でもこれって、\n実質補助輪ついてるみたいなものだし、いけるよね")
+wait_click()
+
+

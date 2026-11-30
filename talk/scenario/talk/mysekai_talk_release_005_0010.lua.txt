@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_release_005_0010
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0010_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_adult_joy_01, 0)
+text("これで、わたし達のセカイとここが繋がってるんだね！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0010_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 0)
+text("こんな風に、いろんなところに繋がるゲートがあったら、\n全国どこへでも、希望を届けに行けるのになあ")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0010_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal_angry)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+text("でも、わたし達ががんばれば、ゲートがなくても\nたくさんの人に希望を届けられるようになるよね！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0010_04_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_normal_joy_02, 0)
+emoticon(Characters.Minori, Emoticons.emo_joy_loop , 0 )
+text("うん！　いつか絶対、そんなアイドルになってみせるよ！")
+wait_click()
+
+

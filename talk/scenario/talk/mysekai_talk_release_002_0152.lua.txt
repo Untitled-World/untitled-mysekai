@@ -1,0 +1,54 @@
+﻿-- シナリオID : mysekai_talk_release_002_0152
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0152_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_adult_nod_02, 0)
+text("ショッピングモールのカフェに、\n期間限定ドリンクが出てたんだ！")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0152_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_adult_tilthead_03l, 0)
+text("『トッピングで自分だけの１杯に』だって！\nアタシなら、どんなトッピングするかなあ……")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0152_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_01, 0)
+
+change_npc_eye(Characters.Saki, EyePresets.normal, 4.3)
+change_npc_eye(Characters.Saki, EyePresets.smile, 4.6)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02,4.3)
+change_animation(Characters.Saki, Motions.w_normal_joy_02, 4.3)
+emoticon(Characters.Saki,Emoticons.emo_kirakira, 4.3)
+text("ホイップクリームに、いちごソース……\nあ、フルーツもいーっぱいのせたいな！")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0152_04_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_05, 0)
+text("あなたは、どんなアレンジする！？")
+wait_click()
+
+
+

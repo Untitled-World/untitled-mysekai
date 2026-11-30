@@ -1,0 +1,24 @@
+-- シナリオID : mysekai_talk_005garage_027_003
+
+look_at_body(Characters.Player, Characters.LonMiku, 0.5)
+look_at_body(Characters.LonMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_20_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_normal_nod_01, 0)
+text("バイクって、かっこいいものだってイメージがあったけど\nこういう可愛い感じのデザインもあるんだね")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile03)
+change_animation(Characters.LonMiku, Motions.w_cute_tilthead_03r, 0)
+text("ちょっと乗ってみたいかも")
+wait_click()
+
+-- 

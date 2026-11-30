@@ -1,0 +1,48 @@
+-- シナリオID : mysekai_talk_002sport_099_017
+
+look_at_body(Characters.VbsLen, Characters.Toya, 0.6)
+look_at_body(Characters.Toya, Characters.VbsLen, 0.5)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_41_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal02)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_01, 0)
+text("彰人にサッカーを教えてもらったことあるけど、\nバスケは誰に教えてもらうのがいいかな？")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_002sport_099_017_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_01, 0)
+
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01, 4)
+change_animation(Characters.Toya, Motions.m_adult_nod_02l, 4)
+text("そうだな……。\n彰人も上手いと思うが、白石が特に得意だったはずだ")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_002sport_099_017_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_joy_03, 0)
+text("バスケ部の助っ人にも、何度か行っているみたいだからな")
+wait_click()
+
+-- 
+
+label("レン")
+voice("talk", "partvoice_mysekai_24_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_joy_01, 0)
+text("へえ！　じゃあ、かっこいいドリブルの仕方とか、\nシュートの仕方とか、いろいろ教えてもらおーっと！")
+wait_click()
+
+-- 

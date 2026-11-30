@@ -1,0 +1,20 @@
+-- シナリオID : mysekai_talk_018sekaistage_008_000
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_018sekaistage_008_000_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_eye(Characters.Shizuku, EyePresets.hohoemi,3.9)
+change_npc_eye(Characters.Shizuku, EyePresets.smile,8.0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_01, 0)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_02r, 3.0)
+--change_animation(Characters.Shizuku, Motions.w_silent_joy_01, 3.0)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_03r, 7.9)
+text("不思議な色の空ね。\nなんだか優しくて、あたたかな雰囲気もあって素敵だわ")
+wait_click()
+
+-- 

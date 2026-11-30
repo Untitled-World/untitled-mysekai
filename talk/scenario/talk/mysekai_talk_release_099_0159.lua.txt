@@ -1,0 +1,65 @@
+﻿-- シナリオID : mysekai_talk_release_099_0159
+
+
+
+
+look_at_body(Characters.MmjMiku, Characters.Haruka, 0.6)
+look_at_body(Characters.Haruka, Characters.MmjMiku, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_099_0159_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_02l, 0)
+text("小さい頃、朝顔の花が咲く瞬間を見たくて、\n夜中にこっそり起きて、リビングから庭を見てたことがあるの")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_13_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_silent_joy_05, 0)
+text("そうなんだね。\n花が咲く瞬間は見れた？")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_099_0159_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_sad)
+change_npc_eye(Characters.Haruka, EyePresets.normal_sad,2.3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_cool_shakehead_01, 0)
+text("ううん。結局寝ちゃって、起きたら自分の部屋だったよ。\nお父さんが運んでくれたみたい")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_099_0159_04_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal)
+change_npc_eye(Characters.Haruka, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_silent_tilthead_02, 0)
+text("ちょっと残念だったけど……。\n綺麗に咲いてくれた朝顔を見たら、そんなのどうでもよくなって\n夢中になって絵日記に描いたな")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_nod_01, 0)
+text("ふふ。お花が咲いたの、とっても嬉しかったんだね♪")
+
+change_npc_eye(Characters.Haruka, EyePresets.smile,2.0)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01,2.0)
+change_animation(Characters.Haruka, Motions.w_normal_nod_01,2.0)
+
+wait_click()
+
+

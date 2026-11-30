@@ -1,0 +1,59 @@
+-- シナリオID : mysekai_talk_egg_015_002
+
+-- look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_fixture(Characters.Nene)
+look_at_to_npc(838,Characters.Nene, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_egg_015_002_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_03, 0)
+change_animation(Characters.Nene, Motions.w_silent_joy_03, 3.0)
+text("また会えたね、くちぱっち。\n……あの後、どうだった？　合唱はうまくいった？")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+fixture_voice("partvoice_04_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_normal)
+change_fixture_character_eye(838, EyePresets.egg2_smile,0.6)
+change_fixture_character_eye(838, EyePresets.egg2_normal,1.2)
+change_fixture_timeline(838, "tl_egg2_joy_01")
+show_fixture_emoticon(838,Emoticons.emo_joy_egg2)
+text("バッチリだっち♪　先生、いっぱい褒めてくれただっち！\nほかの班のみんなも、たくさん拍手してくれただっち！")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+change_fixture_character_eye(838, EyePresets.egg2_smile)
+change_fixture_timeline(838, "tl_egg2_nod_02")
+text("あんなにうまくできたのは、\n寧々ちゃん達がいろいろ教えてくれたおかげだっち！\n本当にありがとうだっち！")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_egg_015_002_04_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal,2.2)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_shakehead_01, 0)
+change_animation(Characters.Nene, Motions.w_silent_nod_04, 4.3)
+text("ううん。わたし達はちょっとアドバイスしただけだし。\nくちぱっちが努力した成果だと思うよ")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+fixture_voice("partvoice_14_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_sparkling,0.7)
+change_fixture_timeline(838, "tl_egg2_cheeks_01")
+show_fixture_emoticon(838,Emoticons.emo_kirakira_egg2,0.7)
+text("努力した成果……！\nえへへ、そう言ってもらえると嬉しいだっち！")
+wait_click()
+
+-- 

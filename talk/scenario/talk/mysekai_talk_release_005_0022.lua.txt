@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_005_0022
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0022_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_joy_01, 0)
+text("料理の基本、『さしすせそ』には意味がふたつあります。\nひとつは、基本調味料の名前！")
+wait_click()
+
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0022_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal_angry)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+text("そしてもうひとつは、\nその基本調味料を使った味付けの順番です！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0022_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_05, 0)
+emoticon(Characters.Minori, Emoticons.emo_joy_loop, 0 , 3)
+text("えへへ、あなたは知ってた？\nわたしは学校の授業でならったし、\nこの間出演した料理番組でも教えてもらったんだ")
+wait_click()
+
+
+

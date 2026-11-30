@@ -1,0 +1,27 @@
+-- シナリオID : mysekai_talk_013bubble_011_000
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_013bubble_011_000_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_normal_tilthead_02r, 0)
+emoticon(Characters.Akito,Emoticons.emo_hatena,0,1.7)
+text("なんだこれ……。シャボン玉か？")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_013bubble_011_000_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02r, 0)
+text("は？　なんだよ、シャボン玉がとびまくる天気って。\n全然わかんねえよ")
+wait_click()
+
+-- 

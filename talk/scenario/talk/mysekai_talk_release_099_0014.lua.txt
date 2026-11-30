@@ -1,0 +1,71 @@
+﻿-- シナリオID : mysekai_talk_release_099_0014
+
+
+
+
+look_at_body(Characters.LonMiku, Characters.Player, 0.6)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_normal_nod_01, 0)
+text("このセカイでも、いろいろな星が見えるみたいだね")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_099_0014_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_nod_01, 0)
+text("望遠鏡もあるし、天体観測もできそうだね。\n今度ここで、みんなとやりたいな")
+wait_click()
+
+
+
+label("ミク")
+look_at_body(Characters.LonMiku, Characters.Honami, 0.6)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_cool_tilthead_01, 0)
+text("そういえば、プラネタリウムごっこもやったよね。\nあの時の穂波のナレーション好きなんだ。\nよければ聞かせてくれない？")
+wait_click()
+
+
+
+label("穂波")
+look_at_body(Characters.Honami, Characters.LonMiku, 0.5)
+voice("talk", "voice_mysekai_talk_release_099_0014_04_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal02)
+change_animation(Characters.Honami, Motions.w_adult_notice_01, 0)
+text("え、今？")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_099_0014_05_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile_sad)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile03)
+change_animation(Characters.Honami, Motions.w_adult_nod_03r, 0)
+change_npc_eye(Characters.Honami, EyePresets.normal_sad,3)
+change_animation(Characters.Honami, Motions.w_silent_fun_01, 3)
+text("ちょっと恥ずかしいけど……じゃあ、ちょっとだけ——")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_099_0014_06_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_joy_01, 0)
+text("『それでは、皆さまの正面、北の空を見てゆきましょう。\n明るい７つの星が――』")
+wait_click()
+
+

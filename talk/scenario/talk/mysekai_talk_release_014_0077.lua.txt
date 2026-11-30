@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_014_0077
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0077_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_normal)
+change_npc_eye(Characters.Emu, EyePresets.sparkling,0.3)
+change_npc_eye(Characters.Emu, EyePresets.smile, 1)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_cute_joy_02, 0)
+emoticon(Characters.Emu,Emoticons.emo_kirakira)
+text("わーい！\nあたし、サンドイッチだーいすき☆")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0077_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_joy_01, 0)
+text("あのね、家族でピクニックに行った時に、\nお兄ちゃん達と一緒に作ったことあるんだよ！")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0077_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_04r, 0)
+text("公園でみんなと食べるサンドイッチ、\nとーってもおいしかったなあ☆")
+wait_click()
+
+

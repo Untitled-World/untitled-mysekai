@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_014space_028_000
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_39_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.normal01)
+change_animation(Characters.MmjMiku, Motions.w_normal_lookup_01, 0)
+text("これって……宇宙？")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.close_normal)
+change_npc_eye(Characters.MmjMiku, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.normal02)
+change_animation(Characters.MmjMiku, Motions.w_cute_notice_01, 0)
+emoticon(Characters.MmjMiku,Emoticons.emo_odoroki,0,1.5)
+text("こういうお天気なの？\nす、すごいね……")
+wait_click()
+
+-- びっくり

@@ -1,0 +1,44 @@
+-- シナリオID : mysekai_talk_release_019_0175
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0175_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal02)
+change_animation(Characters.Ena, Motions.w_cute_surprise_01, 0)
+emoticon(Characters.Ena,Emoticons.emo_odoroki,0,1.5)
+text("え、嘘！？　雷！？")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0175_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_sad)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad_r,0.3)
+change_npc_eye(Characters.Ena, EyePresets.close_sad,1.3)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad_l,1.6)
+change_npc_eye(Characters.Ena, EyePresets.close_sad,2.3)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad,2.6)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_silent_lookaway_01, 0)
+change_animation(Characters.Ena, Motions.w_silent_nod_04, 2.3)
+text("まだ遠そうだからいいけど、\nこっちに来たら家の中に避難しないとね")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0175_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_sad)
+change_npc_eye(Characters.Ena, EyePresets.normal_angry,0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_silent_joy_13, 0)
+text("あ、その時は私もお邪魔させてもらうから、\nそのつもりでよろしく")
+wait_click()
+
+-- 

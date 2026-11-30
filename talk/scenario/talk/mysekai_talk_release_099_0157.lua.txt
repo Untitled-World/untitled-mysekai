@@ -1,0 +1,113 @@
+﻿-- シナリオID : mysekai_talk_release_099_0157
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_099_0157_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+text("このソファもテーブルも、\nわたし達がよく行くファミレスのと似てるね")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_099_0157_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+text("似てるっていうか、ほぼそうじゃない？\nほら、メニューもそれっぽいし")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_099_0157_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.surprise,0.2)
+change_npc_eye(Characters.Mizuki, EyePresets.smile,2.8)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+text("あ、ホントだ！\nっていうか、カレーフェアやってるじゃん！")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_099_0157_04_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+
+change_npc_eye(Characters.Mizuki, EyePresets.normal,1.0)
+text("……やってないよ")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_099_0157_05_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+text("ここ、セカイだしね")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_099_0157_06_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+
+change_npc_eye(Characters.Ena, EyePresets.close_normal,0.5)
+change_npc_eye(Characters.Ena, EyePresets.normal,0.8)
+text("いやいやいや！　まるで本物みたいな席があるんだから、\nひょっとすると本物の料理が出てくるかもしれないよ！")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_099_0157_07_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,4.0)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+text("ボクは、３種のカレー食べ比べセット♪\nほら、みんなは何にする？")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_099_0157_08_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+text("え、えっと……。\nワンタンメンかな")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_099_0157_09_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+text("……特辛カレー")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_099_0157_10_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+
+text("……あー。じゃあ、プリン・ア・ラ・モード")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_099_0157_11_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+
+text("オッケー♪　じゃあ、ボタン押すねー！")
+wait_click()
+
+

@@ -1,0 +1,65 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_082
+
+-- look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.An, 0.5)
+wait_time(0.5,false)
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_shgate_099_082_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile, 0)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01,0)
+change_animation(Characters.An, Motions.w_cool_angry_01, 0)
+change_animation(Characters.An, Motions.w_normal_nod_02, 6.5)
+text("やっぱここはいいね～！\n空気は美味しいし、いろんなものあって楽しいし、\n最近はいろんな人とも喋れるし！")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_shgate_099_082_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal, 0)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,0)
+change_animation(Characters.Toya, Motions.m_adult_nod_02r, 0)
+change_animation(Characters.Toya, Motions.m_adult_tilthead_02r, 1.5)
+text("ああ。……ところで白石。\n今日は課題をすると言っていたが、終わったのか？")
+wait_click()
+
+-- ちょい圧
+
+label("杏")
+voice("talk", "voice_mysekai_talk_shgate_099_082_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal_r, 0)
+change_npc_eye(Characters.An, EyePresets.smile_sad, 3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01,0)
+change_animation(Characters.An, Motions.w_cool_notice_01, 0)
+change_animation(Characters.An, Motions.w_cool_nod_01, 3)
+text("えっ？　あー、うん、英語はバッチリ！\n歌に活かせそうなフレーズもあったし、やってよかったよ")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_shgate_099_082_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Toya, EyePresets.normal_angry, 2.4)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01,0)
+change_animation(Characters.Toya, Motions.m_smart_sad_01, 0)
+text("課題は、日本史と数学も出ていたはずだが……")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_shgate_099_082_05_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal_sad, 0)
+change_npc_eye(Characters.An, EyePresets.smile_sad, 3.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01,0)
+change_npc_mouth(Characters.An, LipSyncPresets.normal01,3.3)
+change_animation(Characters.An, Motions.w_cute_surprise_01, 0)
+change_animation(Characters.An, Motions.w_cute_nod_01, 3.3)
+emoticon(Characters.An,Emoticons.emo_sweat, 3.3,3)
+text("ちょ、ちょっと息抜きしたら、\n帰ってちゃんとやるって！\nそんな顔しないでよ～！")
+wait_click()

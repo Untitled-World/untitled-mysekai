@@ -1,0 +1,62 @@
+-- シナリオID : mysekai_talk_birthday2026_014_003
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_birthday2026_014_003_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_nod_01, 0)
+text("今日は、あたしの誕生日をお祝いしてくれてありがと～！")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_birthday2026_014_003_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_joy_02, 0)
+
+change_npc_eye(Characters.Emu, EyePresets.normal,3.2)
+change_animation(Characters.Emu, Motions.w_cute_joy_01, 3.2)
+text("す～～～～っごく楽しかったよ♪\nまたやりたいなって思っちゃった！")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_birthday2026_014_003_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_05, 0)
+
+change_npc_eye(Characters.Emu, EyePresets.smile, 1.6)
+text("その頃には、も～～～っと仲良くなれてるかな？")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_birthday2026_014_003_04_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_normal_joy_02, 0)
+
+change_npc_eye(Characters.Emu, EyePresets.smile,1.9)
+change_animation(Characters.Emu, Motions.w_normal_joy_01, 1.9)
+
+change_npc_eye(Characters.Emu, EyePresets.normal, 5.1)
+
+change_npc_eye(Characters.Emu, EyePresets.smile,6.1)
+change_animation(Characters.Emu, Motions.w_normal_shakehand_01, 6.1)
+text("これからもいっぱい遊んで、いっぱいお話ししようね！\nそれじゃあ、またねーっ♪")
+wait_click()
+
+-- 
+
+hide_talk_window()
+change_npc_mouth(Characters.Emu, LipSyncPresets.lip08)
+wait_time(3, false)

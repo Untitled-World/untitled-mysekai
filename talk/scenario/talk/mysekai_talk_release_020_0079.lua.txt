@@ -1,0 +1,50 @@
+﻿-- シナリオID : mysekai_talk_release_020_0079
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0079_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_tilthead_01, 0)
+text("ボク、これちょっと自信あるよ。\n中学の頃も学校サボってよく遊んでたからね")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0079_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.surprise)
+change_npc_eye(Characters.Mizuki, EyePresets.close_sad,3.1)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,3.4)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal02)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal01,3.4)
+change_animation(Characters.Mizuki, Motions.w_adult_tilthead_03r, 0)
+text("……え、サボりはダメ？でも、真面目に学校行くことになったら、\nここに遊びに来られる日が減っちゃうよ？")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0079_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cool_fun_01, 0)
+text("……あはは！\nボクよりキミのほうが真面目に悩んでくれてるね")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0079_04_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_silent_joy_13, 0)
+text("ありがと♪\nお礼に、ボクのプレイングちょっと見せちゃおっかな！")
+wait_click()
+
+

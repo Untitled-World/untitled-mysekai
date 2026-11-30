@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_039_0030
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+emoticon(Characters.VbsLen, Emoticons.emo_hatena, 0 , 1.7)
+voice("talk", "partvoice_mysekai_35_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal01)
+change_animation(Characters.VbsLen, Motions.m_smart_tilthead_01, 0)
+text("ん？　なんか地面から生えてる……")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_tilthead_02l, 0)
+text("……え、タイヤ？\nへえ！　跳び箱にして遊んだり、座って休憩したりするのか")
+wait_click()
+
+
+
+label("レン")
+voice("talk", "partvoice_mysekai_21_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_talk_01, 0)
+change_animation(Characters.VbsLen, Motions.m_normal_nod_03r, 3.1)
+text("このタイヤは最初から半分だけみたいだけど、\n遊ぶためにわざわざタイヤを地面に埋めるって思うと、\nちょっとおもしろいよな")
+wait_click()
+
+

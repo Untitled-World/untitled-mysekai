@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_wlpiapro02_028_001
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_23_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile_sad)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_04l, 0)
+text("わたしね、この前全然知らないセカイに飛ばされちゃったの")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.normal_sad)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_nod_01, 0)
+text("突然だったんだよ。木がピカって光ったと思ったら、\n次の瞬間には見たこともない場所にいて")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_05_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.close_sad)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal,0.3)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_02, 0)
+text("本当にびっくりしたけど……\n違うセカイのわたしと仲良くなれたのは嬉しかったな♪")
+wait_click()
+
+-- 

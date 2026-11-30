@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_003_0046
+
+
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0046_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_nod_04, 0)
+text("最近は電気ポットがあるし、\nやかんでお湯をわかすこともないけど……")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0046_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal)
+change_npc_eye(Characters.Honami, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile03)
+change_animation(Characters.Honami, Motions.w_silent_joy_08, 0)
+text("昔おばあちゃんが作ってくれた\nやかんの麦茶の味が忘れられなくて、\nたまに、家でもやってみたりするんだ")
+wait_click()
+
+

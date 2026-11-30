@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_016_0155
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0155_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_eye(Characters.Rui, EyePresets.normal_l, 0.3)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02l, 0)
+text("……自然な草のなびきかたを再現するなら、もっと…………")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0155_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_eye(Characters.Rui, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+emoticon(Characters.Rui, Emoticons.emo_talk, 0, 1)
+change_animation(Characters.Rui, Motions.m_cool_nod_01, 0)
+text("ああ、いいアイディアを思いついたから、\nネタ帳に書いておこうと思っていたところだよ。\nすぐメモできるように、いつも持ち歩いているんだ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0155_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 0)
+text("特にこの場所では、斬新な演出を思いつくことができそうだからね")
+wait_click()
+
+

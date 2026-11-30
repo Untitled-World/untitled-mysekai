@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_039_0163
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_21_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_nod_03l, 0)
+text("ここに来るのが、すっかり日課みたいになっちゃったな")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_tilthead_02r, 0)
+text("オレは楽しいけど、キミは？\n迷惑だったりしない？")
+wait_click()
+
+
+
+label("レン")
+emoticon(Characters.VbsLen, Emoticons.emo_joy, 0 , 3 ,false)
+voice("talk", "partvoice_mysekai_33_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_normal_fun_01, 0)
+text("……そっか、よかった！\nじゃあ、これからもたくさん遊びに来るよ！")
+wait_click()
+
+

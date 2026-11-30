@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_099_0145
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_099_0145_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+text("ここすっごく広いから\n見て回るだけでもいい運動になるね！")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_099_0145_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal)
+change_npc_eye(Characters.Kanade, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+text("うん……。１週間分は歩いたかも")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_099_0145_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+text("あはは……。\nまず奏は、もうちょっと普段から運動しないとね")
+wait_click()
+
+

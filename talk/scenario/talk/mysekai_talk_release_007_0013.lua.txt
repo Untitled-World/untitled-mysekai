@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_007_0013
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0013_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_normal_nod_01, 0)
+text("外を歩く時は、一応変装してるわよ。メガネと帽子は基本ね！")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0013_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cool_tilthead_01, 0)
+text("まあ、雫は変装しても、\nオーラでバレちゃうことが多いんだけど……。\nまったく、さすがというかなんというか……")
+wait_click()
+
+
+
+

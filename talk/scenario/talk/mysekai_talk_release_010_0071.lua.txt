@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_010_0071
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0071_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_nod_02, 0)
+text("うちのチームのメンバーはコーヒー好きが多いけど、\n私は紅茶派なんだ")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0071_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.normal02)
+change_animation(Characters.An, Motions.w_adult_tilthead_03r, 0)
+text("っていっても、きっかけとか理由とか\n全然覚えてないんだよね")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0071_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_joy_02, 0)
+emoticon(Characters.An, Emoticons.emo_happy)
+text("ま、好きな物は好きなんだし、それでいっか")
+wait_click()
+
+

@@ -1,0 +1,63 @@
+-- シナリオID : mysekai_talk_egg_029_002
+
+-- look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_fixture(Characters.VbsMiku)
+look_at_to_npc(838,Characters.VbsMiku, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_normal_nod_01, 0)
+text("こんにちは、私はミク。\nキミは……")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+fixture_voice("partvoice_01_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_normal)
+change_fixture_timeline(838, "tl_egg2_nod_01")
+text("ぼく、くちぱっちだっち！\nまめっち達と一緒にここに…………あっ")
+wait_click()
+
+-- 
+
+hide_talk_window()
+change_fixture_character_eye(838, EyePresets.egg2_normal)
+change_fixture_timeline(838, "tl_egg2_idle_02")
+show_fixture_emoticon(838,Emoticons.emo_hungry_egg2)
+
+wait_time_on_auto_mode(3.0)
+
+show_talk_window()
+-- 
+
+label("ミク")
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.normal01)
+change_animation(Characters.VbsMiku, Motions.w_adult_tilthead_02l, 0)
+text("……今の音って、お腹が鳴る音？")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+fixture_voice("partvoice_04_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_smile)
+change_fixture_timeline(838, "tl_egg2_tilthead_03")
+text("えへへ。ミクちゃんのお団子見てたら、\n急にお団子が食べたくなっちゃっただっち")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_38_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_adult_tilthead_02r, 0)
+text("……お団子……もしかして、髪のこと？\nふふ、ひょっとして、くちぱっちって食いしん坊だったりする？")
+wait_click()
+
+-- 

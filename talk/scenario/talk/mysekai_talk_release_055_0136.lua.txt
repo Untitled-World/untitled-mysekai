@@ -1,0 +1,17 @@
+﻿-- シナリオID : mysekai_talk_release_055_0136
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_32_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_adult_tilthead_02r, 0)
+text("自然がたくさんあるし、\n風がすごく気持ちいいな……。素敵なセカイだね")
+wait_click()
+
+

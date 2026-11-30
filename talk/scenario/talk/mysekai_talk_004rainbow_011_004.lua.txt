@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_004rainbow_011_004
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_004rainbow_011_004_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_01, 0)
+text("……うちの姉貴の部屋みたいな散らかり具合だな")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_004rainbow_011_004_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_happy_tilthead_01, 0)
+text("あいつの部屋、物が多いからな。\n片付けきれなかったもんが、床に転がってることあるんだよ")
+wait_click()
+
+-- 

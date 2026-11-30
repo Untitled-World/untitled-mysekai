@@ -1,0 +1,28 @@
+-- シナリオID : mysekai_talk_012vintage_007_001
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_012vintage_007_001_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_04r, 0)
+text("あら、ちゃんと鏡を置いてるのね。\nさすがだわ")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_012vintage_007_001_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_eye(Characters.Airi, EyePresets.close_normal,5.6)
+change_npc_eye(Characters.Airi, EyePresets.normal_angry,5.9)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Airi, Motions.w_cool_joy_02, 8.6)
+text("わたしも、鏡を見かけたら\nなるべく身だしなみをチェックするようにしているの。\nアイドルたるもの、いつ誰に見られていても完璧じゃなくちゃ！")
+wait_click()
+
+-- 

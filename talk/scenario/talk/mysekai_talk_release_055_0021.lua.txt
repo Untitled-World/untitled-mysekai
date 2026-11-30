@@ -1,0 +1,49 @@
+﻿-- シナリオID : mysekai_talk_release_055_0021
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_03_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal_sad)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal02)
+change_animation(Characters.WnsKAITO, Motions.m_cool_tilthead_02l, 0)
+text("あ、ちょうどよかった。\nこの花壇の花、なんだか元気がないみたいなんだ")
+wait_click()
+
+
+
+label("KAITO")
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal_sad)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal01)
+change_animation(Characters.WnsKAITO, Motions.m_smart_tilthead_01, 0)
+text("しばらく見ていたんだけど、\nおしゃべりもしないし、歌も歌わないみたいで——")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_35_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_normal)
+change_npc_eye(Characters.WnsKAITO, EyePresets.surprise, 0.5)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal02)
+change_animation(Characters.WnsKAITO, Motions.m_smart_surprise_01, 0)
+text("……え、ここの花はおしゃべりもしないし、歌も歌わない？")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_23_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile_sad)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_tilthead_01, 0)
+emoticon(Characters.WnsKAITO, Emoticons.emo_sweat , 0 ,3)
+text("あ、そっか。僕達がいるセカイ以外では\nそれが普通なんだよね。うっかりしていたよ")
+wait_click()
+
+

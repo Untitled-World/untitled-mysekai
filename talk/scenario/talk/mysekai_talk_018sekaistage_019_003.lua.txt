@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_018sekaistage_019_003
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_018sekaistage_019_003_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04l, 0)
+text("もしかして、DJできるの？\nだったら、ちょっとプレイ見せてもらおうかな")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_018sekaistage_019_003_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.hohoemi)
+change_npc_eye(Characters.Ena, EyePresets.close_normal,7.8)
+change_npc_eye(Characters.Ena, EyePresets.uniq1_ena,8.1)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile02)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04r, 0)
+change_animation(Characters.Ena, Motions.w_adult_nod_02, 7.0)
+text("でも私、奏が前に教えてくれたすごいDJのミックスを\n作業BGMにしたりしてるから、耳肥えちゃってるかも")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_018sekaistage_019_003_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.smile)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04l, 0)
+text("……なんてね。プロと比べるわけないでしょ？\n気楽にやってくれればいいから")
+wait_click()
+
+-- 

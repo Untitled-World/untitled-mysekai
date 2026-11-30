@@ -1,0 +1,23 @@
+﻿-- シナリオID : mysekai_talk_release_002_0101
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0101_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.sad)
+change_npc_eye(Characters.Saki, EyePresets.close_normal, 7)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Saki, LipSyncPresets.normal02, 7)
+emoticon(Characters.Saki, Emoticons.emo_zzz, 7)
+change_animation(Characters.Saki, Motions.w_adult_tilthead_03r, 0)
+change_animation(Characters.Saki, Motions.w_cute_notice_01, 7, 0.7)
+text("ふわふわのベッド……\n見てるだけで、なんだか眠気が……ふわあ……")
+wait_click()
+
+

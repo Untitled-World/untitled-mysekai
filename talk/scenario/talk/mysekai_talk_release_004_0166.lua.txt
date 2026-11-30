@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_004_0166
+
+
+
+look_at_body(Characters.Player, Characters.Shiho, 0.6)
+look_at_body(Characters.Shiho, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0166_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_nod_01, 0)
+text("私が来てても、わざわざ挨拶しなくていいよ")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0166_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho,EyePresets.close_sad)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad,2.0)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_cool_shakehead_01, 0)
+text("いや、煙たがってるわけじゃなくて。\nここは君のセカイなんだから、気をつかわなくていいってこと")
+wait_click()
+
+
+

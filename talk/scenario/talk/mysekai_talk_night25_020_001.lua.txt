@@ -1,0 +1,54 @@
+-- シナリオID : mysekai_talk_night25_020_001
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_night25_020_001_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal01)
+change_animation(Characters.Mizuki, Motions.w_cool_tilthead_02, 0)
+text("やりたいことはあるけど、両立できないかもって\n思ったことある？")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_night25_020_001_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_sad)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,0.3)
+change_npc_eye(Characters.Mizuki, EyePresets.close_sad,1.0)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,1.5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cool_nod_01, 0)
+text("ボク、つい最近あったんだよね～。\nどっちもやりたいけど、全然時間足りないやってさ")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_night25_020_001_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_sad)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,3.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_tilthead_05, 0)
+change_animation(Characters.Mizuki, Motions.w_normal_nod_03, 2.8)
+text("あーあ、ボクがふたりいればいいのに～って思ったよね")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_night25_020_001_04_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,0.3)
+change_npc_eye(Characters.Mizuki, EyePresets.smile_angry,6.0)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02,6.0)
+change_animation(Characters.Mizuki, Motions.w_normal_nod_01, 0)
+change_animation(Characters.Mizuki, Motions.w_normal_tilthead_01, 6.0)
+text("でも……どっちも頑張ることにしたんだ。\nこれから忙しくなるだろうけど、諦めるのも嫌だしね！")
+wait_click()
+
+-- 

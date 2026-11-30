@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_020_0095
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0095_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal02)
+change_animation(Characters.Mizuki, Motions.w_cool_tilthead_01, 0)
+text("和風のテーブルって、\nどっしりとした物が多いイメージだけど、なんでだろうね？")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0095_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_understand_01, 0)
+text("あ、わかった！　ちゃぶ台みたいに\nひっくり返されないように、すっごく重くしたんだ！")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0095_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.sad)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_tilthead_01, 0)
+text("……おーい、ボクは今ツッコミ待ちだよ～。\n早くつっこんでもらわないと、滑ったみたいになっちゃうってば")
+wait_click()
+
+

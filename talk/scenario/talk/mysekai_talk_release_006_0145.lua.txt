@@ -1,0 +1,33 @@
+﻿-- シナリオID : mysekai_talk_release_006_0145
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.6)
+look_at_body(Characters.Haruka, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0145_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal,1.9)
+change_npc_eye(Characters.Haruka, EyePresets.normal_sad,2.2)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03,2.2)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_02l, 0)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_02r, 2.2)
+text("苦手な食べ物か……。\nやっぱり、ワサビかな")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0145_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal_sad)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_silent_nod_01, 0)
+text("ツーンとする辛さがちょっと苦手なんだ。\n同じ薬味のしょうがとかは大丈夫なんだけどね……")
+wait_click()
+
+

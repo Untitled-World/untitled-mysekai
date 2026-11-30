@@ -1,0 +1,62 @@
+-- シナリオID : mysekai_talk_band26_001_001
+
+look_at_body(Characters.Player, Characters.Ichika, 0.5)
+wait_time(0.5, false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_band26_001_001_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.normal,2.0)
+change_npc_eye(Characters.Ichika, EyePresets.surprise,2.5)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal,3.5)
+change_npc_eye(Characters.Ichika, EyePresets.normal_sad,3.8)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01,3.3)
+change_animation(Characters.Ichika, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Ichika, Motions.w_silent_tilthead_03, 2.0)
+text("…………。\nあ、ごめんね。気付かなくて")
+
+wait_time_on_auto_mode(2.3)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_band26_001_001_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.normal,1.7)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal,4.0)
+change_npc_eye(Characters.Ichika, EyePresets.normal_sad,4.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_normal_shakehead_01, 0)
+change_animation(Characters.Ichika, Motions.w_silent_nod_04, 4.0)
+text("ううん、元気がないとかじゃないよ！\nちょっと考えてたんだ")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_band26_001_001_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.normal,4.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Ichika, Motions.w_silent_joy_13, 5.7)
+text("みんなでバンドを組んで、プロになって……\nここまで、いろんなことがあったなって")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_band26_001_001_04_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_eye(Characters.Ichika, EyePresets.smile,3.8)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03r, 0)
+change_animation(Characters.Ichika, Motions.w_adult_nod_02, 3.0)
+text("……まだまだ夢の途中だし、頑張らないとね")
+wait_click()
+
+-- 

@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_005garage_028_001
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_43_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+emoticon(Characters.MmjMiku,Emoticons.emo_joy)
+change_animation(Characters.MmjMiku, Motions.w_adult_nod_02, 0)
+text("車を使ったステージの演出も楽しそうだよね")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_tilthead_03l, 0)
+text("スピードを出して花吹雪を舞わせたり、\nトロッコみたいに使ったり……")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_37_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.close_normal)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal_r,0.3)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_01, 0)
+text("運転は……カイトくんならできるかな？")
+wait_click()
+
+-- 

@@ -1,0 +1,47 @@
+﻿-- シナリオID : mysekai_talk_release_099_0088
+
+label("レン")
+voice("talk", "partvoice_mysekai_01_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+text("このセカイ結構広いし、\nどこかに秘密基地があってもおかしくないよな")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0088_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.normal02)
+text("秘密基地ってあの子の？\nそんなの作ってるようには見えないけど……")
+wait_click()
+
+
+
+label("レン")
+voice("talk", "partvoice_mysekai_04_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal)
+change_npc_eye(Characters.VbsLen, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+text("そりゃ秘密なんだから、わかっちゃダメだろ？\nオレとリンだって、いろいろこっそり——あっ！")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0088_04_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.surprise)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.normal01)
+text("え？")
+wait_click()
+
+
+
+label("レン")
+voice("talk", "partvoice_mysekai_23_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile_sad)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+text("なんでもない、なんでもない！\nあはは、今日も１日楽しく過ごそうな！")
+wait_click()
+
+

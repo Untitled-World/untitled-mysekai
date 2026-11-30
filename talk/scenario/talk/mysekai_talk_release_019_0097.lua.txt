@@ -1,0 +1,43 @@
+﻿-- シナリオID : mysekai_talk_release_019_0097
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0097_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_eye(Characters.Ena, EyePresets.close_sad,4)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad,4.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_joy_02, 0)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_03r, 4)
+text("へえ、これ本当に星が見られるんだ！\n……って、なんでそんなにドヤ顔してるわけ？")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0097_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_eye(Characters.Ena, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Ena, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_cool_nod_02, 0)
+text("あ、そっか。これもあなたが作ったんだっけ")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0097_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_sad)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad, 1)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_normal_tilthead_05, 0)
+text("はいはい、すごいすごい。\nもう本当にすごいから、早く使い方教えてよね")
+wait_click()
+
+

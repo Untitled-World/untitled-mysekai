@@ -1,0 +1,61 @@
+-- シナリオID : mysekai_talk_birthday2026_001_003
+
+look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_birthday2026_001_003_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_silent_joy_13, 0)
+
+change_animation(Characters.Ichika, Motions.w_silent_joy_03, 4.9)
+
+change_npc_eye(Characters.Ichika, EyePresets.smile, 7.9 )
+text("今日は誕生日パーティーを開いてくれて、本当にありがとう！\nいろいろ話したり写真撮ったり、すごく楽しかったよ")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_birthday2026_001_003_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_cute_tilthead_04r, 0)
+
+change_animation(Characters.Ichika, Motions.w_silent_joy_05, 5.9)
+text("お礼は……やっぱり歌と演奏かな。\n一番、自信を持ってあなたに届けられるものだと思うし")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_birthday2026_001_003_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_adult_nod_02, 0)
+text("準備しておくから、いつでも言ってね")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_birthday2026_001_003_04_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.hohoemi, 0.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_silent_nod_04, 0)
+
+change_npc_eye(Characters.Ichika, EyePresets.smile, 5)
+change_animation(Characters.Ichika, Motions.w_silent_tilthead_02, 4.7)
+text("……改めて、今日は本当にありがとう！\nこれからもよろしくお願いします")
+wait_click()
+
+-- 
+
+hide_talk_window()
+change_npc_eye(Characters.Ichika, EyePresets.smile)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_silent_shakehand_01, 0)
+wait_time(3, false)

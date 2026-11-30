@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_015_0174
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.6)
+wait_time(0.5,false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0174_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_animation(Characters.Nene, Motions.w_adult_notice_01,0,0.7)
+text("あ……満月だ")
+wait_click()
+
+look_at_body(Characters.Nene, Characters.Player, 0.7)
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0174_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal, 1.5)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile03)
+change_animation(Characters.Nene, Motions.w_normal_idl_01)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_01, 1.5)
+text("まん丸の月って、ちょっとだけテンション上がるよね")
+wait_click()
+
+
+

@@ -1,0 +1,40 @@
+-- シナリオID : mysekai_talk_band23_002_001
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_band23_002_001_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.surprise,3.3)
+change_npc_eye(Characters.Saki, EyePresets.smile_sad,4.0)
+change_npc_mouth(Characters.Saki, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,3.9)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_01, 0)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02, 4.0)
+text("………………。\nあ、ごめんね！　ちょっと考え事しちゃってた……！")
+wait_click()
+
+-- ２行目、取り繕いつつ笑顔（あせあせ、というイメージ
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_band23_002_001_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_03l,0)
+text("あれ、そういえばワンマンが大成功だったって\nあなたに報告したっけ？")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_band23_002_001_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_03r,0)
+change_animation(Characters.Saki, Motions.w_adult_nod_01,5.4)
+text("えへへ、すごいでしょー♪\nこれからもみんなで頑張るから、応援してくれたら嬉しいな！")
+wait_click()
+
+-- 

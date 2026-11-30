@@ -1,0 +1,49 @@
+-- シナリオID : mysekai_talk_shuffle56_002_0001
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_shuffle56_002_0001_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_adult_nod_02, 0)
+text("あのね。この前、クラスの友達と一緒に\nイベントの運営をお手伝いしたんだ！")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_shuffle56_002_0001_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02,5.4)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_04r, 0)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 5.4)
+text("感謝の気持ちを込めた\nメッセージカードを作るイベントだったんだけど……\nお客さんが大切な人に想いを伝えるお手伝いができて嬉しかったな")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_shuffle56_002_0001_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.sparkling,0.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_joy_01, 0)
+text("それでね、アタシもメッセージカードを作って\n友達とか家族にプレゼントしたら、すっごく喜んでくれたの！")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_shuffle56_002_0001_04_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02, 0)
+emoticon(Characters.Saki,Emoticons.emo_kirakira)
+text("えへへ。これからも、みんなにありがとうって\nちゃんと伝えていきたいな")
+wait_click()
+
+-- 

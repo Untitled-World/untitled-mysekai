@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_017seacastle_010_000
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_017seacastle_010_000_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_nod_01, 0)
+text("すごいね、ここ。\n魚も泳いでるし、本当に水の中にいるみたい")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_017seacastle_010_000_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cute_tilthead_03l, 0)
+text("ちょっと涼しい気分になれるし、\n暑い日にぴったりじゃない？")
+wait_click()
+
+-- 

@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_005garage_003_002
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_005garage_003_002_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01)
+change_animation(Characters.Honami, Motions.w_adult_nod_01, 0)
+text("咲希ちゃんに、『こういうスクータータイプの\nバイクが似合いそう』って言われたの")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_005garage_003_002_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_02l, 0)
+text("『どうして？』って聞いたら、\n『なんとなくだけど、みんなわかってくれると思う』って")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_005garage_003_002_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01)
+change_animation(Characters.Honami, Motions.w_cute_tilthead_03r, 0)
+emoticon(Characters.Honami, Emoticons.emo_hatena, 0 , 3 ,false)
+text("あなたはどう思う？\nわたし、そんなにスクーター似合うかな？")
+wait_click()
+
+-- 

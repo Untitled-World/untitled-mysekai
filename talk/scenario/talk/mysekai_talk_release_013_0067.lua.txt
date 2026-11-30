@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_013_0067
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0067_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_cool_sad_01, 0)
+text("これを使うトレーニングは、なかなかきついだろう？\nオレも何度かやったことがあるが、\n翌日はやはり筋肉痛になるぞ……")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0067_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_sad)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_01, 0)
+text("しかし、お前が努力するというのであれば、\nオレは応援するのみだ！　頑張るんだぞ！")
+wait_click()
+
+

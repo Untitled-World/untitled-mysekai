@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_005_0007
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0007_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_adult_tilthead_02r, 0)
+text("あなたは、『アナログ盤』って知ってる？\nレコードのことなんだけど……")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0007_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_adult_nod_01, 0)
+text("えっとね。CDよりも大きいから、飾って楽しんでもらうために\nアナログ盤を出すアーティストさんもいるんだって")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0007_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_joy_02, 0)
+text("わたしお気に入りのCDを机に飾ってたりしたから、\n大きなサイズで楽しめるって思うと、\nつい欲しくなっちゃうな")
+wait_click()
+
+
+

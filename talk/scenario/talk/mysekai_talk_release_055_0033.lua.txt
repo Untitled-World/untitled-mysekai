@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_055_0033
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_21_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile, 1)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_smart_joy_01, 0)
+text("シーソーって、不思議とわくわくするよね")
+wait_click()
+
+
+
+label("KAITO")
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_cool_nod_02, 0)
+text("シーソー自体の楽しさもあると思うけど、\nやっぱり、一緒に遊んでくれる人がいるっていうのが\n大きいような気がするよ")
+wait_click()
+
+

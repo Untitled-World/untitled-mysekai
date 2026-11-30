@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_049_0008
+
+
+
+look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_51_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_nod_01, 0)
+text("へえ、セカイでもパソコンって使えるのね。\nいろいろ買い物ができて便利そうだわ")
+wait_click()
+
+
+
+label("MEIKO")
+
+change_npc_eye(Characters.VbsMEIKO, EyePresets.close_normal)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_cool_tilthead_01, 0)
+text("でも、うちのセカイにはないほうが平和でしょうね……")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_31_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal_sad)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_normal_tilthead_05, 0)
+text("実は、問題児がふたりくらいいて……。\n後先考えず、欲しいものをあれこれ買っちゃいそうなのよ")
+emoticon(Characters.VbsMEIKO, Emoticons.emo_moyamoya , 0 ,3.0)
+wait_click()
+
+

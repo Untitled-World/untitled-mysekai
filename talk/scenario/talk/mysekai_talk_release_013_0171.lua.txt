@@ -1,0 +1,43 @@
+﻿-- シナリオID : mysekai_talk_release_013_0171
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0171_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+text("稽古が休みの日に買い物に行ったら、偶然にも類に出くわしてな。\n本屋に行くというのでついて行ったのだが……")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0171_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Tsukasa, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal02)
+change_animation(Characters.Tsukasa, Motions.m_happy_surprise_01, 0)
+
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal, 3)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 3.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01, 3)
+change_animation(Characters.Tsukasa, Motions.m_normal_joy_01, 3)
+text("なんと！　そこで今度は、えむと寧々に遭遇したのだ！\nどうやら、ふたりで映画を見にきていたらしい。\n結局、そのまま４人で映画を見たぞ")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0171_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("久しぶりの休日だったが……\n結局は、あいつらと一緒に過ごすことになったな")
+wait_click()
+
+

@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_tutorial_012_001
+
+
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_tutorial_012_001_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_nod_02r, 0)
+text("俺は青柳冬弥という。そこにいる彰人達とは、\nVivid BAD SQUADというチームで一緒に歌っているんだ")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_tutorial_012_001_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_adult_tilthead_02r, 0)
+text("それにしても、いろいろ物が充実しているように見えるが、\n君は、ここに住んでいるのか？")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_tutorial_012_001_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_normal_tilthead_02r, 0)
+text("……セカイには来たばかりで、だいたいの物は作った？\nなるほど、DIYというやつか")
+wait_click()
+
+

@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_099_0162
+
+
+
+
+look_at_body(Characters.MmjRin, Characters.Shizuku, 0.6)
+look_at_body(Characters.Shizuku, Characters.MmjRin, 0.5)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_01_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal_kime)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_normal_joy_01, 0)
+text("盆栽ってなんだかかっこいいよね。\nでも、育てるの難しそう")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_099_0162_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_01, 0)
+text("そうね。大切に大切に、時間をかけて\n育ててあげないといけないみたいだから")
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_21_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.smile_angry)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_02, 0)
+emoticon(Characters.MmjRin,Emoticons.emo_joy)
+text("つまり、いっぱいの愛情が必要っていうことだよね♪")
+wait_click()
+
+

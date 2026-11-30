@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_013bubble_010_000
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_013bubble_010_000_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cute_tilthead_04l, 0)
+text("ねえ、子供の頃、シャボン玉同士を合体させて\n大きなシャボン玉を作るっていう遊びしなかった？")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_013bubble_010_000_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_cool_angry_01, 0)
+text("ここのシャボン玉、なんか丈夫そうだし\nものすごく大きなの作れたりしないかな")
+wait_click()
+
+-- 

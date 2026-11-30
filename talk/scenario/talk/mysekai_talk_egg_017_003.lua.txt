@@ -1,0 +1,70 @@
+-- シナリオID : mysekai_talk_egg_017_003
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.Kanade)
+look_at_to_npc(839,Characters.Kanade, 0.5)
+wait_time(0.5, false)
+
+label("みみっち")
+fixture_voice("partvoice_01_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_normal)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_nod_02")
+text("はじめまして、みみっちだぴょん！\n習字が得意ぴょん！")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_egg_017_003_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01,2.0)
+change_animation(Characters.Kanade, Motions.w_silent_nod_04, 0)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_02, 2.2)
+text("宵崎奏です。\nえっと……曲作りが得意……かな？")
+wait_click()
+
+-- 
+
+label("みみっち")
+change_fixture_character_eye(839, EyePresets.egg3_sparkling)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_sad_01")
+show_fixture_emoticon(839,Emoticons.emo_kirakira)
+text("え、曲作り！？　す、すごいぴょん！\nよかったら、どんな曲なのか聴いてみたいぴょん！")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_egg_017_003_04_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal)
+change_npc_eye(Characters.Kanade, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_adult_tilthead_02r, 0)
+text("いいけど……。\nちょっと雰囲気が暗めだから、驚かせちゃうかも")
+wait_click()
+
+-- 
+
+label("みみっち")
+fixture_voice("partvoice_11_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_angry)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_nod_02")
+text("大丈夫ぴょん！　全然知らない世界に来ちゃった！っていう\nびっくり体験したばっかりぴょん！\nだから、ちょっとやそっとじゃびっくりしないぴょん！")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_egg_017_003_06_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_sad)
+change_npc_eye(Characters.Kanade, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_adult_tilthead_02l, 0)
+text("そう？　じゃあ、とりあえず聴きやすそうなのから流すね")
+wait_click()
+
+-- 

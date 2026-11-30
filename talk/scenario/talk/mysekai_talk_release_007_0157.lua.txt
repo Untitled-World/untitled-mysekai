@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_007_0157
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.6)
+look_at_body(Characters.Airi, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0157_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_normal_nod_01, 0)
+text("前に猫のドキュメンタリー映画を\nみのり達と一緒に見たの")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0157_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile_sad)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+emoticon(Characters.Airi,Emoticons.emo_heart_loop, 0, 3)
+change_animation(Characters.Airi, Motions.w_cute_joy_02, 0)
+text("猫のかわいさにあざとさ、健気さ……。\nもう、いいところがいっぱい詰まった映画だったわ！")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0157_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_01, 0)
+text("見たあと、アレルギーがあるのに思わず猫カフェに行こうって\nみんなに言いそうになったもの")
+wait_click()
+
+

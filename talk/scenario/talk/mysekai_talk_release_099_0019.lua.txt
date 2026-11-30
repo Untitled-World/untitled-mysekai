@@ -1,0 +1,47 @@
+﻿-- シナリオID : mysekai_talk_release_099_0019
+
+
+
+change_npc_eye(Characters.Saki, EyePresets.hohoemi)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile03)
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_099_0019_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01)
+
+text("咲希ちゃん、なんだか眠そうだね")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_099_0019_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile_sad)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+
+text("えへへ。昨日、お兄ちゃんとしゃべってたら\nつい夜更かししちゃって……")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_099_0019_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal_sad)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile03)
+
+text("朝会った時、お兄ちゃんもちょっと眠そうだったなあ")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_099_0019_04_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile03)
+
+text("ふふ。じゃあ今頃、咲希ちゃんと同じように\nどこかであくびしてるかもしれないね")
+wait_click()
+
+

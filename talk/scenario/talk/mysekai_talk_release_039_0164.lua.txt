@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_039_0164
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_39_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal01)
+change_animation(Characters.VbsLen, Motions.m_cool_tilthead_02r, 0)
+text("オレ、ここに来るの何回目くらいなんだろ？")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.smile_sad)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_02r, 0)
+emoticon(Characters.VbsLen,Emoticons.emo_waiwai,0,2.0)
+text("あはは。最初は数えてたけど、もう忘れちゃった！\nま、それだけいっぱい来てるってことだよな")
+wait_click()
+
+

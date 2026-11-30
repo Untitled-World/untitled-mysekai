@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_016_0177
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0177_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_nod_02l, 0)
+text("雨の日になると、舞台上に\n本当に雨を降らせたミュージカルを思い出すんだ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0177_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02l, 0)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 8)
+text("映画やドラマならともかく、まさか、あれほどの量の水を\n舞台で使うとは思っていなくてね。\n演出の可能性は無限大なのだと、幼心に思ったものだよ")
+wait_click()
+
+

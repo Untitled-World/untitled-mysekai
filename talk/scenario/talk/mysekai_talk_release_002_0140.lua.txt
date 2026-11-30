@@ -1,0 +1,31 @@
+﻿-- シナリオID : mysekai_talk_release_002_0140
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0140_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_04r, 0)
+text("あなたは、ここでどんな風に過ごしてるの？")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0140_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.sparkling, 0.3)
+change_npc_eye(Characters.Saki, EyePresets.smile, 3.5)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+emoticon(Characters.Saki, Emoticons.emo_talk, 0 , 3)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_05, 0)
+text("ピクニックとかしたら楽しそうじゃない！？\n今度みんなで一緒にやりたいな～")
+wait_click()
+
+
+

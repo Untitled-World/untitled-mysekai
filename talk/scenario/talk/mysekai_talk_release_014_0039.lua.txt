@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_014_0039
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.6)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0039_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+emoticon(Characters.Emu, Emoticons.emo_joy)
+change_animation(Characters.Emu, Motions.w_cute_fun_01, 0)
+text("鉄棒でくるくる〜って回るの楽しいよね☆\nあたし、前にもうしろにもいーっぱい回るの好きなんだ〜♪")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0039_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_normal)
+change_npc_eye(Characters.Emu, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_adult_tilthead_02r, 0)
+text("でもこの前公園でやったら、寧々ちゃんに\n『見てるだけで目が回りそう』って言われちゃった！\n全然大丈夫なんだけどな～？")
+wait_click()
+
+
+

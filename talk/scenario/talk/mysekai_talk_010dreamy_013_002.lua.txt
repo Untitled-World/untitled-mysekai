@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_010dreamy_013_002
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_010dreamy_013_002_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_02r, 0)
+text("小さい頃、絵本の内容をいろいろアレンジして\n妹に読み聞かせていたという話を前にしたと思うが——")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_010dreamy_013_002_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+text("オレが考えるだけではなく、\n妹に『次はどうなってほしいか』と\nリクエストを聞きながら作った話もあるぞ")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_010dreamy_013_002_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal,3.0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("なかなかの無茶を言われたりもしたが、\nあれはあれで、アドリブ力の訓練になっていたのかもしれんな")
+wait_click()
+
+-- 

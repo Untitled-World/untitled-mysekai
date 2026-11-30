@@ -1,0 +1,34 @@
+-- シナリオID : mysekai_talk_013bubble_039_000
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_21_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_nod_01, 0)
+text("シャボン玉見てたら、オレも飛ばしたくなってきちゃったな")
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_02r, 0)
+text("たしか、ストローみたいな棒にシャボン玉の液をつけて、\nふーってするんだよね？")
+wait_click()
+
+-- 
+
+label("レン")
+voice("talk", "partvoice_mysekai_24_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_joy_01, 0)
+text("あとで、カフェのストローと洗剤で試してみよっと！\n……あ、今の話、メイコには内緒な！")
+wait_click()
+
+-- 

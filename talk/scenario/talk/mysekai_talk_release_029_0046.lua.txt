@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_029_0046
+
+
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_11_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_cool_tilthead_02, 0)
+text("そうだ。足の疲れをとるヨガってない？")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile03)
+change_animation(Characters.VbsMiku, Motions.w_normal_nod_03, 0)
+text("カフェの仕事って、基本立ち仕事だから\nもし足にきくのがあれば、メイコに教えてあげたいなって")
+wait_click()
+
+

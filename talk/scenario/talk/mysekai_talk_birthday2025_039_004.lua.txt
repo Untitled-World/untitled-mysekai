@@ -1,0 +1,27 @@
+-- シナリオID : mysekai_talk_birthday2025_039_004
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "voice_mysekai_talk_birthday2025_039_004_01_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal)
+change_npc_eye(Characters.VbsLen, EyePresets.sparkling, 0.3)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_tilthead_03l, 0)
+emoticon(Characters.VbsLen, Emoticons.emo_kirakira, 0 , 3 ,false)
+text("えっ！　このかっこいいイス、オレのためのイスなの！？")
+wait_click()
+
+-- 
+
+label("レン")
+voice("talk", "voice_mysekai_talk_birthday2025_039_004_02_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_cool_joy_02, 0)
+text("やったー！\nじゃ、遠慮なく座ろっと！")
+wait_click()
+
+-- 

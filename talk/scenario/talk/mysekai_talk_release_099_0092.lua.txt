@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_release_099_0092
+
+label("レン")
+voice("talk", "partvoice_mysekai_01_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal01)
+text("そういえば、メイコがこっちに来てる間\nあっちのカフェってどうしてるの？")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_14_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+text("最初は閉めてから来ようかと思っていたんだけど、\nカイトが店番するよって言ってくれたから、任せてあるわ")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal)
+change_npc_eye(Characters.VbsLen, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal03)
+text("え、カイトに？")
+wait_click()
+
+
+
+label("MEIKO")
+change_npc_eye(Characters.VbsMEIKO, EyePresets.close_normal)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+text("……ああ見えて、ちゃんとする時はちゃんとするのよ。\n弟子だから、わかるでしょ")
+wait_click()
+
+
+
+label("レン")
+voice("talk", "partvoice_mysekai_23_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal)
+change_npc_eye(Characters.VbsLen, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal03)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01,0.3)
+text("まあね。でも、ちゃんとかっこいい時って\nホントたま～になんだよなあ")
+wait_click()
+
+

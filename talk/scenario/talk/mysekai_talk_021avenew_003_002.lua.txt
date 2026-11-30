@@ -1,0 +1,15 @@
+-- シナリオID : mysekai_talk_021avenew_003_002
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_021avenew_003_002_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_nod_04, 0)
+text("こういう海外にあるような電話ボックスって、\nなんだかオシャレだよね")
+wait_click()
+
+-- 

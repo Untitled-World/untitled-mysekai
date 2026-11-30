@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_013_0083
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0083_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_cool_nod_01, 0)
+text("実は前に、咲希が水筒をプレゼントしてくれたことがあってな")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0083_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_cool_joy_01, 0)
+emoticon(Characters.Tsukasa, Emoticons.emo_happy)
+text("練習に持って行っているのだが、\n水分補給のたびに咲希が応援してくれたことを思い出して、\nもっと頑張らねばと思えるのだ。本当にいい妹をもったものだな！")
+wait_click()
+
+

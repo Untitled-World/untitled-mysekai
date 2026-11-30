@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_birthday2026_042_001
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "voice_mysekai_talk_birthday2026_042_001_01_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_02r, 0)
+text("……あら？　写真を撮ってくれるの？")
+wait_click()
+
+-- 
+
+label("ルカ")
+voice("talk", "voice_mysekai_talk_birthday2026_042_001_02_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_cool_nod_02, 0)
+text("たしかに、こういう特別な日は記憶だけじゃなくて\nしっかり形にも残しておきたいものね")
+wait_click()
+
+-- 
+
+label("ルカ")
+voice("talk", "voice_mysekai_talk_birthday2026_042_001_03_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.smile)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_joy_02, 0)
+text("素敵な１枚をお願いするわね、カメラマンさん？")
+wait_click()
+
+-- 

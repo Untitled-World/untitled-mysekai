@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_011_0158
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0158_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_adult_joy_01, 0)
+text("こはねはチームを組んだ時はほぼ素人だったが、\n今じゃいっぱしのミュージシャンだな")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0158_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_normal_nod_03r, 0)
+text("むしろ、こっちが気圧されるくらい迫力のある歌も\n歌えるようになって、驚かされてばっかりだ")
+wait_click()
+
+

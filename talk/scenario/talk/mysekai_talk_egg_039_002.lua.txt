@@ -1,0 +1,65 @@
+-- シナリオID : mysekai_talk_egg_039_002
+
+-- look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_fixture(Characters.VbsLen)
+look_at_to_npc(838,Characters.VbsLen, 0.5)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_02_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_talk_01, 0)
+change_animation(Characters.VbsLen, Motions.m_normal_idl_01, 5.0)
+text("くちぱっちは、ここのことまだ全然知らないよな。\nわからないことあったら、オレになんでも聞いてよ！")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+fixture_voice("partvoice_14_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_normal)
+change_fixture_timeline(838, "tl_egg2_talk_01")
+change_fixture_timeline(838, "tl_egg2_idle_02",5.0)
+text("ほんとだっち？　じゃあ、ここに温泉があるか知りたいだっち！")
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal)
+change_npc_eye(Characters.VbsLen, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal01)
+change_animation(Characters.VbsLen, Motions.m_cool_tilthead_02r, 0)
+text("え、温泉？　くちぱっち、好きなの？")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+change_fixture_character_eye(838, EyePresets.egg2_smile)
+change_fixture_timeline(838, "tl_egg2_nod_02")
+text("大好きだっち！　ぼくが住んでるぱっちの森にたくさんあって、\n１日中入ってることもあるだっち")
+wait_click()
+
+-- 
+
+label("レン")
+voice("talk", "partvoice_mysekai_47_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal)
+change_npc_eye(Characters.VbsLen, EyePresets.normal,0.3)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_nod_02, 0)
+text("そんなに好きなんだ！？\nうーん、本当はかっこよく答えたかったけど……")
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_adult_joy_01, 0)
+text("くちぱっち、一緒にあの子に聞いてみようよ。\nここのことは、あの子に聞くのが一番だからね")
+wait_click()
+
+-- 

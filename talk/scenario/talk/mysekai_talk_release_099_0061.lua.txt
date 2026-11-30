@@ -1,0 +1,55 @@
+﻿-- シナリオID : mysekai_talk_release_099_0061
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_099_0061_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_nod_01, 0)
+text("はい、こはねの分の紅茶だよ！")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0061_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_nod_01, 0)
+text("わあ、ありがとう杏ちゃん！\nすごくいい香りだね")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0061_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal_sad)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_tilthead_02r, 0)
+text("でも……ちょっと飲むの、もったいないな。\nせっかく杏ちゃんがいれてくれたって思うと……")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_099_0061_04_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_fun_01, 0)
+
+change_npc_eye(Characters.An, EyePresets.normal,1.9)
+change_animation(Characters.An, Motions.w_adult_nod_02, 1.9)
+text("あはは、大丈夫だよ！\n３人で飲むために、結構多めにいれたから")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0061_05_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_sad)
+change_npc_eye(Characters.Kohane, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_joy_01, 0)
+text("ほんと？\nじゃあ、たくさん飲んじゃおっかな")
+wait_click()
+
+

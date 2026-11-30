@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_005_0196
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0196_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_adult_joy_02, 0)
+text("この机を使ってるだけで、\nなんだか賢くなった気分になれそうだね！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0196_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_angry)
+change_npc_eye(Characters.Minori, EyePresets.normal_angry,0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+text("——おひつじ座のあなた。風が吹いても目に砂が入らず、\n石につまずいて転ぶことなく、鳥のフンも落とされず、\n平穏な１週間をすごせるでしょう")
+wait_click()
+
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0196_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.trouble)
+change_npc_mouth(Characters.Minori, LipSyncPresets.hawawa)
+change_animation(Characters.Minori, Motions.w_cute_hawawa_01, 0)
+emoticon(Characters.Minori, Emoticons.emo_sweat , 0 ,2.7)
+text("……って、違う違う！\nこれじゃ占いになっちゃうよ！")
+wait_click()
+
+

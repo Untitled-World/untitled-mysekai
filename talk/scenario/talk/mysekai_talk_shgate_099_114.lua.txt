@@ -1,0 +1,56 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_114
+
+-- look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5,false)
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_shgate_099_114_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal, 0)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01,0)
+change_animation(Characters.Kanade, Motions.w_silent_nod_04, 0)
+text("ここで顔を合わせる人が、\nあなたやニーゴのみんなだと安心するな")
+wait_click()
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shgate_099_114_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile, 0)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01,0)
+change_animation(Characters.Mizuki, Motions.w_happy_fun_01, 0)
+emoticon(Characters.Mizuki,Emoticons.emo_joy, 0)
+text("ボク達、付き合い長いからね～♪")
+wait_click()
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shgate_099_114_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal, 0)
+change_npc_eye(Characters.Mizuki, EyePresets.smile_sad, 5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01,0)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal01,3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01,5)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_01, 3)
+text("ここにも結構な回数来てるんじゃない？\nえっと……どれくらいだったかは忘れちゃったけど")
+wait_click()
+-- 2行目はユーザーに
+
+label("奏")
+voice("talk", "voice_mysekai_talk_shgate_099_114_04_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal, 0)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01,0)
+change_animation(Characters.Kanade, Motions.w_silent_joy_01, 0)
+text("……初めて来た時は、こんな風に何度も遊びに来るなんて\n想像してなかったな")
+wait_click()
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shgate_099_114_05_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal, 0)
+change_npc_eye(Characters.Mizuki, EyePresets.smile, 4)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01,0)
+change_animation(Characters.Mizuki, Motions.w_cute_nod_01, 0)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_02, 4)
+text("それだけ、ここが気持ちのいいセカイってことだよ。\nホント、ありがとね！")
+wait_click()

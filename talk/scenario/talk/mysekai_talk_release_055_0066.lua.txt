@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_055_0066
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_44_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_tilthead_01, 0)
+text("天気を気にしないで運動できるのはいいね。\nそれに、目標もいろいろ設定できるみたいだし……")
+wait_click()
+
+
+
+label("KAITO")
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_nod_01, 0)
+text("へえ、走る時間で設定もできるし、距離でもいいんだね")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_09_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_smart_joy_02, 0)
+text("じゃあ、今回は距離で設定して\nなるべく早くゴールできるように頑張ってみようかな")
+wait_click()
+
+

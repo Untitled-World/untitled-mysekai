@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_015_0128
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0128_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03r, 0)
+text("あ、これキャンプの道具とかを入れておく箱なんだね")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0128_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_sad)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad_l, 0.4)
+change_npc_mouth(Characters.Nene, LipSyncPresets.lip13)
+change_animation(Characters.Nene, Motions.w_silent_joy_03, 0)
+text("（一瞬、スツールかと思って、座りそうになっちゃった。\n危なかった……）")
+wait_click()
+
+

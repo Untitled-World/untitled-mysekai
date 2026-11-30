@@ -1,0 +1,121 @@
+﻿-- シナリオID : mysekai_talk_release_099_0155
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_099_0155_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal_sad)
+change_npc_mouth(Characters.An, LipSyncPresets.angry)
+change_animation(Characters.An, Motions.w_normal_tilthead_01, 0)
+text("ちょっと彰人！\nおじゃまぷよ送ってこないでよ！")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_099_0155_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal02)
+change_animation(Characters.Akito, Motions.m_cool_nod_01, 0)
+
+change_npc_eye(Characters.Akito, EyePresets.close_normal, 2.7)
+change_npc_eye(Characters.Akito, EyePresets.normal_angry, 3)
+
+change_animation(Characters.Akito, Motions.m_cool_tilthead_01, 4.2)
+
+change_animation(Characters.An, Motions.w_cool_idl_01, 1)
+text("そういうゲームだろうが。\nそっちこそ、ちまちま連鎖させんのやめろ……！")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_099_0155_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_nod_01, 0)
+
+change_animation(Characters.Toya, Motions.m_adult_joy_01, 3.2)
+
+change_animation(Characters.Akito, Motions.m_cool_idl_01, 1)
+text("とてもいい勝負だな。\n彰人も白石も、実力はほぼ互角といったところか")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0155_04_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_joy_02, 0)
+
+change_animation(Characters.Toya, Motions.m_adult_idl_01, 1)
+text("ふふ。杏ちゃん、頑張ってー！")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_099_0155_05_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_sad,0 )
+change_npc_eye(Characters.An, EyePresets.normal_angry, 0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.normal04)
+change_animation(Characters.An, Motions.w_cool_joy_02, 0)
+
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_animation(Characters.Kohane, Motions.w_normal_idl_01, 1)
+text("任せて、こはね！\n彰人にだけは、絶対負けないんだから……！")
+wait_click()
+
+
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_099_0155_06_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_angry)
+change_npc_eye(Characters.Akito, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_normal_nod_03r, 0)
+
+change_npc_eye(Characters.Akito, EyePresets.close_normal, 2.5)
+change_npc_eye(Characters.Akito, EyePresets.normal_angry, 2.8)
+change_animation(Characters.Akito, Motions.m_cool_joy_01, 2.5)
+text("言ってろ。次の連鎖で終わらせてやる！")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_099_0155_07_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_angry)
+change_npc_eye(Characters.An, EyePresets.angry, 0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.normal04)
+change_animation(Characters.An, Motions.w_normal_joy_01, 0)
+text("私だって！")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0155_08_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal)
+change_npc_eye(Characters.Kohane, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.normal02)
+change_animation(Characters.Kohane, Motions.w_cute_notice_01, 0)
+
+change_npc_eye(Characters.Kohane, EyePresets.close_normal,2.7)
+change_npc_eye(Characters.Kohane, EyePresets.normal,3)
+change_animation(Characters.Kohane, Motions.w_adult_tilthead_03l, 2.7)
+text("す、すごい！\nふたりとも、どんどんぷよを積んでいってるよ！？")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_099_0155_09_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_smart_nod_01, 0)
+text("どちらも、いい形で積めている……！\nこれは、いよいよ決着がつきそうだな")
+wait_click()
+
+

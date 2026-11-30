@@ -1,0 +1,31 @@
+﻿-- シナリオID : mysekai_talk_release_019_0152
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.6)
+look_at_body(Characters.Ena, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0152_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_eye(Characters.Ena, EyePresets.close_normal,2.0)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad,2.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile03,2.3)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_01, 0)
+text("……勉強？　好きじゃないけど、補講とかになるの面倒だし、\n必要な分はしてるって感じかな")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0152_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_normal_nod_03, 0)
+text("そのへんは彰人……あ、弟よりもうまくやれてると思う。\nあいつ、たまに勉強しなさすぎて赤点とってるし")
+wait_click()
+
+
+

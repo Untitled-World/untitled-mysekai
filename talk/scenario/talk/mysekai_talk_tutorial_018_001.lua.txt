@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_tutorial_018_001
+
+
+
+look_at_body(Characters.Player, Characters.Mafuyu, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_tutorial_018_001_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.close_normal)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal,2.8)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_05)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_03, 2.8)
+text("…………。\n別に、いっか……")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_tutorial_018_001_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_03, 0)
+text("……朝比奈まふゆ")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_tutorial_018_001_03_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_04, 0)
+text("……うん。一緒にいるみんなは、音楽サークルの仲間なの。\nよろしく……")
+wait_click()
+
+

@@ -1,0 +1,58 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_084
+
+-- look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.An, 0.5)
+wait_time(0.5,false)
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_shgate_099_084_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal, 0)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01,0)
+change_animation(Characters.An, Motions.w_cool_tilthead_02, 0)
+text("へえ。先輩達も、セカイにできた扉から\nここに来てるんですね")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_084_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal, 0)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+text("ああ。最初はあちこち、\n調べさせてもらったりもしたかな")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_shgate_099_084_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.surprise, 0)
+change_npc_mouth(Characters.An, LipSyncPresets.normal02,0)
+change_animation(Characters.An, Motions.w_cool_notice_01, 0)
+emoticon(Characters.An,Emoticons.emo_odoroki_single, 0)
+text("え……調べるって、まさか、ここでも変な実験を……？")
+wait_click()
+
+-- 呟き
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_084_04_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Rui, EyePresets.normal, 2)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_adult_shakehead_01, 0)
+text("まさか。ここでそんなことはしないさ")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_shgate_099_084_05_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile_sad, 0)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01,0)
+change_animation(Characters.An, Motions.w_silent_joy_13, 0)
+text("あ、そこはそうなんだ……")
+wait_click()

@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_019romantic_016_006
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_019romantic_016_006_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_01, 0)
+text("おや、これは糸杉だね。\nたしか、別名はセイヨウヒノキだったかな")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_019romantic_016_006_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_nod_02, 0)
+text("ヨーロッパでは棺にも使われて、\n死の象徴として墓地にもよく植えられているらしいね")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_019romantic_016_006_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 0)
+text("その一方で、生命と豊穣の象徴でもあるから、\n絵画でも印象的に描かれていることがあるね")
+wait_click()
+
+-- 

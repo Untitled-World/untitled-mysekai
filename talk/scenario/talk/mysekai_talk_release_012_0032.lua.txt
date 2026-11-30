@@ -1,0 +1,22 @@
+﻿-- シナリオID : mysekai_talk_release_012_0032
+
+
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0032_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.normal_l,0.3)
+change_npc_eye(Characters.Toya, EyePresets.close_normal,3)
+change_npc_eye(Characters.Toya, EyePresets.normal_sad,4.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,4.3)
+change_animation(Characters.Toya, Motions.m_happy_tilthead_01, 0)
+change_animation(Characters.Toya, Motions.m_smart_nod_01, 4.3)
+text("砂場と言えば、トンネルや城を作るイメージがあるが……。\n砂に少し水を含ませて固めるのが、子供にはなかなか難しそうだな")
+wait_click()
+
+

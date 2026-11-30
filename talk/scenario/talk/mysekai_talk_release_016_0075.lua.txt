@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_016_0075
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0075_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_animation(Characters.Rui, Motions.m_cool_nod_02, 0)
+text("ふむ。パズルゲームか……")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0075_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_eye(Characters.Rui, EyePresets.uniq1_rui,0.3)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile02)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 0)
+text("こういうのは、いろいろと制約をつけた遊びかたのほうが\n燃えるんだよねえ……")
+wait_click()
+
+

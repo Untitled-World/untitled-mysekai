@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_release_028_0126
+
+
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_20_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.close_normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_silent_joy_04, 0)
+emoticon(Characters.MmjMiku,Emoticons.emo_joy)
+text("♪——　♪——")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_silent_tilthead_02, 0)
+text("あ……おじゃましてます♪\nこの景色を見てたら、なんだか歌いたくなっちゃって")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_27_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.normal01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_03r, 0)
+text("……続けていいの？")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_15_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile,0.8)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_nod_01, 0)
+text("ありがとう！\nそれじゃあ、ここからはあなたのために歌うね♪")
+wait_click()
+
+
