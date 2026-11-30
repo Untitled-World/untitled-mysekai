@@ -1,0 +1,52 @@
+﻿-- シナリオID : mysekai_talk_release_013_0149
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0149_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+text("オレは、風紀委員に所属しているぞ！\n校門での挨拶運動や、朝の服装検査が主な仕事だ")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0149_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_angry)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_animation(Characters.Tsukasa, Motions.m_normal_joy_01, 0)
+text("それに、類が変な行動をとらないよう監視するという\n大事な役目もある……")
+wait_click()
+
+
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0149_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.surprise)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal,0.5)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 1.5)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal02)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,1.0)
+change_animation(Characters.Tsukasa, Motions.m_happy_shakehead_01, 0)
+text("……ああ、いや。なんでもないぞ")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0149_04_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal02)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+text("とにかく……服装の乱れは心の乱れ！\n心が乱れていては、平和な学校生活は送れんからな！　\n生徒達のためにも、責任を持って風紀委員の業務を全うするぞ！")
+wait_click()
+
+

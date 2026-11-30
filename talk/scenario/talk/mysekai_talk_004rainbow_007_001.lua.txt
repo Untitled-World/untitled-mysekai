@@ -1,0 +1,27 @@
+-- シナリオID : mysekai_talk_004rainbow_007_001
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_004rainbow_007_001_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal)
+change_npc_eye(Characters.Airi, EyePresets.sparkling, 0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_happy_joy_01, 0)
+emoticon(Characters.Airi, Emoticons.emo_kirakira, 0 , 3 ,false)
+text("見て、虹だわ！")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_004rainbow_007_001_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_adult_joy_02, 0)
+text("本当に綺麗……。\nこれぞ、自然が生み出した芸術って感じね")
+wait_click()
+
+-- 

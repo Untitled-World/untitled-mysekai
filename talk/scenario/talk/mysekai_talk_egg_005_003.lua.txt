@@ -1,0 +1,72 @@
+-- シナリオID : mysekai_talk_egg_005_003
+
+-- look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_fixture(Characters.Minori)
+look_at_to_npc(839,Characters.Minori, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_egg_005_003_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_adult_tilthead_03r, 0)
+text("……へえ！　みみっちも１日のルーティーンがあるんだね！")
+wait_click()
+
+-- 
+
+label("みみっち")
+fixture_voice("partvoice_12_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_normal)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_nod_01")
+text("そうだぴょん。やることが決まってると、\n忘れたり慌てたりしなくてすむぴょん")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_egg_005_003_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_adult_nod_02)
+change_animation(Characters.Minori, Motions.w_silent_joy_13,5.0)
+text("それわかるかも！\nわたしも、午前中に学校に行く日はこうとか、\nいろいろ生活のパターンを考えてるんだ！")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_egg_005_003_04_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad)
+change_npc_eye(Characters.Minori, EyePresets.smile_sad,4.5)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_adult_tilthead_03l, 0)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_01, 3.7)
+text("でも、予定になかったこととかもよく起きるし、\n上手くいかない日もあるんだけどね")
+wait_click()
+
+-- 
+
+label("みみっち")
+fixture_voice("test01", 839)
+change_fixture_character_eye(839, EyePresets.egg3_normal)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal02)
+change_fixture_timeline(839, "tl_egg3_nod_02")
+text("それは仕方ないぴょん。\nそういう時は時間を守ることより、\nやるって決めたことをやるのが大事だって思うぴょん")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_egg_005_003_06_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_eye(Characters.Minori, EyePresets.smile,3.4)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01,1.45)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 0)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 2.6)
+text("たしかに……！　ありがとう、みみっち。\n今後の参考にさせていただきます！")
+wait_click()
+
+-- 

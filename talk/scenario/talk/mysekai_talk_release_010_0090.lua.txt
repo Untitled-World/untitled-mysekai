@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_010_0090
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0090_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile03)
+change_animation(Characters.An, Motions.w_cute_tilthead_03r, 0)
+text("これ、君が摘んできたの？\n綺麗な花だね")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0090_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02, 5)
+change_animation(Characters.An, Motions.w_cool_tilthead_01, 0)
+change_animation(Characters.An, Motions.w_adult_nod_01, 5.5)
+text("ん？　私が花に興味持つの、もしかして意外だった？\nじゃあ、びっくり情報をもうひとつ教えちゃおうかな")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0090_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_normal_nod_01, 0)
+text("実は、趣味でミントを育ててるんだ。\n初心者用のキットだけど、枯らさずにちゃんと面倒見てるよ")
+wait_click()
+
+

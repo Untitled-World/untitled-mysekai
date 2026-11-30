@@ -1,0 +1,48 @@
+-- シナリオID : mysekai_talk_birthday2026_002_004
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_birthday2026_002_004_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.surprise,0.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.normal04)
+change_animation(Characters.Saki, Motions.w_normal_surprise_01, 0)
+emoticon(Characters.Saki, Emoticons.emo_bikkuri, 0 , 3 ,false)
+text("えー！！　この王様みたいなイス、アタシ専用なの！？")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_birthday2026_002_004_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 0)
+
+change_npc_eye(Characters.Saki, EyePresets.close_normal,2.9)
+change_npc_eye(Characters.Saki, EyePresets.surprise,3.2)
+change_npc_mouth(Characters.Saki, LipSyncPresets.normal02, 2.9)
+
+change_npc_eye(Characters.Saki, EyePresets.close_normal,4.4)
+change_npc_eye(Characters.Saki, EyePresets.normal_angry,4.7)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,4.4)
+change_animation(Characters.Saki, Motions.w_normal_tilthead_01, 4.4)
+
+text("わあ、ありがとう！\n……じゃなくて、くるしゅうない")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_birthday2026_002_004_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02, 0)
+text("なーんてね♪　大事に使わせてもらいまーす！")
+wait_click()
+
+-- 

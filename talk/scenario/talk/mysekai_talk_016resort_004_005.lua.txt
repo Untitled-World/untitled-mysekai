@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_016resort_004_005
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_016resort_004_005_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_normal_tilthead_04, 0)
+text("ハンモックか。興味ないわけじゃないけど……")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_016resort_004_005_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_tilthead_05, 0)
+text("……寝返り打った時に\nひっくり返って落ちたりしない？")
+wait_click()
+
+-- 

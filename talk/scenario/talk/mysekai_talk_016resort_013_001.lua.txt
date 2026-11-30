@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_016resort_013_001
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_016resort_013_001_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_joy_01, 0)
+text("おお！　プールではないか！")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_016resort_013_001_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile,5.4)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_05, 0)
+text("見て涼むもよし、遊ぶもよし、泳いで体力をつけるもよし！\n最高だな！")
+wait_click()
+
+-- 

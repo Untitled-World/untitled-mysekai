@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_020_0178
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0178_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_03r, 0)
+text("ねえねえ。月がすっごい近くにあるように見えない？")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0178_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,3.5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_joy_01, 0)
+text("ほら、クレーターまではっきり見える——\nっていうのはさすがに大げさだけど")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0178_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02)
+emoticon(Characters.Mizuki, Emoticons.emo_kirakira)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_02, 0)
+text("街や部屋から見る月より、全然迫力あるよ！")
+wait_click()
+
+

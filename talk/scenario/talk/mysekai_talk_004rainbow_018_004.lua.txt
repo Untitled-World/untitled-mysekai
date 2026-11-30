@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_004rainbow_018_004
+
+look_at_body(Characters.Player, Characters.Mafuyu, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_004rainbow_018_004_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_07, 0)
+text("……これを見て、感じること？")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_004rainbow_018_004_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.close_normal)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal, 4.7)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_joy_03, 0)
+text("…………元気、かな。\nなんとなく、勢いで描いたみたいに見えるし")
+wait_click()
+
+-- 

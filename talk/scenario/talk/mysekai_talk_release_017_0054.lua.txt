@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_017_0054
+
+
+
+look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0054_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_05, 0)
+text("こういうランプ、明かりを暖色系の色にすると\nリラックス効果があるって聞いたことがあるよ")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0054_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Kanade, EyePresets.normal, 1.5)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+change_animation(Characters.Kanade, Motions.w_silent_shakehead_01, 0)
+text("……え？　ううん、わたしは使ってない。\n寝る時はだいたい真っ暗にするし")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0054_03_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_nod_04, 0)
+text("あ……でも、夜中に起きた時はこういう明かりを先につけて\n目を慣らしておくと、まぶしくないのかな")
+wait_click()
+
+

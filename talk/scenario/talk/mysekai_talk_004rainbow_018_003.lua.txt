@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_004rainbow_018_003
+
+look_at_body(Characters.Player, Characters.Mafuyu, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_004rainbow_018_003_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_03, 0)
+text("美術室や家庭科室で見るイスだね")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_004rainbow_018_003_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_02, 0)
+text("……背もたれがない理由？")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_004rainbow_018_003_03_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_04, 0)
+text("何かあった時にすぐに逃げられるようにするためって\n先生から聞いたことあるし、多分そうなんじゃない？")
+wait_click()
+
+-- 

@@ -1,0 +1,49 @@
+﻿-- シナリオID : mysekai_talk_release_099_0148
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_099_0148_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+text("ここ、いろいろ映えそうだし、\nいっぱい写真撮ってるんじゃない？")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_099_0148_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+text("まあね。\n来た時に何枚か撮らせてもらっちゃった")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_099_0148_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+text("けど、SNSにあげるわけにいかないから、\n撮って満足してるって感じ")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_099_0148_04_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+text("あはは。絵名って意外と常識あるよね～")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_099_0148_05_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_sad)
+change_npc_eye(Characters.Ena, EyePresets.uniq2_ena,0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal04)
+text("は？　『意外』は余計なんだけど")
+wait_click()
+
+

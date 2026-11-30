@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_017_0073
+
+
+
+look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0073_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_07, 0)
+text("あれ……このぬいぐるみ、見たことある")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0073_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+change_animation(Characters.Kanade, Motions.w_silent_nod_06, 0)
+text("たしか、スポジョイパークで絵名や花里さんが\nとろうとしてた……えっと……")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0073_03_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal)
+change_npc_eye(Characters.Kanade, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_03, 0)
+emoticon(Characters.Kanade, Emoticons.emo_hatena , 0 ,1.5)
+text("ぺん……ぺんぽこ……ぺんぺん……？\nなんか違うな。なんていう名前だったっけ……")
+wait_click()
+
+

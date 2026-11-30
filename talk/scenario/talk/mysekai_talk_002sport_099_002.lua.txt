@@ -1,0 +1,40 @@
+-- シナリオID : mysekai_talk_002sport_099_002
+
+look_at_body(Characters.Ena, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Ena, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_002sport_099_002_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_nod_01, 0)
+text("バドミントンって、ラケットを使うスポーツの中でも、\n卓球と同じくらい気軽にできるよね")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_002sport_099_002_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_nod_04, 0)
+
+change_npc_eye(Characters.Kanade, EyePresets.close_normal, 3.2)
+change_npc_eye(Characters.Kanade, EyePresets.normal_sad, 3.5)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_05, 3.2)
+text("遊びならそうかもね。あ……でも、バドミントンは\nシャトルを追いかけるのが大変そう")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_002sport_099_002_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_normal_tilthead_05, 0)
+text("あー、苦手な人同士でやると\nどこに飛んでくるかわかんないしね")
+wait_click()
+
+-- 

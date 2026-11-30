@@ -1,0 +1,28 @@
+-- シナリオID : mysekai_talk_018sekaistage_011_003
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_018sekaistage_011_003_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.uniq1_akito,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02r, 0)
+text("……は、DJ？　無茶言うなよ。\n触ったことねえわけじゃねえけど、さすがにな")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_018sekaistage_011_003_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_sad)
+change_npc_eye(Characters.Akito, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01,3.0)
+change_animation(Characters.Akito, Motions.m_adult_joy_01, 0)
+text("つーか、本職がいるだろ。\nレンに言ったほうがいいもん見れるぞ")
+wait_click()
+
+-- 

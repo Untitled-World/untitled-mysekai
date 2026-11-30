@@ -1,0 +1,33 @@
+﻿-- シナリオID : mysekai_talk_release_016_0032
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0032_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_01, 0)
+text("寧々と公園でショーの練習をしていた時は、\nすべり台もよく使っていたな")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0032_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_eye(Characters.Rui, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02r)
+
+
+change_npc_eye(Characters.Rui, EyePresets.smile, 9.6)
+change_npc_eye(Characters.Rui, EyePresets.hohoemi, 10.6)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_01, 9.6)
+text("高い部分を、城のバルコニーや船の船首に見立てて演技をしたり、\n歌いながら滑り降りる登場シーンをやってみたり……\nフフ、いろいろと試したものだね")
+wait_click()
+
+

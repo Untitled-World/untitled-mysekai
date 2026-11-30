@@ -1,0 +1,51 @@
+﻿-- シナリオID : mysekai_talk_release_099_0130
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01)
+text("ふん、ふふふ～ん♪")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0130_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+text("えへへ。ミクちゃん、にっこにこだね♪")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_12_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+text("うん♪　えむちゃんと一緒で嬉しいんだ～♪")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0130_04_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+text("ほんと！？　あたしもミクちゃんとお話できて、\n楽しいし嬉しいなあ～！　")
+wait_click()
+
+
+
+label("ミク・えむ")
+voice("talk", "voice_mysekai_talk_release_099_0130_05_014",Characters.Emu )
+voice("talk", "partvoice_20_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01)
+
+text("『えへへっ☆』")
+wait_click()
+
+

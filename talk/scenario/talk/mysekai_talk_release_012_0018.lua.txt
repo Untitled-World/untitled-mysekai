@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_012_0018
+
+
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0018_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.sparkling)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_smart_notice_01, 0)
+text("これは……！")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0018_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_smart_nod_01, 0)
+text("以前、彰人達と一緒にキャンプに行ったことがあるんだが、\nそこで俺も、パプリカを切るのを手伝ったんだ")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0018_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal_angry)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile03)
+change_animation(Characters.Toya, Motions.m_smart_joy_02, 0)
+emoticon(Characters.Toya, Emoticons.emo_kirakira, 0 )
+text("かなりうまく切れたから、自信があるぞ。\n手伝いが必要だったら、遠慮なく言ってくれ")
+wait_click()
+
+

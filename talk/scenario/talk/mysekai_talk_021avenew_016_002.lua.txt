@@ -1,0 +1,28 @@
+-- シナリオID : mysekai_talk_021avenew_016_002
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_021avenew_016_002_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 0)
+text("このタル、ふたを外せるようにして\n中に強力なバネと人形を仕込めばびっくりダルにできるよ？")
+wait_click()
+
+-- 
+label("類")
+voice("talk", "voice_mysekai_talk_021avenew_016_002_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.close_normal,2.7)
+change_npc_eye(Characters.Rui, EyePresets.normal_sad,3.0)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,2.5)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02l, 0)
+change_animation(Characters.Rui, Motions.m_smart_tilthead_01, 2.5)
+text("……おや、必要ない？\nそれは残念だ")
+wait_click()
+
+-- 

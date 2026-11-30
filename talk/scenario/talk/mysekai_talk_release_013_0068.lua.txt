@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_013_0068
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0068_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+text("バランスボールは、えむが得意だぞ\n恐ろしいほどの安定感なのだ")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0068_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_sad, 0)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad, 1.5)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_shakehead_01, 0)
+text("この前、ついにボールの上に立とうとしていたのだが、\nさすがに転びそうになってな。\nその前に受け止めたから、ケガなどはなかったが……")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0068_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_normal_tilthead_01, 0)
+text("しかし、えむほどのバランス感覚の持ち主であれば、\nそのうちボールの上にも立てるようになるのだろうな……")
+wait_click()
+
+

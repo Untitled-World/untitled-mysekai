@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_011_0094
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0094_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_adult_tilthead_01, 0)
+text("本格的なもん置いてるじゃねえか。\nこれ、ちゃんと見えるのか？")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0094_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.smile)
+change_npc_eye(Characters.Akito, EyePresets.normal, 0.5)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_fun_01, 0)
+text("へえ、じゃあ綺麗に星が見えそうな時は試してみるか")
+wait_click()
+
+

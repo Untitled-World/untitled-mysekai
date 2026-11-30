@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_tutorial_021_011
+
+
+
+look_at_body(Characters.Player, Characters.Miku, 0.5)
+look_at_body(Characters.Miku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_20_021_piapro", Characters.Miku)
+change_npc_eye(Characters.Miku, EyePresets.smile)
+change_npc_mouth(Characters.Miku, LipSyncPresets.smile01)
+change_animation(Characters.Miku, Motions.w_adult_joy_02, 0)
+emoticon(Characters.Miku, Emoticons.emo_kirakira, 0)
+text("お疲れさま！\nわあ、素敵なお部屋になったね")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.Miku, EyePresets.normal)
+change_npc_mouth(Characters.Miku, LipSyncPresets.smile01)
+change_animation(Characters.Miku, Motions.w_cute_tilthead_04r, 0)
+text("大変だった？\nせっかくだし、お部屋で少し休んでもいいかもね")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_25_021_piapro", Characters.Miku)
+change_npc_eye(Characters.Miku, EyePresets.normal)
+change_npc_mouth(Characters.Miku, LipSyncPresets.smile01)
+change_animation(Characters.Miku, Motions.w_silent_nod_04, 0)
+text("それじゃ、わたしは邪魔にならないように外にいるね！")
+wait_click()
+
+

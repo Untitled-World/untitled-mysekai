@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_020_0023
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0023_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_silent_tilthead_04, 0)
+text("うわ、出た。ぼっちお断り遊具。\nまあ、一応近所の友達もいたから遊ぼうと思えば遊べたけど……")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0023_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad)
+change_npc_eye(Characters.Mizuki, EyePresets.close_sad,0.8)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,1.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_silent_nod_05, 0)
+text("自分より小さい子と乗る時は、\n落ちないように気をつけてあげないといけないし、\nそういうのがめんどくさくて、あんまり遊んでなかったな")
+wait_click()
+
+

@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_019romantic_019_002
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_019romantic_019_002_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_nod_01, 0)
+text("ふーん、がっつり細部まで作り込んであるってわけじゃないけど、\n筋肉の感じとかはしっかり本物を意識してるんだね")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_019romantic_019_002_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_03l, 0)
+text("いいんじゃない？\nデフォルメならではの可愛いさもあるし")
+wait_click()
+
+-- 

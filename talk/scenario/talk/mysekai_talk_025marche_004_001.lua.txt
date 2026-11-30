@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_025marche_004_001
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_025marche_004_001_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,3.3)
+change_npc_eye(Characters.Shiho, EyePresets.hohoemi,3.6)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03,3.5)
+change_animation(Characters.Shiho, Motions.w_normal_nod_02, 0)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_03r, 3.5)
+text("ここの野菜、どれも新鮮だね。\n……あの子達にあげたら、喜びそうだな")
+wait_click()
+
+-- ２行目：独り言っぽく
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_025marche_004_001_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Shiho, EyePresets.normal,1.5)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,4.0)
+change_npc_eye(Characters.Shiho, EyePresets.hohoemi,4.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03,4.0)
+change_animation(Characters.Shiho, Motions.w_cool_nod_01, 0)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_02, 4.0)
+text("ああ、飼育委員会で世話してるうさぎ達の話だよ。\n野菜をあげたら、いつも美味しそうに食べてくれるんだよね")
+wait_click()
+
+-- 

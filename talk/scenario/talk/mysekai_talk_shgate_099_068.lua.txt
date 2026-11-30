@@ -1,0 +1,69 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_068
+
+-- look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shgate_099_068_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal, 0)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal01,0)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_01, 0)
+emoticon(Characters.Mizuki,Emoticons.emo_hatena, 0,1.7)
+text("ここって、家具とかよく増えてるけど\n服とかは作らないの？")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shgate_099_068_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal, 0)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01,0)
+change_animation(Characters.Airi, Motions.w_normal_nod_01, 0)
+text("そうね……。\nあなたなら、素敵なものが作れちゃいそうだけど")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shgate_099_068_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.surprise, 0)
+change_npc_eye(Characters.Mizuki, EyePresets.close_sad, 1.5)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad, 3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal01,0)
+change_animation(Characters.Mizuki, Motions.w_cute_notice_01, 0)
+change_animation(Characters.Mizuki, Motions.w_cute_shakehead_01, 1.5)
+change_animation(Characters.Mizuki, Motions.w_cute_nod_01, 6)
+emoticon(Characters.Mizuki,Emoticons.emo_odoroki_single, 0)
+emoticon(Characters.Mizuki,Emoticons.emo_sweat, 2,2.4)
+text("あ、いや待って！　ボクの出番がなくなっちゃうかも！\nこの間も、愛莉ちゃん達の衣装の相談してもらえて\nすごく嬉しかったし")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shgate_099_068_04_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_angry, 0)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_angry, 0.3)
+change_npc_eye(Characters.Mizuki, EyePresets.smile_angry, 3.6)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02,3.5)
+change_animation(Characters.Mizuki, Motions.w_normal_joy_02, 0)
+emoticon(Characters.Mizuki,Emoticons.emo_star, 3.6)
+text("……よし。キミはこのままでいよう！　ねっ！")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shgate_099_068_05_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01,0)
+change_animation(Characters.Airi, Motions.w_normal_tilthead_05, 0)
+change_animation(Characters.Airi, Motions.w_normal_nod_03, 3)
+text("私情がだいぶ入ってるけど……。\nまあ、お互い好きなものを作るのが一番よね")
+wait_click()

@@ -1,0 +1,61 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_026
+
+-- look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Minori, 0.5)
+wait_time(0.5,false)
+-- 
+-- 
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_026_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal, 0)
+change_npc_eye(Characters.Minori, EyePresets.smile, 2.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01,0)
+change_animation(Characters.Minori, Motions.w_adult_nod_02, 0)
+text("自分のセカイもいいけど、\nここもすごく居心地いいよね")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_026_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal, 0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,0)
+change_animation(Characters.Honami, Motions.w_silent_nod_04, 0)
+change_animation(Characters.Honami, Motions.w_silent_joy_03, 3.1)
+text("そうだね。\n初めて来た時から、なんとなく居心地よかったっていうか……")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_026_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile, 0)
+change_npc_eye(Characters.Minori, EyePresets.normal_l, 2.2)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01,0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal01,2.2)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_01, 2.2)
+emoticon(Characters.Minori,Emoticons.emo_hatena, 2.5,1.5)
+text("うん！　まるで……えっと、\n田舎のおじいちゃん、おばあちゃんのおうち……？")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_026_04_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile, 0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,0)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_03l, 0)
+text("ふふ。親しみとか、安心感があるんだよね")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_026_05_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile, 0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01,0)
+change_animation(Characters.Minori, Motions.w_cute_joy_01, 0)
+text("そうそう！　だからつい、いつも遊びに来ちゃうんだ")
+wait_click()

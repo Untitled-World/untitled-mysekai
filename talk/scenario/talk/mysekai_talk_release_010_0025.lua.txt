@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_010_0025
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0025_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_normal_joy_01, 0)
+text("あ、これ！\n小さい頃、好きだったなあ")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0025_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_silent_fun_01, 0)
+emoticon(Characters.An, Emoticons.emo_joy)
+text("私が遊んでた公園のは、かなりぶんぶん動くタイプでさ！\n反動で飛ばされるんじゃないかってくらい、\n思いっきり揺らしたよ！")
+wait_click()
+
+
+

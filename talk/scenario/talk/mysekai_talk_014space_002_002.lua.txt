@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_014space_002_002
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_014space_002_002_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_04l, 0)
+text("このテーブルすごくない！？\nホログラムで地球が出てくるんでしょ？")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_014space_002_002_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_eye(Characters.Saki, EyePresets.smile,8.2)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_04r, 0)
+text("アタシ達のスマホにも、ホログラムを出す機能付いてるけど\nこんなに大きくて迫力ある感じじゃないから羨ましいなあ")
+wait_click()
+
+-- 

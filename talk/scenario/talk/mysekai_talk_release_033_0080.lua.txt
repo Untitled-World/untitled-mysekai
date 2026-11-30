@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_033_0080
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_51_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.sparkling,0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_cute_joy_01, 0)
+emoticon(Characters.MmjRin, Emoticons.emo_kirakira, 0 )
+text("もしかして、ピクニックの準備してるの！？")
+wait_click()
+
+
+
+label("リン")
+
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_cute_fun_01, 0)
+text("いいなあ……！\nわたしも手伝うから、いつでも声かけてね！")
+wait_click()
+
+

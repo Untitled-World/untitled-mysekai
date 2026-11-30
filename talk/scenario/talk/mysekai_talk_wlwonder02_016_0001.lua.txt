@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_wlwonder02_016_0001
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_wlwonder02_016_0001_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 0)
+text("君は『もしも違う道を選んでいたら』と考えたことはあるかい？")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_wlwonder02_016_0001_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_eye(Characters.Rui, EyePresets.normal,2.3)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02l, 0)
+text("フフ、誰しもそんな想像をすることはあるだろうね。\n僕も先日、考える機会があったところだよ")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_wlwonder02_016_0001_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_eye(Characters.Rui, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+text("何が正解かなんてわからないけれど、\n少なくとも、僕は後悔のない道を選べていると思う。\nだからこの先も、司くん達と進んでいくつもりだよ")
+wait_click()
+
+-- 

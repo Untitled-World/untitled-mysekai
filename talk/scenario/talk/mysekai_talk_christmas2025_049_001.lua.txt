@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_christmas2025_049_001
+
+look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_13_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_cool_tilthead_01, 0)
+text("あなたもクリスマスパーティーの準備をしているのね")
+wait_click()
+
+-- 
+
+label("MEIKO")
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal,1.5)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_cool_nod_02, 0)
+text("実は、私もパーティーに向けて料理の準備をしているの。\n私達がいるセカイのみんなは食いしん坊だから\nいっぱい用意しなくちゃいけなくて")
+wait_click()
+
+-- 
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_21_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile_sad)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_tilthead_01, 0)
+text("……って言っても、前に会った別のセカイの私と比べたら\n可愛いものだけどね")
+wait_click()
+
+-- 

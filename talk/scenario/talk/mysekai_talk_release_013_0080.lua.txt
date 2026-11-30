@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_013_0080
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0080_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_cool_tilthead_02r, 0)
+text("そういえば昔、両親とその友人家族と一緒に\nピクニックに行ったことがあったな。そこには、冬弥という\n咲希と同い年の子もいたのだが……")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0080_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("サンドイッチなどが入ったカゴを、\n冬弥と咲希がふたりで運ぶうしろ姿が、なんとも微笑ましくてな。\n父さんが何枚も写真を撮っていたのだ")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0080_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_02r, 0)
+text("……今度、３人でピクニックに行くことを\n提案してみるのもいいかもしれんな")
+wait_click()
+
+

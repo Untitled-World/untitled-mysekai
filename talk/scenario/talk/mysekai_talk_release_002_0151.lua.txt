@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_002_0151
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.6)
+look_at_body(Characters.Saki, Characters.Player, 0.6)
+wait_time(0.5)
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0151_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal_angry)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_normal_tilthead_01, 0)
+emoticon(Characters.Saki,Emoticons.emo_kirakira)
+text("アタシねー、なんと、お手玉が得意なんだ！")
+wait_click()
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0151_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 0)
+text("入院してた時に、\n仲良くなったおばあちゃんに教えてもらったの")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0151_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_05, 0)
+text("３つでも、上手にできるよ！")
+wait_click()
+
+

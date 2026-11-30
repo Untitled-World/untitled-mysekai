@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_017_0034
+
+
+
+look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0034_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_06, 0)
+text("砂場か……。遊んだことはあると思うけど、\nどんなことをして遊んだか、全然覚えてないな")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0034_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_nod_04, 0)
+text("それより、家に帰ってくつを脱いだら、\nたくさん砂が出てきてびっくりしたっていうことのほうが\nよく覚えてるよ")
+wait_click()
+
+

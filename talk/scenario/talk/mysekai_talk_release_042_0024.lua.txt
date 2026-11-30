@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_042_0024
+
+
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_44_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_normal_tilthead_04, 0)
+text("これ……私達のセカイにも欲しいわね")
+wait_click()
+
+
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.close_normal)
+change_npc_eye(Characters.LonLuka, EyePresets.normal_l, 0.3)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.normal01)
+change_animation(Characters.LonLuka, Motions.w_cool_tilthead_02, 0)
+text("……そういえば学校の教室って、なんで掃除機がないのかしら？\nホウキより、掃除機のほうが効率がいいと思うけれど……")
+wait_click()
+
+

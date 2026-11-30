@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_006_0137
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.6)
+look_at_body(Characters.Haruka, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0137_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal)
+change_npc_eye(Characters.Haruka, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_02r, 0)
+text("こんなに広いとお手入れが大変そうだね")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0137_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_sad)
+change_npc_eye(Characters.Haruka, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_02l, 0)
+text("でも、綺麗に整備しすぎないで、\n自然の良さを残すっていうのも良さそう……")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0137_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.smile)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_silent_joy_01, 0)
+text("ふふ。ここがこれからどうなるのか、楽しみだな")
+wait_click()
+
+

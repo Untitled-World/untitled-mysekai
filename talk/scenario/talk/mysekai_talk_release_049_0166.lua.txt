@@ -1,0 +1,36 @@
+﻿-- シナリオID : mysekai_talk_release_049_0166
+
+
+
+look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_14_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_silent_nod_03, 0)
+text("カフェには、季節限定のメニューも少しあるの")
+wait_click()
+
+
+
+label("MEIKO")
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_tilthead_02l, 0)
+text("私達のセカイは季節の変化がないみたいだから、\nその分、少しでも雰囲気が味わえたらいいなと思って")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_06_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_tilthead_02r, 0)
+text("だから、お正月にはお餅を使った料理を出したり、\nひな祭りにはちらし寿司を用意したりもするのよ")
+wait_click()
+
+

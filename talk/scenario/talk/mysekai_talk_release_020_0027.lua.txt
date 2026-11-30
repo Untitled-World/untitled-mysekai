@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_020_0027
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0027_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_02, 0)
+text("あ、回転するヤツだ！　これおもしろいよね")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0027_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_silent_tilthead_04, 0)
+text("けど、危ないからって今はほとんどなくなってるらしいよ。\nめちゃくちゃ楽しい遊具なのに、もったいない気がするな")
+wait_click()
+
+

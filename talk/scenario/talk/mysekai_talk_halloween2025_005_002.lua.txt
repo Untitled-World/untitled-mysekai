@@ -1,0 +1,16 @@
+-- シナリオID : mysekai_talk_halloween2025_005_002
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_halloween2025_005_002_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_03l, 0)
+text("このおばけのカカシ、ちゃんと見るとかわいい感じだけど\n突然建物や木の陰から出てきたらドキッとするかも……")
+wait_click()
+
+-- 

@@ -1,0 +1,36 @@
+﻿-- シナリオID : mysekai_talk_release_099_0056
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+text("わたし達のセカイもそうだけど、\nここもたくさんの想いであふれてて、いいセカイだね")
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_47_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+text("うん！　最初は『他のセカイに来ちゃった！？』って\nびっくりしたけど、ここに来れてよかったなあ")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile02)
+text("みのりちゃん達もお邪魔させてもらってるみたいだし、\nいつか感謝の気持ちを込めて、ここでライブをしたいな")
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_21_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+text("いいね！\nその時は、あの子に最前列で見てもらわなくっちゃ♪")
+wait_click()
+
+

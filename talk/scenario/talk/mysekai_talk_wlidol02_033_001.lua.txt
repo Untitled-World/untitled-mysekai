@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_wlidol02_033_001
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_01_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.normal01)
+change_animation(Characters.MmjRin, Motions.w_adult_tilthead_03r, 0)
+text("ねえ、最近変わった夢を見たりしてない？")
+wait_click()
+
+-- 
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_04l, 0)
+text("実はね、わたし達のセカイで\nみのりちゃん達がそういう夢を見たらしくて……\nキミはどうかなって、ちょっと心配になったんだ")
+wait_click()
+
+-- 
+
+label("リン")
+voice("talk", "partvoice_mysekai_06_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_happy_nod_01, 0)
+emoticon(Characters.MmjRin, Emoticons.emo_joy, 0 , 3 ,false)
+text("もし変な夢を見ちゃったら、会いに来てね！\nそんなの忘れちゃうぐらい、いーっぱい元気を届けるから♪")
+wait_click()
+
+-- 

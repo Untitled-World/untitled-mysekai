@@ -1,0 +1,34 @@
+﻿-- シナリオID : mysekai_talk_release_013_0138
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0138_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_smart_nod_01, 0)
+text("初めてここに来た時は、驚いたものだ")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0138_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_02r, 0)
+
+change_npc_eye(Characters.Tsukasa, EyePresets.smile, 8)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02, 8)
+change_animation(Characters.Tsukasa, Motions.m_normal_joy_01, 8)
+text("なぜこのセカイに来ることができたのかは、未だにわからんが……\nこうしてお前と会うことができたのだから、\n今となっては、その不思議な現象に感謝せねばな！")
+wait_click()
+
+
+
+
+

@@ -1,0 +1,73 @@
+﻿-- シナリオID : mysekai_talk_release_099_0137
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_099_0137_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_tilthead_01, 0)
+text("どう、まふゆ！　びっくりした？")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_099_0137_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.close_normal)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal, 2.5)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_shakehead_01, 0)
+text("……ううん。『見てて』って言われた時に、\n何かあるんだろうなと思ってたから")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_099_0137_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad)
+change_npc_eye(Characters.Mizuki, EyePresets.close_sad, 1)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal04)
+change_animation(Characters.Mizuki, Motions.w_adult_sad_01, 0)
+text("ええ～、察しがよすぎるよ")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_099_0137_04_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal04)
+change_animation(Characters.Mizuki, Motions.w_normal_nod_03, 0)
+text("というか、びっくり箱が置いてあるってことは\nびっくりしてほしいってことなんだから、驚いてあげなきゃ！")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_099_0137_05_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_02, 0)
+text("……そうなの？")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_099_0137_06_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_nod_01, 0)
+text("絶対そう！\nだからさ、驚くフリでいいからやってみてよ")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_099_0137_07_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_nod_01, 0)
+text("はーい、それではもう１回いきまーす！")
+wait_click()
+
+

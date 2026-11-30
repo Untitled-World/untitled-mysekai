@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_004rainbow_004_001
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_004rainbow_004_001_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal02)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_02, 0)
+text("虹って、大体半分しか見えないけど、\n本当は円の形してるんだっけ？")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_004rainbow_004_001_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_nod_02, 0)
+text("理科の写真とかで見たことあるけど、あれすごいよね")
+wait_click()
+
+-- 

@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_005_0046
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0046_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02)
+change_animation(Characters.Minori, Motions.w_adult_tilthead_03l, 0)
+text("この木馬って、子供用？\nわたしが乗って遊んでも大丈夫かな……")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0046_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_sad)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_hawawa_01, 0)
+emoticon(Characters.Minori, Emoticons.emo_sweat , 0 ,2.7)
+text("ほ、本当に大丈夫？\n壊れたりしないよね……！？")
+wait_click()
+
+

@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_003_0157
+
+
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0157_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_nod_04, 0)
+text("昨日テレビで野外ライブの映像を見て、\nこのセカイのことを思い出したんだ")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0157_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal)
+change_npc_eye(Characters.Honami, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_02r, 0)
+text("ここで思いっきりドラムを叩けたら\n気持ちよさそうだなって思うけど……")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0157_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal)
+change_npc_eye(Characters.Honami, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile03,0.3)
+change_animation(Characters.Honami, Motions.w_adult_nod_03r, 0)
+text("ドラムは簡単に運べないから、難しいよね")
+wait_click()
+
+

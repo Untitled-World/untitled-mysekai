@@ -1,0 +1,31 @@
+﻿-- シナリオID : mysekai_talk_release_013_0178
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0178_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+text("おお、雪か！\nセカイに降る雪……なんとも美しいではないか")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0178_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal02)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry, 4.6)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01, 4.6)
+change_animation(Characters.Tsukasa, Motions.m_normal_fun_01, 4.6)
+text("積もったら、やはり雪合戦だろうか……\nいや、どうせならオレの雪像をこのセカイに建てるのも\nいいかもしれんな！")
+wait_click()
+
+

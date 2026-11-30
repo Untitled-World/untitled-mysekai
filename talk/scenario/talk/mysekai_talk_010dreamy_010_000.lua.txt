@@ -1,0 +1,28 @@
+-- シナリオID : mysekai_talk_010dreamy_010_000
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_010dreamy_010_000_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile_angry)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_npc_mouth(Characters.An, LipSyncPresets.lip08,0.7)
+change_npc_mouth(Characters.An, LipSyncPresets.lip06,2.0)
+change_animation(Characters.An, Motions.w_normal_joy_02, 0)
+text("やっほーーーーーっ！")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_010dreamy_010_000_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal_sad)
+change_npc_eye(Characters.An, EyePresets.smile_sad,2.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cute_tilthead_04r, 0)
+text("って、山にいるわけじゃないんだし\nやまびこが返ってくるわけないか")
+wait_click()
+
+--

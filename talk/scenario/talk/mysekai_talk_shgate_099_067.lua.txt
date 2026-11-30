@@ -1,0 +1,78 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_067
+
+-- look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Airi, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shgate_099_067_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal, 0)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal01,0)
+change_animation(Characters.Airi, Motions.w_cool_tilthead_02, 0)
+emoticon(Characters.Airi,Emoticons.emo_hatena, 0,1.7)
+text("ちょっと絵名、お肌結構荒れてない？")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_067_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Ena, EyePresets.uniq1_ena, 0.3)
+change_npc_eye(Characters.Ena, EyePresets.close_sad, 2.5)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad, 3.5)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,5.4)
+change_animation(Characters.Ena, Motions.w_silent_tilthead_04, 0)
+change_animation(Characters.Ena, Motions.w_silent_nod_01, 2.4)
+text("う……実は徹夜明けなの。\nいい感じに筆がのっちゃって、つい……")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_067_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad, 0.3)
+change_npc_eye(Characters.Ena, EyePresets.close_sad, 3.8)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad, 4.5)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,0)
+change_animation(Characters.Ena, Motions.w_silent_tilthead_06, 0)
+change_animation(Characters.Ena, Motions.w_silent_nod_05, 3.3)
+text("寝ようと思ったんだけど、目が冴えちゃってさ。\nふらっと気分転換に——")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shgate_099_067_04_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.angry, 0)
+change_npc_eye(Characters.Airi, EyePresets.close_angry, 2)
+change_npc_eye(Characters.Airi, EyePresets.angry, 6)
+change_npc_mouth(Characters.Airi, LipSyncPresets.angry,0)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal01,2)
+change_animation(Characters.Airi, Motions.w_happy_angry_01, 0)
+change_animation(Characters.Airi, Motions.w_normal_tilthead_05, 2)
+emoticon(Characters.Airi,Emoticons.emo_punsuka, 0,3)
+text("してる場合じゃないでしょ。\nま、来ちゃったものは仕方ないけど……。\n眠くなくても、ちょっとくらい横になっておきなさいね")
+change_npc_eye(Characters.Ena, EyePresets.close_sad, 1)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad, 4)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01,1)
+change_animation(Characters.Ena, Motions.w_cute_surprise_01, 1)
+change_animation(Characters.Ena, Motions.w_silent_tilthead_05, 4)
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_067_05_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad, 0)
+change_npc_eye(Characters.Ena, EyePresets.smile_sad, 2.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,0)
+change_animation(Characters.Ena, Motions.w_silent_joy_13, 0)
+change_animation(Characters.Ena, Motions.w_silent_joy_03, 2)
+text("はーい。\n心配してくれてありがと、愛莉")
+wait_click()

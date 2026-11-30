@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_018_0160
+
+
+
+look_at_body(Characters.Player, Characters.Mafuyu, 0.6)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0160_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_06, 0)
+text("……奏に、お茶をいれてもらったことが何度かあるの")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0160_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.close_normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_joy_09, 0)
+text("味はわからなかったけど……。\n飲むと、なんだか気持ちが落ち着く気がする")
+wait_click()
+
+
+

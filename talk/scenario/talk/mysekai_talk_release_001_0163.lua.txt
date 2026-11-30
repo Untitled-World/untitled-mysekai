@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_001_0163
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.6)
+look_at_body(Characters.Ichika, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0163_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Ichika, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_cool_nod_02, 0)
+text("当たり前なんだけど……同じクラスになってから、\n穂波と一緒にいる時間がすごく増えたんだ")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0163_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.normal_l, 0.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01)
+change_animation(Characters.Ichika, Motions.w_cool_tilthead_01, 0)
+text("バンドでも学校でも一緒だから……\n考えてみれば、１日のほとんどを一緒に過ごしてるかも")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0163_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03)
+change_animation(Characters.Ichika, Motions.w_adult_nod_01, 0)
+text("甘えっぱなしにならないように、気をつけなくちゃね")
+wait_click()
+
+
+

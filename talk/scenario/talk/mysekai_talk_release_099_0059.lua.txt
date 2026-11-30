@@ -1,0 +1,53 @@
+﻿-- シナリオID : mysekai_talk_release_099_0059
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0059_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile03)
+text("このセカイ、つい長居しちゃうわ。\nけど、なんでこんなに居心地がいいのかしら？")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.close_normal)
+change_npc_eye(Characters.MmjMiku, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+text("きっと、このセカイに『愛莉ちゃん達を応援したい』\n『ゆっくり休んでほしい』っていう、\n想いがあるからじゃないかな？")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0059_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal01)
+text("……そういえば、わたし達のことを\n知ってくれてるみたいだったものね")
+
+change_npc_eye(Characters.MmjMiku, EyePresets.close_normal,0.5)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal,0.8)
+
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+text("うん。あの子のためにも、\nここで英気を養って、活動がんばらなくちゃね♪")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0059_05_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+text("ええ！")
+
+wait_click()
+
+

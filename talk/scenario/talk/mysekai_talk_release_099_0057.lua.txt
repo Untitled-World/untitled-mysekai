@@ -1,0 +1,36 @@
+﻿-- シナリオID : mysekai_talk_release_099_0057
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0057_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+text("ミクちゃんは、このセカイをどこまで回れた？")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_39_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.normal01)
+text("えっと、家の周りを１周したくらいかな")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+text("来るたびにおもしろいものが増えたりして、\nなかなか全部は回り切れないの")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0057_04_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+text("それ、すっごくわかる！\n今日は何を見つけられるかなって、わくわくしちゃうよね♪")
+wait_click()

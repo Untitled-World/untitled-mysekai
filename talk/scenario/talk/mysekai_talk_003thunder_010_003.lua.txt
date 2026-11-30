@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_003thunder_010_003
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_003thunder_010_003_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.normal01)
+change_animation(Characters.An, Motions.w_adult_nod_02, 0)
+text("へえ、ひょっとこのお面はお祭りで見たことあるけど、\nここのは鬼とか天狗を置いてるんだね")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_003thunder_010_003_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_adult_tilthead_03r, 0)
+text("あ、これつけてこっそり近づいて、いきなり声かけたら\n彰人達をびっくりさせられるかな？")
+wait_click()
+
+-- 

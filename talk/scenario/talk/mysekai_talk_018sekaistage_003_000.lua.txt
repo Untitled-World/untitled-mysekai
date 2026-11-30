@@ -1,0 +1,41 @@
+-- シナリオID : mysekai_talk_018sekaistage_003_000
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_018sekaistage_003_000_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_02l, 0)
+change_animation(Characters.Honami, Motions.w_adult_nod_04l, 4.0)
+text("咲希ちゃんが、このキラキラしたものを\nあなたに見せるんだって言って、頑張って捕まえようとしてたよ")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_018sekaistage_003_000_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_eye(Characters.Honami, EyePresets.smile,2.4)
+change_npc_eye(Characters.Honami, EyePresets.normal,4.8)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_02r, 0)
+text("ずーっと上を見上げて、\n『キラキラ、降りてこーい！』って歩き回ってたんだけど——")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_018sekaistage_003_000_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.hohoemi)
+change_npc_eye(Characters.Honami, EyePresets.smile,5.0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile03)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile02,5.0)
+change_animation(Characters.Honami, Motions.w_adult_nod_01, 0)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_01, 5.0)
+text("それがね、小さい頃ちょうちょを捕まえようとしてた時と\n一緒で、つい懐かしくなっちゃった")
+wait_click()
+
+-- 

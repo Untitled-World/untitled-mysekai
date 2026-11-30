@@ -1,0 +1,34 @@
+-- シナリオID : mysekai_talk_012vintage_030_002
+
+look_at_body(Characters.Player, Characters.WnsMiku, 0.5)
+look_at_body(Characters.WnsMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_01_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01)
+change_animation(Characters.WnsMiku, Motions.w_cute_nod_01, 0)
+text("おっきな鏡があると、足から頭までぜ～んぶ見えるね！\nでも、鏡がなくてもぜ～んぶ見る方法あるんだよ！")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.WnsMiku, EyePresets.normal)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_cute_joy_01, 0)
+text("それはね～、お友達に見てもらうのっ☆")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_34_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_happy_joy_02, 0)
+text("えへへ。ほら、見て見て！\nミクの衣装、ばっちりかな～♪")
+wait_click()
+
+-- 

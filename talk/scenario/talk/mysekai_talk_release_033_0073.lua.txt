@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_033_0073
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_23_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile03)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_03l, 0)
+text("ランニングは有酸素運動だから大切、っていうのはわかるんだけど\nただずーっと走ってるだけってつらいよね……")
+wait_click()
+
+
+
+label("リン")
+
+change_npc_eye(Characters.MmjRin, EyePresets.close_sad)
+change_npc_eye(Characters.MmjRin, EyePresets.normal,0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_cute_nod_01, 0)
+text("だからわたし、いつもご褒美を設定してるんだ！\n今日走りきったら、おいしいお菓子をいっぱい食べよう、とか！")
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_28_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_05, 0)
+text("……え、プラスマイナスゼロ？\nそ、そんなことないよ！　体力はついてると思うから！")
+wait_click()
+
+

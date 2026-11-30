@@ -1,0 +1,69 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_039
+
+-- look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Airi, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shgate_099_039_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01,0)
+change_animation(Characters.Airi, Motions.w_cool_tilthead_02, 0)
+text("……こんなことわたしが言うのはおかしいけど、\n雫が面倒かけてない？")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_039_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal, 0)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,0)
+change_animation(Characters.Shiho, Motions.w_silent_joy_13, 0)
+text("心配してくれてありがとうございます。\n今のところ大丈夫です")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shgate_099_039_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad, 0)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01,0)
+change_animation(Characters.Airi, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Airi, Motions.w_adult_tilthead_03l, 3.3)
+text("そう。あの子ったら、志歩ちゃんを見ると\nすぐ抱きついたりしようとするから……")
+wait_click()
+
+-- ユーザーに
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_039_04_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_sad, 0)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,0)
+change_animation(Characters.Shiho, Motions.w_normal_nod_03, 0)
+text("まあ、それはいつものことなんですけど……")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_039_05_004", Characters.Shiho)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Shiho, EyePresets.normal, 0.3)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal, 4)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad, 4.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,0)
+change_animation(Characters.Shiho, Motions.w_normal_tilthead_04, 0)
+change_animation(Characters.Shiho, Motions.w_normal_nod_02, 4)
+text("でも、君の前ではベタベタしてこないし……\n悪いけど、お姉ちゃんと遭遇したら盾にさせてもらうから")
+wait_time_on_auto_mode(1.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+change_npc_eye(Characters.Airi, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Airi, EyePresets.normal, 0.3)
+change_animation(Characters.Airi, Motions.w_normal_idl_01, 0)
+wait_click()

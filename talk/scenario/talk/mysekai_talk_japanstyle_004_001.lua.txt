@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_japanstyle_004_001
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_japanstyle_004_001_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_nod_02, 0)
+text("お姉ちゃんが修学旅行で京都に行った時、\nお土産でこんぺいとうを買ってきてくれたんだ")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_japanstyle_004_001_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_03l, 0)
+text("あのこんぺいとう、星みたいにきらきらしてて……\nすごく綺麗だったな")
+wait_click()
+
+-- 

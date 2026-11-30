@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_007_0023
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0023_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cool_joy_01, 0)
+text("作る料理に合わせて野菜の切りかたを変えるのも、\n料理をおいしく作るコツね！")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0023_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_normal_nod_01, 0)
+text("例えば煮込み料理なんかだと、\n乱切りにして、味を染み込ませやすくしたりするのよ")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0023_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_03l, 0)
+text("ふふ、料理って奥が深いでしょ！")
+wait_click()
+
+
+
+

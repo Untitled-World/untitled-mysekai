@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_016_0090
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0090_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02r, 0)
+text("遠足の時は、僕の弁当に野菜がひとつもないことを\nよく周りに驚かれていたよ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0090_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_happy_tilthead_01, 0)
+text("まあ、今でも僕の食生活を見て驚く同級生達は少なくないけどね")
+wait_click()
+
+

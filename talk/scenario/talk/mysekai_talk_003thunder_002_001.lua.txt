@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_003thunder_002_001
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_003thunder_002_001_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_silent_joy_13, 0)
+text("こういうの見てると、\n小さい頃に家族で行った神社のお祭りを思い出すよ")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_003thunder_002_001_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_silent_joy_03, 0)
+text("その頃のアタシ、全然体力なくて\nお父さんがおぶってくれたんだ")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_003thunder_002_001_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile03)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_04r, 0)
+text("境内に屋台がずらっと並んでる景色が見れて、\nはしゃいでたなあ")
+wait_click()
+
+-- 

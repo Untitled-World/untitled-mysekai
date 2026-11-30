@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_016_0165
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0165_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_02r, 0)
+text("僕達ワンダーランズ×ショウタイムが\n一緒にショーをする仲間として集まることができたのは、\nえむくんのおかげなんだ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0165_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_eye(Characters.Rui, EyePresets.hohoemi, 0.3)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_01, 0)
+text("彼女がワンダーステージを笑顔でいっぱいにしたいという\n夢を抱いたからこそ、僕達はあの場所に集まり、\nそして、今も一緒に夢を追いかけている——")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0165_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_eye(Characters.Rui, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_nod_02, 0)
+text("えむくんの夢が叶うように応援しているし、\n僕も一緒に頑張っていきたいな")
+wait_click()
+
+

@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_001kitchen_002_001
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_001kitchen_002_001_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_adult_nod_02, 0)
+text("おおー！\nおいしそうな野菜がいっぱいだね！")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_001kitchen_002_001_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.normal01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_04l, 0)
+text("あれ？　アタシが野菜平気なの、ちょっと意外だった？")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_001kitchen_002_001_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02, 0)
+emoticon(Characters.Saki,Emoticons.emo_kirakira)
+text("えへへ。栄養いっぱいで体にもいいし\n大・大・大好きだよ！")
+wait_click()
+
+-- 

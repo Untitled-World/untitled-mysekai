@@ -1,0 +1,70 @@
+﻿-- シナリオID : mysekai_talk_release_099_0003
+
+
+
+
+look_at_body(Characters.Shiho, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Shiho, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_099_0003_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_01, 0)
+text("あ、これギターアンプか。\n楽器屋さんで気になってたベースアンプにちょっと似てるかも……")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_099_0003_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_normal_nod_01, 0)
+text("ベースアンプと見た目が似てるもの、あったりするもんね")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_099_0003_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_02l, 0)
+text("志歩って、使うアンプどうやって決めてるの？\n音の違いとか……例えばどういう感じ？")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_099_0003_04_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_normal_tilthead_05, 0)
+text("うーん、音の太さとか響きかたとか、\nいろいろあるからひと口には言えないけど……")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_099_0003_05_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_nod_03, 0)
+text("実際に聴き比べながら説明したほうが早いかも。\nもし気になるなら、今度一緒に楽器屋さん行く？")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_099_0003_06_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_02r, 0)
+text("いいの？　行きたいな")
+wait_click()
+
+

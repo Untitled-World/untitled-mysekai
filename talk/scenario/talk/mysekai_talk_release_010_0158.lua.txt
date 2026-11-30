@@ -1,0 +1,43 @@
+﻿-- シナリオID : mysekai_talk_release_010_0158
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0158_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.sparkling,0.2)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_happy_joy_01, 0)
+emoticon(Characters.An, Emoticons.emo_kirakira , 0 )
+text("ねえねえ、聞いて！　こはねがね、\n美味しいパフェが食べられるカフェに誘ってくれたんだ！")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0158_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile_sad)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_cute_tilthead_02)
+change_animation(Characters.An, Motions.w_happy_shakehead_01, 7.0)
+emoticon(Characters.An, Emoticons.emo_heart , 7.0 )
+
+text("ふたりで食べに行ったんだけど、\n大きなパフェを小さなスプーンで\n頑張ってすくって食べてるこはねがもうほんっっっとに可愛くて！")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0158_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.sparkling)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_cute_fun_01, 0)
+text("写真見る？　ていうか、見て！\nほんとの本当に可愛いから！")
+wait_click()
+
+
+

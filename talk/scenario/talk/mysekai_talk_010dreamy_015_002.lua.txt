@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_010dreamy_015_002
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_010dreamy_015_002_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_06, 0)
+text("昔、寝る前にいろんな絵本を読んでもらったっけ")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_010dreamy_015_002_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile03)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03l, 0)
+text("でも、いつも途中で寝ちゃうから\n次の日の夜に続きから読んでもらってたな")
+wait_click()
+
+-- 苦笑

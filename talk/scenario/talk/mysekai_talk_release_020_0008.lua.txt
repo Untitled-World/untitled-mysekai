@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_020_0008
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0008_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal01)
+change_animation(Characters.Mizuki, Motions.w_cool_tilthead_02, 0)
+text("突然現れた謎のゲート、その先には——\nものすごくのどかなお庭がありました、と……")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0008_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal, 0)
+change_npc_eye(Characters.Mizuki, EyePresets.smile, 0.5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cool_fun_01, 0)
+text("あはは。冒険は始まらなかったけど、\nおもしろい出会いができて嬉しいな！")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0008_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_eye(Characters.Mizuki, EyePresets.smile,0.8)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_adult_nod_02, 0)
+emoticon(Characters.Mizuki, Emoticons.emo_joy , 0 )
+text("これからよろしくね♪")
+wait_click()
+
+

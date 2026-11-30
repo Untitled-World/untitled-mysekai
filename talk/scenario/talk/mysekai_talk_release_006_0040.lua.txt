@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_006_0040
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0040_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_cute_tilthead_03r, 0)
+text("あ……招き猫だ。可愛いな")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0040_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal)
+change_npc_eye(Characters.Haruka, EyePresets.normal_l, 0.6)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.normal01)
+change_animation(Characters.Haruka, Motions.w_cool_tilthead_01, 0)
+text("たしか、ポーズにも意味があるんだっけ？\n右手を上げているか、左手を上げているかで違うって\n聞いたことがあるんだけど、どんな意味だったかな……")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0040_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal)
+change_npc_eye(Characters.Haruka, EyePresets.normal, 0.3)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal, 1.0)
+change_npc_eye(Characters.Haruka, EyePresets.hohoemi, 1.5)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_cool_nod_02, 0)
+text("でも、あなたに幸せを招く猫ってことに変わりはないよね")
+wait_click()
+
+

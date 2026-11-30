@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_019_0013
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0013_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_normal_nod_01, 0)
+text("あ、ちゃんとクローゼットに服しまってるんだ？\n偉いじゃん")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0013_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_nod_01, 0)
+text("私も、服は脱ぎっぱなしにはしないようにしてるよ。\n変なしわとか汚れがついたら困るしね")
+wait_click()
+
+
+

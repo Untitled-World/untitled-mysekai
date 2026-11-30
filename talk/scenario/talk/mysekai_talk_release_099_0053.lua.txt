@@ -1,0 +1,56 @@
+﻿-- シナリオID : mysekai_talk_release_099_0053
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_58_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+emoticon(Characters.MmjRin,Emoticons.emo_joy)
+text("遥ちゃんのお隣、失礼しまーす♪")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_099_0053_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.smile)
+change_npc_eye(Characters.Haruka, EyePresets.normal,1.2)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+
+text("どうぞ。\n……なんだか新鮮だな")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_099_0053_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+text("ひとりっ子だったから、こうやってソファに座る時は\n両親に挟まれて座ることが多くて")
+
+change_npc_eye(Characters.MmjRin, EyePresets.normal,0.5)
+
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_08_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+text("じゃあ、わたしは今、遥ちゃんの妹ってことだね！\n——お姉ちゃん♪")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_099_0053_05_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.surprise)
+change_npc_eye(Characters.Haruka, EyePresets.smile_sad,1.2)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01,1.2)
+text("あ……。\nふふっ。その呼ばれ方、ちょっとくすぐったいな")
+wait_click()
+
+

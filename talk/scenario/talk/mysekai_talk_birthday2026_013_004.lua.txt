@@ -1,0 +1,49 @@
+-- シナリオID : mysekai_talk_birthday2026_013_004
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_birthday2026_013_004_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.surprise,0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.surprise)
+change_animation(Characters.Tsukasa, Motions.m_happy_surprise_01, 0)
+emoticon(Characters.Tsukasa, Emoticons.emo_odoroki_single, 0 , 3 ,false)
+
+change_animation(Characters.Tsukasa, Motions.m_normal_angry_02, 5, 1.8)
+
+text("な、なにぃーーー！　オレ専用のイス、だと！？")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_birthday2026_013_004_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_02r, 0)
+
+change_npc_eye(Characters.Tsukasa, EyePresets.close_sad, 4.1)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad, 4.4)
+text("おお……なんと立派な造りのイスだ。\nむしろオレの方が、\nこのイスに座るに足る男だろうかと心配になってしまうな")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_birthday2026_013_004_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_adult_tilthead_01, 0)
+
+change_npc_eye(Characters.Tsukasa, EyePresets.smile_angry, 5.8)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02,5.8)
+change_animation(Characters.Tsukasa, Motions.m_happy_doya_01r, 5.5)
+text("……だが、お前のその顔を見るに、座ってほしいのだろう？\n任せろ！　期待に応えてこそのスターだからな")
+wait_click()
+
+-- 

@@ -1,0 +1,27 @@
+-- シナリオID : mysekai_talk_019romantic_004_004
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_019romantic_004_004_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_03l, 0)
+text("すごいね、これ。アーチに絡むように、\nこのバラも育てたってことでしょ？")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_019romantic_004_004_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_nod_02, 0)
+text("植物の世話なんて朝顔くらいしかやったことないけど、\nきっと大変なんだろうなっていうのはわかるよ")
+wait_click()
+
+-- 

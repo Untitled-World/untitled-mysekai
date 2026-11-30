@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_017_0159
+
+
+
+look_at_body(Characters.Player, Characters.Kanade, 0.6)
+look_at_body(Characters.Kanade, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0159_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_03, 0)
+text("……え、まふゆのこと？\nえっと、なんて言ったらいいかわからないけど……")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0159_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+change_animation(Characters.Kanade, Motions.w_silent_joy_13, 0)
+text("……約束してるんだ。\n『わたしの曲でまふゆを救う』って")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0159_03_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+change_animation(Characters.Kanade, Motions.w_silent_joy_05, 0)
+text("だから、その約束を果たせるまで\nわたしはまふゆのために曲を作り続けるよ")
+wait_click()
+
+
+

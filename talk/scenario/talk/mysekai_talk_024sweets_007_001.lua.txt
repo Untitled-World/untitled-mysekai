@@ -1,0 +1,43 @@
+-- シナリオID : mysekai_talk_024sweets_007_001
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_024sweets_007_001_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_eye(Characters.Airi, EyePresets.close_angry,2.4)
+change_npc_eye(Characters.Airi, EyePresets.normal_angry,2.7)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01,2.2)
+change_animation(Characters.Airi, Motions.w_silent_tilthead_03, 0)
+change_animation(Characters.Airi, Motions.w_normal_nod_03, 1.7)
+text("……チョコに合う変わり種？\nふふん、よく聞いてくれたわね")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_024sweets_007_001_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_angry)
+change_npc_eye(Characters.Airi, EyePresets.close_angry,1.0)
+change_npc_eye(Characters.Airi, EyePresets.normal_angry,1.5)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cool_nod_01, 0)
+text("ずばり、魚肉ソーセージよ！\n前に後輩といろいろ試してみたことがあるの")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_024sweets_007_001_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile_angry)
+change_npc_eye(Characters.Airi, EyePresets.normal,5.5)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cool_joy_02, 0)
+change_animation(Characters.Airi, Motions.w_adult_nod_02, 5.0)
+text("ソーセージのしょっぱさとチョコの甘さが\n想像以上にマッチしてて美味しいのよ。\nぜひ、試してみてちょうだい！")
+wait_click()
+
+-- 

@@ -1,0 +1,45 @@
+﻿-- シナリオID : mysekai_talk_release_005_0156
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0156_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 0)
+text("……わたしが、なんだか嬉しそう？\nえへへ、わかっちゃった？")
+wait_click()
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0156_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+text("実は、最近応援してるアイドルグループのCDの発売日なんだ！\n４人組で、そのうち３人は姉妹なんだって！\nなんだかおもしろい組み合わせだよね")
+wait_click()
+
+
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0156_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.sparkling, 0.3)
+change_npc_eye(Characters.Minori, EyePresets.smile, 2.5)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_05, 0)
+change_animation(Characters.Minori, Motions.w_normal_joy_01, 2.5)
+text("もしかして、興味ある？\nインタビューがのってる雑誌も出るみたいだし、\n今度CDと一緒に持ってくるね！")
+wait_click()
+
+
+
+
+
+

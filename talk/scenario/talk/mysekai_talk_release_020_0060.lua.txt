@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_020_0060
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0060_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_adult_tilthead_03l, 0)
+text("キミはいつも買ってる雑誌とかある？")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0060_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_adult_nod_02, 0)
+text("ボクは、ボクがバイトしてるショップの服を\nよく取り上げてくれる雑誌があるから、それを買ってるよ")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0060_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_adult_joy_02, 0)
+emoticon(Characters.Mizuki, Emoticons.emo_happy , 0 )
+text("バイト先のショップと似た系統の服がたくさん載ってて、\nボクにとってはカワイイが詰まった雑誌なんだ♪")
+wait_click()
+
+

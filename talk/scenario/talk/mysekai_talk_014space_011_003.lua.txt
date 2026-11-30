@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_014space_011_003
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_014space_011_003_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_normal_tilthead_05l)
+text("どっからどう見ても操縦席だよな……")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_014space_011_003_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_sad)
+change_npc_eye(Characters.Akito, EyePresets.uniq1_akito,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_adult_joy_01, 0)
+text("……ボタンを押すと家ごとどこかに飛んでくって言われても、\nオレはもう驚かねえぞ")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_014space_011_003_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.uniq1_akito,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_cool_nod_02, 0)
+text("……おい、何喜んでんだ。\nそんなわけねえってつっこめよ")
+wait_click()
+
+-- 

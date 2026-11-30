@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_055_0039
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_51_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_normal)
+change_npc_eye(Characters.WnsKAITO, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_notice_01, 0)
+text("大きな土管だね。\nしかも３つも！")
+wait_click()
+
+
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_normal)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_normal_tilthead_02l, 0)
+text("作るのも大変だっただろうけど、\nこうやって積むのも、相当力仕事だったんじゃないかい？")
+wait_click()
+
+

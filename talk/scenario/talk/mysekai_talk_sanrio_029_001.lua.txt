@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_sanrio_029_001
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_38_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.normal01)
+change_animation(Characters.VbsMiku, Motions.w_cute_tilthead_04r, 0)
+emoticon(Characters.VbsMiku,Emoticons.emo_hatena,0,1.7)
+text("あれ？　こんなピアノ、あったっけ？\nそれに、このバルーンの子……")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_adult_nod_02, 0)
+text("あ、思い出した。キティだったね。\n前に冬弥達から聞いたよ")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_02_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_normal_nod_01, 0)
+text("君もいろいろ詳しそうだし、\nよかったら、キティがどんな子なのか教えてよ")
+wait_click()
+
+-- 

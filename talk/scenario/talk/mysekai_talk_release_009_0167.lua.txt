@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_009_0167
+
+
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0167_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.normal02)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_03r, 0)
+text("……お気に入りの場所？")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0167_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_nod_01, 0)
+text("いろいろあるけど、一番はやっぱり\n杏ちゃんと出会ったWEEKEND GARAGEかな")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0167_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_joy_02, 0)
+text("Vivid BAD SQUADが生まれた場所でもあるから、\n私にとっては夢の出発点なんだ")
+wait_click()
+
+
+

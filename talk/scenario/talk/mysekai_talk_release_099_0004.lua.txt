@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_release_099_0004
+
+
+
+
+look_at_body(Characters.Saki, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Saki, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_099_0004_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+
+text("ねえねえほなちゃん、遊びに来た記念に\n何か描いていこうよ！")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_099_0004_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+
+text("うーん……。じゃあ、ライオンはどうかな？\n前にチラシに描いたみたいな")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_099_0004_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile_sad)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile03)
+
+text("わたしの絵、独特だから\nちょっとびっくりしちゃうかもしれないけど……")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_099_0004_04_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+
+text("ううん、いいと思うな！\nじゃあアタシは、ほなちゃんの絵のまわりに\nきらきらお星さま描いちゃおーっと♪")
+wait_click()
+
+

@@ -1,0 +1,54 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_032
+
+-- look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+look_at_body(Characters.Honami, Characters.Nene, 0.5)
+wait_time(0.5,false)
+
+-- ユーザーに
+-- 
+-- 
+label("寧々")
+voice("talk", "voice_mysekai_talk_shgate_099_032_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01,0)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_02, 0)
+change_animation(Characters.Nene, Motions.w_silent_nod_04, 3.5)
+text("日頃のお礼にお菓子でも、って思ったんだけど……。\nまさか、望月さんも同じこと考えてたなんて")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_032_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile_sad, 0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,0)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_03r, 0)
+text("ふふ、ちょうどタイミングが被っちゃったね")
+wait_time_on_auto_mode(1.5)
+look_at_body(Characters.Nene, Characters.Honami, 0.5)
+change_npc_eye(Characters.Nene, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Nene, EyePresets.normal, 0.3)
+change_animation(Characters.Nene, Motions.w_normal_idl_01, 0)
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_032_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal_sad, 0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,0)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_03l, 0)
+text("でも……３人で食べるにはちょっと量が多いかも")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_shgate_099_032_04_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal, 0)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01,0)
+change_animation(Characters.Nene, Motions.w_silent_joy_11, 0)
+text("それなら他の人にも、声かけてみる？\nわたし達以外も来てるみたいだから")
+wait_click()

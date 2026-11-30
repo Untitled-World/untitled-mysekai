@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_005_0024
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0024_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_silent_nod_04, 0)
+text("ブラックコーヒーって大人って感じがするし\n飲めるようになりたいけど、\nつい、カフェオレみたいな甘めのを選んじゃうんだ")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0024_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_sad)
+change_npc_eye(Characters.Minori, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02)
+change_animation(Characters.Minori, Motions.w_cute_notice_01, 0)
+text("……え、ブラックに挑戦？\nい、いけるかな……")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0024_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile_sad)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_sad_01, 0)
+emoticon(Characters.Minori, Emoticons.emo_sweat , 0 , 2.7)
+text("あの、念のため砂糖と牛乳も\n用意してもらえると嬉しいです……")
+wait_click()
+
+
+

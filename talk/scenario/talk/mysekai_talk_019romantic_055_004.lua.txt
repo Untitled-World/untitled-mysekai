@@ -1,0 +1,15 @@
+-- シナリオID : mysekai_talk_019romantic_055_004
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_44_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_fun_02, 0)
+text("すごくオシャレな池だね。\nシンプルだからこそ、洗練されている感じがするよ")
+wait_click()
+
+-- 

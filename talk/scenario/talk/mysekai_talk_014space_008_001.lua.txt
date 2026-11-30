@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_014space_008_001
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_014space_008_001_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_13, 0)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_02, 3.0)
+text("とっても可愛いロボットさんね。\nこんにちは")
+wait_click()
+
+-- 
+
+look_at_body(Characters.Shizuku, Characters.Player, 0.6)
+label("雫")
+voice("talk", "voice_mysekai_talk_014space_008_001_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_03l, 0)
+text("……アンテナを触ると、表情が変わるの？")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_014space_008_001_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_03r, 0)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_04r, 3.5)
+text("どんなお顔になるのかしら？\n早速、触ってみましょうか")
+wait_click()
+
+-- 

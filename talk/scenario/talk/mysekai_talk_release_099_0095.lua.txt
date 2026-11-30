@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_099_0095
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_099_0095_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+text("メイコさん、今度ここに来る時\nコーヒーとかサンドイッチを\n用意してもらうことってできますか？")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_44_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+text("ええ、できるわよ。\nあの子と一緒に食べるの？")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_099_0095_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+text("はい！　メイコさんのカフェの話したら、\nすっごく興味持ってくれたみたいで！")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_22_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+text("ふふ、嬉しいわ。\nじゃあ、腕によりをかけて作らないとね")
+wait_click()
+
+

@@ -1,0 +1,28 @@
+-- シナリオID : mysekai_talk_014space_004_004
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_014space_004_004_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,3.5)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad,3.8)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_03l, 0)
+text("この映ってる変な生き物、何？\nまさかエイリアン？")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_014space_004_004_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,0)
+change_npc_eye(Characters.Shiho, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_cute_tilthead_04r, 0)
+text("あ、でも、こっちのネズミみたいなのは可愛いな。\nこの子になら、ちょっと会ってみたいかも")
+wait_click()
+
+-- 

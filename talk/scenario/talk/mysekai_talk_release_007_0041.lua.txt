@@ -1,0 +1,34 @@
+﻿-- シナリオID : mysekai_talk_release_007_0041
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0041_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_normal_nod_01, 0)
+text("絵本がたくさんあるわね。わたしも小さい頃、よく読んだわ")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0041_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal)
+change_npc_eye(Characters.Airi, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal02)
+change_animation(Characters.Airi, Motions.w_adult_notice_01, 0)
+emoticon(Characters.Airi, Emoticons.emo_talk,0,1)
+
+change_npc_eye(Characters.Airi, EyePresets.close_normal, 1.5)
+change_npc_eye(Characters.Airi, EyePresets.normal, 1.8)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01, 1.5)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_03l, 1.5)
+text("……って、あら？\nこれ、わたしが好きな絵本のシリーズじゃない！\n続編があるなんて知らなかったわ……！")
+wait_click()
+
+

@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_007_0088
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0088_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_cool_nod_02, 0)
+text("サンドイッチって、いろんなアレンジができるから\n作るのも楽しいのよね")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0088_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_normal_joy_02, 0)
+text("パンだけでもたくさん種類があるし、\nみんなが好きそうな具材を選ぶのも、ワクワクするわ")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0088_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_adult_tilthead_02r, 0)
+text("あなたが好きな具材は何かしら？\nもしよければ、教えてね！")
+wait_click()
+
+

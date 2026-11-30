@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_042_0001
+
+
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_54_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.smile)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_nod_02, 0)
+text("可愛いチェストね。\n私も使っちゃおうかしら")
+wait_click()
+
+
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_03r, 0)
+text("入れるものは、決まってないけど……。\nあ、『みんなの記録ノート』を入れるのはどう？")
+wait_click()
+
+
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_21_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_eye(Characters.LonLuka, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.LonLuka, EyePresets.normal,1.5)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_cool_nod_01, 0)
+text("それぞれここに来た日に、好きなことを書いて残しておくの。\n……ここに来る楽しみが増えそうでしょう？")
+wait_click()
+
+

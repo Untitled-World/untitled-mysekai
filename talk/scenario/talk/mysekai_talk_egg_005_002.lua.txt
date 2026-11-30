@@ -1,0 +1,55 @@
+-- シナリオID : mysekai_talk_egg_005_002
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.Minori)
+look_at_to_npc(838,Characters.Minori, 0.5)
+wait_time(0.5, false)
+
+label("くちぱっち")
+fixture_voice("partvoice_03_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_normal)
+change_fixture_timeline(838, "tl_egg2_tilthead_01")
+text("へえ、みのりちゃんはアイドルだっち？\nじゃあ、ラブリンとおんなじだっち！")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_egg_005_002_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_04l, 0)
+text("もしかして、たまごっち星にもアイドルがいるの？")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+change_fixture_character_eye(838, EyePresets.egg2_smile)
+change_fixture_timeline(838, "tl_egg2_nod_02")
+text("いるだっち！　ラブリンはとっても歌が上手だっち！")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+fixture_voice("partvoice_02_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_normal)
+change_fixture_timeline(838, "tl_egg2_talk_01")
+change_fixture_timeline(838, "tl_egg2_idle_02",5.0)
+text("みのりちゃんも、いろんな歌を歌うだっち？\nぼく、聴いてみたいだっち！")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_egg_005_002_05_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.surprise)
+change_npc_eye(Characters.Minori, EyePresets.smile,1.8)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_04r, 0)
+change_animation(Characters.Minori, Motions.w_normal_joy_01, 1.6)
+text("本当！？　じゃあ、リクエストにお応えして歌っちゃおうかな！")
+wait_click()
+
+-- 

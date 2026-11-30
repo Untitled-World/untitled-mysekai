@@ -1,0 +1,24 @@
+-- シナリオID : mysekai_talk_010dreamy_039_001
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_43_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_nod_01, 0)
+text("このひつじ、ふわふわで気持ちいいな")
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal_sad)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_adult_tilthead_01, 0)
+text("うーん。ちょっと乗ってみたいけど……。\nもっと、かっこいい馬とかだったらなあ")
+wait_click()
+
+-- 

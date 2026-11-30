@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_016_0082
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0082_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02r, 0)
+text("青のレジャーシートを庭一面に敷いて、\n海を表現したこともあったな")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0082_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.smile,7)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_nod_02r, 0)
+text("どこまでリアルな波の動きを再現できるか、\n寧々と一緒に何度も試したっけ。フフ、懐かしいな")
+wait_click()
+
+

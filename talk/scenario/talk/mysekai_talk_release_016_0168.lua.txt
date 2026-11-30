@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_016_0168
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0168_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 0)
+text("寧々は、世界で活躍するミュージカル俳優を\n目指しているんだ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0168_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.close_normal, 5)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02r, 0)
+text("小さい頃に一緒に見たミュージカルがお互いの夢の始まりで、\n今では同じ劇団の仲間として、ともに夢を追っている……")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0168_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.hohoemi)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03)
+change_animation(Characters.Rui, Motions.m_normal_nod_02r, 0)
+text("そう考えると、なんだか感慨深いね")
+wait_click()
+
+

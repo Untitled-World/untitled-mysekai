@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_027_0089
+
+
+
+look_at_body(Characters.Player, Characters.LonMiku, 0.5)
+look_at_body(Characters.LonMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_adult_tilthead_02r, 0)
+text("こんなに大きなリュック用意してるってことは、\nハイキングにでも行くの？")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal)
+change_npc_eye(Characters.LonMiku, EyePresets.normal_r,0.3)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.normal01)
+emoticon(Characters.LonMiku, Emoticons.emo_hatena,0,1.5)
+change_animation(Characters.LonMiku, Motions.w_cool_tilthead_01, 0)
+text("……このセカイに山とかあったっけ？\n私も回り切れてるわけじゃないから、よく知らないけど")
+wait_click()
+
+

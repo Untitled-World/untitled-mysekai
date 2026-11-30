@@ -1,0 +1,70 @@
+-- シナリオID : mysekai_talk_shgate_099_003
+
+-- look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Ichika, 0.5)
+wait_time(0.5, false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_shgate_099_003_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03l, 0)
+text("小さい頃、『みんなでひとつの家に住むなら\nどんな家がいい？』って考えたの覚えてる？")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_003_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Shiho, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_cool_nod_01, 0)
+text("ああ……。咲希が持ってきた自由帳に落書きしたっけ")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_003_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_02, 0)
+text("けどあれ、遊園地とかプラネタリウムまで\n家の中に入れようとしだして、すごいことになったような……")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_shgate_099_003_04_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.smile)
+change_npc_eye(Characters.Ichika, EyePresets.normal,5.8)
+--change_npc_eye(Characters.Ichika, EyePresets.smile,7.0)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_adult_nod_02, 0)
+text("そうそう。遊園地がある階だけすごく広くなったり、\nプラネタリウムは星に近い場所じゃなきゃ！って、\n最後には20階建てになってた気がする")
+
+
+
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,2.0)
+change_npc_eye(Characters.Shiho, EyePresets.normal,2.3)
+change_animation(Characters.Shiho, Motions.w_cool_idl_01, 2.0)
+
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_shgate_099_003_05_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_eye(Characters.Ichika, EyePresets.smile,5.5)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03r, 0)
+change_animation(Characters.Ichika, Motions.w_silent_fun_02, 5.5)
+text("普通ならそんな家なんて絶対作れないけど、\nここを見てると、セカイならできるかもって思っちゃうんだよね")
+wait_click()
+
+-- 

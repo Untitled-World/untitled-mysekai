@@ -1,0 +1,104 @@
+﻿-- シナリオID : mysekai_talk_tutorial_021_012
+
+
+show_talk_window()
+
+look_at_body(Characters.Player, Characters.Miku, 0.5)
+look_at_body(Characters.Miku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+emoticon(Characters.Miku, Emoticons.emo_talk, 0, 1.5)
+voice("talk", "partvoice_mysekai_37_021_piapro", Characters.Miku)
+change_npc_eye(Characters.Miku, EyePresets.normal)
+change_npc_mouth(Characters.Miku, LipSyncPresets.smile01)
+change_animation(Characters.Miku, Motions.w_adult_nod_01, 0)
+text("あっ、ちょうどよかった！\nこれを見て？")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.Miku, EyePresets.normal)
+change_npc_eye(Characters.Miku, EyePresets.close_normal,0.3)
+change_npc_eye(Characters.Miku, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Miku, LipSyncPresets.smile01)
+change_animation(Characters.Miku, Motions.w_normal_shakehead_01, 0)
+text("……ううん。\nこれはわたしが用意したものじゃないよ")
+wait_click()
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_02_021_piapro", Characters.Miku)
+change_npc_eye(Characters.Miku, EyePresets.normal)
+change_npc_mouth(Characters.Miku, LipSyncPresets.smile03)
+change_animation(Characters.Miku, Motions.w_silent_nod_03, 0)
+text("気がついたらあって、\nわたしもびっくりしていたところなの")
+wait_click()
+
+
+label("ミク")
+change_npc_eye(Characters.Miku, EyePresets.normal)
+change_npc_mouth(Characters.Miku, LipSyncPresets.smile01)
+change_animation(Characters.Miku, Motions.w_silent_joy_05, 0)
+text("……でもこの向こうから、強い想いを感じるよ。\nキミもよく知ってる、あの子達の")
+wait_click()
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_40_021_piapro", Characters.Miku)
+change_npc_eye(Characters.Miku, EyePresets.close_normal)
+change_npc_eye(Characters.Miku, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Miku, LipSyncPresets.normal01)
+change_animation(Characters.Miku, Motions.w_cute_tilthead_04r, 0)
+emoticon(Characters.Miku,Emoticons.emo_hatena,0,1.5)
+text("キミの想いと、あの子達の想いが繋がろうとしている……？")
+wait_click()
+
+
+label("ミク")
+change_npc_eye(Characters.Miku, EyePresets.close_normal)
+change_npc_mouth(Characters.Miku, LipSyncPresets.smile01)
+change_animation(Characters.Miku, Motions.w_silent_joy_03, 0)
+text("もしかしたら、素敵な出会いが——")
+wait_click()
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_37_021_piapro", Characters.Miku)
+change_npc_eye(Characters.Miku, EyePresets.normal)
+change_npc_mouth(Characters.Miku, LipSyncPresets.smile01)
+change_animation(Characters.Miku, Motions.w_adult_tilthead_03r, 0)
+text("あ……誰かが来るみたい")
+wait_click()
+
+
+label("ミク")
+change_npc_eye(Characters.Miku, EyePresets.close_normal)
+change_npc_eye(Characters.Miku, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Miku, LipSyncPresets.smile01)
+change_animation(Characters.Miku, Motions.w_silent_joy_13, 0)
+text("わたしはここまでかな")
+wait_click()
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_piapro", Characters.Miku)
+change_npc_eye(Characters.Miku, EyePresets.smile)
+change_npc_mouth(Characters.Miku, LipSyncPresets.smile02)
+change_animation(Characters.Miku, Motions.w_cute_joy_01, 0)
+text("でも、キミのセカイのことは\nずっと見守ってるからね")
+wait_click()
+
+
+label("ミク")
+change_npc_eye(Characters.Miku, EyePresets.normal)
+change_npc_mouth(Characters.Miku, LipSyncPresets.smile02)
+change_animation(Characters.Miku, Motions.w_adult_joy_01, 0)
+text("それじゃあ、また会おうね！")
+wait_click()
+
+hide_talk_window()
+change_npc_eye(Characters.Miku, EyePresets.smile)
+change_animation(Characters.Miku, Motions.w_cute_shakehand_01, 0)
+wait_time(2, false)

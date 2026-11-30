@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_034
+
+-- look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Mafuyu, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Honami, 0.5)
+wait_time(0.5, false)
+
+
+-- 
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_034_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.hohoemi)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_joy_13, 0)
+text("……よかった。\nここでも、宵崎さんの家のようにいられるんですね")
+wait_click()
+
+-- 裏
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_shgate_099_034_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_04, 0)
+text("うん。他のセカイの人達が来なかったら、だけど")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_034_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal)
+change_npc_eye(Characters.Honami, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_03r, 0)
+text("あ……そう、ですね……")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_shgate_099_034_04_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.close_normal)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal,2.0)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_shakehead_01, 0)
+text("別に気にしなくていいよ。\nいつものことだから")
+wait_click()

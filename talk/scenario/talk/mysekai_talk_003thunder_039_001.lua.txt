@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_003thunder_039_001
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_02_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_adult_nod_01, 0)
+text("冬弥に聞いたんだけどさ、\nリズムに合わせて太鼓を叩いて遊ぶゲームがあるんだって？")
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_01, 0)
+text("これ使ったら、それっぽいことできないかな……。\nなあ、試してみてもいい？")
+wait_click()
+
+-- 
+
+label("レン")
+voice("talk", "partvoice_mysekai_15_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_nod_01, 0)
+emoticon(Characters.VbsLen,Emoticons.emo_joy)
+text("……ありがとう！\nじゃあ、やってみるからな！")
+wait_click()
+
+-- 

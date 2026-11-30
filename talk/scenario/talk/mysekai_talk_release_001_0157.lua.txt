@@ -1,0 +1,36 @@
+﻿-- シナリオID : mysekai_talk_release_001_0157
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.6)
+look_at_body(Characters.Ichika, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0157_01_001", Characters.Ichika)
+change_animation(Characters.Ichika,Motions.w_silent_lookaway_01)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+
+change_npc_eye(Characters.Ichika,EyePresets.close_normal)
+change_npc_eye(Characters.Ichika,EyePresets.normal_r,0.3)
+change_npc_eye(Characters.Ichika,EyePresets.close_normal,1.2)
+change_npc_eye(Characters.Ichika,EyePresets.normal_l,1.5)
+change_npc_eye(Characters.Ichika,EyePresets.close_normal,2.4)
+change_npc_eye(Characters.Ichika,EyePresets.normal,2.7)
+
+change_animation(Characters.Ichika,Motions.w_silent_joy_05,2.4)
+text("このセカイはちゃんと天気も変わるし、\nいろんな景色を楽しめていいよね")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0157_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.smile)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03)
+change_animation(Characters.Ichika, Motions.w_adult_fun_01, 0)
+text("明日はどんな景色が見られるのかな")
+wait_click()
+
+
+

@@ -1,0 +1,53 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_030
+
+-- look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Honami, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_030_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal, 0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01,0)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_03r, 0)
+text("司さんのセカイには、大きな船があるんですよね。\n動かしたりもできるんですか？")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_030_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,0)
+change_animation(Characters.Tsukasa, Motions.m_cool_nod_02, 0)
+change_animation(Characters.Tsukasa, Motions.m_cool_tilthead_02r, 4.8)
+text("ああ、できるぞ！\n港には、船に詳しいぬいぐるみがいてな。\n前に出航した時は、操縦を手伝ってもらった")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_030_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.surprise, 0)
+change_npc_eye(Characters.Honami, EyePresets.close_normal, 1.5)
+change_npc_eye(Characters.Honami, EyePresets.normal, 1.8)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,1.5)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_03l, 0)
+change_animation(Characters.Honami, Motions.w_adult_nod_02, 1.5)
+text("ぬいぐるみが？\nすごい、そんなこともできるんですね……！")
+change_animation(Characters.Tsukasa, Motions.m_normal_idl_01, 1.5)
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_030_04_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile, 0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,0)
+change_animation(Characters.Honami, Motions.w_adult_joy_02, 0)
+emoticon(Characters.Honami,Emoticons.emo_happy, 0)
+text("きっとかわいいんだろうな。\nふふ、志歩ちゃんが聞いたら喜びそう")
+wait_click()

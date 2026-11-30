@@ -1,0 +1,50 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_113
+
+-- look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Kanade, 0.5)
+wait_time(0.5,false)
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_shgate_099_113_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Kanade, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01,0)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_07, 0)
+text("いろんな人に会えるようになったけど、\nどう声を掛けたらいいか、わからない人もいるんだよね")
+wait_click()
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_113_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal, 0)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01,0)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04r, 0)
+text("そうなの？　例えば誰？")
+wait_click()
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_shgate_099_113_03_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal_sad, 0)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01,0)
+change_animation(Characters.Kanade, Motions.w_silent_fun_01, 0)
+text("えっと……絵名の弟さんとか？")
+wait_click()
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_113_04_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Ena, EyePresets.uniq2_ena, 0.3)
+change_npc_eye(Characters.Ena, EyePresets.close_angry, 3)
+change_npc_eye(Characters.Ena, EyePresets.normal, 3.3)
+change_npc_eye(Characters.Ena, EyePresets.smile, 8.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,3)
+change_animation(Characters.Ena, Motions.w_cool_notice_01, 0)
+change_animation(Characters.Ena, Motions.w_normal_talk_01, 3)
+change_animation(Characters.Ena, Motions.w_normal_nod_01, 8)
+text("え……彰人なんて別にいいよ。\nそれより、小豆沢さんや白石さんは？\nあのふたりと話したほうが絶対楽しいって！")
+wait_click()

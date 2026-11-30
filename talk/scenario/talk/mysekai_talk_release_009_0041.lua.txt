@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_009_0041
+
+
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0041_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.normal01)
+change_animation(Characters.Kohane, Motions.w_adult_tilthead_02r, 0)
+text("これ……跳び箱みたいに跳んで遊ぶやつ？")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0041_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_nod_01, 0)
+text("小学校の頃、練習したことがあるの。\n最初はちょっと怖かったんだけど、\n友達が跳んでるのを見ながら練習して……")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0041_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_joy_01, 0)
+emoticon(Characters.Kohane, Emoticons.emo_joy , 0)
+text("並んでるタイヤを全部跳べた時は、すごく嬉しかったな！")
+wait_click()
+
+
+

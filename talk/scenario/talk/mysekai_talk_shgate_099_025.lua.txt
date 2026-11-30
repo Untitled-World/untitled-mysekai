@@ -1,0 +1,69 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_025
+
+-- look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Honami, 0.5)
+wait_time(0.5,false)
+
+-- ユーザーに
+-- 
+-- 
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_025_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal, 0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01,0)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_03r, 0)
+emoticon(Characters.Honami,Emoticons.emo_hatena, 0,1.5)
+text("このセカイって、花畑とか砂浜もあるみたいだけど、\nわたし達もそこに行けたりするのかな？")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_025_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,0)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_02, 0)
+text("もしそうなら……うちのお姉ちゃんだけは\nそっちに行けないようにしてもらわないとね")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_025_03_003", Characters.Honami)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+change_npc_eye(Characters.Honami, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Honami, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,0)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_03l, 0)
+text("あ……その、雫先輩は地図読むのが苦手で……")
+
+-- 
+
+wait_click()
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_025_04_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad, 0)
+change_npc_eye(Characters.Shiho, EyePresets.close_sad, 1)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad, 1.5)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,0)
+change_animation(Characters.Shiho, Motions.w_cool_nod_01, 0)
+text("はっきり方向音痴って言っていいよ。\n何度迎えに行かされたことか")
+change_npc_eye(Characters.Honami, EyePresets.smile_sad, 3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,0)
+change_animation(Characters.Honami, Motions.w_silent_tilthead_02, 3)
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_025_05_004", Characters.Shiho)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad, 0)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,0)
+change_animation(Characters.Shiho, Motions.w_normal_nod_02, 0)
+change_animation(Characters.Shiho, Motions.w_silent_tilthead_07, 6)
+text("悪いけど、もしうちのお姉ちゃんがひとりでフラフラしてたら\n気をつけてもらえる？　だいたい迷子になるから")
+change_npc_eye(Characters.Honami, EyePresets.normal_sad, 1.5)
+wait_click()

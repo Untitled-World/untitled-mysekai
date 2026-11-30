@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_tutorial_004_003
+
+
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_tutorial_004_003_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_nod_01, 0)
+text("いろいろお疲れ。\n天体観測も楽しかったよ")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_tutorial_004_003_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_01, 0)
+text("……え、また機会があったら？")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_tutorial_004_003_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Shiho, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_cool_nod_02, 0)
+text("そうだね。次がもしあるなら、お菓子とかジュースとか用意して\nパーティーするのもいいかもね")
+wait_click()
+
+

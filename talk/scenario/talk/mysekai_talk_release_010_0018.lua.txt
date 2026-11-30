@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_010_0018
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0018_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.normal01)
+change_animation(Characters.An, Motions.w_adult_tilthead_03r, 0)
+text("だいぶコンパクトなサイズの流しだね。\n洗ったお皿を置くスペースがなさそう……")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0018_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_nod_02, 0)
+text("そうだ。流しの上に置く水切りラックがあるの知ってる？\nお店で使ってたことあるけど、すごい便利だったよ")
+wait_click()
+
+
+

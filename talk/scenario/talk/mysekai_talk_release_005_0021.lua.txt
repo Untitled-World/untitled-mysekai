@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_005_0021
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0021_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_03l, 0)
+text("……え、わたしの料理の腕？\nんー、たぶん、普通かな")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0021_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+text("野菜を切るとか、火にかけるとか、\nひとつずつ順番にやっていけば大丈夫な料理ならできると思うよ")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0021_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 0)
+emoticon(Characters.Minori, Emoticons.emo_sweat , 0 ,2.7)
+text("でも、ぱぱぱって急いでやらないといけないのとか、\n何かをしながら同時に別のことするのとかは\n慌てちゃって失敗しちゃいそうだなあ")
+wait_click()
+
+
+

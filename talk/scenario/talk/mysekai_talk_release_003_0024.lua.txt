@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_003_0024
+
+
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0024_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_01, 0)
+text("コーヒーをいれる時は、\nインスタントで作ることが多いんだけど……")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0024_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_eye(Characters.Honami, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Honami, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_cool_nod_02, 0)
+text("こういうのがあると便利だし、\n本格的なものができそうだね")
+wait_click()
+
+

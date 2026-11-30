@@ -1,0 +1,49 @@
+﻿-- シナリオID : mysekai_talk_release_011_0124
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0124_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_adult_tilthead_01, 0)
+text("これ、中に魚が入ってるわけじゃねえよな……")
+wait_click()
+
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0124_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_adult_joy_01, 0)
+text("ああ、悪い。\n似たような形のクーラーボックスがうちにあるんだよ")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0124_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_nod_02, 0)
+text("小さい頃、家族でキャンプに行った時に\n親父や姉貴と釣りをしたんだが、\n親父ばっか釣れて、オレと姉貴は全然だったな")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0124_04_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_happy_tilthead_01, 0)
+text("なんでそんなに釣れるんだって聞いたら、\n『お前達は我慢が足りない』って言われた。\n子供に何言ってんだって感じだよな")
+wait_click()
+
+

@@ -1,0 +1,73 @@
+-- シナリオID : mysekai_talk_newyear2026_099_007
+
+-- look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_normal_nod_01, 0)
+text("あけましておめでとう。\n新年早々お邪魔してるよ")
+wait_click()
+
+-- 
+
+label("レン")
+voice("talk", "partvoice_mysekai_02_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal_angry)
+change_npc_eye(Characters.VbsLen, EyePresets.smile_angry,3.8)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_talk_01, 0)
+change_animation(Characters.VbsLen, Motions.m_normal_nod_04, 3.0)
+text("キミはおせち食べた？　お雑煮は？　おもちは？\nオレはさっきメイコの店で全部食べたよ！")
+
+change_animation(Characters.VbsMiku, Motions.w_cool_idl_01, 1.2)
+
+
+wait_click()
+
+-- えっへん
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_23_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.close_normal)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_tilthead_01, 0)
+text("もう、そんな風に自慢しないの。\nお正月の過ごし方は、人それぞれなんだから")
+
+
+change_npc_eye(Characters.VbsLen, EyePresets.smile_sad,1.5)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01,1.5)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_02r, 1.5)
+
+
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.VbsMiku, EyePresets.close_normal)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_cool_tilthead_01, 0)
+text("休めそうな時には、ちゃんと休んでね。\nどっかの誰かさん達は、いつも通り歌の練習してるけど")
+
+
+change_npc_eye(Characters.VbsMEIKO, EyePresets.close_sad,1.0)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal,1.3)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_idl_01, 1.0)
+
+
+change_npc_eye(Characters.VbsLen, EyePresets.normal,0.7)
+change_animation(Characters.VbsLen, Motions.m_happy_idl_01, 0.7)
+
+
+
+wait_click()
+
+-- 

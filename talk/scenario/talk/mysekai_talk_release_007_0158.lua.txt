@@ -1,0 +1,49 @@
+﻿-- シナリオID : mysekai_talk_release_007_0158
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.6)
+look_at_body(Characters.Airi, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0158_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_adult_nod_01, 0)
+text("最近、学校の購買部に新しいお総菜パンが出たらしいの")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0158_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cool_tilthead_01, 0)
+text("あんこを使ってるって聞いたから、\nどんなパンなのか興味あるんだけど……。\nわたしが行く頃には売り切れてるのよね")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0158_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_angry)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_normal_tilthead_01, 0)
+text("これは久しぶりに、\n『チャイムと同時に購買ダッシュ』を決めなくちゃいけないようね")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0158_04_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile_angry)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_normal_joy_01, 0)
+text("ふふ、待ってなさい。新作お総菜パン！")
+wait_click()
+
+

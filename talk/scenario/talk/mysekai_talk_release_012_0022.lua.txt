@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_release_012_0022
+
+
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0022_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_01, 0)
+text("似たようなものを、彰人と行ったカフェの\nテラス席で見たことがあるな")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0022_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,4)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_02l, 0)
+text("……ん？　ああ、カフェか？\nだいたいの店は彰人が見つけてきてくれるんだ")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0022_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_happy_tilthead_01, 0)
+text("コーヒーが自慢の店に、サンドイッチが有名な店、\n限定スイーツが食べられる店……まあ、いろいろだ")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0022_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile03)
+change_animation(Characters.Toya, Motions.m_normal_nod_02r, 0)
+text("俺はつい気に入った店の気に入ったメニューばかりを\n注文してしまうから、冒険する機会をもらえて感謝している")
+wait_click()
+
+

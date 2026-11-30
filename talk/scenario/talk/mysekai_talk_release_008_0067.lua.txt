@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_008_0067
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.6)
+look_at_body(Characters.Shizuku, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0067_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile03)
+change_animation(Characters.Shizuku, Motions.w_cute_tilthead_03r, 0)
+text("いつかこんな雑誌の表紙を、私達４人で飾ることができたら\nいいなって思うの")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0067_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile03)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_01, 0)
+text("いつもと違った魅力をファンの人達にも\n届けられると思うし……")
+wait_click()
+
+
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0067_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_03r, 0)
+text("ふふ、ありがとう。\nいつか表紙を飾ることができたら、あなたにも見てほしいわ")
+emoticon(Characters.Shizuku,Emoticons.emo_happy)
+wait_click()
+
+
+

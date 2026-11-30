@@ -1,0 +1,15 @@
+-- シナリオID : mysekai_talk_021avenew_004_002
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_021avenew_004_002_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_03r, 0)
+text("この電話ボックス、使えるの？\nまあ、スマホがあるから使う機会なんてなさそうだけど……")
+wait_click()
+
+-- 

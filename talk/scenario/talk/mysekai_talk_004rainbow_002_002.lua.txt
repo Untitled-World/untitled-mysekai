@@ -1,0 +1,40 @@
+-- シナリオID : mysekai_talk_004rainbow_002_002
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_004rainbow_002_002_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_eye(Characters.Saki, EyePresets.normal, 1.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02, 0)
+text("かわいいー！　扉に描いてあるのお花だよね！\nこういうデザイン、なんて言うんだっけ？")
+
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_004rainbow_002_002_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.normal_l, 0.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.normal02)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_01, 0)
+emoticon(Characters.Saki, Emoticons.emo_hatena, 0 , 3 ,false)
+text("北欧風？　カントリー風？\nそれとも……ちんちろり～ん♪みたいな名前のやつ？")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_004rainbow_002_002_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.uniq1_saki)
+change_npc_mouth(Characters.Saki, LipSyncPresets.normal04)
+change_animation(Characters.Saki, Motions.w_cute_angry_01, 0)
+emoticon(Characters.Saki, Emoticons.emo_sweat, 0 , 2.7 ,false)
+text("……もう、ふざけてなんかないよ！\n本当に、ちんちろり～ん♪みたいな名前の\nデザインがあるんだってばー！")
+wait_click()
+
+-- ※チロリアン風のこと

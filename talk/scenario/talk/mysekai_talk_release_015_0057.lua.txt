@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_015_0057
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0057_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_nod_04, 0)
+text("練習中の水分補給は大事だよね")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0057_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03r, 0)
+text("特にうちは、体力バカがふたりもいるし……\n自分のペースでちゃんと休憩しなくちゃ")
+wait_click()
+
+

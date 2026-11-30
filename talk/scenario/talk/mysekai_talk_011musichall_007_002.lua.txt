@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_011musichall_007_002
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_011musichall_007_002_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_04r, 0)
+text("昔、どっちの方が高価なマリンバか聴きわけるっていう\nバラエティの企画に参加したことがあるんだけど")
+wait_click()
+
+-- ※汎用モーション無
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_011musichall_007_002_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_04l, 0)
+text("どっちの音色もすごく綺麗で、\n全然わからなかったのを覚えてるわ")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_011musichall_007_002_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cool_tilthead_02, 0)
+text("今もう１回やったとしても、\n聴きわけられる自信はないわね……")
+wait_click()
+
+-- 

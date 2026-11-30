@@ -1,0 +1,53 @@
+﻿-- シナリオID : mysekai_talk_tutorial_014_001
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+emoticon(Characters.Emu, Emoticons.emo_joy)
+voice("talk", "voice_mysekai_talk_tutorial_014_001_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_happy_nod_01, 0)
+text("はじめまして！　あたし、鳳えむ！\n司くんの想いのセカイから来たんだ♪")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_tutorial_014_001_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_04r, 0)
+
+change_npc_eye(Characters.Emu, EyePresets.smile,2.0)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02,2.0)
+change_animation(Characters.Emu, Motions.w_adult_nod_02,2.0)
+text("ここがあなたのセカイ？\nとってもかわいいね！")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_tutorial_014_001_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.normal02)
+change_animation(Characters.Emu, Motions.w_happy_notice_01, 0)
+emoticon(Characters.Emu,Emoticons.emo_odoroki,0,1.5)
+text("……おおー！\nさっきまでおうちの家具を作ってたの！？")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_tutorial_014_001_04_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_happy_joy_01, 0)
+text("すごーい！　本当になんでも作れちゃうんだね！")
+wait_click()
+
+

@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_release_099_0163
+
+
+
+
+look_at_body(Characters.VbsMiku, Characters.An, 0.6)
+look_at_body(Characters.An, Characters.VbsMiku, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_02_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.normal01)
+change_animation(Characters.VbsMiku, Motions.w_cool_tilthead_01, 0)
+text("杏って、メイクは結構するほうだっけ？")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_099_0163_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.normal01)
+change_animation(Characters.An, Motions.w_adult_tilthead_03l, 0)
+text("ん〜。するといえばするけど……。\nめちゃくちゃこだわってるってわけではないかな")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_099_0163_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_cool_joy_02, 0)
+text("時間使うなら、歌にって気持ちのほうが断然強いしね！")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_normal_nod_01, 0)
+text("ふふ、なるほど。杏らしいね")
+wait_click()
+
+

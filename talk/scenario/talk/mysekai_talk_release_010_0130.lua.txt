@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_010_0130
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0130_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_adult_tilthead_03l, 0)
+text("このリュック、ぎゅうぎゅう詰めになってるけど\n何がそんなに入ってるの？")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0130_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.sparkling,0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_cute_tilthead_04r, 0)
+text("……え、お菓子？")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0130_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_normal_tilthead_05, 0)
+emoticon(Characters.An,Emoticons.emo_waiwai,0,2.0)
+text("あはは！　それはぎゅうぎゅうにもなるよね！\nあればあるだけ嬉しいし")
+wait_click()
+
+

@@ -1,0 +1,61 @@
+﻿-- シナリオID : mysekai_talk_release_099_0010
+
+
+
+
+look_at_body(Characters.LonLuka, Characters.Shiho, 0.7)
+look_at_body(Characters.Shiho, Characters.LonLuka, 0.5)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_01_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.normal01)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_02r, 0)
+emoticon(Characters.LonLuka,Emoticons.emo_hatena,0,1.5)
+text("そういえば……志歩は髪を乾かす時、どのくらい時間がかかるの？")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_099_0010_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_silent_joy_11, 0)
+text("えっと……タオルで拭いたらだいたい乾くので、\nドライヤーをするのは３分くらい、ですかね")
+wait_click()
+
+
+
+label("ルカ")
+
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.normal01)
+change_animation(Characters.LonLuka, Motions.w_cool_tilthead_01, 0)
+text("そう……志歩の長さで３分ということは、\n４倍くらいある私は、12分かかるってことかしら")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_099_0010_04_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03)
+change_animation(Characters.Shiho, Motions.w_normal_nod_02, 0)
+text("単純計算だとそうですけど……\n咲希から聞いた話だと、ルカさんくらいの髪の長さだったら\n20分以上はかかりそうですよ")
+wait_click()
+
+
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_35_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.close_normal)
+change_npc_eye(Characters.LonLuka, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.normal02)
+change_animation(Characters.LonLuka, Motions.w_adult_surprise_01, 0)
+text("え、そうなの？　そんなに髪を乾かしていたら、\n腕がぱんぱんになっちゃいそうね")
+wait_click()
+
+

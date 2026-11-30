@@ -1,0 +1,53 @@
+-- シナリオID : mysekai_talk_wonder20_014_0001
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_wonder20_014_0001_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_eye(Characters.Emu, EyePresets.smile,1.8)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_npc_eye(Characters.Emu, EyePresets.sparkling,2.9)
+change_animation(Characters.Emu, Motions.u_emu_wandahoi_02, 0)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_02, 2.9)
+emoticon(Characters.Emu,Emoticons.emo_star,1.7)
+text("わんわんわんのわんだほーい♪\nえっ、なになに？　すっごく嬉しそう？")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_wonder20_014_0001_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_joy_01, 0)
+text("えへへっ♪　大好きな劇団が解散しなくてよくなったんだ！\nだから、す〜〜っごく嬉しくって！")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_wonder20_014_0001_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile_sad)
+change_npc_eye(Characters.Emu, EyePresets.normal_sad,3.4)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_04r)
+text("でも、ホントに大変だったんだ。\n何かを変えるのはすごく難しいんだって……\nわかってたけど、改めて感じちゃった")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_wonder20_014_0001_04_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_sad,0)
+change_npc_eye(Characters.Emu, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01,0)
+change_animation(Characters.Emu, Motions.w_adult_nod_02,0)
+change_npc_eye(Characters.Emu, EyePresets.smile,9.1)
+change_animation(Characters.Emu, Motions.w_cute_joy_02, 8.9)
+text("だけどね、一生懸命考えて、頑張ってよかったよ！\n劇団の人達とお客さんの笑顔が\nいーっぱい見れたから！")
+wait_click()
+
+-- 

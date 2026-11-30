@@ -1,0 +1,17 @@
+﻿-- シナリオID : mysekai_talk_release_016_0088
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0088_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_happy_tilthead_01, 0)
+text("フフ。どうやら、ピクニックの準備はバッチリのようだね")
+wait_click()
+
+

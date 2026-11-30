@@ -1,0 +1,46 @@
+﻿-- シナリオID : mysekai_talk_release_099_0112
+
+look_at_body(Characters.WnsKAITO, Characters.Rui, 0.6)
+look_at_body(Characters.Rui, Characters.WnsKAITO, 0.5)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_40_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_tilthead_02r, 0)
+text("こういう電話は、今ではあまり見ないんだよね")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_099_0112_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_smart_tilthead_02r, 0)
+text("ああ。たまに置いている場所もあるようだけど……。\n僕も、以前行った昭和記念資料館で見たくらいかな")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_13_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_nod_01, 0)
+text("そうなんだね。\nなんだか、見れば見るほど趣のある色と形だな……")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_099_0112_04_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_eye(Characters.Rui, EyePresets.normal, 1)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 0)
+text("フフ。昭和を舞台にショーを作る時は、\n小道具としてぜひ使いたいよ")
+wait_click()
+
+

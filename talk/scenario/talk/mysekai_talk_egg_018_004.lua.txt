@@ -1,0 +1,65 @@
+-- シナリオID : mysekai_talk_egg_018_004
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.Mafuyu)
+look_at_to_npc(840,Characters.Mafuyu, 0.5)
+wait_time(0.5, false)
+
+label("めめっち")
+fixture_voice("partvoice_02_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_normal)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile01)
+change_fixture_timeline(840, "tl_egg4_tilthead_03")
+text("まふゆちゃんって、あんまり話さないし静かね。\nひょっとして、うるさいのは嫌い？")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_egg_018_004_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_03, 0)
+text("……大きな音や甲高い笑い声とかは気になるけど、\nただ賑やかなだけなら、そこまでは……")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_egg_018_004_03_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_03, 0)
+text("私達のサークルにはよくしゃべる子達もいるし")
+wait_click()
+
+-- 
+
+label("めめっち")
+change_fixture_character_eye(840, EyePresets.egg4_smile)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_nod_01")
+text("ふふ、絵名ちゃんと瑞希ちゃんね！\nあのふたりには、あたしもつられていっぱいしゃべっちゃうわ")
+wait_click()
+
+-- 
+
+label("めめっち")
+fixture_voice("partvoice_15_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_normal)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile01)
+change_fixture_timeline(840, "tl_egg4_nod_02")
+text("でも、もしうるさかったら言って？\nあたし、まふゆちゃんとも仲良くなりたいし")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_egg_018_004_06_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_04, 0)
+text("……わかった。ありがとう……")
+wait_click()
+
+-- 

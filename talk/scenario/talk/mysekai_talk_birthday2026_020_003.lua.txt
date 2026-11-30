@@ -1,0 +1,61 @@
+-- シナリオID : mysekai_talk_birthday2026_020_003
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_birthday2026_020_003_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_joy_02, 0)
+
+change_npc_eye(Characters.Mizuki, EyePresets.smile, 3.5)
+text("今日はパーティー開いてくれて、本当にありがとう！\nめちゃくちゃ楽しかったよ！")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_birthday2026_020_003_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_04l, 0)
+
+change_npc_eye(Characters.Mizuki, EyePresets.normal, 1.1)
+text("えへへ、キミも楽しめたならよかったな")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_birthday2026_020_003_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_adult_nod_02, 0)
+
+change_npc_eye(Characters.Mizuki, EyePresets.smile,4.5)
+change_animation(Characters.Mizuki, Motions.w_adult_joy_01, 4.2)
+text("ボクのためのパーティーだと思うけど、\nキミが用意してくれたんだし、みんなでハッピーにならないとね♪")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_birthday2026_020_003_04_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_adult_joy_02, 0)
+
+
+change_npc_eye(Characters.Mizuki, EyePresets.smile,5.8)
+change_animation(Characters.Mizuki, Motions.w_normal_shakehand_01, 5.5)
+text("こんなボクだけど、これからも仲良くしてくれたら嬉しいよ。\nそれじゃあ、またね！")
+wait_click()
+
+-- 
+
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.lip08)
+hide_talk_window()
+wait_time(3, false)
+

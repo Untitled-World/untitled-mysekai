@@ -1,0 +1,28 @@
+-- シナリオID : mysekai_talk_014space_013_004
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_014space_013_004_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_angry)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry,0.8)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02)
+change_animation(Characters.Tsukasa, Motions.m_happy_fun_01, 0)
+change_animation(Characters.Tsukasa, Motions.m_normal_fun_01, 6.5)
+text("進め、スペースペガサス号！！\nこの宇宙の彼方まで、笑顔を届けるために！！！")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_014space_013_004_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_angry)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02)
+change_animation(Characters.Tsukasa, Motions.m_normal_tilthead_04, 0)
+emoticon(Characters.Tsukasa,Emoticons.emo_kirakira,0)
+text("……ふっ。きまったな……")
+wait_click()
+
+-- 

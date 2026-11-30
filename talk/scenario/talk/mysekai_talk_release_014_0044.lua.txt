@@ -1,0 +1,19 @@
+﻿-- シナリオID : mysekai_talk_release_014_0044
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.6)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0044_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_05, 0)
+emoticon(Characters.Emu,Emoticons.emo_joy)
+text("えへへ、中に入ったらモグラさんの気分になれちゃうねっ♪")
+wait_click()
+
+
+

@@ -1,0 +1,40 @@
+-- シナリオID : mysekai_talk_bridal2026_008_001
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_bridal2026_008_001_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_03r, 0)
+text("このケーキを見てると、\nブライダル衣装のモデルをした時のことを思い出すわ")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_bridal2026_008_001_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_eye(Characters.Shizuku, EyePresets.smile,7.4)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_03l, 0)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_02, 6.7)
+text("私は新郎役だったからタキシードを着たんだけど、\n相手役の子のドレス姿、とっても綺麗だったのよ")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_bridal2026_008_001_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_eye(Characters.Shizuku, EyePresets.smile,5.0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_13, 0)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_01, 5.0)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_02, 7.7)
+text("あの撮影で、今の私は自分らしく進めてるって改めて思えたの。\n……ふふ、挑戦してみて本当によかったわ")
+wait_click()
+
+-- 

@@ -1,0 +1,51 @@
+﻿-- シナリオID : mysekai_talk_tutorial_005_001
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_tutorial_005_001_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+text("初めまして！　わたし、花里みのりです！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_tutorial_005_001_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.surprise)
+change_npc_eye(Characters.Minori, EyePresets.smile,3.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02,3.3)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 0)
+change_animation(Characters.Minori, Motions.w_normal_joy_01, 3.3)
+emoticon(Characters.Minori,Emoticons.emo_happy,3.3)
+text("——え、MORE MORE JUMP！のこと知ってるの！？\nおおー！　応援ありがとう！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_tutorial_005_001_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_03r, 0)
+text("ところで……このセカイのことが気になってるんだけど、\n少し見させてもらってもいいかな？")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_tutorial_005_001_04_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_adult_nod_01, 0)
+text("……いいの！？\nやったー、ありがとう！")
+wait_click()
+
+

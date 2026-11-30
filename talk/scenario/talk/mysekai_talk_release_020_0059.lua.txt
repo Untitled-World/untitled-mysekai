@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_020_0059
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0059_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_nod_01, 0)
+text("このポールハンガー、\nシンプルに大きなリボンの飾りだけっていうのがいいね！")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0059_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_02, 0)
+text("『きっと、オシャレなかばんを掛けるんでしょ？』って、\nかばん込みでデザインが完成するって計算されてる感じでしょ？")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0059_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_joy_01, 0)
+emoticon(Characters.Mizuki, Emoticons.emo_happy , 0 )
+text("掛けるかばんで雰囲気も変わりそうだし、\nかばんの掛け甲斐があって好きだなあ")
+wait_click()
+
+

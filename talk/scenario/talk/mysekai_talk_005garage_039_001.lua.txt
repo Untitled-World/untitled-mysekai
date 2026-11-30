@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_005garage_039_001
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_02_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal01)
+change_animation(Characters.VbsLen, Motions.m_cool_tilthead_01, 0)
+text("いろいろ置いてあるけど、\nなんで段ボールだけしっかりテープでふたがしてあるんだ？")
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal)
+change_npc_eye(Characters.VbsLen, EyePresets.sparkling,0.3)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_02r, 0)
+emoticon(Characters.VbsLen,Emoticons.emo_odoroki,0,1.5)
+text("ひょっとして……テストの答案とか、\n見られたらまずい物が入ってたりして！")
+wait_click()
+
+-- 
+
+label("レン")
+voice("talk", "partvoice_mysekai_22_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_cool_nod_02, 0)
+text("そっかそっか～。大丈夫、勝手に見たりしないって！")
+wait_click()
+
+-- 

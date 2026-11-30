@@ -1,0 +1,24 @@
+-- シナリオID : mysekai_talk_release_049_0100
+
+look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_20_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile03)
+change_animation(Characters.VbsMEIKO, Motions.w_cool_joy_01, 0)
+text("素敵な池と橋ね。\nすごく、風情を感じるわ")
+wait_click()
+
+-- 
+
+label("MEIKO")
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile03)
+change_animation(Characters.VbsMEIKO, Motions.w_silent_joy_13, 0)
+text("春には鳥のさえずりが聞こえたり、夏には蝉の声がしたり——\n季節ごとの変化も楽しみね")
+wait_click()
+
+-- 

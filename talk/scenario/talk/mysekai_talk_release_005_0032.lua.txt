@@ -1,0 +1,51 @@
+﻿-- シナリオID : mysekai_talk_release_005_0032
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0032_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_04l, 0)
+text("昔、何度も何度も逆上がりの練習したなあ……")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0032_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_adult_nod_02, 0)
+text("手の平がボロボロになっちゃって、\n涙がでるくらい痛かったけど……")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0032_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_adult_joy_01, 0)
+emoticon(Characters.Minori, Emoticons.emo_happy_loop , 0, 3 )
+text("初めて成功した時は、すっごく嬉しかったよ。\nずっと手伝ってくれてたお母さんも、\n『今日はハンバーグだね！』って喜んでくれて")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0032_04_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal, 0)
+change_npc_eye(Characters.Minori, EyePresets.close_normal, 0.5)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 0)
+text("懐かしいな。今でもできるかな？")
+wait_click()
+
+
+
+

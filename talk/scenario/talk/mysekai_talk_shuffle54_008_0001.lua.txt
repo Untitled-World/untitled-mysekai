@@ -1,0 +1,51 @@
+-- シナリオID : mysekai_talk_shuffle54_008_0001
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_shuffle54_008_0001_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_nod_04, 0)
+text("この前、朝比奈さん達と一緒に刺繍入りのプレゼントを作ったの")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_shuffle54_008_0001_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal)
+change_npc_eye(Characters.Shizuku, EyePresets.hohoemi,4.0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile03)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_11, 0)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_05, 4.0)
+text("ひと針ひと針、想いを込めてぬったものだから——\n贈ったみんなに喜んでもらえて、とっても嬉しかったわ")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_shuffle54_008_0001_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal)
+change_npc_eye(Characters.Shizuku, EyePresets.normal,0.3)
+change_npc_eye(Characters.Shizuku, EyePresets.smile,10.0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_03r, 0)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_02, 10.0)
+text("みんなで刺繍する時間も、素敵な思い出になったわね。\nお互いに作ってるものを見せ合いながらお話して……。\nとっても楽しい時間だったのよ")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_shuffle54_008_0001_04_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile02)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_01, 0)
+emoticon(Characters.Shizuku,Emoticons.emo_happy)
+text("また、こんな時間をみんなで過ごせたら嬉しいわ")
+wait_click()
+
+-- 

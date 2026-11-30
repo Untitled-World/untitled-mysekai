@@ -1,0 +1,62 @@
+-- シナリオID : mysekai_talk_egg_042_002
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.LonLuka)
+look_at_to_npc(838,Characters.LonLuka, 0.5)
+wait_time(0.5, false)
+
+label("くちぱっち")
+fixture_voice("partvoice_02_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_normal_angry)
+change_fixture_timeline(838, "tl_egg2_talk_01")
+change_fixture_timeline(838, "tl_egg2_idle_02",5.0)
+text("『先輩』って、なんだかかっこいい響きだっち。\nぼくも先輩をやってみたいだっち")
+wait_click()
+
+-- 
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_09_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_03r, 0)
+text("じゃあ、少しやってみる？\n——くちぱっち先輩、よろしくお願いします")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+change_fixture_character_eye(838, EyePresets.egg2_round_eyes)
+change_fixture_timeline(838, "tl_egg2_tilthead_02")
+show_fixture_emoticon(838,Emoticons.emo_sweat_egg2,0,2.7)
+text("わっ！　え、えっと……どうしたらいいだっち？")
+wait_click()
+
+-- 
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.smile)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_nod_02, 0)
+text("そうですね。まずは堂々と胸を張って、\n私に返事をしてみてください")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+fixture_voice("partvoice_03_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_normal)
+change_fixture_timeline(838, "tl_egg2_nod_01")
+text("堂々とだっちね！　……こほん！")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+fixture_voice("partvoice_14_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_smile_angry)
+change_fixture_timeline(838, "tl_egg2_nod_02")
+text("ルカちゃ……ルカ、ありがとうだっち。\n苦しゅうないだっち！")
+wait_click()
+
+-- 

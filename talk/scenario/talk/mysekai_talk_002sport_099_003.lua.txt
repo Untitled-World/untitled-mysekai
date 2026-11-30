@@ -1,0 +1,60 @@
+-- シナリオID : mysekai_talk_002sport_099_003
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_002sport_099_003_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+text("寧々ちゃん、スマッシュ早く早くー！")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_002sport_099_003_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal02)
+text("ま、待ってよ。\nそんなこと言われてもタイミングが……")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_002sport_099_003_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_normal)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry, 0.3)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+text("大丈夫♪　『パーンッ！』って打つだけだよ☆")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_002sport_099_003_04_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal04)
+text("わかってるけど、返すので精一杯っていうか……")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_002sport_099_003_05_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_angry)
+change_npc_eye(Characters.Emu, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+text("がんばれがんばれ、寧々ちゃん♪\n打て打てスマッシュ、寧々ちゃ～ん♪")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_002sport_099_003_06_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.smile_sad)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal04)
+text("あーもうっ！\nどこ飛んでっても知らないからね！")
+wait_click()
+
+-- セリフ後、スマッシュ

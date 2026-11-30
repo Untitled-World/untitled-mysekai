@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_003thunder_015_004
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_003thunder_015_004_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_nod_04, 0)
+text("わたし、前に学校の文化祭でわたあめ屋さんをやったんだ")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_003thunder_015_004_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_06, 0)
+text("わたあめを、クマとかユニコーンとか\n動物の形にして売ってたんだけど、\n『可愛い』って評判だったんだよ")
+wait_click()
+
+-- 

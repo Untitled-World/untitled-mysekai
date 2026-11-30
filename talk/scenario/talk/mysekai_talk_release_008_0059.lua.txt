@@ -1,0 +1,31 @@
+﻿-- シナリオID : mysekai_talk_release_008_0059
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.6)
+look_at_body(Characters.Shizuku, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0059_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile02)
+change_animation(Characters.Shizuku, Motions.w_cute_joy_01, 0)
+emoticon(Characters.Shizuku,Emoticons.emo_kirakira_loop,0,5)
+text("このうさぎさん、とっても可愛いわ！\nしぃちゃんがすっごく好きそう！")
+wait_click()
+
+
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0059_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal_sad)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_03r, 0)
+text("うーん……しぃちゃんに会わせてあげたいわ。\n今度一緒に、遊びにこれないかしら？")
+wait_click()
+
+
+

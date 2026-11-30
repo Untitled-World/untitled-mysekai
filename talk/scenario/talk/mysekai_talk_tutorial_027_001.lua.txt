@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_tutorial_027_001
+
+
+
+look_at_body(Characters.Player, Characters.LonMiku, 0.5)
+look_at_body(Characters.LonMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_24_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_normal_nod_01, 0)
+text("私は初音ミク。\n早速だけど、このセカイのこと少し聞いてもいい？")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.normal01)
+change_animation(Characters.LonMiku, Motions.w_adult_tilthead_02r, 0)
+text("……へえ。まだできたばかりのセカイなんだね")
+wait_click()
+
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_35_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal)
+change_npc_eye(Characters.LonMiku, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.normal03)
+change_animation(Characters.LonMiku, Motions.w_adult_notice_01, 0)
+text("え？　想いが材料になって、いろいろな形に……？")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal)
+change_npc_eye(Characters.LonMiku, EyePresets.normal,0.3)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_adult_nod_01, 0)
+text("そっか、そうやって自分なりのセカイにしていくのかな。\nなんだかおもしろいセカイだね")
+wait_click()
+
+

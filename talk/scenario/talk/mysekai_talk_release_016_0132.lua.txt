@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_016_0132
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0132_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02r, 0)
+text("焚火で沸かしたお湯で飲むお茶やコーヒーは\n不思議と普段より美味しく感じるね")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0132_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_01, 0)
+text("理由をつけようと思えば、いくつか思いつきはするけど……。\nそれはやめておこうか")
+wait_click()
+
+

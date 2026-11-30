@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_024sweets_039_001
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_51_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal)
+change_npc_eye(Characters.VbsLen, EyePresets.sparkling,0.2)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_happy_angry_01, 0)
+text("ゼリーの椅子！？\nすげー！　こんなのもあるんだ！")
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_happy_nod_01, 0)
+text("このゼリーの背もたれ、飛び乗ったら\nプルプルして楽しそう……")
+wait_click()
+
+-- 
+
+label("レン")
+voice("talk", "partvoice_mysekai_35_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal_sad)
+change_npc_eye(Characters.VbsLen, EyePresets.smile_sad,1.5)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_adult_tilthead_01, 0)
+emoticon(Characters.VbsLen,Emoticons.emo_sweat,1.5,2.7)
+text("……え？　危ないからダメ？\nわ、わかってるよ！　言ってみただけだってば！")
+wait_click()
+
+-- 

@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_010_0014
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0014_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_eye(Characters.An, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.An, EyePresets.normal,1.5)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_nod_01, 0)
+text("鏡、大きくて使いやすそうだね")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0014_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.normal01)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01,5.0)
+change_animation(Characters.An, Motions.w_cute_tilthead_04r, 0)
+text("私はえっと……卓上ミラーってヤツ？\nあれを使ってるんだ")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0014_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_tilthead_04, 0)
+text("どこでも使えて便利だけど、たまにもうちょっと幅や高さが\nあればいいのにって思うよ")
+wait_click()
+
+
+

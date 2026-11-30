@@ -1,0 +1,43 @@
+﻿-- シナリオID : mysekai_talk_release_020_0090
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0090_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cool_tilthead_02, 0)
+text("えーっと。パンが大きすぎてはみ出ちゃってるけど……。\nもしかして、見せる収納の親戚みたいな感じかな！？")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0090_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_sad)
+change_npc_eye(Characters.Mizuki, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal01)
+change_animation(Characters.Mizuki, Motions.w_adult_tilthead_03l, 0)
+
+change_npc_eye(Characters.Mizuki, EyePresets.smile_sad, 3.5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01, 3.5)
+change_animation(Characters.Mizuki, Motions.w_cool_fun_01, 3.5)
+text("……普通にパンが大きくて入らなかっただけ？\nあはは、素直だなあ")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0090_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_nod_01, 0)
+text("というか、フランスパン丸ごと１本、\nバスケットに突っ込むなんて、わんぱくすぎるよ")
+wait_click()
+
+

@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_039_0074
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_02_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_happy_joy_01, 0)
+text("オレ、実はこのゲームできるんだ！\n冬弥に教えてもらったからね！")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal01)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_01, 0)
+text("これって、ふたりで一緒に遊べるんだっけ？\nオレの実力、見せたいんだけどな")
+wait_click()
+
+

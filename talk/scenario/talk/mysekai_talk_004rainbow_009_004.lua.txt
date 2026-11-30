@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_004rainbow_009_004
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_004rainbow_009_004_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_tilthead_03r, 0)
+text("色鉛筆とか絵の具が出てるね。\nもしかして、お絵描き中？")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_004rainbow_009_004_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile02)
+change_animation(Characters.Kohane, Motions.w_cute_nod_01, 0)
+text("いいね。私だったらパール伯爵とか、フェニーくんとか……\n可愛い子達を描きたいな")
+wait_click()
+
+-- （こはねの中では伯爵は可愛いに属する）

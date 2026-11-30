@@ -1,0 +1,15 @@
+-- シナリオID : mysekai_talk_halloween2025_055_002
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_23_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile_sad)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_smart_tilthead_02r, 0)
+text("このおばけのカカシ、なんとも言えない怖さがあるね。\nどこを見ているかわからないからかな？")
+wait_click()
+
+-- 

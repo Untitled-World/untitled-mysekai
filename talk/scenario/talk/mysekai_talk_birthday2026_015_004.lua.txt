@@ -1,0 +1,47 @@
+-- シナリオID : mysekai_talk_birthday2026_015_004
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_birthday2026_015_004_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_animation(Characters.Nene, Motions.w_cute_notice_01, 0)
+emoticon(Characters.Nene, Emoticons.emo_talk, 0 , 3 ,false)
+
+change_npc_eye(Characters.Nene, EyePresets.close_normal, 4.6)
+change_npc_eye(Characters.Nene, EyePresets.normal, 4.9)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01, 4.9)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03r, 4.6)
+text("このイス、わたし専用なの？\nなんか専用のアイテムとか装備って感じで面白いね")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_birthday2026_015_004_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_cute_tilthead_04l, 0)
+
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01, 3.8)
+change_animation(Characters.Nene, Motions.w_silent_joy_13, 4.8)
+text("使ったらステータスあがったりするのかな？\nあ、イスなんだからあるとしたら体力回復効果とか……")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_birthday2026_015_004_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.smile)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_02, 0)
+
+change_npc_eye(Characters.Nene, EyePresets.normal,1.4)
+text("……ふふ、冗談だよ。\nゲーム好きだから、ついね")
+wait_click()
+
+-- 

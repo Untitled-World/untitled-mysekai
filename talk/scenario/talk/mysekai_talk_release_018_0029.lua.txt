@@ -1,0 +1,18 @@
+﻿-- シナリオID : mysekai_talk_release_018_0029
+
+
+
+look_at_body(Characters.Player, Characters.Mafuyu, 0.6)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0029_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_01, 0)
+text("……近所の公園にはないからかな。\nシーソーって、なんだか珍しい気がする")
+wait_click()
+
+
+

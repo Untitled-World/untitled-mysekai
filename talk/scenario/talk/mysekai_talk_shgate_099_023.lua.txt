@@ -1,0 +1,62 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_023
+
+-- look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Saki, 0.5)
+wait_time(0.5,false)
+-- 
+-- 
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_023_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal, 0)
+change_npc_eye(Characters.Saki, EyePresets.smile, 2)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,0)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.Saki, Motions.w_adult_nod_02, 2)
+emoticon(Characters.Saki,Emoticons.emo_joy, 2.7)
+text("あっ、かなでさんだ！\nすごーい！　今日はめちゃくちゃラッキーな日かも♪")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_shgate_099_023_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal, 0)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01,0)
+change_animation(Characters.Kanade, Motions.w_silent_fun_01, 0)
+text("え……わたしに会えるとラッキーなの？")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_023_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal, 0)
+change_npc_eye(Characters.Saki, EyePresets.smile, 6)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,0)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 0)
+change_animation(Characters.Saki, Motions.w_cute_fun_01, 6)
+text("はい！　だって、かなでさん\nあんまり出かけたりしないんですよね？\nだからすっごく嬉しくって♪")
+change_animation(Characters.Kanade, Motions.w_normal_idl_01, 1.5)
+
+-- 
+
+wait_click()
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_023_04_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal, 0)
+change_npc_eye(Characters.Saki, EyePresets.smile, 0.7)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,0)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02, 0)
+text("えへへ。今日、バンド練習の帰りに\n当たり付きのアイス買ってみようかな！")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_shgate_099_023_05_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal, 0)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile03,0)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_01, 0)
+text("ふふ、当たるといいね")
+wait_click()

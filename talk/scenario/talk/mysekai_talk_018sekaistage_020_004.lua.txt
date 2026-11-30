@@ -1,0 +1,39 @@
+-- シナリオID : mysekai_talk_018sekaistage_020_004
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_018sekaistage_020_004_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.sparkling)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02)
+change_animation(Characters.Mizuki, Motions.w_normal_joy_01, 0)
+emoticon(Characters.Mizuki,Emoticons.emo_kirakira)
+text("おおー！　DJブースじゃん！")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_018sekaistage_020_004_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_04r, 0)
+change_animation(Characters.Mizuki, Motions.w_adult_nod_02, 4.7)
+text("前に奏がすごいDJを教えてくれたことがあるんだけど、\nプレイしてる姿がすごくかっこよかったんだよね！")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_018sekaistage_020_004_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_eye(Characters.Mizuki, EyePresets.smile,2.7)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_04l, 0)
+text("ちょっとその人のマネしてみていい？\nあ、ちなみにプレイはできないから期待しないでね♪")
+wait_click()
+
+-- 

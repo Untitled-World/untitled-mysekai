@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_017_0074
+
+
+
+look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0074_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_nod_03, 0)
+text("このゲームなら知ってるよ。\n同じ色でそろえて消すんだよね")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0074_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_nod_05, 0)
+text("一気に消すのがいいみたいだけど、\n積み重なると焦っちゃうし、\nわたしは消せるところから消しちゃうかな")
+wait_click()
+
+

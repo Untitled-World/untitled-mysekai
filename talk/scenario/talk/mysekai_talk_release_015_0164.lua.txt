@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_015_0164
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.6)
+look_at_body(Characters.Nene, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0164_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_nod_01, 0)
+text("えむとよく行くたい焼き屋さん、たまに変わった味も出るから\n新作が出るの、ちょっと楽しみなんだよね")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0164_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_02l, 0)
+text("この前も、いちごミルクとか出てて一緒に食べたんだけど、\n他にもツナマヨサラダとか、レアチーズとレーズンとか……")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0164_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile03)
+change_animation(Characters.Nene, Motions.w_silent_fun_01, 0)
+text("新しい味が出るたびに行ってるから、\nお店の人にも、顔を覚えられてるみたいなんだよね")
+wait_click()
+
+
+

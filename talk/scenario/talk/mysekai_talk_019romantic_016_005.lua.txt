@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_019romantic_016_005
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_019romantic_016_005_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.close_normal,3.8)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02l, 0)
+text("バラのアーチとは、またオシャレだね。\nふむ……")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_019romantic_016_005_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+text("こういう日常生活でなかなか見ないものを見ると、\nちょっとした刺激というか\nインスピレーションをもらえるから助かるよ")
+wait_click()
+
+-- 

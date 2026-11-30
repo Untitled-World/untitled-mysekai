@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_005_0165
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.6)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0165_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.sparkling)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_happy_joy_01, 0)
+emoticon(Characters.Minori,Emoticons.emo_kirakira,0)
+text("わたしの顔よく見て！\nいつもと何が違うでしょうか！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0165_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_eye(Characters.Minori, EyePresets.normal,5)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_joy_02, 0)
+text("実は、今日のメイクは愛莉ちゃんがしてくれたのです！\nベースメイクだけなんだけど、\n崩れにくいメイクの仕方を教えてくれたんだ！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0165_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+text("自分でもだいぶうまくできるようになってきたと思ってたんだけど、\nちょっとしたコツとかたくさんあって、本当に勉強になったよ")
+wait_click()
+
+

@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_wlpiapro02_033_001
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_02_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.sparkling,0.2)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_cute_forward_01, 0)
+emoticon(Characters.MmjRin,Emoticons.emo_kirakira)
+text("聞いて聞いて！　この前ね、別のセカイのルカちゃんが\nわたし達のセカイに遊びに来てくれたの！")
+wait_click()
+
+-- 
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_02, 0)
+text("わたし達が知ってるルカちゃんとは全然違ってて、\nなんていうか、とってもかっこよかったんだ！")
+wait_click()
+
+-- 
+
+label("リン")
+voice("talk", "partvoice_mysekai_21_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_cute_nod_01, 0)
+text("セカイが違うと、同じルカちゃんでもあんなに違うんだね。\nすっごくびっくりしちゃった！")
+wait_click()
+
+-- 

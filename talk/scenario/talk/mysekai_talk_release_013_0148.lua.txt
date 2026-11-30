@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_013_0148
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0148_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.sad,0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("つかぬことを聞くが……\nここには、その……虫などは出るのだろうか……？")
+wait_click()
+
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0148_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_sad)
+change_npc_eye(Characters.Tsukasa, EyePresets.sad, 1.5)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_animation(Characters.Tsukasa, Motions.m_happy_shakehead_01, 0)
+text("いや……実は、虫が苦手でな……\n足が多くカサカサ動くものは、特にダメなのだ")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0148_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.sad)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.angry)
+change_animation(Characters.Tsukasa, Motions.m_happy_angry_01, 0)
+text("もし出るようなら言ってくれ！\n虫除けスプレーを常備して、ここに来るようにするからな！")
+wait_click()
+
+

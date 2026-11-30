@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_013_0023
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0023_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal02)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("水は、やりすぎると逆に植物が枯れてしまうと\n類から聞いたことがあるな")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0023_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_cool_nod_02, 0)
+text("栄養は、与えれば与えるだけ元気になると思っていたが、\nどうやらそういうことでもないらしい。\n何事も適量が大事ということだな！")
+wait_click()
+
+

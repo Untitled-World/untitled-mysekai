@@ -1,0 +1,50 @@
+﻿-- シナリオID : mysekai_talk_release_099_0009
+
+
+
+
+look_at_body(Characters.LonLuka, Characters.Honami, 0.7)
+look_at_body(Characters.Honami, Characters.LonLuka, 0.5)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_44_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_normal_nod_01, 0)
+text("楽しいお茶会ができそうなティーセットね")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_099_0009_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_eye(Characters.Honami, EyePresets.normal,2.2)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_nod_01, 0)
+change_animation(Characters.Honami, Motions.w_adult_joy_02, 1.8)
+text("本当ですね。……そうだ！\n今度クッキーを焼いてくるので、\nみんなで一緒にお茶会なんてどうですか？")
+wait_click()
+
+
+
+label("ルカ")
+
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_silent_joy_04, 0)
+text("あら、素敵ね。\nじゃあ、このティーセットを使ってもいいか\n後で聞いてみましょ？")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_099_0009_04_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile03)
+change_animation(Characters.Honami, Motions.w_adult_joy_01, 0)
+text("はい！")
+wait_click()
+
+

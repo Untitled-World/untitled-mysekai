@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_033_0163
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_21_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_eye(Characters.MmjRin, EyePresets.smile, 0.7)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_cute_nod_01, 0)
+text("あっ、今日もおじゃましてるよ♪")
+wait_click()
+
+
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_01, 0)
+text("ここに来るの、何回目くらいかな？\nもうゲートをくぐるのにも慣れちゃったけど……")
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_21_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+emoticon(Characters.MmjRin, Emoticons.emo_joy)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_05, 0)
+text("いつも、キミと話すの楽しみにしてるんだ！\nこれからも、いっぱいいろんなこと話そうね♪")
+wait_click()
+
+

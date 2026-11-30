@@ -1,0 +1,41 @@
+-- シナリオID : mysekai_talk_023gothic_020_002
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_023gothic_020_002_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.sparkling,0.2)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02)
+change_animation(Characters.Mizuki, Motions.w_cute_surprise_01, 0)
+emoticon(Characters.Mizuki,Emoticons.emo_kirakira)
+text("えっ、この子すっごくカワイイ！\nリボンもセンスいいなあ")
+wait_click()
+
+-- 
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_023gothic_020_002_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_angry)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_angry,0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_silent_idl_01, 0)
+change_animation(Characters.Mizuki, Motions.w_normal_joy_01, 0.3)
+text("いろんな衣装が似合いそうだし、\nもしそういうの作るんだったらボクにも声かけてよ！")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_023gothic_020_002_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_eye(Characters.Mizuki, EyePresets.wink,0.8)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02)
+change_animation(Characters.Mizuki, Motions.w_other_thumbsup_01, 0)
+emoticon(Characters.Mizuki,Emoticons.emo_star,0.8)
+text("バッチリ、カワイイ服作っちゃうからさ♪")
+wait_click()
+
+-- 

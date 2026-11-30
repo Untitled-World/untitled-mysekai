@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_029_0011
+
+
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_43_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_eye(Characters.VbsMiku, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal,1.5)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_cool_nod_01, 0)
+text("へえ、ぎゅうぎゅうに詰めないで余裕を持たせてるんだ。\nたしかに、すごくスッキリしてるように見えるよ")
+wait_click()
+
+
+
+label("ミク")
+
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.normal01)
+change_animation(Characters.VbsMiku, Motions.w_adult_tilthead_03l, 0)
+text("……私が収納を気にするの、そんなに不思議？")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_cool_joy_01, 0)
+text("メイコがカフェを開く時、店内のレイアウトとか手伝ったからね。\nだいたいメイコの受け売りだけど、\n見栄えについてはちょっとうるさいよ")
+wait_click()
+
+

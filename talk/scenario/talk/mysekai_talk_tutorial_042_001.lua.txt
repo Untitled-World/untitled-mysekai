@@ -1,0 +1,47 @@
+﻿-- シナリオID : mysekai_talk_tutorial_042_001
+
+
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_21_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_normal_nod_01, 0)
+text("はじめまして、巡音ルカよ。\n一歌達のバンドの先輩をしてるの")
+wait_click()
+
+
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.normal01)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_02l, 0)
+text("そういえば、ここはあなたひとりなのね……")
+wait_click()
+
+
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.normal01)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_02r, 0)
+text("……え？　私達が来て、賑やかになって嬉しい？")
+wait_click()
+
+
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_32_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_eye(Characters.LonLuka, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.LonLuka, EyePresets.normal,1.5)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile03)
+change_animation(Characters.LonLuka, Motions.w_cool_nod_02, 0)
+text("それはよかったわ。\nじゃあ、せっかくだしもう少しおしゃべりしましょうか")
+wait_click()
+
+

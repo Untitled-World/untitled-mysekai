@@ -1,0 +1,28 @@
+-- シナリオID : mysekai_talk_018sekaistage_005_000
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_018sekaistage_005_000_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_eye(Characters.Minori, EyePresets.smile,2.7)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_03r, 0)
+change_animation(Characters.Minori, Motions.w_silent_joy_04, 2.0)
+text("不思議な景色なのに、\nあたたかくて優しい気持ちになるなあ")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_018sekaistage_005_000_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_05, 0)
+emoticon(Characters.Minori,Emoticons.emo_happy)
+text("ふふ。きっと想いの持ち主のあなたが、いい人だからだね！")
+wait_click()
+
+-- 

@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_039_0087
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_39_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal01)
+change_animation(Characters.VbsLen, Motions.m_cool_tilthead_02r, 0)
+text("これなんて言うんだっけ？\nなんとかドンっていうのは覚えてるけど……")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal03)
+change_animation(Characters.VbsLen, Motions.m_cool_nod_02, 0)
+text("……え？　『なんとかドン』の言い方が恐竜の名前っぽかった？")
+wait_click()
+
+
+
+label("レン")
+emoticon(Characters.VbsLen, Emoticons.emo_waiwai, 0 , 1.5)
+voice("talk", "partvoice_33_023", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_normal_tilthead_03l, 0)
+text("あはは！　そんなつもりなかったけど、たしかにそうかも！\n……って、それより正解を教えてよ～！")
+wait_click()
+
+

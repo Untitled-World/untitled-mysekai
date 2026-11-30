@@ -1,0 +1,50 @@
+﻿-- シナリオID : mysekai_talk_release_013_0170
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0170_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01, 5.5)
+text("スターになりたいと思ったきっかけ？\n……ショーが、妹の咲希を笑顔にしてくれたからだな")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0170_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.sad,0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_adult_sad_01, 0)
+text("妹は、小さい頃から体が弱く、入院することも多くてな……\n学校もあまり行けず、寂しい思いをしていたんだ")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0170_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_smart_tilthead_01, 0)
+text("そんな妹を、ショーは一瞬で笑顔にしてくれた。\nそれを見て思ったのだ。\n『オレも、こんな風に妹を笑顔にしたい』と……")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0170_04_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.hohoemi)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_03, 0)
+text("——それが、オレの夢のはじまりだな")
+wait_click()
+
+

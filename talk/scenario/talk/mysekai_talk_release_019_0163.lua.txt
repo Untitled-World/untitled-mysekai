@@ -1,0 +1,18 @@
+﻿-- シナリオID : mysekai_talk_release_019_0163
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.6)
+look_at_body(Characters.Ena, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0163_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_nod_02, 0)
+text("瑞希とはよく一緒に買い物に出かけるの。\nファッションやコスメの話がいろいろできて楽しいんだよね")
+wait_click()
+
+
+

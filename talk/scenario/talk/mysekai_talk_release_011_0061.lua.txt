@@ -1,0 +1,47 @@
+﻿-- シナリオID : mysekai_talk_release_011_0061
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0061_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_adult_tilthead_01, 0)
+text("……筋トレ？\nいや、部分的に鍛えるみたいなことはしてねえよ")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0061_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_adult_joy_01, 0)
+text("ランニングしてるのも、\n体力作りと心肺機能の強化が目的だしな")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0061_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_fun_01, 0)
+text("お前、見たことあるか？\nミュージシャンで二の腕の筋肉パンパンなヤツ")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0061_04_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_nod_01, 0)
+text("まあ、探せばいるだろうけど……。\nどっか一部じゃなくて、バランスよくって人が\n多いんじゃねえか？")
+wait_click()
+
+

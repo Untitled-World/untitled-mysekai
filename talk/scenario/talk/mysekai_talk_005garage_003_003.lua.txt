@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_005garage_003_003
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_005garage_003_003_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_nod_02, 0)
+text("こういうたくさんのペンキを見てると\nシブ学祭を思い出すな")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_005garage_003_003_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_cute_tilthead_04l, 0)
+text("あ、シブヤにあるいろんな高校の人達が協力して\nいろんな出し物をしたんだけど、\nわたしはショーの背景作りを手伝ったんだ")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_005garage_003_003_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_joy_02, 0)
+
+change_npc_eye(Characters.Honami, EyePresets.smile, 6)
+text("すごく大きな背景もあったから、\nローラーを使って塗ったりもしたんだよ。\nふふ、楽しかったな")
+wait_click()
+
+-- 

@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_street02_029
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_02_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.normal01)
+change_animation(Characters.VbsMiku, Motions.w_adult_tilthead_03l, 0)
+emoticon(Characters.VbsMiku,Emoticons.emo_hatena,0,1.5)
+text("……君は、過去の苦しい経験とか記憶とか\n振り返ることってある？")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.VbsMiku, EyePresets.close_normal)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_cool_tilthead_02, 0)
+text("まあ、もしそういう経験や記憶があったとして、\n進んで思い出したいとは思わないだろうけど……")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_05_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.close_sad)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal,0.3)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_normal_nod_02, 0)
+text("でも、新しい気づきが、\n思わぬ成長につながることもあるかもだし、\n忘れたままでいるのはもったいないかもしれないね")
+wait_click()
+
+-- 

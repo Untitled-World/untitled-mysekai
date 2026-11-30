@@ -1,0 +1,15 @@
+-- シナリオID : mysekai_talk_013bubble_042_001
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_44_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.smile)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_nod_02, 0)
+text("なんだか、浴槽の中に空が広がっているみたいね。\n見ているだけで楽しい気持ちになれるわ")
+wait_click()
+
+-- 

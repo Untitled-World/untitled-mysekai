@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_013_0161
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0161_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_animation(Characters.Tsukasa, Motions.m_adult_tilthead_01, 0)
+text("何？　えむのことが聞きたい？\nそうだな……")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0161_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 6.0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal02, 0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01, 6.0)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+change_animation(Characters.Tsukasa, Motions.m_cool_nod_01, 6.0)
+text("奇想天外な発想や予測不能の行動に\n振り回されることは多々あるが……\n誰かの笑顔のためにいつも全力で動く、素晴らしい志の持ち主だ")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0161_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_cool_joy_01, 0)
+text("誰かを笑顔にしたいという想いは、オレも同じだからな。\nともに世界中を笑顔にするために努力する者として\nこれからも夢を応援しあいたいものだ！")
+wait_click()
+
+

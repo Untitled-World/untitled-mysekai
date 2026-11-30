@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_042_0035
+
+
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_21_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.smile)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_cool_fun_01, 0)
+text("……ふふ……")
+wait_click()
+
+
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.sad)
+change_npc_eye(Characters.LonLuka, EyePresets.smile_sad,0.7)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_cool_tilthead_02, 0)
+text("あ、ごめんなさい。\nカイトがここに乗ったら——って考えたら、おかしくなっちゃって")
+wait_click()
+
+

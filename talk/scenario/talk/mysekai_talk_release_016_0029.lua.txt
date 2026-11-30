@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_016_0029
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0029_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_01, 0)
+text("庭の手入れのことで手伝いが必要なら、いつでも言ってほしいな")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0029_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 0)
+emoticon(Characters.Rui, Emoticons.emo_joy , 0 )
+text("一度で広範囲の水やりができる機械、\n高速で種まきができる機械——なんでも取りそろえているからね")
+wait_click()
+
+

@@ -1,0 +1,30 @@
+-- シナリオID : mysekai_talk_016resort_002_001
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_016resort_002_001_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_eye(Characters.Saki, EyePresets.smile,4.1)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02, 0)
+text("あなたはプールで泳ぐ時、浮き輪使う？\nアタシは使うよ♪")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_016resort_002_001_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.surprise)
+change_npc_eye(Characters.Saki, EyePresets.close_normal,2.4)
+change_npc_eye(Characters.Saki, EyePresets.normal,2.7)
+change_npc_mouth(Characters.Saki, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,2.4)
+change_animation(Characters.Saki, Motions.w_cute_notice_01, 0)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 2.4)
+text("あ、泳げないとかじゃなくて、\nぷかぷか浮くのが好きだから使うんだよ？")
+wait_click()
+
+-- ちょっとあせあせ（一応本当）

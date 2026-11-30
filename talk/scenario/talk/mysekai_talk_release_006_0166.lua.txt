@@ -1,0 +1,63 @@
+﻿-- シナリオID : mysekai_talk_release_006_0166
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.6)
+look_at_body(Characters.Haruka, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0166_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_normal_nod_01, 0)
+text("ここに遊びに来るのも、もう何回目だろうね。\nいつも楽しくすごさせてもらってるよ。 \n本当にありがとう")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0166_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03)
+change_animation(Characters.Haruka, Motions.w_cute_tilthead_03r, 0)
+text("こんなによくしてもらってるし、\n私からも、何かお礼ができればいいんだけど……")
+wait_click()
+
+
+
+
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0166_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.normal01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_02l, 0)
+text("え、話をするだけで十分……？")
+wait_click()
+
+
+
+
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0166_04_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.smile)
+change_npc_eye(Characters.Haruka, EyePresets.hohoemi,3.8)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03)
+emoticon(Characters.Haruka,Emoticons.emo_happy)
+change_animation(Characters.Haruka, Motions.w_silent_joy_01, 0)
+text("ふふ。そう思ってもらえてるのなら嬉しいな。\nじゃあ、これからもたくさん話そうね")
+wait_click()
+
+
+
+
+
+

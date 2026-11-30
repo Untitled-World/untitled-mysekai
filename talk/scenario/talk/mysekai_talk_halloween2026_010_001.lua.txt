@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_halloween2026_010_001
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_halloween2026_010_001_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.normal_sad_r, 0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.normal03)
+change_animation(Characters.An, Motions.w_silent_tilthead_06, 0)
+text("……テレビをつけたら、たまたまやってた\nホラー映画のこと思い出しちゃった")
+wait_click()
+
+-- 怯え
+
+label("杏")
+voice("talk", "voice_mysekai_talk_halloween2026_010_001_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_sad)
+change_npc_eye(Characters.An, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.normal03)
+change_animation(Characters.An, Motions.w_silent_nod_05, 0)
+text("ちょうど、こういう棺桶から\n吸血鬼が飛び出してくるシーンで……")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_halloween2026_010_001_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal_sad)
+change_npc_mouth(Characters.An, LipSyncPresets.hawawa)
+change_animation(Characters.An, Motions.w_silent_joy_03, 0)
+emoticon(Characters.An, Emoticons.emo_gakuburu, 0 , 3 ,false)
+text("……ねえ。この中に隠れて脅かしたりとか、しないでよね？")
+wait_click()
+
+-- 

@@ -1,0 +1,64 @@
+-- シナリオID : mysekai_talk_egg_014_003
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.Emu)
+look_at_to_npc(839,Characters.Emu, 0.5)
+wait_time(0.5, false)
+
+label("みみっち")
+fixture_voice("partvoice_02_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_normal)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_talk_01")
+change_fixture_timeline(839, "tl_egg3_idle_02",5.0)
+text("くちぱっちから、ショーをしてるって聞いたぴょん！\nどんなお話なのか教えてほしいぴょん！")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_egg_014_003_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_eye(Characters.Emu, EyePresets.normal,5.3)
+change_npc_eye(Characters.Emu, EyePresets.close_angry,9.7)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry,10.0)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_happy_tilthead_01)
+change_animation(Characters.Emu, Motions.w_happy_nod_01, 5.3)
+change_animation(Characters.Emu, Motions.u_emu_wandahoi_01,9.7)
+
+text("えっとねー！　魔王やドラゴンを退治する勇者のお話とか、\n人魚のお姫様が仲間と人間の世界を冒険するお話とか\nい～～～っぱいあるよ！")
+wait_click()
+
+-- 
+
+label("みみっち")
+change_fixture_character_eye(839, EyePresets.egg3_sparkling)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_sad_01")
+show_fixture_emoticon(839,Emoticons.emo_kirakira)
+text("わあ……！　すごくおもしろそうだぴょん♪\nもっと詳しく聞きたいぴょん！")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_egg_014_003_04_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_04r, 0)
+change_animation(Characters.Emu, Motions.w_adult_nod_02, 5.2)
+text("えへへ。じゃあ、ショーの動画を持ってくるね！\n活動記録用にって、着ぐるみさんが撮ってくれたのがあるんだ♪")
+wait_click()
+
+-- 
+
+label("みみっち")
+fixture_voice("partvoice_14_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_smile)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal04)
+change_fixture_timeline(839, "tl_egg3_joy_01")
+text("やったぴょん！　楽しみに待ってるぴょん♪")
+wait_click()
+
+-- 

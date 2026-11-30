@@ -1,0 +1,18 @@
+﻿-- シナリオID : mysekai_talk_release_008_0092
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0092_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal)
+change_npc_eye(Characters.Shizuku, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile03)
+change_animation(Characters.Shizuku, Motions.w_silent_tilthead_02, 0)
+text("こういうぼんやりした明かりを見てると、\nなんだか心が落ち着く気がするわ")
+wait_click()
+
+

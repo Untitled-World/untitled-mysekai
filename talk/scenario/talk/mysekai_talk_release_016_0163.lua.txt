@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_016_0163
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0163_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01, 2.4)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02r, 0)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 4.5)
+text("司くんのこと？\nひとことで言えば……頼れる我らの座長、だね")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0163_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.close_normal, 5.5)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02r, 0)
+text("世界中の人々を笑顔にするスターになるという夢のために努力し、\n役者として成長し続けている……")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0163_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_nod_02r, 0)
+text("そんな姿を見ていると、\n僕も演出家として腕を磨いていかないとと思わされるんだ")
+wait_click()
+
+

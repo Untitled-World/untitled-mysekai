@@ -1,0 +1,59 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_120
+
+-- look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Rui, 0.5)
+wait_time(0.5,false)
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_120_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal, 0)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_smart_tilthead_02l, 0)
+text("……へえ。じゃあ、望月くん達が初めてここに来た時は、\n流星群が見られたのか")
+wait_click()
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_120_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal, 0)
+change_npc_eye(Characters.Honami, EyePresets.smile_sad, 5.6)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,0)
+change_animation(Characters.Honami, Motions.w_silent_nod_04, 0)
+change_animation(Characters.Honami, Motions.w_silent_fun_02, 5.6)
+text("はい。でも、ここってときどき不思議なお天気がありますよね。\n今でも遭遇するとちょっとびっくりしちゃいます")
+wait_click()
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_120_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Rui, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+text("その気持ちはわかるよ。\n僕達が暮らしている世界では\n考えられない景色だしね")
+change_npc_eye(Characters.Honami, EyePresets.normal, 1.5)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,1.5)
+change_animation(Characters.Honami, Motions.w_normal_idl_01, 1.5)
+wait_click()
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_120_04_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Rui, EyePresets.normal, 1.7)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_normal_nod_02l, 0)
+text("ああいう天気がなぜ生まれたのか、\n想いとどうかかわっているのか、非常に興味深いよ")
+wait_click()
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_120_05_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal, 0)
+change_npc_eye(Characters.Honami, EyePresets.smile, 1.7)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,0)
+change_animation(Characters.Honami, Motions.w_silent_joy_13, 0)
+text("わたしもです。\n謎が解けたら、ぜひ教えていただきたいです")
+wait_click()

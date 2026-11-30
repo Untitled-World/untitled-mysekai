@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_099_0151
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_34_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.smile01)
+text("……ここのセカイは、綺麗な場所がたくさんある")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_099_0151_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+text("そうだね。\nどこを切り取っても、絵になりそうっていうか")
+wait_click()
+
+
+
+label("ミク")
+
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+text("絵名も、このセカイ好き……？")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_099_0151_04_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+text("まあね。そのうち、スケッチブックを持ってきて\n絵を描かせてもらおうかな")
+wait_click()
+
+

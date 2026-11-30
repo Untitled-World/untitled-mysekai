@@ -1,0 +1,43 @@
+﻿-- シナリオID : mysekai_talk_street27_011_001
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_street27_011_001_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal, 0)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01,0)
+change_animation(Characters.Akito, Motions.m_happy_tilthead_01, 0)
+text("ん？　元気がないように見えるって？")
+wait_click()
+-- 
+label("彰人")
+voice("talk", "voice_mysekai_talk_street27_011_001_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01,0)
+change_animation(Characters.Akito, Motions.m_adult_joy_01, 0)
+text("……帰国前に、向こうで色々あってな。\nつっても、お前が心配することじゃねえ")
+wait_click()
+-- 
+label("彰人")
+voice("talk", "voice_mysekai_talk_street27_011_001_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad, 0)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01,0)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_01, 0)
+text("……なんだよ、気にかけてくれてんのか？")
+wait_click()
+-- 
+label("彰人")
+voice("talk", "voice_mysekai_talk_street27_011_001_04_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Akito, EyePresets.hohoemi, 0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile03,0)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02r, 0)
+change_animation(Characters.Akito, Motions.m_cool_nod_02, 1.7)
+text("そうか。\n……ありがとな")
+wait_click()
+
+
+-- 

@@ -1,0 +1,41 @@
+-- シナリオID : mysekai_talk_011musichall_020_002
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_011musichall_020_002_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_04l, 0)
+emoticon(Characters.Mizuki, Emoticons.emo_talk, 0,1.5)
+text("お、バイオリンだ……！\n雰囲気からもうオシャレだなあ")
+wait_click()
+
+-- ※汎用モーション有
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_011musichall_020_002_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.surprise)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal,2.3)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,2.6)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_04r, 0)
+text("えっ、持ってみていいの……！？\nちょっと緊張するけど……")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_011musichall_020_002_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,0.3)
+change_npc_eye(Characters.Mizuki, EyePresets.smile_angry,2.5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Mizuki, Motions.w_cool_joy_02, 1.9)
+text("せっかくだし、やってみようかな！\nバッチリ、プロっぽく構えてみせるよ♪")
+wait_click()
+
+-- セリフ後、モーション

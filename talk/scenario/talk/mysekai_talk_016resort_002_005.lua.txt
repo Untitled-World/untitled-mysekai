@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_016resort_002_005
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_016resort_002_005_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_eye(Characters.Saki, EyePresets.smile,2.5)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_05, 0)
+text("ハンモックがある！\nアタシ、ちょっと憧れてたんだ♪")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_016resort_002_005_02_002", Characters.Saki)
+emoticon(Characters.Saki, Emoticons.emo_joy , 0 )
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_fun_01, 0)
+text("えへへ。座ってゆらゆらしてみよ～っと！")
+wait_click()
+
+-- ※モーション的にも、座るのみで寝転ばない

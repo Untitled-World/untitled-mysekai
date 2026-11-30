@@ -1,0 +1,45 @@
+﻿-- シナリオID : mysekai_talk_release_099_0022
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_099_0022_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+
+text("このセカイの植物、なんだか生き生きしてるね。\n私のサボテンも、持ってきたら何か変化あるかな")
+wait_click()
+
+
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_43_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+
+text("試してみるのはおもしろそうね。\nでも、きっとこのセカイの植物だから、なんだと思うわ")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_099_0022_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03)
+
+text("……やっぱり、そうだよね")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_099_0022_04_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_sad)
+change_npc_eye(Characters.Ichika, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+
+text("また可愛い花を咲かせてもらえるように、\n家に帰ったら、お手入れしてあげないとな")
+wait_click()
+
+

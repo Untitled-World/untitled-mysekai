@@ -1,0 +1,59 @@
+-- シナリオID : mysekai_talk_shuffle61_013_001
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_shuffle61_013_001_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_angry)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+text("やはり、冒険はいいものだな……")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_shuffle61_013_001_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_normal_talk_01, 0)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_03r, 5.0)
+text("実は先日、校内のイベントで\n魔王を倒す勇者一行として冒険をしてな")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_shuffle61_013_001_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_angry,0.4)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal,1.5)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_sad,5.5)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad,5.8)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02,1.5)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,5.5)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_02r, 0)
+change_animation(Characters.Tsukasa, Motions.m_normal_tilthead_02r, 5.5)
+text("それが非常～に楽しかったのだ！\nまあ、オレは勇者役ではなかったのだが……")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_shuffle61_013_001_04_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.surprise,6.1)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal,7.0)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal,7.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02,6.1)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+change_animation(Characters.Tsukasa, Motions.m_happy_joy_03, 7.0)
+emoticon(Characters.Tsukasa,Emoticons.emo_hirameki,6.1,1.7)
+text("……うーむ、オレの冒険譚をそのまま話すのも芸がない……。\nそうだ！　この話もショーとして作ってみるといいかもしれんな！")
+wait_click()
+
+-- 

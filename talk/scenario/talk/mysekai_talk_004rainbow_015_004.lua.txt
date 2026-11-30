@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_004rainbow_015_004
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_004rainbow_015_004_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03l, 0)
+text("いろんな物がのってる机を見ると、\n類の部屋を思い出すな……")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_004rainbow_015_004_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_cute_tilthead_04r, 0)
+text("すっごくごちゃごちゃしてて、\n足の踏み場がないんだ")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_004rainbow_015_004_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_nod_02, 0)
+text("あ、ここは類の部屋ほどごちゃついてないし\n片付いてる方だから、安心して")
+wait_click()
+
+-- 

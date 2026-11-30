@@ -1,0 +1,32 @@
+﻿-- シナリオID : mysekai_talk_release_008_0159
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0159_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_02r, 0)
+text("お庭は、いつもあなたがお手入れしているの？")
+wait_click()
+
+
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0159_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_eye(Characters.Shizuku, EyePresets.normal,2.4)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_03l, 0)
+text("すごいわねえ。あ、そうだわ。\nよかったら私にもお手伝いさせてくれないかしら。\n一緒に、もっと素敵なお庭にしましょう")
+wait_click()
+
+
+
+

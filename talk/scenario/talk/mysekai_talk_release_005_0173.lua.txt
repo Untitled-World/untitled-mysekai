@@ -1,0 +1,55 @@
+﻿-- シナリオID : mysekai_talk_release_005_0173
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.6)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0173_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_sad)
+change_npc_eye(Characters.Minori, EyePresets.sad,1.2)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_notice_01, 0,0.3)
+text("ふあ……。\nのんびりしてたら眠くなってきちゃった")
+wait_click()
+
+
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0173_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.sad)
+change_npc_eye(Characters.Minori, EyePresets.close_sad,1.5)
+change_npc_eye(Characters.Minori, EyePresets.sad,1.8)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_01,0)
+text("……休んでていいの？\nでもせっかく来たし、お話もしたくて……")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0173_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0,0.7)
+text("今日は、特大餃子のお店の取材に行って……。\n餃子の中から、たくさんの餃子……")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0173_04_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_silent_joy_02, 0,0.5)
+emoticon(Characters.Minori,Emoticons.emo_zzz_loop)
+text("むにゃ……お腹いっぱいだよ……")
+wait_click()
+
+

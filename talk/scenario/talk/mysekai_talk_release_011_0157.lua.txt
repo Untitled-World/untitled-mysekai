@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_011_0157
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0157_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02l, 0)
+text("チームメンバーでひとり、こはねだけ学校が違うな。\nあいつの通ってる宮女は、進学校ってやつで勉強も大変らしい")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0157_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_smart_tilthead_01, 0)
+emoticon(Characters.Akito, Emoticons.emo_hatena , 0 ,1.5)
+text("けど、勉強のことで困ってるそぶりねえんだよな。\nなんか効率のいい勉強の仕方があるのか……？")
+wait_click()
+
+

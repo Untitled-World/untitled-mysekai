@@ -1,0 +1,53 @@
+﻿-- シナリオID : mysekai_talk_release_013_0151
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0151_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_angry_01, 0)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 3.8)
+text("なにっ、オレの自己紹介が聞きたい？\nお安いご用だ！　——いくぞ！")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0151_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_angry)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02)
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_02, 0)
+
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry,7)
+change_animation(Characters.Tsukasa, Motions.u_tsukasa_pose_01, 5.0)
+emoticon(Characters.Tsukasa, Emoticons.emo_kirakira , 7.3 )
+text("天翔けるペガサスと書き、天馬！\n世界を司ると書き、司！　その名も——天馬司！")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0151_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_angry)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02)
+change_animation(Characters.Tsukasa, Motions.m_normal_joy_01, 0)
+text("……ふっ。決まったな……")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0151_04_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile_angry,3.1)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_cool_joy_01)
+text("いずれこの名乗りが世界に響き渡る日を、\n楽しみにしていてくれ！")
+wait_click()
+
+

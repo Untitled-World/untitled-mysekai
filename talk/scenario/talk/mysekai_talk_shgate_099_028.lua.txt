@@ -1,0 +1,68 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_028
+
+-- look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Shizuku, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("雫")
+voice("talk", "voice_mysekai_talk_shgate_099_028_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 0)
+change_npc_eye(Characters.Shizuku, EyePresets.smile, 6)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01,0)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_01, 0)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_02, 5.5)
+text("このセカイはすごいわよね。置いてあるものとかもそうだし、\n景色がガラッと変わっていることがあってびっくりするわ")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_028_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal, 0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,0)
+change_animation(Characters.Honami, Motions.w_silent_fun_02, 0)
+change_animation(Characters.Honami, Motions.w_silent_joy_13, 2.5)
+text("間違えて知らない場所に来ちゃったのかなって\nドキッとしますよね")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_shgate_099_028_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Shizuku, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01,0)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_05, 0)
+text("ええ。私、いつもと同じ道を歩いてるつもりが\n全然別の道だったっていうことも、よくあるから……")
+change_animation(Characters.Honami, Motions.w_normal_idl_01, 1.5)
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_shgate_099_028_04_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 0)
+change_npc_eye(Characters.Shizuku, EyePresets.smile, 3)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01,0)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_03l, 0)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_04r, 2.5)
+text("うっかり迷子にならないように、\nお互い気をつけましょうね")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_028_05_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Honami, EyePresets.surprise, 0.3)
+change_npc_eye(Characters.Honami, EyePresets.smile_sad, 1)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,1)
+change_animation(Characters.Honami, Motions.w_silent_notice_01, 0)
+change_animation(Characters.Honami, Motions.w_silent_nod_04, 1)
+emoticon(Characters.Honami,Emoticons.emo_sweat, 1,2.7)
+text("え？　あ、はい。そうですね……！")
+wait_click()

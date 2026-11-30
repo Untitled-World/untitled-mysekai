@@ -1,0 +1,65 @@
+﻿-- シナリオID : mysekai_talk_release_006_0153
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.6)
+look_at_body(Characters.Haruka, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0153_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03)
+change_animation(Characters.Haruka, Motions.w_normal_nod_01,0)
+text("昨日の夜、ASRUNのメンバーだった子からメッセージが来たの")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0153_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03)
+change_animation(Characters.Haruka, Motions.w_cute_tilthead_03l, 0)
+text("なんだろうって思ったら、『最高の１着を見つけた』って \nしっかりポーズを決めた写真がグループチャットに貼られてて——")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0153_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03)
+change_animation(Characters.Haruka, Motions.w_adult_nod_01, 0)
+text("そしたら、他のメンバーも自分の最高の１着を\nどんどん貼り始めたの。もちろんポーズつきで")
+wait_click()
+
+
+
+
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0153_04_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Haruka, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03)
+change_animation(Characters.Haruka, Motions.w_cool_nod_02, 0)
+text("私もお気に入りのワンピースで参加したよ")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0153_05_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.smile_sad)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_cute_tilthead_03l, 0)
+text("そこからは『それどこで買ったの？』ってみんながみんな \nお互いの服について聞き始めて、夜中まで盛り上がっちゃった")
+wait_click()
+
+

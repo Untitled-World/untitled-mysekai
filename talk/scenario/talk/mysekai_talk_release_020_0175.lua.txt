@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_020_0175
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0175_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_04l, 0)
+text("ボクのクラスメイトにクレーンゲームが得意な子がいてさ。\n大抵の景品は取れるっていうから、\n思い切ってアニメのプライズのゲットをお願いしたんだ")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0175_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.sparkling,0.5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_joy_01, 0)
+text("そしたら、本当に取ってくれたんだよ！\nたったの２プレイで！")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0175_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,0.5)
+change_npc_eye(Characters.Mizuki, EyePresets.smile,4)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+emoticon(Characters.Mizuki,Emoticons.emo_kirakira_loop,4)
+change_animation(Characters.Mizuki, Motions.w_cute_fun_01, 0)
+change_animation(Characters.Mizuki, Motions.w_cute_joy_02, 4)
+text("しかも、残りでもう１種類のプライズも取ってくれて！\n神様冬弥様！って思わず崇め奉っちゃったよ")
+wait_click()
+
+

@@ -1,0 +1,17 @@
+﻿-- シナリオID : mysekai_talk_release_001_0097
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0097_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.smile_sad)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_02l, 0)
+text("ちょっと穂波が叩いてるの想像しちゃったけど……\nさすがにジャンルが違うよね")
+wait_click()
+
+

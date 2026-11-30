@@ -1,0 +1,72 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_070
+
+-- look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Shizuku, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("雫")
+voice("talk", "voice_mysekai_talk_shgate_099_070_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 0)
+change_npc_eye(Characters.Shizuku, EyePresets.smile, 6.3)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01,0)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_03l, 0)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_03r, 6.3)
+text("あら、杏ちゃん。\nさっきまで、力強い歌声が聴こえていたけれど、\nもしかして……")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_shgate_099_070_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile_sad, 0)
+change_npc_eye(Characters.An, EyePresets.normal_sad, 3.5)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01,0)
+change_animation(Characters.An, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.An, Motions.w_adult_nod_02, 3.5)
+text("あはは、私ですね。ここに来るとなんか気分よくて、\nつい歌っちゃうんです")
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 2)
+change_animation(Characters.Shizuku, Motions.w_normal_idl_01, 2)
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_shgate_099_070_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal_sad, 0)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01,0)
+change_animation(Characters.An, Motions.w_silent_fun_02, 0)
+change_animation(Characters.An, Motions.w_silent_joy_13, 6.5)
+text("でも、気分が乗りすぎちゃうのもよくないですよね。\n友達とはいえ、一応、人のセカイなんだし……\n他のみんなも来ることあるってわかったし")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_shgate_099_070_04_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile, 0)
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 2.2)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01,0)
+change_animation(Characters.Shizuku, Motions.w_silent_nod_04, 0)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_01, 2.2)
+text("気づかいは大事ね。\nけれど、楽しんでくれたり\n一緒に歌ってくれたりする人の方が多いんじゃないかしら？")
+change_npc_eye(Characters.An, EyePresets.close_normal, 3)
+change_npc_eye(Characters.An, EyePresets.normal, 3)
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_shgate_099_070_05_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal, 0)
+change_npc_eye(Characters.An, EyePresets.close_normal, 1)
+change_npc_eye(Characters.An, EyePresets.normal, 1.5)
+change_npc_eye(Characters.An, EyePresets.smile, 3.8)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01,0)
+change_animation(Characters.An, Motions.w_cool_nod_01, 0)
+change_animation(Characters.An, Motions.w_cool_tilthead_02, 3.8)
+emoticon(Characters.An,Emoticons.emo_joy, 4.2)
+text("たしかに……そうやって偶然生まれるセッションとか\nめちゃくちゃ楽しそう！　今度やってみたいな～")
+wait_click()

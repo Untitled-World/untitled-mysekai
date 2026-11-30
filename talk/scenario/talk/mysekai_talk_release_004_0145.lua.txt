@@ -1,0 +1,51 @@
+﻿-- シナリオID : mysekai_talk_release_004_0145
+
+
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0145_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_01, 0)
+text("……そういえば、そろそろ父さん帰ってくるんだっけ")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0145_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Shiho, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_cool_nod_02, 0)
+text("あ、うちの父親も音楽やってるんだ")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0145_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03)
+change_animation(Characters.Shiho, Motions.w_normal_tilthead_05, 0)
+text("……『も』っていうか、\n私が音楽始めたのは父さんがきっかけなんだけど")
+wait_click()
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0145_04_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_sad)
+change_npc_eye(Characters.Shiho, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03)
+change_animation(Characters.Shiho, Motions.w_normal_nod_03, 0)
+text("そんな父さんが今度、ツアーから帰ってくるんだって。\n……その日の夜は、ごちそうになりそうだな")
+wait_click()
+

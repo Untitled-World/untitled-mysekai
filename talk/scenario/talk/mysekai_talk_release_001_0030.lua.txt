@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_001_0030
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.6)
+look_at_body(Characters.Ichika, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0030_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01)
+change_animation(Characters.Ichika, Motions.w_cute_tilthead_03r, 0)
+text("お花屋さんでも、\nこういう花の飾りかたしてるの、見たことあるけど……")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0030_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01)
+change_animation(Characters.Ichika, Motions.w_cool_tilthead_01, 0)
+text("これってもともと、土を運ぶワゴン……だよね？\nこれで土を運ぶことってあるのかな？")
+wait_click()
+
+
+

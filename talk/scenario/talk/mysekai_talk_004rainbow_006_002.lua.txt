@@ -1,0 +1,40 @@
+-- シナリオID : mysekai_talk_004rainbow_006_002
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_004rainbow_006_002_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_silent_joy_13, 0)
+text("この花柄のチェスト、可愛い。\n赤い花はきっとチューリップだね")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_004rainbow_006_002_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.normal01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03l, 0)
+text("こっちは……クレマチス？\nあ、でも、花弁の数が合わないから違うかな")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_004rainbow_006_002_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_nod_02, 0)
+
+change_npc_eye(Characters.Haruka, EyePresets.close_normal,4.9)
+change_npc_eye(Characters.Haruka, EyePresets.normal_r, 5.2)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.normal01, 4.9)
+change_animation(Characters.Haruka, Motions.w_cool_tilthead_02, 4.9)
+text("答えはまだ言わないで。知ってる花な気がするから。\nんー、似たような花をセカイの花畑で見た気がするんだけど……")
+wait_click()
+
+-- 2行目ひとりごちる感じで

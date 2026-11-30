@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_015_0177
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.6)
+look_at_body(Characters.Nene, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0177_01_015", Characters.Nene)
+change_animation(Characters.Nene, Motions.w_cute_lookaway_01, 0)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+
+change_npc_eye(Characters.Nene,EyePresets.close_normal)
+change_npc_eye(Characters.Nene,EyePresets.normal_r,0.3)
+change_npc_eye(Characters.Nene,EyePresets.close_normal,1.5)
+change_npc_eye(Characters.Nene,EyePresets.normal_l,1.9)
+change_npc_eye(Characters.Nene,EyePresets.close_normal,3)
+change_npc_eye(Characters.Nene,EyePresets.normal,3.4)
+
+change_animation(Characters.Nene,Motions.w_silent_tilthead_01,3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile03,3.0)
+
+text("ここ、流星群も見られるんだ。\n綺麗だね……")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0177_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad,4)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01,4)
+change_animation(Characters.Nene, Motions.w_silent_nod_02, 0)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03l, 4)
+text("流れ星に３回お願い事唱えたら叶うっていうけど……\nあれ、なかなかのスピード勝負だよね")
+wait_click()

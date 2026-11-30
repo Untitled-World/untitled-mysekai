@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_tutorial_004_002
+
+
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_tutorial_004_002_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,0.8)
+change_npc_eye(Characters.Shiho, EyePresets.normal,1.0)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_silent_joy_13, 0)
+text("こんなに綺麗な流星群が見られるなんてね")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_tutorial_004_002_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_03r, 0)
+text("セカイに来たばかりらしいけど、\nそういう意味じゃかなりラッキーなんじゃない？")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_tutorial_004_002_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,0.7)
+change_npc_eye(Characters.Shiho, EyePresets.hohoemi,1.0)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_nod_03, 0)
+text("……うん。\n私達も、しばらくこの星空を楽しませてもらうよ")
+wait_click()
+
+

@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_halloween2025_039_001
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_02_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_02l, 0)
+text("あ、ハロウィンのかぼちゃじゃん！\nえっと、ジャック・オ・ランタンだっけ？")
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal)
+change_npc_eye(Characters.VbsLen, EyePresets.normal_angry, 0.3)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_joy_01, 0)
+text("そうそう！　お菓子もちゃんと用意しておいてくれよな！")
+wait_click()
+
+-- 
+
+label("レン")
+voice("talk", "partvoice_mysekai_21_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_joy_01, 0)
+text("いたずらするのもおもしろいけど、\nやっぱいっぱいお菓子食べたいんだよね！")
+wait_click()
+
+-- 

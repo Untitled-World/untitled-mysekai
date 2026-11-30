@@ -1,0 +1,17 @@
+﻿-- シナリオID : mysekai_talk_release_011_0036
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0036_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_smart_nod_01, 0)
+text("小学校の校庭とかによくあるよな。\n跳び箱みたいにしてよく遊んでた")
+wait_click()
+
+

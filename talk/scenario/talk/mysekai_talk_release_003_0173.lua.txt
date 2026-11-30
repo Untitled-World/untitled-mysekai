@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_003_0173
+
+
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+emoticon(Characters.Honami, Emoticons.emo_joy, 0 , 0 ,false)
+voice("talk", "voice_mysekai_talk_release_003_0173_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_nod_02, 0)
+text("いいお天気だね。\nこんな日は外でピクニックしたら気持ちよさそう")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0173_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile03)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_03r, 0)
+text("材料があれば、サンドイッチくらいならすぐに作れるけど……\nどうかな？")
+wait_click()
+
+

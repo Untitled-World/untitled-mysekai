@@ -1,0 +1,61 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_042
+
+-- look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Shiho, 0.5)
+wait_time(0.5,false)
+-- 
+-- 
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_042_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal, 0)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01,0)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_03l, 0)
+text("白石さん、ここでも歌ってるんだ")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_shgate_099_042_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal, 0)
+change_npc_eye(Characters.An, EyePresets.smile, 3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01,0)
+change_animation(Characters.An, Motions.w_normal_nod_02, 0)
+change_animation(Characters.An, Motions.w_cool_angry_01, 3)
+emoticon(Characters.An,Emoticons.emo_joy, 3)
+text("いいよ〜って言ってもらえたから、時々ね！\nやっぱ、広いとこで歌うのって気持ちいいじゃん？")
+wait_click()
+
+-- くす
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_042_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal, 0)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,0)
+change_animation(Characters.Shiho, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_03r, 1.5)
+text("たしかにね。\n私も今度、ベース持ってこようかな")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_shgate_099_042_04_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.sparkling, 0)
+change_npc_eye(Characters.An, EyePresets.smile_angry, 4.5)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02,0)
+change_animation(Characters.An, Motions.w_cute_forward_01, 0)
+change_animation(Characters.An, Motions.w_cool_joy_02, 4)
+text("ホント！？　じゃあ、その時は誘ってよ！\n日野森さんとのセッション、好きなんだよね")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_042_05_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal, 0)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,0)
+change_animation(Characters.Shiho, Motions.w_normal_nod_01, 0)
+text("じゃあ今度、連絡するよ")
+wait_click()

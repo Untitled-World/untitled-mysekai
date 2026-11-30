@@ -1,0 +1,51 @@
+﻿-- シナリオID : mysekai_talk_release_099_0049
+
+
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0049_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_sad)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal03)
+text("この前の企画会議で出たロケ、\n早くやりたいのに、なかなか撮影場所が見つからないわね")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_099_0049_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal)
+change_npc_eye(Characters.Haruka, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03)
+text("仕方ないよ。良さそうな場所があっても\n撮影の許可が下りなかったら、探し直しだし")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0049_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal03)
+text("はあ……。もういっそ、必要なもの全部こっちに持ってきて\nこのセカイで撮影させてもらえないかしら")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_099_0049_04_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal_sad)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03)
+text("気持ちはわかるけど……。\nきっと『いいよ』って言ってくれちゃうよ？")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0049_05_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+text("そうなのよね。仕事のことで甘えるわけにはいかないし、\n気合い入れて、しっかりロケ場所、探さないとね！")
+wait_click()
+
+

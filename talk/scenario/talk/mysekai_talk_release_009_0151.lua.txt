@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_009_0151
+
+
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0151_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_nod_04, 0)
+text("私の学校ではウサギを飼ってて、\n飼育委員会がお世話してるんだよ")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0151_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_tilthead_03l, 0)
+text("１年生の時は私も飼育委員だったから、\n小屋を掃除したりエサをあげたりしてたんだ")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0151_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_joy_03, 0)
+text("２年生になって委員会が変わっちゃって、\n会いに行けてないけど、ウサギさん達元気かな")
+wait_click()
+
+

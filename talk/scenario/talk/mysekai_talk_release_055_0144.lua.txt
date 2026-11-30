@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_055_0144
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_01_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_smart_nod_02, 0)
+text("司くんは、とてもまっすぐな子なんだ。\n世界中の人達を笑顔にするスターになるっていう夢を叶えるために\nずっと努力し続けているんだよ")
+wait_click()
+
+
+
+label("KAITO")
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_sad_01, 0)
+text("その夢の途中で、壁にぶつかったり、\n悔しさに涙することもあったけど……\nそれでも、今でも一直線に、夢に向かって突き進んでいる")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_06_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile,0.3)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_cool_nod_01, 0)
+text("そうやって、いつでも全力でまっすぐな司くんのことを、\n僕はこれからも見守っていきたいと思うんだ")
+wait_click()
+
+

@@ -1,0 +1,21 @@
+-- シナリオID : mysekai_talk_halloween2025_028_002
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_35_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.close_normal)
+change_npc_eye(Characters.MmjMiku, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.normal01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_02, 0)
+
+change_npc_eye(Characters.MmjMiku, EyePresets.close_normal,3)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal,3.3)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01,3)
+change_animation(Characters.MmjMiku, Motions.w_cute_nod_01, 3)
+text("こ、この木、なんだか不気味だね……。\nそういう意味じゃ、ハロウィンにぴったりかも")
+wait_click()
+
+-- 

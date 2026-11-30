@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_055_0096
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_52_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_happy_tilthead_02r, 0)
+text("こんなに小さな道具だけど、\nあんなに遠くにある星を僕達に見せてくれるなんてね")
+wait_click()
+
+
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_happy_nod_01, 0)
+text("本当にすごいな。\n天体望遠鏡の仕組みも、それを見つけて形にした人達もね")
+wait_click()
+
+

@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_010dreamy_033_001
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_51_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_05, 0)
+text("かわいい表紙の絵本がいろいろあるね！\nどんなお話か気になるな……")
+wait_click()
+
+-- 
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.normal01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_02, 0)
+emoticon(Characters.MmjRin,Emoticons.emo_sweat,0,2.7)
+text("あ、待って待って！　タイトルから予想してみたいから")
+wait_click()
+
+-- 
+
+label("リン")
+voice("talk", "partvoice_mysekai_41_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.normal,0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.normal01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_01, 0)
+text("えっと、このかわいいひつじさんが描いてある絵本は……")
+wait_click()
+
+-- 

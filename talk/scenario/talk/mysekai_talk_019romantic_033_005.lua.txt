@@ -1,0 +1,15 @@
+-- シナリオID : mysekai_talk_019romantic_033_005
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_40_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.normal02)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_01, 0)
+text("この木、枝が全然横に伸びてないね。\n葉っぱでよく見えないけど、どういう風になってるんだろ？")
+wait_click()
+
+-- 

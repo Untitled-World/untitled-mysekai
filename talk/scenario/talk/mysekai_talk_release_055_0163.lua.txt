@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_055_0163
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_40_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_tilthead_01, 0)
+text("最近、類くんとメイコが一緒に何か作ってるみたいなんだけど……")
+wait_click()
+
+
+
+label("KAITO")
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal_sad)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_adult_joy_01, 0)
+text("たまに聞こえてくる会話に『もっと派手に』とか\n『出力を最大に』とか、そういう言葉が出てきてて、\nちょっと不安なんだよね")
+wait_click()
+
+

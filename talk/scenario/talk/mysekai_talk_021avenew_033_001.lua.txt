@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_021avenew_033_001
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_01_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_02, 0)
+text("ここって服屋さんだよね？\nわたし、ちょうど私服が欲しかったの！")
+wait_click()
+
+-- 
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.normal_angry)
+change_npc_eye(Characters.MmjRin, EyePresets.smile_angry,0.8)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_nod_01, 0)
+text("キラキラしてるステージ衣装もいいけど、\nかわいい私服で歌って踊るのも意外とありかもって思って！")
+wait_click()
+
+-- 
+
+label("リン")
+voice("talk", "partvoice_mysekai_21_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_04r, 0)
+emoticon(Characters.MmjRin,Emoticons.emo_joy)
+text("ふふ、どんなのがあるか楽しみだな")
+wait_click()
+
+-- 

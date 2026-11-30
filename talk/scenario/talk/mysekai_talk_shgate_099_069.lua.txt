@@ -1,0 +1,54 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_069
+
+-- look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Shizuku, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("雫")
+voice("talk", "voice_mysekai_talk_shgate_099_069_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile, 0)
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 3.8)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01,0)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_03l, 3.8)
+text("みんなと会える機会が増えて嬉しいわ。\nここと……あと、大きな木のあるセカイでも会えるものね")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_shgate_099_069_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal, 0)
+change_npc_eye(Characters.Kohane, EyePresets.smile, 6.3)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01,0)
+change_animation(Characters.Kohane, Motions.w_silent_nod_04, 0)
+change_animation(Characters.Kohane, Motions.w_silent_joy_03, 6.3)
+text("はい。今、誰かいるかなって見に来るのがすごく楽しくて、\nつい遊びに来ちゃいます")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_shgate_099_069_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile, 0)
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 2.7)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01,0)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_04r, 0)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_01, 2.7)
+text("私もよ。ふふ。次は誰に会えるか、\n予想してから遊びに来るのも楽しそうね")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_shgate_099_069_04_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.sparkling, 0)
+change_npc_eye(Characters.Kohane, EyePresets.smile, 0.8)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01,0)
+change_animation(Characters.Kohane, Motions.w_adult_joy_02, 0)
+emoticon(Characters.Kohane,Emoticons.emo_kirakira, 0)
+text("わ、いいと思います！\n私も今度来る時、やってみようかな")
+wait_click()

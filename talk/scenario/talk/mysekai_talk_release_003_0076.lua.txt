@@ -1,0 +1,17 @@
+﻿-- シナリオID : mysekai_talk_release_003_0076
+
+
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0076_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_nod_04, 0)
+text("最近、新しい音楽も聴いてみたいと思ってるから、\nお気に入りの曲やグループがあったら、教えてほしいな")
+wait_click()
+
+

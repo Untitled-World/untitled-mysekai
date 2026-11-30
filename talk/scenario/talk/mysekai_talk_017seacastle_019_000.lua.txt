@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_017seacastle_019_000
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_017seacastle_019_000_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_01, 0)
+text("水底の光とか影って、描くの難しいんだよね。\nその分、印象的なモチーフにはなるんだけど")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_017seacastle_019_000_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_nod_02, 0)
+text("……ちょっとスケッチしていこうかな。\nこんな近くで観察できること、あんまりないし")
+wait_click()
+
+-- 

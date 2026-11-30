@@ -1,0 +1,29 @@
+-- シナリオID : mysekai_talk_002sport_007_001
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_002sport_007_001_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_normal_tilthead_01, 0)
+text("プチ自慢になっちゃうけど、わたし、バラエティ番組で\n女子のプロサッカー選手と共演したことがあるの")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_002sport_007_001_02_007", Characters.Airi)   
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_cute_joy_01, 0)
+
+change_npc_eye(Characters.Airi, EyePresets.smile, 3.9)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02, 3.9)
+change_animation(Characters.Airi, Motions.w_adult_joy_02, 3.9)
+text("QTのこともハッピーエブリデイのことも知っててくれて……。\nすごく嬉しくて、その人が出てる試合、\n今でも見てるのよ")
+wait_click()
+
+-- 

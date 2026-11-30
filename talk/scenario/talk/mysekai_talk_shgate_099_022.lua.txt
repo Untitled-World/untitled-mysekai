@@ -1,0 +1,71 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_022
+
+-- look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+-- ユーザーに
+-- ユーザーに
+-- 
+-- 
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_022_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile, 0)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02,0)
+change_animation(Characters.Saki, Motions.w_normal_joy_01, 0)
+text("こんにちはー！　お邪魔してまーす！")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_022_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile, 0)
+change_npc_eye(Characters.Emu, EyePresets.normal, 1.8)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02,0)
+change_animation(Characters.Emu, Motions.w_happy_joy_01, 0)
+change_animation(Characters.Emu, Motions.w_happy_nod_01, 3.7)
+text("してま〜すっ！\n今ね、咲希ちゃんと一緒に探検してたんだ☆")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_022_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal, 0)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,0)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 0)
+change_animation(Characters.Saki, Motions.u_emu_wandahoi_01, 2.5)
+text("そうそう！　あなたのこだわりを、い〜っぱい\n見つけようと思って！")
+change_npc_eye(Characters.Emu, EyePresets.normal, 1.5)
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_022_04_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal, 0)
+change_npc_eye(Characters.Saki, EyePresets.smile, 4.4)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,0)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02, 0)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_05, 4)
+emoticon(Characters.Saki,Emoticons.emo_hirameki, 0,1.5)
+text("……って、そうだ！　一緒に来てくれたら、\nこだわりポイントとか全部聞けちゃうんじゃない！？")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_022_05_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile, 0)
+change_npc_eye(Characters.Emu, EyePresets.normal, 1.5)
+change_npc_eye(Characters.Emu, EyePresets.smile, 5.8)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01,0)
+change_animation(Characters.Emu, Motions.w_normal_joy_02, 0)
+change_animation(Characters.Emu, Motions.w_cute_forward_01, 1.5)
+change_animation(Characters.Emu, Motions.w_cute_nod_01, 5.3)
+emoticon(Characters.Emu,Emoticons.emo_happy, 0)
+text("たしかに〜っ！\nねえねえ、一緒に探検しよっ☆\nこのセカイのお話、いっぱい聞かせてほしいなっ！")
+wait_click()

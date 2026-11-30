@@ -1,0 +1,55 @@
+-- シナリオID : mysekai_talk_egg_006_001
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.Haruka)
+look_at_to_npc(837,Characters.Haruka, 0.5)
+wait_time(0.5, false)
+
+label("まめっち")
+fixture_voice("partvoice_13_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_normal01)
+change_fixture_timeline(837, "tl_egg1_angry_01")
+text("ここは、晴れや雨とか天気の変化もありますが\n雪が降ったり、季節の変化まであるんですね")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_egg_006_001_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_normal_nod_01, 0)
+text("そうだね。私達がいるセカイはこういう変化はないから、\n今日はどんな天気かなって楽しみなんだ")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_egg_006_001_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03r, 0)
+text("まめっちが住んでるたまごっち星は？")
+wait_click()
+
+-- 
+
+label("まめっち")
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_nod_01")
+text("天気の変化はいろいろありますよ。\nでも、季節が急に変わることはさすがにないですね")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_03_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_nod_02")
+text("ごくたま～に、たいようっち次第で朝昼晩の長さが\n変わることがあるくらいでしょうか")
+wait_click()
+
+-- 

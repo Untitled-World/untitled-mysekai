@@ -1,0 +1,18 @@
+-- シナリオID : mysekai_talk_012vintage_002_003
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_012vintage_002_003_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_eye(Characters.Saki, EyePresets.close_normal,4.0)
+change_npc_eye(Characters.Saki, EyePresets.normal_sad,4.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 0)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_05, 4.0)
+text("ぱっとかけておけるハンガーあると便利だよね！\nあ、でも便利過ぎて毎日同じ服着ちゃったりして……")
+wait_click()
+
+-- 

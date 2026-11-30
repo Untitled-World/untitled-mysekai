@@ -1,0 +1,31 @@
+﻿-- シナリオID : mysekai_talk_release_007_0046
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0046_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_adult_tilthead_02r, 0)
+text("かわいいぞうさんね！\nこの子と一緒に寝てるの？")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0046_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.hohoemi)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_adult_nod_01, 0)
+
+change_npc_eye(Characters.Airi, EyePresets.smile, 6)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02, 6)
+change_animation(Characters.Airi, Motions.w_adult_joy_01, 6)
+text("わたしも、小さい頃はよくぬいぐるみと一緒に寝てたのよ。\n怖い夢を見た時なんかは、ぎゅーっと抱きしめたりしてね")
+wait_click()
+
+

@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_001_0176
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0176_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.sparkling,0.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile02)
+change_animation(Characters.Ichika, Motions.w_adult_joy_01, 0)
+emoticon(Characters.Ichika,Emoticons.emo_kirakira)
+text("またここで流星群が見られるなんて……！")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0176_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.smile)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile02)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03r, 0)
+text("ふふ。みんなでした天体観測、楽しかったから\n今度はもっとお菓子とかたくさん準備して、やりたいな")
+wait_click()
+
+

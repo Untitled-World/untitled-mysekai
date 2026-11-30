@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_014space_018_001
+
+look_at_body(Characters.Player, Characters.Mafuyu, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_014space_018_001_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_joy_13, 0)
+text("前に、瑞希に誘われて見に行ったSF映画に\nこういう操縦席出てきたな")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_014space_018_001_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_joy_03, 0)
+text("……映画の内容？　\n宇宙生物に宇宙船のクルーが襲われるっていう、よくあるやつだよ")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_014space_018_001_03_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_eye(Characters.Mafuyu, EyePresets.close_normal,0.8)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal,1.3)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_06, 0)
+text("奏と絵名はずっと怖がってたみたい")
+wait_click()
+
+-- 

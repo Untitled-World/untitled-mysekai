@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_004_0141
+
+
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0141_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_02, 0)
+text("……今日はまだベース触ってないな")
+wait_click()
+
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0141_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03)
+change_animation(Characters.Shiho, Motions.w_normal_tilthead_05, 0)
+text("いや、毎日触ってるから\nなんかちょっと落ち着かないだけ")
+wait_click()
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0141_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_nod_03, 0)
+text("帰ったら、今度やる曲の練習しないと")
+wait_click()
+
+
+

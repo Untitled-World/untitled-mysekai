@@ -1,0 +1,20 @@
+-- シナリオID : mysekai_talk_012vintage_011_001
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_012vintage_011_001_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_eye(Characters.Akito, EyePresets.close_normal,4.2)
+change_npc_eye(Characters.Akito, EyePresets.normal,8.2)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01,4.1)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01,8.5)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02r, 0)
+change_animation(Characters.Akito, Motions.m_normal_nod_03l, 8.2)
+text("へえ、ちゃんと鏡置いてんだな。\nまあ、全身見れるって便利だし、持ってたら普通は置くか")
+wait_click()
+
+-- 

@@ -1,0 +1,39 @@
+-- シナリオID : mysekai_talk_011musichall_001_001
+
+look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_011musichall_001_001_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_silent_joy_03, 0)
+text("トランペットとかホルンみたいな金管楽器を見ると、\nなんとなくルカが思い浮かぶな")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_011musichall_001_001_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.surprise)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal,2.5)
+change_npc_eye(Characters.Ichika, EyePresets.normal,2.8)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01,2.5)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01,4.2)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03l, 0)
+text("あ、うちのルカじゃなくて、\nえっと……私達の世界にいるルカの方なんだけど……")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_011musichall_001_001_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03r, 0)
+text("胸元の飾り、見たことある？\n楽器をモチーフにしてるって聞いたことがあるんだ")
+wait_click()
+
+-- 

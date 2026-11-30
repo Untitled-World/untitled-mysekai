@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_010_0109
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0109_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.normal01)
+emoticon(Characters.An, Emoticons.emo_hatena,0,1.5)
+change_animation(Characters.An, Motions.w_adult_tilthead_02l, 0)
+text("これ何？　地球儀とは違うみたいだけど……")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0109_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_adult_nod_01, 0)
+text("……へえ、天球儀っていうんだ！")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0109_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_normal_nod_01, 0)
+text("教えてくれてありがとう！\nインテリアとかで見かけたことあって、\nなんだろうってずっと気になってたんだよね！")
+wait_click()
+
+

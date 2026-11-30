@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_ensta_013_0002
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_ensta_013_0002_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_animation(Characters.Tsukasa, Motions.m_adult_tilthead_01, 0)
+text("守沢さんは、今この瞬間も\n理想のヒーローになるために努力を重ねていることだろう")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_ensta_013_0002_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02)
+change_animation(Characters.Tsukasa, Motions.m_happy_angry_01, 0)
+change_animation(Characters.Tsukasa, Motions.m_happy_doya_01r, 4.4)
+text("オレも夢のために、気合いを入れて鍛錬に励むぞ！\nお互い立派なヒーローとスターになって、\nまた会おうと誓ったからな！")
+wait_click()
+
+-- 

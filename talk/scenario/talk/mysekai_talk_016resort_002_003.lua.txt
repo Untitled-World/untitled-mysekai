@@ -1,0 +1,31 @@
+-- シナリオID : mysekai_talk_016resort_002_003
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_016resort_002_003_01_002", Characters.Saki)
+emoticon(Characters.Saki, Emoticons.emo_kirakira , 0 )
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.sparkling)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_joy_01, 0)
+text("プ、プールだー！")
+wait_click()
+
+-- 目キラキラなイメージ
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_016resort_002_003_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.normal,0.3)
+change_npc_eye(Characters.Saki, EyePresets.smile,3.2)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02,3.2)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_03r, 0)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_05, 3.2)
+text("いいなあ、おうちにプールがあるなんて！\n夏休み、プール入り放題、涼み放題だよ！？")
+wait_click()
+
+-- 

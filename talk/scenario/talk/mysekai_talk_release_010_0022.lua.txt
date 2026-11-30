@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_010_0022
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0022_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cute_tilthead_04l, 0)
+text("知ってる？　ポップアップトースターって、\nパンの水分を逃がさずに焼けて\n外側はサクッ、中はもっちりしたトーストに仕上がるの")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0022_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_joy_02, 0)
+emoticon(Characters.An, Emoticons.emo_kirakira_loop , 0 ,3)
+text("ほんと美味しいから、絶対試して！")
+wait_click()
+
+
+

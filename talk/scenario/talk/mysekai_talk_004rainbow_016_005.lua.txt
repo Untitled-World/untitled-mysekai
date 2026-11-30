@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_004rainbow_016_005
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_004rainbow_016_005_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_smart_nod_02, 0)
+text("複数の色を混ぜて別の色を作るというのは、\n化学の調合となんだか似ている気がするよ。\n何か反応が起きるわけではないけれどね")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_004rainbow_016_005_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_eye(Characters.Rui, EyePresets.normal_l, 0.3)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02l, 0)
+emoticon(Characters.Rui, Emoticons.emo_hirameki, 0 , 1 ,false)
+text("……それなら、何か反応が起きるようにしたら\nおもしろいかもしれない")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_004rainbow_016_005_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile02)
+change_animation(Characters.Rui, Motions.m_cool_nod_01, 0)
+text("フフフ。ありがとう、\nなんだかいいアイディアが浮かんだ気がするよ")
+wait_click()
+
+-- 

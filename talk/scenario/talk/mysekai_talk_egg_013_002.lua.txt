@@ -1,0 +1,92 @@
+-- シナリオID : mysekai_talk_egg_013_002
+
+look_at_fixture(Characters.Tsukasa)
+look_at_to_npc(838,Characters.Tsukasa, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_egg_013_002_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+text("おお、くちぱっち！　まさかまた会えるとは！")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+fixture_voice("partvoice_04_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_smile)
+change_fixture_timeline(838, "tl_egg2_tilthead_03")
+show_fixture_emoticon(838,Emoticons.emo_happy_egg2)
+text("えへへ、まめっちが睡眠学習装置を改良して、\nいつでも遊びに来られるようにしてくれたんだっち！")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_egg_013_002_03_013_01", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02)
+change_animation(Characters.Tsukasa, Motions.m_cool_nod_02,0)
+
+text("それはすごいな！")
+
+wait_click()
+
+--
+
+label("司")
+voice("talk", "voice_mysekai_talk_egg_013_002_03_013_02", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.normal_turn45_r)
+text("しかし、お前のセカイで再会することになるとは……")
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player,0.5)
+
+
+wait_click()
+
+-- 
+
+label("くちぱっち")
+change_fixture_character_eye(838, EyePresets.egg2_smile)
+change_fixture_timeline(838, "tl_egg2_talk_01")
+change_fixture_timeline(838, "tl_egg2_idle_02",5.0)
+text("ミクちゃんが薦めてくれたんだっち！\nここなら迷子にならないし、\nいろんなセカイの子達にも会えて、友達も増えるって♪")
+
+look_at_to_npc(838,Characters.Player, 0.5)
+look_at_fixture(Characters.Player,0.7)
+
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_egg_013_002_05_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile,5.0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_04, 4.5)
+
+text("なるほど……。では、くちぱっちと再会できたのは\nお前のおかげでもあるんだな")
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_egg_013_002_06_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02)
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_01, 0)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 4.5)
+text("ありがとう。よければ、これからも話したり\n遊んだりしながら、皆で友好を深めていこう！")
+wait_click()
+
+-- 

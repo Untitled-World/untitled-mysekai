@@ -1,0 +1,70 @@
+-- シナリオID : mysekai_talk_egg_020_004
+
+-- look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_fixture(Characters.Mizuki)
+look_at_to_npc(840,Characters.Mizuki, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_egg_020_004_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_nod_02, 0)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_04l, 5.8)
+text("めめっち達、昼は学校に行って\n夜は夢だけどここに来てってすごいよね。\nその元気、ちょっと羨ましいな")
+wait_click()
+
+-- 
+
+label("めめっち")
+fixture_voice("partvoice_10_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_normal)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile01)
+change_fixture_timeline(840, "tl_egg4_tilthead_03")
+show_fixture_emoticon(840,Emoticons.emo_hatena,0,1.5)
+text("そう？　綺麗なぐるぐるヘアーでいるために、\n少しは健康も意識してるけど……")
+wait_click()
+
+-- 
+
+label("めめっち")
+change_fixture_character_eye(840, EyePresets.egg4_normal)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile01)
+change_fixture_timeline(840, "tl_egg4_nod_01")
+text("毎日しっかりご飯を食べて、しっかり寝て、\n適度に運動していれば十分じゃない？")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_egg_020_004_04_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile_sad)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,4.5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_adult_tilthead_03r, 0)
+change_animation(Characters.Mizuki, Motions.w_adult_nod_02,4.5)
+text("あはは……。ボク、夜中に作業してるからなあ。\n朝は寝てるから、朝ご飯兼昼ご飯によくなるし")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_egg_020_004_05_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_sad)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad_r,0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_01, 0)
+text("遊びに行ったりバイトの時は外に出るけど、\n家にこもって録っておいたアニメ見てることも多いし")
+wait_click()
+
+-- 
+
+label("めめっち")
+fixture_voice("partvoice_15_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_normal_sad)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile01)
+change_fixture_timeline(840, "tl_egg4_nod_02")
+text("むしろ、よくそんな生活してて体を壊さないわね。\nそっちが気になっちゃうわ")
+wait_click()
+
+-- 

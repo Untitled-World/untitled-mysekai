@@ -1,0 +1,64 @@
+﻿-- シナリオID : mysekai_talk_release_099_0134
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_099_0134_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_02, 0)
+text("奏、ちょっとだけ首をかしげてみて")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_099_0134_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_03, 0)
+text("……こう？")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_099_0134_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.smile)
+change_npc_eye(Characters.Ena, EyePresets.normal,2.5)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cute_nod_01, 0)
+text("あ、すっごくいい感じ！\nじゃあ次は、ニッコリ笑ってみて！")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_099_0134_04_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal)
+change_npc_eye(Characters.Kanade, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_02, 0)
+text("え……。こ、こうかな……")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_099_0134_05_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_tilthead_03l, 0)
+text("それ、本当に笑ってる？\nもっと、にこ～って感じが欲しいな")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_099_0134_06_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_sad)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_sad_01, 0)
+emoticon(Characters.Kanade,Emoticons.emo_donyori,0,3.0)
+text("う……。ポーズとるより、そっちのほうが難しそう……")
+wait_click()
+
+

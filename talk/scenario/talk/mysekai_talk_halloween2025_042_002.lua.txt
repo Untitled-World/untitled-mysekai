@@ -1,0 +1,17 @@
+-- シナリオID : mysekai_talk_halloween2025_042_002
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_21_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_silent_fun_01, 0)
+
+change_npc_eye(Characters.LonLuka, EyePresets.smile,3)
+text("このおばけ、ハロウィン用の飾りなのね。\nふふ。咲希や穂波が見たら、怖がるかもしれないわね")
+wait_click()
+
+-- 

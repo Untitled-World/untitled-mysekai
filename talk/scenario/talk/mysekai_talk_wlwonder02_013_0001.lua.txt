@@ -1,0 +1,40 @@
+-- シナリオID : mysekai_talk_wlwonder02_013_0001
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_wlwonder02_013_0001_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("……苦しい思いをした経験は、\nきっと誰にでもあるんだろうな")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_wlwonder02_013_0001_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal,5.8)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal,6.1)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_02l, 0)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_02, 5.1)
+text("そんなものないに越したことはないが、\nそれを乗り越えてこそ、成長できることもある")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_wlwonder02_013_0001_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal,0.7)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal,1.0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_04, 0)
+text("……うむ。その経験をいいものにするのも、悪いものにするのも\nやはり自分次第なのだろうな")
+wait_click()
+
+-- 

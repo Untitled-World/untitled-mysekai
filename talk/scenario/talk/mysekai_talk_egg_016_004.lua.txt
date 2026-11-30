@@ -1,0 +1,76 @@
+-- シナリオID : mysekai_talk_egg_016_004
+
+-- look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_fixture(Characters.Rui)
+look_at_to_npc(840,Characters.Rui, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_egg_016_004_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_eye(Characters.Rui, EyePresets.normal,3.3)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02l, 0)
+text("……適切な表現かは疑問があるけれど、\n地球外生命体ということは、僕達からすると君達は宇宙人なのかな")
+wait_click()
+
+-- 
+
+label("めめっち")
+fixture_voice("partvoice_03_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_normal_sad)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile01)
+change_fixture_timeline(840, "tl_egg4_talk_01")
+change_fixture_timeline(840, "tl_egg4_idle_02",5.0)
+text("そういう話はまめっちとしてちょうだ～い！\nあたしはもっと……そうね、\nファッションやオシャレの話がしたいわ♪")
+wait_click()
+
+-- 
+
+label("めめっち")
+change_fixture_character_eye(840, EyePresets.egg4_smile)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile01)
+change_fixture_timeline(840, "tl_egg4_tilthead_03")
+show_fixture_emoticon(840,Emoticons.emo_hatena,0,1.5)
+text("あなた達の中に、そういうのに詳しい人はいるかしら？")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_egg_016_004_04_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_eye(Characters.Rui, EyePresets.normal_sad,0.3)
+change_npc_eye(Characters.Rui, EyePresets.close_sad,4.5)
+change_npc_eye(Characters.Rui, EyePresets.normal,4.8)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_smart_nod_02, 0)
+change_animation(Characters.Rui, Motions.m_smart_tilthead_02l, 4.2)
+text("現実世界の知り合いになら、心当たりがあるんだけれど……。\nちなみに、めめっちくんは可愛い服は好きかい？")
+wait_click()
+
+-- 
+
+label("めめっち")
+fixture_voice("partvoice_09_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_normal_sparkling)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_pose_01")
+show_fixture_emoticon(840,Emoticons.emo_kirakira)
+text("可愛い服！？　もちろん好きよ。\nそれと、アクセサリーとかも興味あるわ！")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_egg_016_004_06_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.close_normal,1.6)
+change_npc_eye(Characters.Rui, EyePresets.normal_sad,1.9)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 3.6)
+text("なるほど……。せっかく瑞希と気が合いそうなのに、\n紹介できないのが残念だよ")
+wait_click()
+
+-- 

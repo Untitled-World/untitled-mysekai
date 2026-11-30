@@ -1,0 +1,33 @@
+﻿-- シナリオID : mysekai_talk_release_006_0140
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.6)
+look_at_body(Characters.Haruka, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0140_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_silent_joy_01, 0)
+text("セカイって、なんだか落ち着くよね。\n自分達しか知らない、自由な場所っていうか……")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0140_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.smile)
+change_npc_eye(Characters.Haruka, EyePresets.hohoemi,3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_silent_joy_04, 0)
+text("ここもすごく居心地がいいな。\nきっと、ここを作ってるあなたの想いが、\n素敵なものだからなんだろうね")
+wait_click()
+
+
+
+
+

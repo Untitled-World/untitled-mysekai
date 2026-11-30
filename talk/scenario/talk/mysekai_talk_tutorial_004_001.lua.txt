@@ -1,0 +1,50 @@
+﻿-- シナリオID : mysekai_talk_tutorial_004_001
+
+
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_tutorial_004_001_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,2.5)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad,2.8)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_silent_joy_04, 0)
+text("あ、日野森志歩です。\nなんか、勝手にセカイに入っちゃったみたいで……")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_tutorial_004_001_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_sad)
+change_npc_eye(Characters.Shiho, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_02l, 0)
+text("……そう？　気にしてないならいいんだけど")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_tutorial_004_001_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03)
+change_animation(Characters.Shiho, Motions.w_normal_nod_01, 0)
+text("……あ、私達バンド仲間なんだ。\n一歌がギターボーカルで、咲希がキーボード。\n穂波がドラムで、私がベース")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_tutorial_004_001_04_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03)
+change_animation(Characters.Shiho, Motions.w_normal_tilthead_03, 0)
+text("で、練習しようと思ってあいてる教室に\n行こうとしてたんだけど、気づいたらここにいたんだ")
+wait_click()
+
+

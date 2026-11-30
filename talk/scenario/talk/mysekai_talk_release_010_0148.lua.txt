@@ -1,0 +1,57 @@
+﻿-- シナリオID : mysekai_talk_release_010_0148
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0148_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_sad)
+change_npc_mouth(Characters.An, LipSyncPresets.normal02)
+change_animation(Characters.An, Motions.w_happy_sad_01, 0)
+emoticon(Characters.An,Emoticons.emo_bless,0.5)
+text("はあ……")
+wait_click()
+
+
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0148_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_sad)
+change_npc_eye(Characters.An, EyePresets.normal_sad_r,0.5)
+change_npc_mouth(Characters.An, LipSyncPresets.normal02)
+change_animation(Characters.An, Motions.w_normal_sad_01, 0)
+text("帰ったら勉強やらなきゃなーって思いだしてさ。\nはあ、帰りたくない……")
+wait_click()
+
+
+
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0148_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_sad)
+change_npc_eye(Characters.An, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.normal02)
+change_animation(Characters.An, Motions.w_silent_tilthead_04, 0)
+text("……そうだよね。全然やらないから、\nあとでうわーって頭抱えることになるんだし、やらなきゃ")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0148_04_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_sad)
+change_npc_eye(Characters.An, EyePresets.normal,0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_adult_nod_01, 0)
+text("……よし、ちょっとやる気出てきたかも。\nありがとね！")
+wait_click()
+
+
+

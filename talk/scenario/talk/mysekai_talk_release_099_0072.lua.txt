@@ -1,0 +1,46 @@
+﻿-- シナリオID : mysekai_talk_release_099_0072
+
+
+look_at_body(Characters.VbsLen, Characters.VbsMiku, 0.6)
+look_at_body(Characters.VbsMiku, Characters.VbsLen, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_02_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal01)
+change_animation(Characters.VbsLen, Motions.m_cool_tilthead_02l, 0)
+emoticon(Characters.VbsLen,Emoticons.emo_hatena,0,1.5)
+text("こういう目覚まし時計って、彰人達も使ってるのかな？")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_41_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.hawawa)
+change_animation(Characters.VbsMiku, Motions.w_cool_tilthead_02, 0)
+text("うーん……スマホにアラームがあるし、\nみんなそっちを使ってるんじゃない？")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_nod_01, 0)
+text("あ、たしかに。\n好きな曲を設定してるって、この前言ってた気がする！")
+wait_click()
+
+
+
+label("レン")
+voice("talk", "partvoice_mysekai_21_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_tilthead_03l, 0)
+text("どんな曲を設定してるのか、今度みんなに聞いてみよっと！")
+wait_click()
+
+

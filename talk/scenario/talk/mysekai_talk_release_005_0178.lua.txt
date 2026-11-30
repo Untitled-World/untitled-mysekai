@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_release_005_0178
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0178_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_sad)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_silent_joy_01, 0)
+emoticon(Characters.Minori,Emoticons.emo_bless,1.0,3.0)
+text("サモちゃんがここにいなくてよかったあ……")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0178_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_silent_fun_01, 0)
+text("サモちゃんね、雷がすっごく苦手なんだ。\n雷が鳴るとすごい勢いでベッドに隠れちゃうの")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0178_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_sad)
+change_npc_eye(Characters.Minori, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile03)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_03l, 0)
+text("小さい時は、わたしも一緒に隠れて過ごしてたっけ。\nなんだか懐かしいなあ")
+wait_click()
+
+-- 

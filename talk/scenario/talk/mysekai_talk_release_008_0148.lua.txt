@@ -1,0 +1,34 @@
+﻿-- シナリオID : mysekai_talk_release_008_0148
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0148_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.normal01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_01, 0)
+text("苦手な食べ物は……からいもの、かしら……")
+wait_click()
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0148_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal,4.0)
+change_npc_eye(Characters.Shizuku, EyePresets.normal_sad,4.3)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_01, 0)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_02l, 4.3)
+text("もちろん、うどんに七味はかけない派よ。\nというより……かけられない派、ね")
+wait_click()
+
+
+
+

@@ -1,0 +1,44 @@
+-- シナリオID : mysekai_talk_birthday2026_049_004
+
+look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "voice_mysekai_talk_birthday2026_049_004_01_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_nod_04r, 0)
+text("すごいわね。こんな物まで用意してくれていたなんて……！")
+wait_click()
+
+-- 
+
+label("MEIKO")
+voice("talk", "voice_mysekai_talk_birthday2026_049_004_02_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.surprise)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.normal01)
+change_animation(Characters.VbsMEIKO, Motions.w_cool_notice_01, 0)
+
+change_npc_eye(Characters.VbsMEIKO, EyePresets.close_normal, 4.6)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal_sad, 4.9)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01, 4.6)
+change_animation(Characters.VbsMEIKO, Motions.w_cute_tilthead_04l, 4.6)
+text("……え、これをうちのカフェの入口に？\n嬉しいけれど、さすがにちょっと派手かしら……")
+wait_click()
+
+-- 
+
+label("MEIKO")
+voice("talk", "voice_mysekai_talk_birthday2026_049_004_03_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.close_sad)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_nod_02, 0)
+
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile, 8.4)
+change_animation(Characters.VbsMEIKO, Motions.w_silent_joy_13, 5.7)
+text("でも、私がイベントを主催する時にはいいかもしれないわ。\nもしここでやることになったら、ぜひ使わせてちょうだいね")
+wait_click()
+
+-- 

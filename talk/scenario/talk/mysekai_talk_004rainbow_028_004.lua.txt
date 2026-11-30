@@ -1,0 +1,15 @@
+-- シナリオID : mysekai_talk_004rainbow_028_004
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_joy_01, 0)
+text("ここで絵を描いてるんだね。\nふふ、次はどんな絵が生まれるのかな？")
+wait_click()
+
+-- 

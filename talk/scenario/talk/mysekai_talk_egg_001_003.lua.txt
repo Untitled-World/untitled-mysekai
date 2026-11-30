@@ -1,0 +1,66 @@
+-- シナリオID : mysekai_talk_egg_001_003
+
+look_at_fixture(Characters.Ichika)
+look_at_to_npc(839,Characters.Ichika, 0.5)
+
+change_fixture_timeline(839, "tl_egg3_idle_02")
+
+wait_time(0.5, false)
+
+
+label("みみっち")
+fixture_voice("partvoice_03_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_normal)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+show_fixture_emoticon(839,Emoticons.emo_hatena,0,1.7)
+change_fixture_timeline(839, "tl_egg3_tilthead_01")
+text("そういえば、一歌ちゃん達がいたあの場所って学校だぴょん？\nあそこに通ってるぴょん？")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_egg_001_003_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01,7.2)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03r, 0)
+change_animation(Characters.Ichika, Motions.w_silent_joy_13, 7.2)
+text("たしかに学校だけど、私達が通ってる学校は別なんだ。\nあそこは……私達だけの秘密基地みたいな場所かな ")
+wait_click()
+
+-- 
+
+label("みみっち")
+change_fixture_character_eye(839, EyePresets.egg3_close_normal)
+change_fixture_character_eye(839, EyePresets.egg3_sad,0.3)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_tilthead_02")
+show_fixture_emoticon(839,Emoticons.emo_hatena,0,1.7)
+text("じゃあ、みみっち、合言葉なしに\n勝手に秘密基地に入っちゃったぴょん？")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_egg_001_003_04_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.surprise)
+change_npc_eye(Characters.Ichika, EyePresets.smile,1.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01,1.1)
+change_animation(Characters.Ichika, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Ichika, Motions.w_silent_tilthead_02, 5.0)
+text("あ……ふふ、そういうことになるね。\nでも、みみっちみたいなお客さんなら大歓迎だよ")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_egg_001_003_05_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.smile)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_silent_nod_04, 0)
+text("特に志歩は、みみっちのこと大好きだと思うしね")
+wait_click()
+
+-- 

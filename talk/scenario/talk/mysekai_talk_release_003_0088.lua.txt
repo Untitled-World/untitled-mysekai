@@ -1,0 +1,18 @@
+﻿-- シナリオID : mysekai_talk_release_003_0088
+
+
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0088_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_joy_02, 0)
+emoticon(Characters.Honami,Emoticons.emo_happy)
+text("綺麗なお花……。\nこのお花でリースや花冠を作るのも、楽しそうだね")
+wait_click()
+
+

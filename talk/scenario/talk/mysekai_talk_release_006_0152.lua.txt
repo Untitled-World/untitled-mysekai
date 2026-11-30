@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_006_0152
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.6)
+look_at_body(Characters.Haruka, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0152_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03r,0)
+text("お昼ご飯はお弁当が多いかな。\n食事制限をしてるから、購買に売っている物だと管理がしづらくて")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0152_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03l,0)
+text("でもときどき、購買で売ってるお総菜パンを買うこともあるよ。\n友達がよく買ってるやきそばパンとかね")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0152_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_cute_tilthead_01,0)
+text("それにしても、炭水化物に炭水化物を挟むなんて……。\n考えた人、すごいよね")
+wait_click()
+
+
+
+

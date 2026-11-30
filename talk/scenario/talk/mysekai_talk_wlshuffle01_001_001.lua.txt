@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_wlshuffle01_001_001
+
+look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_wlshuffle01_001_001_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03r, 0)
+text("この前、ちょっとびっくりすることがあったんだ")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_wlshuffle01_001_001_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03l, 0)
+text("実は、私の友達や知り合いも\nセカイを持ってたり、行けるってことがわかって——")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_wlshuffle01_001_001_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.smile)
+change_npc_eye(Characters.Ichika, EyePresets.smile_sad,4.5)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile02)
+change_animation(Characters.Ichika, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Ichika, Motions.w_adult_nod_05, 3.7)
+emoticon(Characters.Ichika,Emoticons.emo_kirakira)
+text("みんなのセカイのミクに会わせてもらったんだ！\nどのミクも、個性的で可愛かったなあ")
+wait_click()
+
+-- 

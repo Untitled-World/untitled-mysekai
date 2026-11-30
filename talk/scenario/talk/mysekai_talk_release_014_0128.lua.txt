@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_014_0128
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0128_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_adult_joy_01, 0)
+text("あったかい飲み物って、\n心も体もぽかぽかになるから、あたし好きなんだ〜♪")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0128_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+emoticon(Characters.Emu, Emoticons.emo_happy)
+change_animation(Characters.Emu, Motions.w_cute_fun_01, 0)
+text("あなたと一緒に飲んだら、\nもっとぽかぽかになるんだろうなあ")
+wait_click()
+
+

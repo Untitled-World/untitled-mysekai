@@ -1,0 +1,50 @@
+-- シナリオID : mysekai_talk_street22_010_001
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_street22_010_001_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_normal_tilthead_01, 0)
+text("やっぱり、ライバルがいるっていいよね！")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_street22_010_001_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cute_tilthead_04r, 0)
+text("最近アメリカに行ったんだけど、\nそこで、すっごい歌を歌う子達と会ったんだ")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_street22_010_001_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.normal,3.4)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_silent_joy_13, 0)
+change_animation(Characters.An, Motions.w_adult_nod_02, 5.3)
+text("同じ夢を持ってて、高め合っていける——。\nそういう関係っていいなって、改めて思ったよ")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_street22_010_001_04_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_eye(Characters.An, EyePresets.normal_angry,2.7)
+change_npc_eye(Characters.An, EyePresets.smile_angry,6.5)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01,4.0)
+change_animation(Characters.An, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.An, Motions.w_cool_joy_02, 2.7)
+text("もちろん気は抜けない相手だけど……そのくらいでなくっちゃね！\n全力でぶつかって、私達が勝つよ！")
+wait_click()
+
+-- 

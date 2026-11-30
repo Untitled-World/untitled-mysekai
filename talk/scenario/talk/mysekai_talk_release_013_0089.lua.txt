@@ -1,0 +1,17 @@
+﻿-- シナリオID : mysekai_talk_release_013_0089
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0089_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_animation(Characters.Tsukasa, Motions.m_adult_tilthead_01, 0)
+text("盆栽は、品種や樹齢などによって価値が大きく変わると聞くが、\nこれは一体、どのくらいのものなのだろうな……？")
+wait_click()
+
+

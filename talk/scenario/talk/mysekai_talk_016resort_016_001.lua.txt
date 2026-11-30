@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_016resort_016_001
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_016resort_016_001_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_01, 0)
+change_animation(Characters.Rui, Motions.m_adult_nod_02r,6.1)
+text("なかなか寝心地よさそうだね。\n少なくとも、僕の部屋のソファよりは寝るのに向いていそうだ")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_016resort_016_001_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02r, 0)
+text("……ん？　寝るならベッドで？")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_016resort_016_001_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.smile,5.6)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 0)
+change_animation(Characters.Rui, Motions.m_adult_nod_01, 5.6)
+text("もちろん、普段はそうしているよ。\n体の疲れをしっかりとるには、それが一番だしね")
+wait_click()
+
+-- 

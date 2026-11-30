@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_018sekaistage_039_003
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_51_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.sparkling)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_happy_angry_01, 0)
+emoticon(Characters.VbsLen,Emoticons.emo_kirakira)
+text("こんな大きなスピーカーどうしたの！？\nもしかして、フェスやるの？")
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.smile_angry)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_happy_joy_03, 0)
+text("だったら、DJはオレに任せてよ！\nフロアをバチバチに盛り上げるからさ！")
+wait_click()
+
+-- 

@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_039_0187
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_01_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_adult_tilthead_02l, 0)
+text("なんか飾りつけされてるけど、何かあるのか？")
+wait_click()
+
+
+
+label("レン")
+emoticon(Characters.VbsLen, Emoticons.emo_bikkuri, 0 , 1.5 ,false)
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal)
+change_npc_eye(Characters.VbsLen, EyePresets.sparkling,0.2)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_adult_notice_01, 0)
+text("えっ、ピクニック！？　オレも入れてよ！\nメイコに頼んで弁当持ってくるからさ")
+wait_click()
+
+
+
+label("レン")
+voice("talk", "partvoice_mysekai_20_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_joy_01, 0)
+text("……やった！\nえへへ、どんな弁当を頼もっかな")
+wait_click()
+
+

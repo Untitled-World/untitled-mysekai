@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_010dreamy_008_000
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_010dreamy_008_000_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_eye(Characters.Shizuku, EyePresets.smile,2.4)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_05, 0)
+text("雲が足元にあるなんて不思議ね")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_010dreamy_008_000_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_02, 0)
+text("でも、せっかくならもっとたくさんの雲に覆われていて、\nもくもくしてる中を歩いてみたいわ")
+wait_click()
+
+-- 

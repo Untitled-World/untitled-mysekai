@@ -1,0 +1,43 @@
+-- シナリオID : mysekai_talk_023gothic_016_001
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_023gothic_016_001_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.close_normal,3.3)
+change_npc_eye(Characters.Rui, EyePresets.hohoemi,3.6)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,3.6)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02l, 0)
+text("おや、こんなところに鳥籠が……。\n一体、誰を閉じ込める気なのかな？")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_023gothic_016_001_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_eye(Characters.Rui, EyePresets.normal,3.3)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 0)
+text("まさか、僕ではないよね？\n閉じ込められなければいけないようなことなんて……")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_023gothic_016_001_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_eye(Characters.Rui, EyePresets.normal_l,0.3)
+change_npc_eye(Characters.Rui, EyePresets.smile,4.7)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,4.5)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02l, 0)
+change_animation(Characters.Rui, Motions.m_cool_nod_01, 4.7)
+text("……うん。昨日は学校でちょっとした実験をしたけれど、\n今日のところは全然心当たりがないな")
+wait_click()
+
+-- にこり

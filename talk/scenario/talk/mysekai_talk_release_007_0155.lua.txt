@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_007_0155
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.6)
+look_at_body(Characters.Airi, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0155_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal02)
+change_animation(Characters.Airi, Motions.w_cool_nod_01, 0)
+text("わたし、次女なんだけど\nよく長女に間違われるのよね")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0155_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_04l, 0)
+text("それって、しっかり者だと思ってくれてるってことかしら？\nだとしたら嬉しいわ")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0155_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_cool_joy_02, 0)
+emoticon(Characters.Airi, Emoticons.emo_joy , 0 )
+text("あなたも、もし困ったことがあったら\nわたしを頼ってちょうだいね！")
+wait_click()
+
+
+
+

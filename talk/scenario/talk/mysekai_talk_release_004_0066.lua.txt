@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_004_0066
+
+
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0066_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_02, 0)
+text("君って、ヘッドホンも作れるんだ……")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0066_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal_angry)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_cool_joy_02, 0)
+text("——お礼はするから、私にも作ってくれない？\n自分にあう音質を求めて、もう何度も買い直してるんだ")
+wait_click()
+
+

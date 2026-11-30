@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_003thunder_020_001
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_003thunder_020_001_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_03l, 0)
+text("この太鼓、近くで見るとちょっといかついけど、\n上にカワイイマスコットみたいなのが乗ってるんだね！")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_003thunder_020_001_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_03r, 0)
+text("太鼓を叩いたら、あのマスコットどうなるんだろ？\nまさか、ぴょーんって跳んでったりしないよね？")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_003thunder_020_001_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_angry)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02)
+change_animation(Characters.Mizuki, Motions.w_normal_joy_01, 0)
+text("ちょっと試してみたくなっちゃった！\nよーし、いくぞー！")
+wait_click()
+
+--

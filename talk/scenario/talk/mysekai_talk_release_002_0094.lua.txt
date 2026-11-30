@@ -1,0 +1,28 @@
+-- シナリオID : mysekai_talk_release_002_0094
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0094_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_silent_joy_04, 0)
+text("昔お祭りに行った時、『お面欲しいな～』って屋台見てたら、\nお兄ちゃんが自分が買いたいもの我慢して買ってくれたの")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0094_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile03)
+change_animation(Characters.Saki, Motions.w_cute_joy_01, 0)
+emoticon(Characters.Saki,Emoticons.emo_kirakira)
+text("大切な宝物だから、\n今でも引き出しにしまってあるんだ！")
+wait_click()
+
+

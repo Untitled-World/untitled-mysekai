@@ -1,0 +1,19 @@
+﻿-- シナリオID : mysekai_talk_release_017_0014
+
+
+
+look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0014_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal,6.5)
+change_npc_eye(Characters.Kanade, EyePresets.normal_sad,6.8)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile03)
+change_animation(Characters.Kanade, Motions.w_silent_nod_03, 0)
+text("このくらいのサイズの本棚いいな。\n作業用デスクの下にギリギリ……入らないか")
+wait_click()
+
+

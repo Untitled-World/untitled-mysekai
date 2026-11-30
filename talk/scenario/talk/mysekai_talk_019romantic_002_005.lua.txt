@@ -1,0 +1,32 @@
+-- シナリオID : mysekai_talk_019romantic_002_005
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_019romantic_002_005_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 0)
+text("あ、紅茶とスコーンだ！")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_019romantic_002_005_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_adult_tilthead_01, 0)
+
+change_npc_eye(Characters.Saki, EyePresets.close_normal,3.7)
+
+change_npc_eye(Characters.Saki, EyePresets.normal,6)
+change_npc_eye(Characters.Saki, EyePresets.smile,6.3)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_03r, 6)
+emoticon(Characters.Saki, Emoticons.emo_joy, 6.5 , 2,false)
+text("もしかして、これからティータイムですの？\n優雅でいいですわ……なんちゃって♪")
+wait_click()
+
+-- 

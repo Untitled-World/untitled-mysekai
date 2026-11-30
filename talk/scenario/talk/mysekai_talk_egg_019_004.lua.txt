@@ -1,0 +1,68 @@
+-- シナリオID : mysekai_talk_egg_019_004
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.Ena)
+look_at_to_npc(840,Characters.Ena, 0.5)
+wait_time(0.5, false)
+
+label("めめっち")
+fixture_voice("partvoice_02_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_smile)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile01)
+change_fixture_timeline(840, "tl_egg4_tilthead_04")
+text("……へえ！　絵名ちゃん達の世界にも、\nいろんなヘアアイロンがあるのね！")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_egg_019_004_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_silent_joy_13, 0)
+change_animation(Characters.Ena, Motions.w_silent_joy_03, 3.5)
+text("うん。私は髪傷むのが気になるから、\nなるべくブローだけでスタイリングするようにしてるけどね")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_egg_019_004_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04l, 0)
+text("アイロンを使うのは、\n本当にやばい寝ぐせがついた時とかが多いかな")
+wait_click()
+
+-- 
+
+label("めめっち")
+change_fixture_character_eye(840, EyePresets.egg4_normal)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile01)
+change_fixture_timeline(840, "tl_egg4_nod_02")
+text("たしかに、アイロンとブローだと\n仕上がりの髪のさらさらつるつる具合が違うのよね！")
+wait_click()
+
+-- 
+
+label("めめっち")
+fixture_voice("partvoice_08_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_smile)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_pose_01")
+text("ねえ、絵名ちゃん。よかったらもっと髪やスタイリングへの\nこだわりとか教えてくれない？")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_egg_019_004_06_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_eye(Characters.Ena, EyePresets.smile,3.0)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_01, 3.0)
+text("いいよ。\nいろいろあるけど、どれから話そうかな")
+wait_click()
+
+-- 

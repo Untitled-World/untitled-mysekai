@@ -1,0 +1,29 @@
+-- シナリオID : mysekai_talk_016resort_004_004
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_016resort_004_004_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,2.3)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_02)
+text("ジェットバスか……。\nねえ、出てくる泡を手で捕まえたりしなかった？")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_016resort_004_004_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_eye(Characters.Shiho, EyePresets.close_sad,6)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad,6.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_nod_01, 0)
+change_animation(Characters.Shiho, Motions.w_normal_tilthead_05, 6.3)
+text("私は小さい頃、旅行で行ったホテルのお風呂で\nお姉ちゃんとやったことがあるよ。\n今思うと、何がそんなに楽しかったのかわからないけど")
+wait_click()
+
+-- 

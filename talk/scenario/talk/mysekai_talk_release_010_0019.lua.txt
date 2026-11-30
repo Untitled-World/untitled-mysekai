@@ -1,0 +1,19 @@
+﻿-- シナリオID : mysekai_talk_release_010_0019
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0019_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_joy_01, 0)
+emoticon(Characters.An, Emoticons.emo_joy , 0 )
+text("いいね、いろんな食材が入りそう！\n色も可愛いし、これなら部屋においても悪目立ちしないね")
+wait_click()
+
+
+

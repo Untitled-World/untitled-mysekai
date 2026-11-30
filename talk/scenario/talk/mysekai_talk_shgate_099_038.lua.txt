@@ -1,0 +1,66 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_038
+
+-- look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Shiho, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_038_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal, 0)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01,0)
+change_animation(Characters.Shiho, Motions.w_silent_joy_03, 0)
+text("桐谷さん、ここにはよく来るの？")
+wait_click()
+
+-- ユーザーに
+
+label("遥")
+voice("talk", "voice_mysekai_talk_shgate_099_038_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal, 0)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01,1)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03r, 0)
+change_animation(Characters.Haruka, Motions.w_adult_nod_02, 4)
+text("よく、かはわからないけど\nちょっと時間が空いた時は挨拶に来たりするよ")
+change_animation(Characters.Shiho, Motions.w_normal_idl_01, 1.5)
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_shgate_099_038_03_006", Characters.Haruka)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+change_npc_eye(Characters.Haruka, EyePresets.smile, 0)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01,0)
+change_animation(Characters.Haruka, Motions.w_normal_nod_02, 0)
+text("ここに来ないと、会えない人がいるからね")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_038_04_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal, 0)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,0)
+change_animation(Characters.Shiho, Motions.w_normal_nod_03, 0)
+text("たしかに……なんだかんだ顔見てるから、忘れてた")
+change_npc_eye(Characters.Haruka, EyePresets.normal, 2)
+change_animation(Characters.Haruka, Motions.w_normal_idl_01, 2)
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_038_05_004", Characters.Shiho)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+change_npc_eye(Characters.Shiho, EyePresets.normal, 0)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal, 4.5)
+change_npc_eye(Characters.Shiho, EyePresets.normal, 5)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,0)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_02, 0)
+change_animation(Characters.Shiho, Motions.w_cool_nod_01, 3.5)
+text("私も、時間ができた時は挨拶しに来ようかな。\nお姉ちゃんもお世話になってるみたいだしね")
+wait_click()

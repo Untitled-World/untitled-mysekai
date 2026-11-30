@@ -1,0 +1,65 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_017
+
+-- look_at_body(Characters.Player, Characters.Saki, 0.5)
+-- 苦笑
+look_at_body(Characters.Saki, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Saki, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_017_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile_sad, 0)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile03,0)
+change_animation(Characters.Saki, Motions.w_cute_hawawa_01, 0)
+emoticon(Characters.Saki,Emoticons.emo_heart, 0)
+text("えへへ……")
+wait_click()
+
+-- 
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shgate_099_017_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01,0)
+change_animation(Characters.Airi, Motions.w_cool_tilthead_02, 0)
+text("なあに？　そんなだらしない顔で笑っちゃって")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_017_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal_sad, 0)
+change_npc_eye(Characters.Saki, EyePresets.smile, 3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile03,0)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_05, 0)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 3.2)
+text("だって、学校で会えなかったのに、\nこっちで会えたのが嬉しくって！")
+change_npc_eye(Characters.Airi, EyePresets.close_normal, 1.5)
+change_npc_eye(Characters.Airi, EyePresets.normal, 1.8)
+change_animation(Characters.Airi, Motions.w_normal_idl_01, 1.5)
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_017_04_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal, 0)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,0)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_04l, 0)
+text("あっ、そうだ！　アタシ、今日クッキー持ってきたんです！\nあいり先輩も一緒に食べませんか？")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shgate_099_017_05_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile, 0)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01,0)
+change_animation(Characters.Airi, Motions.w_happy_nod_01, 0)
+text("ありがとう。せっかくだしお呼ばれしようかしら")
+wait_click()

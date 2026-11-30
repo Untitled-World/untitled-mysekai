@@ -1,0 +1,56 @@
+-- シナリオID : mysekai_talk_002sport_099_015
+
+look_at_body(Characters.Rui, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Rui, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_002sport_099_015_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_01, 0)
+text("グローブを見ると、小さい頃\n家族でやったキャッチボールを思い出すよ")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_002sport_099_015_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_02l, 0)
+text("ほう。お前もそういう平和な遊びを\nしていた時代があるんだな")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_002sport_099_015_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_smart_joy_01, 0)
+text("とても楽しかったからね")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_002sport_099_015_04_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 0)
+text("親子でピッチングマシーンを改……メンテナンスして、\n野球漫画にあるような『魔球』を\n再現できないか試行錯誤したものさ")
+wait_click()
+
+-- 改造と言いかけて
+
+label("司")
+voice("talk", "voice_mysekai_talk_002sport_099_015_05_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("……オレが思い浮かべていたキャッチボールと\nだいぶ違ったな")
+wait_click()
+
+-- 

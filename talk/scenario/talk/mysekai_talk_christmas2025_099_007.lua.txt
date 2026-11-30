@@ -1,0 +1,119 @@
+-- シナリオID : mysekai_talk_christmas2025_099_007
+
+ look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_christmas2025_099_007_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile, 4.6)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02, 4.0)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_02r, 0)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 4.0)
+text("これほど立派なツリーを準備しているとは！\nクリスマスの準備はバッチリのようだな！")
+wait_click()
+
+-- ユーザーに
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_christmas2025_099_007_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_eye(Characters.Nene, EyePresets.close_normal,6.0)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad,6.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_nod_04,0)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_07, 6.0)
+text("ていうかすごいね、ちゃんと飾ってて。\nわたしの家は、チキンは食べるけど\nクリスマスツリーはもう飾ってないかも")
+
+
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 0.5)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01, 0.5)
+change_animation(Characters.Tsukasa, Motions.m_normal_idl_01, 0.5)
+
+
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_christmas2025_099_007_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_eye(Characters.Emu, EyePresets.smile,5.0)
+change_npc_mouth(Characters.Emu, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01,2.0)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02,5.0)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_04r, 0)
+change_animation(Characters.Emu, Motions.w_happy_nod_01, 5.0)
+emoticon(Characters.Emu,Emoticons.emo_kirakira,5.4)
+text("えっ、そうなの？　うちはお願いしたら、\n庭の木を全部、ピッカピカのキラキラにしてくれるよ！")
+
+change_npc_eye(Characters.Nene, EyePresets.normal_sad, 0.8)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01, 0.8)
+
+
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_christmas2025_099_007_04_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.surprise,0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_animation(Characters.Nene, Motions.w_silent_joy_11, 0)
+text("全部って……")
+
+change_npc_eye(Characters.Emu, EyePresets.smile, 1.2)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01, 1.2)
+change_animation(Characters.Emu, Motions.w_happy_idl_01, 1.2)
+
+
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_christmas2025_099_007_05_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.smile,3.2)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02l, 0)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 3.2)
+text("庭をイルミネーションで飾る家はあるようだし、\nおかしくはないんじゃないかな？")
+
+change_npc_eye(Characters.Emu, EyePresets.normal, 0.3)
+
+change_npc_eye(Characters.Nene, EyePresets.close_normal, 0.5)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad, 0.8)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01, 0.8)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_02, 0.8)
+
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad,1.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,1.0)
+change_animation(Characters.Tsukasa, Motions.m_cool_tilthead_01, 1.0)
+
+
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_christmas2025_099_007_06_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("規模がそこらの家とは違いそうだがな")
+
+change_npc_eye(Characters.Rui, EyePresets.normal, 1.0)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01, 1.0)
+change_animation(Characters.Rui, Motions.m_adult_idl_01, 1.0)
+
+wait_click()
+
+-- 

@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_005_0081
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0081_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_04r,0)
+text("自転車といえば……\n２日連続でパンクしちゃったこと思い出すなあ")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0081_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_sad)
+change_npc_eye(Characters.Minori, EyePresets.sad_r,0.5)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02)
+change_animation(Characters.Minori, Motions.w_cute_sad_01, 0)
+text("１日目はガラスの欠片踏んで、\n２日目は釘みたいなの踏んで……")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0081_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.trouble)
+change_npc_mouth(Characters.Minori, LipSyncPresets.hawawa)
+change_animation(Characters.Minori, Motions.w_cute_hawawa_01, 0)
+emoticon(Characters.Minori, Emoticons.emo_sweat, 0, 1.3 )
+text("道に危険なもの落ちすぎだよね！\nホントに悲しかったよ～！")
+wait_click()
+
+
+

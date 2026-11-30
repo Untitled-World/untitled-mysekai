@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_029_0049
+
+
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_02_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.normal01)
+change_animation(Characters.VbsMiku, Motions.w_normal_tilthead_05, 0)
+text("私は風を切って走るのも好きだから\n天気がいいなら外を走る派だけど……")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_eye(Characters.VbsMiku, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal,1.5)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.normal03)
+change_animation(Characters.VbsMiku, Motions.w_cool_nod_01, 0)
+text("季節によっては、天気がいい日ほど\n外に出ると大変なことになる人もいるんだってね")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_34_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_cool_tilthead_02, 0)
+text("そういう人にとっても、\nランニングマシンは便利なんだろうな")
+wait_click()
+
+

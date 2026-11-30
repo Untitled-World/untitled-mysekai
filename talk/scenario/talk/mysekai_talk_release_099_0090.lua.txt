@@ -1,0 +1,51 @@
+﻿-- シナリオID : mysekai_talk_release_099_0090
+
+label("レン")
+voice("talk", "partvoice_mysekai_01_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+text("ねえ、彰人。\nそのうちここでサッカーやらせてもらおうよ")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_099_0090_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+text("まあ、できる広さはあるが……。\n置いてあるもんにぶつける未来しか見えねえな")
+wait_click()
+
+
+
+label("レン")
+voice("talk", "partvoice_mysekai_34_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+text("物がない場所でやれば大丈夫だよ！\nほら、はしっこの方とかさ！")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_099_0090_04_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+text("それはそれで、取りに行けない場所とかに\nボールがすっ飛んでいきそうだが……")
+
+change_npc_eye(Characters.VbsLen, EyePresets.normal,1.0)
+
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_099_0090_05_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_sad)
+change_npc_eye(Characters.Akito, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+text("とりあえず、オレ達のセカイで\nちょっと練習してからにしねえとな")
+wait_click()
+
+

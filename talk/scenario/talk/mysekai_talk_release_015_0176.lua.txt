@@ -1,0 +1,30 @@
+-- シナリオID : mysekai_talk_release_015_0176
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.6)
+look_at_body(Characters.Nene, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0176_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal02)
+change_animation(Characters.Nene, Motions.w_adult_surprise_01, 0)
+text("わっ……また光った")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0176_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_05, 0)
+emoticon(Characters.Nene,Emoticons.emo_sweat,0,2.7)
+text("……こっちに落ちたりしないよね？")
+wait_click()
+
+
+

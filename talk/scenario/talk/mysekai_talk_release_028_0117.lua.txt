@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_028_0117
+
+
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_03l, 0)
+text("このセカイは、天気も時間もいろいろ変わるみたいだね")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_nod_01, 0)
+text("セカイの見えかたも大きく変わると思うし、\nどんな景色に出会えるか、とっても楽しみだな♪")
+wait_click()
+
+

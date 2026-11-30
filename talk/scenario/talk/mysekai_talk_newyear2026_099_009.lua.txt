@@ -1,0 +1,80 @@
+-- シナリオID : mysekai_talk_newyear2026_099_009
+
+-- look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_newyear2026_099_009_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_nod_04, 0)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_01, 2.2)
+text("あけましておめでとう。\nそっちは、お正月のんびりできてる？")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_newyear2026_099_009_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 4.2)
+text("僕達はショーの稽古だったり、\nちょっとしたイベントに参加したり、いい意味で忙しいんだ")
+
+change_animation(Characters.Nene, Motions.w_silent_idl_01, 1.0)
+
+
+wait_click()
+
+-- 
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_21_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_cool_tilthead_02r, 0)
+text("こういう季節のイベントには、\nショーみたいな催し物は喜ばれるしね")
+
+change_animation(Characters.Rui, Motions.m_adult_idl_01, 0.7)
+
+
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_newyear2026_099_009_04_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_joy_03, 0)
+text("あなたも、時間があったら見に来てね")
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal,0.8)
+change_animation(Characters.WnsKAITO, Motions.m_cool_idl_01,0.8)
+
+
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_newyear2026_099_009_05_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02l, 0)
+text("僕達一同、君を歓迎するよ")
+
+change_animation(Characters.Nene, Motions.w_silent_idl_01, 1.0)
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile,2.5)
+change_animation(Characters.WnsKAITO, Motions.m_cool_nod_02, 2.5)
+
+
+
+wait_click()
+
+-- カイトもうなずく

@@ -1,0 +1,62 @@
+﻿-- シナリオID : mysekai_talk_release_099_0015
+
+
+
+
+look_at_body(Characters.Shiho, Characters.LonMiku, 0.5)
+look_at_body(Characters.LonMiku, Characters.Shiho, 0.6)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_099_0015_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_silent_tilthead_03, 0)
+text("ブランコか……\n小さい頃は、よく立ってこいでたっけ")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_48_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.LonMiku, EyePresets.normal,1.5)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_cool_nod_01, 0)
+text("へえ……座ってこぐより、高くまで届きそうだね")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_099_0015_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_nod_01, 0)
+text("そうだね。でも高くとか速くとか、あんまり考えてなかったかも")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_099_0015_04_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03)
+change_animation(Characters.Shiho, Motions.w_normal_tilthead_05, 0)
+text("ただ揺れてるのが楽しくて、\nほんとにずっと、黙々とこいでたって感じだったし")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal)
+change_npc_eye(Characters.LonMiku, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile03)
+change_animation(Characters.LonMiku, Motions.w_adult_tilthead_03r, 0)
+text("黙々と、か……。\nふふ、志歩らしいね")
+wait_click()
+
+

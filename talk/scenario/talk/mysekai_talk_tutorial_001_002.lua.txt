@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_tutorial_001_002
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_tutorial_001_002_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_silent_tilthead_02, 0)
+text("私達のセカイは学校なんだけど、\n屋上から綺麗な星が見えるんだ")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_tutorial_001_002_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_adult_nod_01, 0)
+text("そこにレジャーシートを敷いて寝転んで\nプラネタリウムごっこをしたことがあるよ")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_tutorial_001_002_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_02r, 0)
+text("座って空を見上げると首が大変だから。\n野外の天体観測は、そうやって寝転んで見ることが多いみたい")
+wait_click()
+
+

@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_055_0160
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_23_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile_sad)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_adult_tilthead_01, 0)
+text("ルカは、よくメイコの膝枕で寝てるよ。\nでもたまに、観覧車の中とか空飛ぶ汽車の中で寝てしまうから、\nそういう時は探すのが大変なんだ")
+wait_click()
+
+
+
+label("KAITO")
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile,1.2)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile02)
+change_animation(Characters.WnsKAITO, Motions.m_adult_nod_02r, 0)
+text("もしこのセカイに来たら、\n気持ちよくて昼寝ばかりしちゃうかもしれないな")
+wait_click()
+
+

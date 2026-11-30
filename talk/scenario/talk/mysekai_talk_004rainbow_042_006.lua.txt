@@ -1,0 +1,24 @@
+-- シナリオID : mysekai_talk_004rainbow_042_006
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_48_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_cool_tilthead_01, 0)
+text("絵の具がいろいろあるわね。\n色もたくさんあるけど、\nボトルとチューブっていう違いもあったり……")
+wait_click()
+
+-- 
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_normal_nod_01, 0)
+text("きっと、使い分けをするためなんでしょうね。\nよかったら、どんな風に使っているのか教えてちょうだい？")
+wait_click()
+
+-- 

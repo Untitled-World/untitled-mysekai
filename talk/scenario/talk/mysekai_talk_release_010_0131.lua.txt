@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_010_0131
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0131_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_adult_tilthead_02r, 0)
+text("ランプの明かりって、\n真っ暗な中だとなんか怖くない？")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0131_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_sad)
+change_npc_eye(Characters.An, EyePresets.normal_sad,4.0)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_adult_tilthead_01, 0)
+change_animation(Characters.An, Motions.w_normal_nod_03, 4.0)
+text("なんていうかその……炎のところだけ見えて、\n人魂みたいに見えるっていうか")
+wait_click()
+
+

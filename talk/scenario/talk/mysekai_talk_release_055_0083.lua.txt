@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_055_0083
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_11_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal01)
+change_animation(Characters.WnsKAITO, Motions.m_smart_tilthead_02l, 0)
+text("司くん達の話を聞いていると、\nこういう布団を使う人は減ってるみたいだね")
+wait_click()
+
+
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_smart_nod_02, 0)
+text("でも、このタイプの布団にもいいところがあるし、\nたまにはこっちで寝てみたいな")
+wait_click()
+
+

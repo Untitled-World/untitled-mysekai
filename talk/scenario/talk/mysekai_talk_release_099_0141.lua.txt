@@ -1,0 +1,50 @@
+﻿-- シナリオID : mysekai_talk_release_099_0141
+
+
+
+
+look_at_body(Characters.NigMiku, Characters.Ena, 0.7)
+look_at_body(Characters.Ena, Characters.NigMiku, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_23_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_tilthead_02, 0)
+text("太鼓がたくさん……")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_099_0141_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_normal_nod_01, 0)
+text("ドラムって、結構大きいよね。\n知り合いが叩いてるの見たことあるけど、かっこよかったな")
+wait_click()
+
+
+
+label("ミク")
+
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_tilthead_03, 0)
+text("……絵名も、できる？")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_099_0141_04_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad,0.3)
+change_npc_eye(Characters.Ena, EyePresets.smile_sad,6.7)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_tilthead_02r, 0)
+text("え、私？\nどうだろ、あんまり触ったことないけど……\n案外、うまく叩けちゃったりしてね")
+wait_click()
+
+

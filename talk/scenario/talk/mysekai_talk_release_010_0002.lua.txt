@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_010_0002
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0002_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_tilthead_01, 0)
+text("ふーん。ぱっと見、ハデな色なのに\nちゃんと部屋に馴染んでる感じする……")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0002_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_adult_nod_01, 0)
+text("君のレイアウトがうまいってことかもね！")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0002_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal_sad)
+change_npc_mouth(Characters.An, LipSyncPresets.smile03)
+change_animation(Characters.An, Motions.w_silent_fun_01, 0)
+text("いいなあ、そのセンス！\n私の部屋の模様替え、手伝ってほしいくらいだよ")
+wait_click()
+
+
+

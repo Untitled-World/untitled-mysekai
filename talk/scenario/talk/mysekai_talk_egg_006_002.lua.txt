@@ -1,0 +1,55 @@
+-- シナリオID : mysekai_talk_egg_006_002
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.Haruka)
+look_at_to_npc(838,Characters.Haruka, 0.5)
+wait_time(0.5, false)
+
+label("くちぱっち")
+fixture_voice("partvoice_09_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_normal_sad)
+change_fixture_timeline(838, "tl_egg2_tilthead_03")
+text("は、遥ちゃん！　遥ちゃんはごはんを\nお腹いっぱい食べられないってホントだっち！？")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_egg_006_002_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03r, 0)
+change_animation(Characters.Haruka, Motions.w_adult_nod_02, 4.7)
+text("……食事制限のことかな？\nアイドルとして、スタイルを維持するために\n食べる物とか量の調整はしてるよ")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+change_fixture_character_eye(838, EyePresets.egg2_round_eyes)
+change_fixture_timeline(838, "tl_egg2_cheeks_01")
+show_fixture_emoticon(838,Emoticons.emo_odoroki_single_egg2,0)
+text("ええー！　何を食べるかも、\n食べられる量も決まってるだっち！？")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_egg_006_002_04_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_silent_joy_13, 0)
+text("うん。アイドルにとっては食事も仕事のうちだからね")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+fixture_voice("partvoice_07_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_happy)
+change_fixture_timeline(838, "tl_egg2_tilthead_01")
+show_fixture_emoticon(838,Emoticons.emo_sweat_egg2,0,2.7)
+text("す、すごいだっち……。\nぼくには絶対マネできないだっち")
+wait_click()
+
+-- 

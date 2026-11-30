@@ -1,0 +1,29 @@
+-- シナリオID : mysekai_talk_005garage_006_001
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_005garage_006_001_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_normal_nod_02, 0)
+text("かっこいい車だね。\nハンドルを握ったら、私でもサマになりそう")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_005garage_006_001_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_joy_01, 0)
+
+change_npc_eye(Characters.Haruka, EyePresets.smile, 3.4)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01, 3.4)
+change_animation(Characters.Haruka, Motions.w_silent_fun_02, 3.4)
+text("助手席は、あなたのために空けておくよ。\n……ふふ、なんてね")
+wait_click()
+
+-- 

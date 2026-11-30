@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_011musichall_028_002
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_silent_joy_13, 0)
+text("ハープの弦は、ドとファに色がついてるんだって")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_01, 0)
+emoticon(Characters.MmjMiku, Emoticons.emo_hatena, 0,1.5)
+text("演奏する時の目印ってことなのかな？")
+wait_click()
+
+-- 

@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_033_0159
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_11_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_cute_nod_01, 0)
+text("今、ミクちゃん達と、\nオリジナルグッズ作りたいねって話してるんだ")
+wait_click()
+
+
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+emoticon(Characters.MmjRin, Emoticons.emo_kirakira)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_02, 0)
+text("オリジナルペンライトとか、憧れるよね！\nTシャツとかバッグとかも作りたいけど——")
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_01_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_adult_tilthead_02l, 0)
+text("デザインはどんなのがいいんだろう？\n……キミはそういうの得意そうだから、アドバイスほしいな！")
+wait_click()
+
+

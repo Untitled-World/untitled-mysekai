@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_039_0039
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_41_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal01)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_01, 0)
+text("取っ手がないコップなんて、グラスで見慣れてるはずなのに、\n湯飲みを見た時、たまにだけど一瞬『あれ？』ってなるんだよな")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal01)
+change_animation(Characters.VbsLen, Motions.m_cool_tilthead_02r, 0)
+text("マグカップばっかり使ってるからかな？")
+wait_click()
+
+

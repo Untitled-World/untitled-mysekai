@@ -1,0 +1,24 @@
+-- シナリオID : mysekai_talk_002sport_031_002
+
+look_at_body(Characters.Player, Characters.NigMiku, 0.5)
+look_at_body(Characters.NigMiku, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_23_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_tilthead_06, 0)
+text("えっと……テニスは、\nラケットでボールを打つスポーツ、で合ってる？")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.smile01)
+change_animation(Characters.NigMiku, Motions.w_silent_nod_04, 0)
+text("……よかった。\n前に絵名や瑞希が教えてくれたこと、覚えてた")
+wait_click()
+
+-- 

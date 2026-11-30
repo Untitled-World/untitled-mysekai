@@ -1,0 +1,61 @@
+﻿-- シナリオID : mysekai_talk_release_099_0063
+
+
+
+
+look_at_body(Characters.Kohane, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Kohane, 0.5)
+wait_time(0.5, false)
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_099_0063_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_adult_tilthead_02r, 0)
+text("ん……？　この推理小説は、読んだことがあるな")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0063_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_tilthead_03r, 0)
+text("青柳くんも？　実は、私もこの前読んだんだ。\n推理小説って難しいのかなって思ってたけど、\nこれはすごく読みやすくて")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_099_0063_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_nod_01, 0)
+
+change_animation(Characters.Kohane, Motions.w_cute_idl_01, 1)
+text("ああ。このシリーズは、作者自身も\n推理小説の入門書という位置付けで書いているらしくてな。\n特に読みやすい物が多いんだ")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_099_0063_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_nod_02r, 0)
+text("同じシリーズの『ハナミズキの落涙』もおすすめだぞ。\nそれだけで話が完結しているから、話の前後も気にせず読める")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0063_05_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_nod_01, 0)
+text("そうなんだ！\n今度書店に行ったら、探してみるね")
+wait_click()
+
+

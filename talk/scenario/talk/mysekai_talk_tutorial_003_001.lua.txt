@@ -1,0 +1,50 @@
+﻿-- シナリオID : mysekai_talk_tutorial_003_001
+
+
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_tutorial_003_001_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_02l, 0)
+text("あの、わたしは望月穂波って言います。\nはじめまして")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_tutorial_003_001_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_nod_03l, 0)
+text("それにしても、ここは綺麗な星空ですね")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_tutorial_003_001_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_02r, 0)
+text("……え、敬語じゃなくても大丈夫？")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_tutorial_003_001_04_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal)
+change_npc_eye(Characters.Honami, EyePresets.hohoemi,0.3)
+change_npc_eye(Characters.Honami, EyePresets.smile,3.0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_joy_08, 0)
+change_animation(Characters.Honami, Motions.w_silent_joy_04, 2.8)
+text("えっと、それじゃあ……ありがとう。\nお言葉に甘えさせてもらうね")
+wait_click()
+
+

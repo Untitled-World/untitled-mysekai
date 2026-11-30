@@ -1,0 +1,58 @@
+﻿-- シナリオID : mysekai_talk_release_005_0169
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.6)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0169_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_eye(Characters.Minori, EyePresets.normal,2.6)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_joy_02, 0)
+emoticon(Characters.Minori,Emoticons.emo_happy)
+text("えへへ。またまた来ちゃった。\n最初にここに来た時はびっくりしたけど、\n今は自分の家にいるみたいな感じだよ")
+wait_click()
+hide_emoticon(Characters.Minori)
+
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0169_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad)
+change_npc_mouth(Characters.Minori, LipSyncPresets.hawawa)
+change_animation(Characters.Minori, Motions.w_cute_surprise_01, 0)
+text("はっ！　さすがにくつろぎすぎだよね……！")
+wait_click()
+
+
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0169_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.sparkling, 0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 0)
+text("え、わたしがくつろいでたほうが、嬉しいの？")
+wait_click()
+
+
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0169_04_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_joy_01, 0)
+text("そうなんだ！　じゃあ、今までどおり\nここではのんびりさせてもらっちゃおうかな")
+wait_click()
+
+

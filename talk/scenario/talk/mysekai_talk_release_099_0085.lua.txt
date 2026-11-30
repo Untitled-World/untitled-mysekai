@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_099_0085
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_099_0085_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+text("ここって自然がいっぱいでいいね！\nマイナスイオンに癒やされてるーって感じ！")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_099_0085_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+text("ああ。……そういや、たまに鳥の声が聞こえてくる気がするが、\n動物もいるのか？")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_099_0085_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+text("いいね、動物！　いるとしたら、馬とか鹿かな？\nけど、猫とか犬もいたらいいよね！")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_099_0085_04_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+text("そ、そうか……？\nオレは馬や鹿のほうが自然を感じるし、そっちでいいけどな")
+wait_click()
+
+

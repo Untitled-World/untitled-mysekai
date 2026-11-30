@@ -1,0 +1,88 @@
+﻿-- シナリオID : mysekai_talk_release_099_0037
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Minori, 0.6)
+look_at_body(Characters.Minori, Characters.MmjRin, 0.5)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_52_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.sparkling,0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_05, 0)
+emoticon(Characters.MmjRin,Emoticons.emo_kirakira)
+text("わあ、これがプリシ？")
+wait_click()
+
+
+
+label("リン")
+
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal, 0)
+change_npc_eye(Characters.MmjRin, EyePresets.normal, 0.3)
+
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_nod_01, 0)
+
+text("かわいい写真がいーっぱい撮れるんだよね！\nわたしも撮ってみたいけど……\nうまくできるか、ちょっと不安だな")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0037_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_joy_01, 0)
+text("それなら、まずはイメトレするのがいいよ！")
+wait_click()
+
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_41_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.normal01)
+change_animation(Characters.MmjRin, Motions.w_adult_tilthead_02l, 0)
+text("イメトレ？")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0037_05_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_05, 0)
+text("プリシって背景を決めたり、ポーズをとったり、\n撮った写真をデコレーションしたり……\nすーっごく忙しいんだ！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0037_06_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_angry)
+change_npc_eye(Characters.Minori, EyePresets.normal_angry,0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_forward_01, 0)
+text("だから、最高の１枚のためにも、\n撮る前のイメージトレーニングが大事なの！")
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_24_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal_angry)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_normal_joy_01, 0)
+
+change_npc_eye(Characters.Minori, EyePresets.smile, 2)
+change_animation(Characters.Minori, Motions.w_adult_joy_02, 2)
+text("そ、そうなんだ……！\nじゃあ、撮る前にちゃんとイメージしておかなきゃね！")
+wait_click()
+
+

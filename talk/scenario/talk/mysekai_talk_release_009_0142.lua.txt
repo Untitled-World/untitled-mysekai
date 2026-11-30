@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_009_0142
+
+
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0142_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_tilthead_03r, 0)
+text("ここって本当に広そうだね。\n移動もちょっと大変そうだけど……")
+wait_click()
+
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0142_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.normal01)
+change_animation(Characters.Kohane, Motions.w_silent_joy_05, 0)
+text("あ、やっぱり大変なんだ")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0142_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_nod_04, 0)
+text("でも、なんでもできたり便利だったりしないのが\nセカイだなあって感じがして、私はちょっと好きかも")
+wait_click()
+
+
+

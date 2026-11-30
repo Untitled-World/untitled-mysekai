@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_wlshuffle01_028_001
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_04l, 0)
+text("前に、全然知らないセカイに\n飛ばされちゃったっていう話をしたの、覚えてる？")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile02)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_02, 0)
+emoticon(Characters.MmjMiku,Emoticons.emo_joy)
+text("実は、そのセカイで会った別のわたしにまた会えたの！")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_52_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile02)
+change_animation(Characters.MmjMiku, Motions.w_cute_nod_01, 0)
+text("こんなびっくりなことあるんだね！\nふふ、また会ってお話したいな♪")
+wait_click()
+
+-- 

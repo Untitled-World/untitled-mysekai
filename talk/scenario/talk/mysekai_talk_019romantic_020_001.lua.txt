@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_019romantic_020_001
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_019romantic_020_001_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.sparkling, 0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02)
+change_animation(Characters.Mizuki, Motions.w_normal_joy_01, 0)
+emoticon(Characters.Mizuki, Emoticons.emo_kirakira, 0 , 3 ,false)
+text("ば、馬車がある！\nすごい！　オシャレ！　最高！")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_019romantic_020_001_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal02)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_02, 0)
+text("え、はしゃぎすぎ？")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_019romantic_020_001_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02)
+change_animation(Characters.Mizuki, Motions.w_cute_nod_01, 0)
+text("そりゃはしゃぐよ！　だって、アニメや漫画とかでしか\n見たことないものが目の前にあるんだよ！？\nねえ、ちょっと乗らせてもらってもいいかな？")
+wait_click()
+
+-- 

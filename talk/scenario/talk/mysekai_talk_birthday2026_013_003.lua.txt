@@ -1,0 +1,58 @@
+-- シナリオID : mysekai_talk_birthday2026_013_003
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_birthday2026_013_003_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+text("今日は、オレの誕生日を\nこんなにも盛大に祝ってくれてありがとう！")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_birthday2026_013_003_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_01, 0)
+
+change_npc_eye(Characters.Tsukasa, EyePresets.smile, 6.7)
+change_animation(Characters.Tsukasa, Motions.m_happy_joy_03, 6.4, 0.8)
+text("それから、日々の応援にも感謝しているぞ。\n応援してくれる者がいるからこそ、オレはスターとして輝けるんだ")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_birthday2026_013_003_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_02, 0)
+
+change_npc_eye(Characters.Tsukasa, EyePresets.smile, 3.3)
+text("これからも、天に輝く星として\nお前達を笑顔にし続けると約束しよう！")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_birthday2026_013_003_04_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_04, 0)
+
+change_npc_eye(Characters.Tsukasa, EyePresets.smile, 3.2)
+change_animation(Characters.Tsukasa, Motions.m_happy_shakehand_01, 2.9)
+text("では、次のショーでまた会おう！\nさらばだ！")
+wait_click()
+
+-- 
+
+hide_talk_window()
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.lip08)
+wait_time(3, false)
+

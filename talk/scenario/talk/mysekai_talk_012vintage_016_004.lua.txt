@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_012vintage_016_004
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_012vintage_016_004_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+text("君は本当に物を整理するのが上手いね。\n何か真似できないかと思って見ていたんだけれど……")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_012vintage_016_004_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_smart_tilthead_02l, 0)
+text("フフ。時には諦めも必要だよね")
+wait_click()
+
+-- 

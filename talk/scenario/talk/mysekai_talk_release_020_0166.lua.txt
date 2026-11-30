@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_020_0166
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0166_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_04l, 0)
+text("キミって、同じものをずっと食べ続けられる？")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0166_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,0.3)
+change_npc_eye(Characters.Mizuki, EyePresets.close_sad,1.0)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,1.5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cool_nod_01, 0)
+text("いや、奏がさ。前までカップ麺ばっかり食べてて。\nよく飽きないなぁって思ってたんだよね")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0166_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_tilthead_05, 0)
+text("めちゃくちゃ好きならともかく、\n便利っていうだけで食べてる感じだったから、\n余計に不思議だったな")
+wait_click()
+
+

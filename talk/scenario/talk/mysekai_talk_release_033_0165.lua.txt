@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_033_0165
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_41_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_03r, 0)
+text("最初に来た時は、どんな場所かわからなかったし、\n天気もいろいろ変わるからドキドキしてたけど……")
+wait_click()
+
+
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_joy_01, 0)
+text("最近は、景色を見ながらうとうとしちゃうくらい、\nこのセカイでくつろいじゃってるよ")
+wait_click()
+
+

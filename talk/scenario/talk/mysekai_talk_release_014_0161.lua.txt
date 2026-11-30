@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_014_0161
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0161_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_cute_nod_01, 0)
+text("昨日の放課後、寧々ちゃんとゲームセンターで遊んだの☆\n寧々ちゃんって、すっごくゲームうまいんだよ！")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0161_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_normal_joy_01, 0)
+text("銃で相手を倒していくってゲームだったんだけど、\nズババババーン！ってどんどん倒しちゃったんだ〜！")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0161_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_cool_joy_02, 0)
+text("あたしも、アイテムを拾って寧々ちゃんに渡したり\nふたりくらい敵を倒したり、がんばったよ！")
+wait_click()
+
+

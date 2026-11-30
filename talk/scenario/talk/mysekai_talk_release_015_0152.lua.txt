@@ -1,0 +1,45 @@
+﻿-- シナリオID : mysekai_talk_release_015_0152
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0152_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_02, 0)
+
+change_npc_eye(Characters.Nene, EyePresets.close_normal, 2.9)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad, 3.2)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01, 2.9)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_04, 2.9)
+text("今のクラス？\n……最初は、絶対馴染めないだろうなって思ったな。\nなんていうか、明るい人ばっかりって感じで")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0152_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_sad)
+change_npc_eye(Characters.Nene, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_joy_12, 0)
+text("でも、みんなのこと知っていくうちに、\n少しずつ仲良くなれた気がして……")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0152_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.hohoemi, 0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_nod_01, 0)
+text("なんだかんだ今では、そこまで居心地も悪くないなって思うよ")
+wait_click()
+
+
+

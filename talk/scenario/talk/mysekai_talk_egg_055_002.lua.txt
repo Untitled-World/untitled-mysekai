@@ -1,0 +1,63 @@
+-- シナリオID : mysekai_talk_egg_055_002
+
+-- look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_fixture(Characters.WnsKAITO)
+look_at_to_npc(838,Characters.WnsKAITO, 0.5)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_01_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_joy_01, 0)
+text("また会えて嬉しいよ、くちぱっち。\n他のみんなにも会えたみたいだね")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+fixture_voice("partvoice_12_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_smile)
+change_fixture_timeline(838, "tl_egg2_nod_02")
+text("そうなんだっち！　合唱で褒められた話をしたり、\nまた遊園地で一緒に遊ぼうって誘ってもらったりしただっち♪")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+change_fixture_character_eye(838, EyePresets.egg2_smile)
+change_fixture_timeline(838, "tl_egg2_tilthead_03")
+text("えへへ。ミクちゃんが教えてくれた内緒のアトラクション、\n早くやってみたいだっち！")
+wait_click()
+
+-- 
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_38_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal01)
+change_animation(Characters.WnsKAITO, Motions.m_cool_tilthead_02r, 0)
+text("内緒のアトラクション？\nなんのことだろう……")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+fixture_voice("partvoice_03_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_normal)
+change_fixture_timeline(838, "tl_egg2_tilthead_02")
+text("えっと……『メイコがぶんっ！ってやってピューン！って飛んで\n雲にズボッ！』ってミクちゃんは言ってただっちよ")
+wait_click()
+
+-- 
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_normal)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_smart_tilthead_02r, 0)
+emoticon(Characters.WnsKAITO,Emoticons.emo_sweat,0,2.7)
+text("あ……。……ごめん、くちぱっち。\nそれはアトラクションじゃないというか、\nちょっと危ないから、させてあげられないと思うな")
+wait_click()
+
+-- 

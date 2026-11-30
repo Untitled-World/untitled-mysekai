@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_012_0153
+
+
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0153_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_happy_tilthead_01, 0)
+text("運動は……どちらかというと、苦手かもしれないな。\n短距離走のようにただ走るだけなら問題ないが……")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0153_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_sad)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_smart_sad_01, 0)
+text("球技のように複雑な動きを求められると、\n途端にできなくなるんだ")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0153_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.sad)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_smart_nod_01, 0)
+text("学校の授業でサッカーをやった時も、\n展開が速すぎて考えも体も追いつかずに、立ち尽くしてしまったな")
+wait_click()
+
+

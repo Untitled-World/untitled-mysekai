@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_027_0109
+
+
+
+look_at_body(Characters.Player, Characters.LonMiku, 0.5)
+look_at_body(Characters.LonMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_40_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_cute_tilthead_03r, 0)
+text("この前、練習の時に弦が切れちゃったんだけど、\nすぐにメイコが替えの弦を出してくれたんだよね")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.LonMiku, EyePresets.normal,1.5)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_cool_nod_02, 0)
+text("『そろそろ切れる頃じゃないかと思ってた』って……")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_23_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal)
+change_npc_eye(Characters.LonMiku, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile03)
+change_animation(Characters.LonMiku, Motions.w_cool_tilthead_01, 0)
+text("メイコのそういうところ、すごいと思うけど……\n用意がよすぎて、占い師か何かかと思っちゃったよ")
+wait_click()
+
+

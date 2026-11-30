@@ -1,0 +1,61 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_109
+
+-- look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Mafuyu, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Rui, 0.5)
+wait_time(0.5,false)
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_109_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal, 0)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01,0)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02l, 0)
+text("つかぬことを聞いてしまうのですが、\n朝比奈さんは、このセカイをどう感じていますか？")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_shgate_099_109_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.hl_normal, 0)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.smile01,5.3)
+change_animation(Characters.Mafuyu, Motions.w_adult_tilthead_03r, 0)
+change_animation(Characters.Mafuyu, Motions.w_adult_tilthead_03l, 5.3)
+text("えっと、なんとなくの印象でよければ——\n正解や完成のない、変化のセカイ……かな？")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_109_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal, 0)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_normal_nod_02l, 0)
+text("なるほど。面白い考え方ですね")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_shgate_099_109_04_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.hl_close_normal, 0)
+change_npc_eye(Characters.Mafuyu, EyePresets.hl_normal_sad, 0.3)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.smile01,0)
+change_animation(Characters.Mafuyu, Motions.w_cool_tilthead_02, 0)
+text("……もしかして、みんなに聞いて回ってるんですか？")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_109_05_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile, 0)
+change_npc_eye(Characters.Rui, EyePresets.normal, 1.5)
+change_npc_eye(Characters.Rui, EyePresets.smile, 5.4)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_smart_nod_02, 0)
+change_animation(Characters.Rui, Motions.m_smart_tilthead_02l, 5.4)
+text("ええ。同じセカイを見て、他のみんなはどう感じるのか——\n純粋に興味があるんですよ")
+wait_click()

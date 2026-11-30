@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_009_0028
+
+
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0028_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal)
+change_npc_eye(Characters.Kohane, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_nod_01, 0)
+text("お風呂のあと、髪を乾かすのってすごく大事なんだね")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0028_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal_sad)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_tilthead_02r, 0)
+text("少し前に、練習で疲れちゃって\nお風呂には入れたけど、髪を乾かす元気がなくて\nちゃんと乾かさずに寝ちゃったことがあるんだけど……")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0028_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile_sad)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_tilthead_04, 0)
+text("朝起きたら髪がボサボサで寝ぐせまでついてて……。\n直すのすごく大変だったな")
+wait_click()
+
+
+

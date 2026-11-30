@@ -1,0 +1,93 @@
+﻿-- シナリオID : mysekai_talk_release_099_0005
+
+
+
+
+look_at_body(Characters.Saki, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Saki, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_099_0005_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_joy_02, 0)
+emoticon(Characters.Saki,Emoticons.emo_happy)
+text("うさぎのぬいぐるみ、かわいい〜♪\nアタシも小さい頃から大事にしてる子がいるんだよ！")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_099_0005_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02, 0)
+text("足の裏にアタシの名前が書いててね。\nお兄ちゃんが、その子と一緒によくショーをやってくれたんだ！")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_099_0005_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_02l, 0)
+text("そういえば、咲希の家にいたっけ。\nその子と一緒にショーっていうのも、司さんらしいっていうか……")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_099_0005_04_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_eye(Characters.Saki, EyePresets.normal,1.2)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 0)
+text("でしょでしょ！\nあ、そういえば、しほちゃんのとこの\nうさぎさんは元気？")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_099_0005_05_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.surprise,0.2)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,1.5)
+change_npc_eye(Characters.Shiho, EyePresets.normal,1.8)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,1.5)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_02r, 0)
+text("え？　……ああ、アプリのね")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_099_0005_06_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03)
+change_animation(Characters.Shiho, Motions.w_normal_nod_01, 0)
+text("みんな元気だよ。\nなつき度も、ほとんどの子が最大の15になったしね")
+wait_click()
+
+
+
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_099_0005_07_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.sparkling,0.2)
+change_npc_eye(Characters.Saki, EyePresets.smile,3.0)
+change_npc_mouth(Characters.Saki, LipSyncPresets.normal02)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,3.0)
+change_animation(Characters.Saki, Motions.w_cute_clap_01, 0)
+change_animation(Characters.Saki, Motions.w_cute_joy_01, 3.0)
+emoticon(Characters.Saki,Emoticons.emo_joy,3.0)
+text("おー、さすがしほちゃん！\nうさぎマスターですなあ♪")
+wait_click()
+
+

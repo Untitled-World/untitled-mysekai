@@ -1,0 +1,29 @@
+-- シナリオID : mysekai_talk_016resort_004_003
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_016resort_004_003_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_cool_joy_01, 0)
+text("こんなプールがあったら、夏も涼しく過ごせそうだね")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_016resort_004_003_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_eye(Characters.Shiho, EyePresets.close_sad,4.6)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad,6.4)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,4.6)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_01, 0)
+change_animation(Characters.Shiho, Motions.w_cool_shakehead_01, 4.3)
+text("でも、これだけ広いと掃除が面倒……。\nあ、ううん。なんでもない")
+wait_click()
+
+-- １行目ふと

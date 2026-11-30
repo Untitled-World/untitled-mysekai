@@ -1,0 +1,21 @@
+﻿-- シナリオID : mysekai_talk_release_016_0060
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0060_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.smile,4.5)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 0)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02r, 4.5)
+text("本棚はその人を映す鏡、とよくいうけれど……\nこの本棚からわかる君の人柄は、どういうものなのかな")
+wait_click()
+
+

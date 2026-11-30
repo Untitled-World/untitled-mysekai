@@ -1,0 +1,55 @@
+﻿-- シナリオID : mysekai_talk_release_002_0161
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0161_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_joy_01, 0)
+text("Leo/needのメンバーはね、みーんな仲良しなんだよ！")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0161_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 0)
+
+change_npc_eye(Characters.Saki, EyePresets.close_sad,3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01, 3)
+change_animation(Characters.Saki, Motions.w_cute_sad_01, 3)
+
+text("幼馴染みだから、っていうのもあるけど……\n実はいろいろあって、うまく話せない時もあったんだ")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0161_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_eye(Characters.Saki, EyePresets.smile,1.0)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_joy_02, 0)
+text("でも、今はまた４人でいられてるの！")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0161_04_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_fun_01, 0)
+emoticon(Characters.Saki, Emoticons.emo_joy)
+text("みんなといる時間が、アタシ大好きなんだ～♪")
+wait_click()
+
+
+

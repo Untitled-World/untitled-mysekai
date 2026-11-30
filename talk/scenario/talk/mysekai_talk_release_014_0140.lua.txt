@@ -1,0 +1,44 @@
+﻿-- シナリオID : mysekai_talk_release_014_0140
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0140_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_sad)
+change_npc_mouth(Characters.Emu, LipSyncPresets.normal02)
+change_animation(Characters.Emu, Motions.w_normal_tilthead_05, 0)
+text("う〜ん…………")
+wait_click()
+
+
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0140_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_adult_nod_02, 0)
+text("あ、あのね、もしあたしだけのセカイができたら\nどんな風にするのかな～って考えてたんだ！")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0140_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_normal_joy_02, 0)
+emoticon(Characters.Emu, Emoticons.emo_kirakira, 0)
+text("……やっぱり、みんなとやるショーみたいなセカイにしたいな☆\n来たら、絶対ニコニコになれちゃうの！")
+wait_click()
+
+
+
+
+
+

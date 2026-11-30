@@ -1,0 +1,42 @@
+-- シナリオID : mysekai_talk_birthday2025_006_003
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_birthday2025_006_003_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.smile)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_joy_02, 0)
+text("今日は私の誕生日をお祝いしてくれて、本当にありがとう")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_birthday2025_006_003_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_nod_02, 0)
+text("ふたりでゆっくり話がしてみたいって思ってたから、\nすごく嬉しかったよ")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_birthday2025_006_003_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_joy_01, 0)
+
+change_npc_eye(Characters.Haruka, EyePresets.smile, 4)
+change_animation(Characters.Haruka, Motions.w_silent_shakehand_01, 4)
+text("あなたにとっても、いい思い出になるといいな。\nそれじゃあ、またね！")
+wait_click()
+
+-- 
+
+hide_talk_window()
+wait_time(3, false)
+

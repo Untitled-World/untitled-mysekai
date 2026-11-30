@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_011
+
+-- look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Mafuyu, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Ichika, 0.5)
+wait_time(0.5,false)
+-- 表
+-- 
+label("一歌")
+voice("talk", "voice_mysekai_talk_shgate_099_011_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal, 0)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01,0)
+change_animation(Characters.Ichika, Motions.w_silent_joy_03, 0)
+text("あの、朝比奈先輩のところのミクって\n普段はどんな風に過ごしてるんですか？")
+wait_click()
+
+--
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_shgate_099_011_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.hl_close_normal, 0)
+change_npc_eye(Characters.Mafuyu, EyePresets.hl_normal_r, 0.3)
+change_npc_eye(Characters.Mafuyu, EyePresets.hl_close_normal, 5.3)
+change_npc_eye(Characters.Mafuyu, EyePresets.hl_normal, 5.6)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.smile01,1.5)
+change_animation(Characters.Mafuyu, Motions.w_cool_tilthead_01, 0)
+text("んー。リンやレンとセカイにある湖を散歩したり、\nあやとりで遊んだり……かな")
+wait_click()
+
+--
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_shgate_099_011_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.hl_normal, 0)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01,5.2)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03l, 0)
+change_animation(Characters.Ichika, Motions.w_adult_nod_02, 5.2)
+text("あのミク、物静かな感じだなって思ってたんですけど、\nやっぱりセカイでの過ごし方もそうなんですね")
+wait_click()

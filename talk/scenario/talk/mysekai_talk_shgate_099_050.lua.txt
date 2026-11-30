@@ -1,0 +1,66 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_050
+
+-- look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Tsukasa, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_050_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile, 0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,0)
+change_animation(Characters.Tsukasa, Motions.m_happy_joy_01, 0)
+text("おお、花里！　お前も遊びに来ていたのか！")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_050_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile, 0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01,0)
+change_animation(Characters.Minori, Motions.w_adult_nod_02, 0)
+text("そうなんですけど、ほんのちょっぴり仕事も兼ねてるんです！")
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 2)
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_050_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal, 0)
+change_npc_eye(Characters.Minori, EyePresets.smile, 5.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01,0)
+change_animation(Characters.Minori, Motions.w_adult_tilthead_03l, 0)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 5.3)
+text("この間収録があった番組が、そろそろオンエアされるので\n会った人に『見てねー！』って宣伝しようと思って！")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_050_04_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_l, 0.3)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal, 3.8)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 4.5)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,0)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_02r, 0)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 3.5)
+text("……そういえば咲希が\nMORE MORE JUMP！が出る番組を\n録画しておかなければと言っていたな")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_050_05_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal, 0)
+change_npc_eye(Characters.Minori, EyePresets.smile, 1.6)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02,0)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_05, 0)
+change_animation(Characters.Minori, Motions.w_cute_joy_01, 1.6)
+emoticon(Characters.Minori,Emoticons.emo_happy, 2)
+text("本当ですか？　えへへ、嬉しいなあ")
+wait_click()

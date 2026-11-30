@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_tutorial_008_003
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_tutorial_008_003_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_05, 0)
+emoticon(Characters.Shizuku,Emoticons.emo_kirakira)
+text("とっても素敵な場所ね！")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_tutorial_008_003_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.hohoemi)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_03, 0)
+text("私も、昔よく妹と公園で遊んでいたから、\nなんだか懐かしい気持ちになるわ")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_tutorial_008_003_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile02)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_01, 0)
+text("ふふ、しぃちゃんがいないのは残念だけど、\nみのりちゃん達と一緒に、ここで遊ばせてもらおうかしら")
+wait_click()
+
+

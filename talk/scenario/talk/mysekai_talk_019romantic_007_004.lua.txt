@@ -1,0 +1,15 @@
+-- シナリオID : mysekai_talk_019romantic_007_004
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_019romantic_007_004_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cute_joy_01, 0)
+text("すごいわねこれ。こんな豪華なアーチがある庭を\nお嬢様みたいな綺麗なドレスを着て、歩いてみたいわ")
+wait_click()
+
+-- 

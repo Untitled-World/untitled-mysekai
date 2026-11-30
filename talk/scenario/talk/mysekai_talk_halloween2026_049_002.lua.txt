@@ -1,0 +1,24 @@
+-- シナリオID : mysekai_talk_halloween2026_049_002
+
+look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_54_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_cute_tilthead_04r, 0)
+text("あら、可愛いコウモリ。\nハロウィンの飾りかしら？")
+wait_click()
+
+-- 
+
+label("MEIKO")
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_silent_joy_13, 0)
+text("季節の飾りっていいわよね。\nふふ、カフェにも何か置きたくなってきちゃったわ")
+wait_click()
+
+-- 

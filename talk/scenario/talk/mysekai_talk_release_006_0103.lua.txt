@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_006_0103
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0103_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.normal01)
+change_animation(Characters.Haruka, Motions.w_cool_tilthead_01, 0)
+text("地球儀かと思ったけど、違うみたいだね。\nこれ、なんだろう？")
+wait_click()
+
+
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0103_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01,2.0)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_02r, 0)
+text("天球儀？\nへえ、星を見る模型なんだ……")
+wait_click()
+
+

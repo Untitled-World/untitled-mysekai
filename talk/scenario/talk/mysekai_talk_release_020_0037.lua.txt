@@ -1,0 +1,17 @@
+﻿-- シナリオID : mysekai_talk_release_020_0037
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0037_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_05, 0)
+text("お、ジオラマ付きじゃん！\nいいね、もっといろいろ飾って街っぽくしたくない？")
+wait_click()
+
+

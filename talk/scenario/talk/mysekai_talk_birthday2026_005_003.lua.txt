@@ -1,0 +1,62 @@
+-- シナリオID : mysekai_talk_birthday2026_005_003
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_birthday2026_005_003_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+
+change_npc_eye(Characters.Minori, EyePresets.smile,7.5)
+change_animation(Characters.Minori, Motions.w_cute_fun_01, 7.2)
+text("今日は、お誕生日パーティーを開いてくれてありがとう！\nいろいろ話せたし写真も撮れたし、すっごく楽しかったなあ")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_birthday2026_005_003_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_normal_joy_02, 0)
+text("おかげで、また１年しっかり頑張るぞーっていう\n元気もたくさんもらえたよ！")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_birthday2026_005_003_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.normal_angry, 0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_05, 0)
+
+change_npc_eye(Characters.Minori, EyePresets.smile,6.3)
+change_animation(Characters.Minori, Motions.w_adult_joy_01, 6)
+text("これからもMORE MORE JUMP！の花里みのりを\nしっかり見守っててください！\n絶対絶対、期待に応えてみせるので！")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_birthday2026_005_003_04_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_joy_01, 0)
+
+change_npc_eye(Characters.Minori, EyePresets.normal, 1.1)
+
+change_npc_eye(Characters.Minori, EyePresets.smile, 4.4)
+change_animation(Characters.Minori, Motions.w_cute_shakehand_01, 4.1)
+text("えへへ。今日は本当にありがとね！\nそれじゃあ、バイバーイ！")
+wait_click()
+
+-- 
+
+hide_talk_window()
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.lip07)
+wait_time(3, false)
