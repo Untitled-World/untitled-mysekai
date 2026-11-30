@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_newyear2026_099_002
+
+-- look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.7)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_21_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_nod_02, 0)
+text("会えてよかったわ。\nみんなで新年の挨拶をしに来たの")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_newyear2026_099_002_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_nod_02, 0)
+text("ここに来るといい息抜きになるし、\n迷惑じゃなければ、これからの１年もよろしく")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_newyear2026_099_002_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_joy_02, 0)
+text("この１年が、あなたにとっていい年でありますように")
+wait_click()
+
+-- 

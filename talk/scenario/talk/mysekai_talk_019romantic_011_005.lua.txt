@@ -1,0 +1,30 @@
+-- シナリオID : mysekai_talk_019romantic_011_005
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_019romantic_011_005_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal_r, 0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02l, 0)
+text("なんかこの木、どっかで見たことあるような……")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_019romantic_011_005_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_cool_talk_01, 0)
+
+change_npc_eye(Characters.Akito, EyePresets.close_normal, 3.5)
+change_animation(Characters.Akito, Motions.m_happy_tilthead_01, 3.5)
+text("ほら、有名な画家の絵があるだろ。\nなんつったっけ？")
+wait_click()
+
+-- 

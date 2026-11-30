@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_099_0058
+
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_099_0058_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+text("ミク、いろいろ見てまわってたみたいだけど、\n何かおもしろいものはあった？")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_44_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile02)
+text("いっぱいあったよ♪\nでも、一番おもしろいのはやっぱりこのセカイそのものかな")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+text("想いがいろいろなものになって、\nどんどんセカイも賑やかになってて")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_099_0058_04_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.smile)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+text("そうだね。私も来るたびに、\nまた何か増えてるかもって楽しみにしてるよ")
+wait_click()
+
+

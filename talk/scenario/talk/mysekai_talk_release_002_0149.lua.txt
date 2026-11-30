@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_002_0149
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.6)
+look_at_body(Characters.Saki, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0149_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_03l, 0)
+text("ポリポリチップスって知ってる？")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0149_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 0)
+text("アタシの好きなお菓子でね、\n期間限定でいろんな味を出してたりするんだけど……")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0149_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02, 0)
+emoticon(Characters.Saki,Emoticons.emo_kirakira)
+text("どれもすっごくおいしいから、\n知らないなら絶対食べてほしいな～！")
+wait_click()
+
+
+

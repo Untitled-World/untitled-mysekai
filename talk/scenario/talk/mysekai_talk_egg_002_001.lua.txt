@@ -1,0 +1,61 @@
+-- シナリオID : mysekai_talk_egg_002_001
+
+-- look_at_body(Characters.Player, Characters.Saki, 0.5)
+
+look_at_fixture(Characters.Saki)
+look_at_to_npc(837,Characters.Saki, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_egg_002_001_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_eye(Characters.Saki, EyePresets.smile,5.2)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_03r, 0)
+change_animation(Characters.Saki, Motions.w_adult_nod_01, 5.1)
+text("……へえ！　まめっちってお兄ちゃんで、妹がいるんだ！\nじゃあ、うちとおんなじじゃん！")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_03_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_normal01)
+change_fixture_timeline(837, "tl_egg1_tilthead_01")
+text("ということは……。\n咲希さんにはお兄さんがいるんですか？")
+show_fixture_emoticon(837,Emoticons.emo_hatena,0,1.5)
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_egg_002_001_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02, 0)
+emoticon(Characters.Saki,Emoticons.emo_joy)
+text("ぴんぽんぴんぽーんっ！")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_egg_002_001_04_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 0)
+text("初めて話した時から、\nなんか頼りがいあるなって思ったんだよね！")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_04_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_smile)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_nod_01")
+text("兄だからかは、わからないですが……。\nそう言ってもらえて嬉しいです！")
+wait_click()
+
+-- 

@@ -1,0 +1,49 @@
+﻿-- シナリオID : mysekai_talk_release_001_0158
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0158_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_normal_nod_02, 0)
+text("小さい頃、４人でミクの曲を演奏したことがあるんだ")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0158_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.smile_sad)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03r, 0)
+text("あの時は楽器のこともバンドのことも何もわからなくて、\nひどい音だったと思う")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0158_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03l, 0)
+text("でも私、あの時の演奏、結構心に残ってて……")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0158_04_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03)
+change_animation(Characters.Ichika, Motions.w_silent_joy_05, 0)
+text("あの演奏があったから今の４人があるし、\nLeo/needでやる音楽が好きだなって思うよ")
+wait_click()
+
+
+

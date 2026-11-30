@@ -1,0 +1,20 @@
+﻿-- シナリオID : mysekai_talk_release_002_0139
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0139_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02, 0)
+text("ここ以外にも、いろんな想いのセカイがあるんだよね！\nいつかぜ～んぶ見れたりしないかなあ？")
+wait_click()
+
+
+

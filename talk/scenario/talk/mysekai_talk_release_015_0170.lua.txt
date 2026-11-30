@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_015_0170
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.6)
+look_at_body(Characters.Nene, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0170_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_cute_tilthead_04l, 0)
+text("この前、またえむが神高に忍び込んだんだけど、\nちょっとタイミング悪くて、\n先生と鉢合わせしそうになったんだよね")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0170_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_nod_02, 0)
+text("まあ結局、遠くで爆発音が鳴ったから先生はそっちに行って\nえむは見つからずに済んだんだけど……")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0170_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_sad)
+change_npc_eye(Characters.Nene, EyePresets.sad_l,0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_07, 0)
+text("あの爆発音、絶対類と司がなにかしたんだろうな……")
+wait_click()
+
+
+

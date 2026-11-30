@@ -1,0 +1,50 @@
+﻿-- シナリオID : mysekai_talk_release_010_0151
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0151_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.normal02)
+change_animation(Characters.An, Motions.w_cool_tilthead_01, 0)
+text("最近、学校で変な噂がはやってるって聞いたんだよね。\n夜、誰もいないはずなのに放送で歌が流れてくるとか、\n東階段を下りてると、すぐ後ろに気配を感じるとか……")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0151_02_010", Characters.An)
+change_npc_eye(Characters.An,EyePresets.close_sad)
+change_npc_eye(Characters.An,EyePresets.normal_sad_r,0.3)
+change_npc_eye(Characters.An,EyePresets.close_sad,1.2)
+change_npc_eye(Characters.An,EyePresets.normal_sad_l,1.5)
+change_npc_eye(Characters.An,EyePresets.close_sad,2.4)
+change_npc_eye(Characters.An,EyePresets.normal_sad_r,2.7)
+change_npc_eye(Characters.An,EyePresets.close_sad,3.6)
+change_npc_eye(Characters.An,EyePresets.normal_sad,3.9)
+change_npc_eye(Characters.An,EyePresets.smile_sad,4.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_lookaway_01, 0)
+change_animation(Characters.An, Motions.w_normal_tilthead_05, 3.9)
+text("……え？　私の後ろに人影？\nあはは。冗談、だよね……？")
+
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0151_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile_sad)
+change_npc_mouth(Characters.An, LipSyncPresets.hawawa)
+change_animation(Characters.An, Motions.w_normal_joy_01, 0)
+text("……ちょ、ちょっと！　なんで黙るの！？\n何か言ってよー！")
+emoticon(Characters.An, Emoticons.emo_gakuburu , 0,6.0 )
+wait_click()
+
+
+

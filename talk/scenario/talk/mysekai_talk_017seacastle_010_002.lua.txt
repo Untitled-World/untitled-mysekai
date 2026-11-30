@@ -1,0 +1,28 @@
+-- シナリオID : mysekai_talk_017seacastle_010_002
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_017seacastle_010_002_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_eye(Characters.An, EyePresets.normal,1.8)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_nod_02, 0)
+text("かわいいベッドじゃん！\nこういうのが好きなの？")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_017seacastle_010_002_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.normal_sad,0.3)
+change_npc_eye(Characters.An, EyePresets.smile_sad,3.6)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_tilthead_02, 0)
+text("うーん。貝殻っぽくていいデザインだけど、\n私の部屋に置くにはかわいすぎるかな")
+wait_click()
+
+-- 苦笑い

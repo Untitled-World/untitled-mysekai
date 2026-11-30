@@ -1,0 +1,47 @@
+﻿-- シナリオID : mysekai_talk_release_005_0051
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0051_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_joy_01, 0)
+text("積み木、よく遊んだなあ。\nお城を作ったり、おうちを作ったり！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0051_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_adult_nod_01, 0)
+text("積み木もカラフルなやつだったから、\n壁は黄色と白にして、屋根を赤と青にしようとか、\nわたしはたくさん色を使うのが好きだったんだ")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0051_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal04)
+change_animation(Characters.Minori, Motions.w_adult_tilthead_02r, 0)
+text("でも、弟のほうは壁は白、ドアの部分は黄色、\n屋根は青って感じで、きちんとわけてるみたいだったな")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0051_04_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+text("やっぱりああいうのって、性格が出るんだろうね")
+wait_click()
+
+

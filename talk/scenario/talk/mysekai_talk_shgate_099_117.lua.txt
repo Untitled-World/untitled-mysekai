@@ -1,0 +1,47 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_117
+
+-- look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5,false)
+-- ユーザーに
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_117_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal, 0)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,0)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04r, 0)
+text("最近、ますます賑わってきたんじゃない？")
+wait_click()
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shgate_099_117_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal, 0)
+change_npc_eye(Characters.Mizuki, EyePresets.smile, 2.5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01,0)
+change_animation(Characters.Mizuki, Motions.w_happy_nod_01, 0)
+change_animation(Characters.Mizuki, Motions.w_cute_nod_01, 2.5)
+text("ね！　木のあるセカイもそうだけど、\nここでもみんなで集まってパーティーとか縁日とかできそうだね！")
+wait_click()
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_117_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,0)
+change_animation(Characters.Ena, Motions.w_cool_nod_01, 0)
+change_animation(Characters.Ena, Motions.w_cool_tilthead_02, 2)
+text("楽しそうだけど……\nさすがに、みんなで騒いだら迷惑でしょ")
+wait_click()
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shgate_099_117_04_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile_sad, 0)
+change_npc_eye(Characters.Mizuki, EyePresets.normal, 2.2)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01,0)
+change_animation(Characters.Mizuki, Motions.w_normal_nod_01, 0)
+text("まあ、そうだよね～。\nじゃあ今まで通り、ゆっくりお邪魔させてもらおうかな！")
+wait_click()

@@ -1,0 +1,57 @@
+-- シナリオID : mysekai_talk_birthday2025_008_003
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_birthday2025_008_003_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_13, 0)
+text("とっても素敵なお誕生日会だったわ。\n本当に、いろいろ準備してくれてありがとう")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_birthday2025_008_003_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal)
+change_npc_eye(Characters.Shizuku, EyePresets.hohoemi, 0.3)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_02, 0)
+text("今日は楽しい気持ちと嬉しい気持ちを\nたくさん、あなたからもらえたわ")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_birthday2025_008_003_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal)
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_03l, 0)
+text("次は、私があなたにお返しをする番ね")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_birthday2025_008_003_04_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_05, 0)
+
+change_animation(Characters.Shizuku, Motions.w_adult_joy_02, 4.5)
+
+change_npc_eye(Characters.Shizuku, EyePresets.smile,8.1)
+text("あなたに『明日がんばる希望』を届けられるように\nこれからも自分を磨き続けるから、期待していてちょうだい")
+wait_click()
+
+-- 
+
+hide_talk_window()
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile02)
+change_animation(Characters.Shizuku, Motions.w_adult_shakehand_01)
+wait_time(3, false)

@@ -1,0 +1,32 @@
+﻿-- シナリオID : mysekai_talk_release_014_0020
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.6)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0020_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.normal02)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_01, 0)
+text("レンジって不思議だよね！\nひえひえのものが、火を使わずにアツアツになるんだもん！")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0020_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry,5)
+change_npc_eye(Characters.Emu, EyePresets.smile,10.5)
+change_npc_mouth(Characters.Emu, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02,5)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.Emu, Motions.w_normal_joy_02, 5)
+text("なんでかな〜って類くんに聞いたら、電磁波とか熱風を\nビビビビビーって当てて、食べ物をあっためるんだって！\n……よくわかんないけど、すごいよね！")
+wait_click()
+
+
+

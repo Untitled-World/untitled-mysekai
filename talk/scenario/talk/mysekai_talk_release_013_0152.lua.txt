@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_013_0152
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0152_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+text("いつ何時でも、かっこいいポーズを決められることがオレの特技！\n特にこのような新鮮味あふれる場所では、\nいつも以上に素晴らしいポーズをひらめきそうだ……")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0152_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile_angry)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_normal_joy_01, 0)
+text("よし！　このセカイでさらに100種類、\nかっこいいポーズを考えてみるとするか！")
+wait_click()
+
+

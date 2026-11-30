@@ -1,0 +1,22 @@
+﻿-- シナリオID : mysekai_talk_release_016_0051
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0051_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.close_normal,5.2)
+change_npc_eye(Characters.Rui, EyePresets.uniq1_rui,5.7)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile02,5.2)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_01, 0)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 5.2)
+text("ゆらゆら揺れるのもいいけれど……\n前に進むようになったら、もっと面白いと思わないかい？")
+wait_click()
+
+
+

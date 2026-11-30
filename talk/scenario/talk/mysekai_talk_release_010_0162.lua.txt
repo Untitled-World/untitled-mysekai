@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_010_0162
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0162_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_nod_01, 0)
+text("こはねって、ぱっと見は大人しそうだけど、\n歌い出すとすっごくかっこいいんだよね！")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0162_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_joy_01, 0)
+text("——って、知り合いに紹介してたら、\n隣でこはねがほっぺ赤くして照れててさ！")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0162_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile_sad)
+change_npc_eye(Characters.An, EyePresets.normal_r,4.0)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_npc_mouth(Characters.An, LipSyncPresets.normal01,4.0)
+change_animation(Characters.An, Motions.w_cute_tilthead_01, 0)
+change_animation(Characters.An, Motions.w_cool_fun_01,4.0)
+emoticon(Characters.An, Emoticons.emo_heart_loop , 0 ,3)
+text("思わず『可愛い！』って抱きつきたくなっちゃったよ。\n……というか、なんで我慢したんだろ。\n抱きしめちゃっても良かったんじゃない？")
+wait_click()
+
+

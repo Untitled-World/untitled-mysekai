@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_005_0042
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0042_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+text("招き猫って、お客さんをたくさん呼んでくれるんだよね！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0042_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_adult_joy_02, 0)
+text("モアモアハウスに飾ったら、わたし達に興味を持ってくれる人が\nもっともっと増えたりするかな？")
+wait_click()
+
+

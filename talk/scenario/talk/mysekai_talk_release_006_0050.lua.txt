@@ -1,0 +1,17 @@
+﻿-- シナリオID : mysekai_talk_release_006_0050
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0050_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_cool_nod_01, 0)
+text("ソファにもいろんな形があるんだね。\nこれは、背もたれのフォルムがすごく可愛いな")
+wait_click()
+
+

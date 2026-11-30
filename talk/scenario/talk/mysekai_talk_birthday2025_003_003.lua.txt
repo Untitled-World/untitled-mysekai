@@ -1,0 +1,47 @@
+-- シナリオID : mysekai_talk_birthday2025_003_002
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_birthday2025_003_003_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal)
+change_npc_eye(Characters.Honami, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01)
+change_animation(Characters.Honami, Motions.w_adult_nod_01, 0)
+
+change_npc_eye(Characters.Honami, EyePresets.close_normal, 3.9)
+change_npc_eye(Characters.Honami, EyePresets.normal_sad, 4.2)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01, 4.2)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_01, 3.9)
+text("……あ、もうこんな時間なんだね。\n本当に、楽しい時間ってあっという間に過ぎちゃうな")
+wait_click()
+
+--
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_birthday2025_003_003_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_joy_01, 0)
+text("今日は、わたしの誕生日をお祝いしてくれて\n本当にありがとう")
+wait_click()
+
+--
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_birthday2025_003_003_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_nod_05, 0)
+
+change_npc_eye(Characters.Honami, EyePresets.smile, 4)
+change_animation(Characters.Honami, Motions.w_adult_shakehand_01, 4)
+text("これからも、仲良くしてもらえたら嬉しいな。\nそれじゃあ、またね")
+wait_click()
+
+--
+
+hide_talk_window()
+wait_time(3, false)

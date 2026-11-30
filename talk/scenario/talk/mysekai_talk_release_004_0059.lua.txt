@@ -1,0 +1,20 @@
+﻿-- シナリオID : mysekai_talk_release_004_0059
+
+
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0059_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_sad)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03)
+emoticon(Characters.Shiho,Emoticons.emo_bless)
+change_animation(Characters.Shiho, Motions.w_cool_sad_01, 0)
+text("こういうの、動画とか見ながらやったら\n楽にできるかなって思ったけど……全然、そんなことなかったよ")
+wait_click()
+
+

@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_055_0048
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_03_026", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_normal)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_smart_tilthead_02l, 0)
+text("これはペガサス……じゃなくて、普通の馬だよね")
+wait_click()
+
+
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile_sad)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_cool_tilthead_02l, 0)
+text("ふふ。司くんの影響かな、\n馬を見ると、ついペガサスかどうかをまず確認してしまうんだ")
+wait_click()
+
+

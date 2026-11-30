@@ -1,0 +1,84 @@
+﻿-- シナリオID : mysekai_talk_release_099_0038
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Haruka, 0.6)
+look_at_body(Characters.Haruka, Characters.MmjRin, 0.5)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_51_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_adult_joy_02, 0)
+text("これがあれば、どこでも気軽にお掃除できていいね！")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_099_0038_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_silent_joy_04, 0)
+text("そうだね。たしかに便利だけど……\n小さいものを吸い込まないように、気をつけたほうがいいかも")
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_41_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.normal01)
+change_animation(Characters.MmjRin, Motions.w_adult_tilthead_02l, 0)
+text("小さいもの？")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_099_0038_04_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal)
+change_npc_eye(Characters.Haruka, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_silent_nod_01, 0)
+
+change_animation(Characters.MmjRin, Motions.w_cute_idl_01, 0.8)
+text("……実は昔、自分の部屋を掃除してた時に、\n落ちてたペンギンの消しゴムをうっかり吸い込みそうに\nなっちゃったんだ")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_099_0038_05_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal_sad)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_silent_tilthead_04, 0)
+text("その子は、ちょっとぽっちゃりしたペンギンだったから\n吸い込まれずにすんだんだけどね")
+wait_click()
+
+
+
+label("リン")
+
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_adult_joy_01, 0)
+text("そうなんだ……ペンギンさんが無事でよかったね！")
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_47_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_nod_01, 0)
+
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_animation(Characters.Haruka, Motions.w_normal_nod_01, 3)
+text("わたしも、掃除する時は大事なものを吸っちゃわないように\n気をつけようっと！")
+wait_click()
+
+

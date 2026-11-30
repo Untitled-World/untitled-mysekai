@@ -1,0 +1,18 @@
+﻿-- シナリオID : mysekai_talk_release_042_0105
+
+
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_48_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.close_normal)
+change_npc_eye(Characters.LonLuka, EyePresets.surprise,0.3)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.normal01)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_02r, 0)
+text("これ、天球儀っていうのね。\nこんなに便利なものがあったなんて……")
+wait_click()
+
+

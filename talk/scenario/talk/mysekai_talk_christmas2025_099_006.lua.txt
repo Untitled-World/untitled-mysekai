@@ -1,0 +1,98 @@
+-- シナリオID : mysekai_talk_christmas2025_099_006
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+--look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+--look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+--look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_41_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal)
+change_npc_eye(Characters.VbsLen, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_02r,0)
+text("いいなあ。オレ達のセカイでも、\nこれくらいでっかいツリーを作れたらいいのに")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_23_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.close_normal)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_cool_tilthead_02, 0)
+text("でも木なんて、広場のあの木くらいしかないけど……\nツリーにするのはちょっとね")
+
+
+
+wait_click()
+
+-- 
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_14_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_tilthead_01, 0)
+text("これくらい大きなツリーが欲しいなら、\n壁にツリーの絵を描いたり……。\n建物をツリーっぽく飾り付けるとかかしら？")
+
+
+change_npc_eye(Characters.VbsLen, EyePresets.close_sad, 1.0)
+change_npc_eye(Characters.VbsLen, EyePresets.normal, 1.3)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01, 1.0)
+change_animation(Characters.VbsLen, Motions.m_cool_idl_01, 1.0)
+
+
+wait_click()
+
+-- 
+
+label("ミク")
+--voice("talk", "voice_mysekai_talk_christmas2025_099_006_04_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.close_sad)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal,0.3)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.normal01)
+change_animation(Characters.VbsMiku, Motions.w_cute_tilthead_04l, 0)
+emoticon(Characters.VbsMiku,Emoticons.emo_hatena,0,1.7)
+text("建物をツリーっぽくって……。\nそれ、かなり大変なんじゃない？")
+
+
+change_npc_eye(Characters.VbsMEIKO, EyePresets.close_normal,0.6)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal,0.9)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.normal01, 0.6)
+change_animation(Characters.VbsMEIKO, Motions.w_cool_idl_01, 0.6)
+
+
+
+wait_click()
+
+-- 
+
+label("レン")
+--voice("talk", "partvoice_mysekai_56_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_happy_joy_03, 0)
+text("めちゃくちゃおもしろそうだし、全然いいよ！\n今すぐセカイに戻って、みんなに相談しよう！")
+emoticon(Characters.VbsLen,Emoticons.emo_kirakira)
+wait_click()
+
+-- 
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_21_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_nod_04r, 0)
+text("ふふ、わかったわ。\nだけど無理はしないでね？")
+
+change_npc_eye(Characters.VbsMiku, EyePresets.normal,0.6)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01, 0.6)
+change_animation(Characters.VbsMiku, Motions.w_cool_idl_01, 0.6)
+
+
+wait_click()
+
+-- 

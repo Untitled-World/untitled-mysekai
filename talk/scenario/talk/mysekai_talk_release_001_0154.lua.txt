@@ -1,0 +1,44 @@
+﻿-- シナリオID : mysekai_talk_release_001_0154
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.6)
+look_at_body(Characters.Ichika, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0154_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_silent_joy_05, 0)
+text("実は私、ファッションにうとくて、\n私服がいつもだいたい同じになったり、\n地味になっちゃったりするんだ")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0154_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal_sad)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_cool_tilthead_02, 0)
+text("前に、おしゃれな知り合いに\n服を選んでもらったことがあるんだけど……")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0154_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_sad)
+change_npc_eye(Characters.Ichika, EyePresets.normal,0.3)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Ichika, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal02)
+change_animation(Characters.Ichika, Motions.w_cool_nod_01, 0)
+text("センスがある人って、\n服に対する考えかたから全然違うんだって……衝撃だったよ")
+wait_click()
+
+
+

@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_release_055_0175
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_11_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_normal_nod_03r, 0)
+text("流れ星が消える前に３回願い事をすると、\nその願いが叶うっていう話は知っているかな？")
+wait_click()
+
+
+
+label("KAITO")
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_normal_nod_01, 0)
+text("僕はその話、あながち嘘じゃないと思うんだ")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_47_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_normal)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal,1.3)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_adult_nod_02r, 0)
+text("何かを強く願うということは、\nそのために努力するという意思を、より強くしてくれるからね")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_21_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile02)
+change_animation(Characters.WnsKAITO, Motions.m_smart_tilthead_02r, 0)
+text("もし君に、何か叶えたい願いがあるなら、強く願っててごらん？\nその想いは、きっと君の力になってくれるよ")
+wait_click()
+
+

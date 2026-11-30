@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_013_0012
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0012_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_03, 0)
+text("本が好きなのか？\nオレも、演技に必要な知識を得るために、\nいろいろな本を読もうと心がけているぞ！")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0012_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_joy_01, 0)
+text("おすすめの本があれば、互いに教え合うのもいいかもしれんな！")
+wait_click()
+
+

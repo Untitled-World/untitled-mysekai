@@ -1,0 +1,41 @@
+-- シナリオID : mysekai_talk_halloween2026_005_001
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_halloween2026_005_001_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.surprise)
+change_animation(Characters.Minori, Motions.w_cute_surprise_01, 0)
+emoticon(Characters.Minori, Emoticons.emo_odoroki, 0 , 3 ,false)
+text("ええっ！？　どうしてセカイに棺桶が！？")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_halloween2026_005_001_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 0)
+
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01, 2.9)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 3.5)
+text("……って、これってベッドなの？\nあ、本当だ。枕がある！")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_halloween2026_005_001_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_01, 0)
+text("意外と寝心地いいのかな……？")
+wait_click()
+
+-- 

@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_016_0081
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0081_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_smart_tilthead_02r, 0)
+text("多肉植物は、見た目が特徴的なものが多いんだ。\nぷっくりしていたり、色が鮮やかだったり……\n見ているだけでも面白いよ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0081_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+
+change_animation(Characters.Rui, Motions.m_adult_talk_01, 0)
+change_animation(Characters.Rui, Motions.m_smart_joy_01, 4.5)
+text("身近なものだと、アロエやサボテンなんかがそうだね。\n比較的育てやすい植物だし、\n僕も、君と同じものを育ててみようかな")
+wait_click()
+
+

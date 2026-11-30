@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_012_0033
+
+
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0033_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_01, 0)
+text("シーソーか……")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0033_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.normal,3.7)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_normal_angry_01, 0)
+text("しっかりと息を合わせなければいけないことを考えると、\n子供ながらに高度なことをしていたんだな……")
+wait_click()
+
+

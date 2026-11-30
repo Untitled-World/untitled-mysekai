@@ -1,0 +1,20 @@
+﻿-- シナリオID : mysekai_talk_release_033_0173
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_35_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal_angry)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.normal02)
+emoticon(Characters.MmjRin,Emoticons.emo_sweat,0,2.7)
+change_animation(Characters.MmjRin, Motions.w_cute_joy_01, 0)
+text("ちょ、ちょっと待ってね！\n今、星にお願いごとしてる途中だから……！")
+wait_click()
+
+

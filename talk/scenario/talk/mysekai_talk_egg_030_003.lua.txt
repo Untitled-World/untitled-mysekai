@@ -1,0 +1,56 @@
+-- シナリオID : mysekai_talk_egg_030_003
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.WnsMiku)
+look_at_to_npc(839,Characters.WnsMiku, 0.5)
+wait_time(0.5, false)
+
+label("みみっち")
+fixture_voice("partvoice_04_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_smile)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal03)
+change_fixture_timeline(839, "tl_egg3_nod_02")
+text("こんにちは！　みみっちだぴょん！")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_02_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_happy_fun_01, 0)
+text("こんにちは、ミクだよー！\nみみっち、かわいいお耳があるね！　ミクと一緒～♪")
+wait_click()
+
+-- 
+
+label("みみっち")
+change_fixture_character_eye(839, EyePresets.egg3_smile)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_talk_01")
+change_fixture_timeline(839, "tl_egg3_idle_02",5.0)
+text("ふふ。実はしっぽがあるのも一緒だぴょん！")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.WnsMiku, EyePresets.sparkling)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_happy_joy_01, 0)
+text("そうなんだ！\nわあーいっ☆　おそろいがいっぱいだね！")
+wait_click()
+
+-- 
+
+label("みみっち")
+fixture_voice("partvoice_11_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_angry)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal02)
+change_fixture_timeline(839, "tl_egg3_joy_01")
+show_fixture_emoticon(839,Emoticons.emo_joy)
+text("もしかしたら、他にも同じところがあるかもだぴょん！\n一緒に探すぴょん♪")
+wait_click()
+
+-- 

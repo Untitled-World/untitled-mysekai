@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_002_0022
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.6)
+look_at_body(Characters.Saki, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0022_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_joy_01, 0)
+text("シーソー懐かしいな～")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0022_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_fun_01, 0)
+text("小さい頃、お兄ちゃんが張り切ってこいでくれて、\nすっごく楽しかったんだ！")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0022_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal_sad)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile03)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_04l, 0)
+text("……そのあと、ふたりとも立ちあがれないくらい\nお尻が痛くなっちゃって、大変だったんだけどね……")
+wait_click()
+
+
+

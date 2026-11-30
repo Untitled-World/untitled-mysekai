@@ -1,0 +1,55 @@
+-- シナリオID : mysekai_talk_egg_011_002
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.Akito)
+look_at_to_npc(838,Characters.Akito, 0.5)
+wait_time(0.5, false)
+
+label("くちぱっち")
+fixture_voice("partvoice_03_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_close_normal)
+change_fixture_timeline(838, "tl_egg2_angry_01")
+text("……くんくん。なんだかあま～い匂いがするだっち！\nこれは……パンケーキの匂いだっち！")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_egg_011_002_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01,3.7)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_01, 0)
+change_animation(Characters.Akito, Motions.m_cool_nod_01, 3.2)
+text("ここに来る前にメイコさんのカフェで食べたが……。\nよくわかったな")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+change_fixture_character_eye(838, EyePresets.egg2_normal_angry)
+change_fixture_character_eye(838, EyePresets.egg2_smile_angry,0.7)
+change_fixture_timeline(838, "tl_egg2_cheeks_01")
+text("実は遊びに来る前に、\nぼくもめめっち達とパンケーキを食べただっち！\nだから、ピンときただっち")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_egg_011_002_04_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_adult_joy_03, 0)
+text("だとしても当てるのはすげえと思うけどな")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+fixture_voice("partvoice_04_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_smile)
+change_fixture_timeline(838, "tl_egg2_tilthead_03")
+text("えへへ。食べ物のことなら任せてほしいだっち！")
+wait_click()
+
+-- 

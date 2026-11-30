@@ -1,0 +1,32 @@
+﻿-- シナリオID : mysekai_talk_release_010_0096
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0096_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.sparkling, 0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_cool_joy_02, 0)
+text("すごい……！　立派な屏風！")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0096_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_angry)
+change_npc_eye(Characters.An, EyePresets.angry, 1.8)
+change_npc_eye(Characters.An, EyePresets.close_angry, 2.8)
+change_npc_eye(Characters.An, EyePresets.angry, 3.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile03)
+change_animation(Characters.An, Motions.w_cool_fun_01, 0)
+change_animation(Characters.An, Motions.w_cool_nod_01, 1.8)
+text("こほん……。『苦しゅうない。近う寄れ』\n——な～んて、時代劇っぽいこともできるんじゃない？")
+wait_click()
+
+

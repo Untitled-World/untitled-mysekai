@@ -1,0 +1,53 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_111
+
+-- look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Rui, 0.5)
+wait_time(0.5,false)
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_111_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal, 0)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02l, 0)
+change_animation(Characters.Rui, Motions.m_cool_nod_01, 4.5)
+text("学校に、大きな木のあるセカイに、ここに、\n会う場所がどんどん増えていくね")
+wait_click()
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shgate_099_111_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01,0)
+change_animation(Characters.Mizuki, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Mizuki, Motions.w_adult_tilthead_03l, 4)
+text("まあね。けど、遭遇率どこも低くない？\n特に学校")
+wait_click()
+-- 苦笑
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_111_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Rui, EyePresets.normal_sad, 0.3)
+change_npc_eye(Characters.Rui, EyePresets.close_normal, 5.3)
+change_npc_eye(Characters.Rui, EyePresets.normal, 6)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02l, 0)
+change_animation(Characters.Rui, Motions.m_normal_nod_02l, 4.7)
+text("学校が一番確率低いというのは、どうかと思うけれど……。\n……ふむ、遭遇率を出してみるというのは面白そうだ")
+change_npc_eye(Characters.Mizuki, EyePresets.close_sad, 1.5)
+change_npc_eye(Characters.Mizuki, EyePresets.normal, 1.8)
+wait_click()
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shgate_099_111_04_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal, 0)
+change_npc_eye(Characters.Mizuki, EyePresets.smile, 5.4)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01,0)
+change_animation(Characters.Mizuki, Motions.w_cute_nod_01, 0)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_02, 5.4)
+text("たしかに！　みんな、あの木のセカイとかこことか\nどれくらい来てるんだろうね？\nレアな人が誰なのかも気になるなあ")
+wait_click()

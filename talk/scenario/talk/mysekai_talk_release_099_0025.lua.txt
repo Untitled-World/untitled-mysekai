@@ -1,0 +1,43 @@
+﻿-- シナリオID : mysekai_talk_release_099_0025
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_11_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+
+text("そういえば、このセカイには植物はたくさんあるけれど\n動物はいないのかしら？")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_099_0025_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+
+text("んー、たまに鳥の声が聞こえてくるので\nいるんじゃないですかね？\n木もたくさんあるし、リスとかいたらいいな")
+wait_click()
+
+
+
+label("ルカ")
+
+change_npc_eye(Characters.LonLuka, EyePresets.smile)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile03)
+
+text("ふふ。可愛いものね。リス")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_099_0025_04_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.surprise)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Shiho, EyePresets.normal_r,1.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal03)
+
+text("あ……。な、なんでもないです……")
+wait_click()
+
+

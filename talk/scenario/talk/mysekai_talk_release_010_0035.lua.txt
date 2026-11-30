@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_010_0035
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0035_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_nod_02, 0)
+text("ちゃぶ台か、なんか懐かしい感じがするなあ")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0035_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_adult_nod_02, 0)
+text("そういえば、丸い形なのはなるべくたくさんの人が\n座れるようにするためらしいね")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0035_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.normal01)
+change_animation(Characters.An, Motions.w_cool_tilthead_02, 0)
+emoticon(Characters.An, Emoticons.emo_hatena , 0 ,1.5)
+text("天板の大きさにもよるんだろうけど、\n大きいやつは10人とか20人とか一緒に座れたりするのかな")
+wait_click()
+
+

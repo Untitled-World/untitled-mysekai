@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_halloween2025_033_002
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_36_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.normal03)
+change_animation(Characters.MmjRin, Motions.w_cute_surprise_01, 0)
+emoticon(Characters.MmjRin, Emoticons.emo_odoroki, 0 , 3 ,false)
+text("わっ！　今、そのおばけ動かなかった？")
+wait_click()
+
+-- 
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.normal,0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.normal01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_02, 0)
+text("……え、布が揺れただけ？")
+wait_click()
+
+-- 
+
+label("リン")
+voice("talk", "partvoice_mysekai_23_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_nod_01, 0)
+emoticon(Characters.MmjRin, Emoticons.emo_sweat, 0 , 3 ,false)
+text("あ、あはは、そうだよね！　動くわけないよね！\n見間違いでよかったあ……")
+wait_click()
+
+-- 

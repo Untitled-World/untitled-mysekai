@@ -1,0 +1,65 @@
+-- シナリオID : mysekai_talk_egg_039_001
+
+-- look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_fixture(Characters.VbsLen)
+look_at_to_npc(837,Characters.VbsLen, 0.5)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_01_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_other_greeting_01, 0)
+text("キミがまめっちだね！\nやっほー！　オレ、レンっていうんだ。よろしくな！")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_11_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_smile)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_bow_01")
+text("はい！　よろしくお願いします！")
+wait_click()
+
+-- 
+
+label("まめっち")
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_tilthead_01")
+text("あの、レンさんはこはねさん達と同じセカイから来た方ですよね？\nレンさんもよく歌を歌うんですか？")
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal_angry)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_nod_01, 0)
+text("いっぱい歌うよ！　でもオレ、実はDJもやってるんだ！")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_09_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_sparkling)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile02)
+change_fixture_timeline(837, "tl_egg1_nod_01")
+show_fixture_emoticon(837,Emoticons.emo_kirakira)
+text("DJですか！？　かっこいいです！\nもしよければ、プレイするところを見てみたいのですが……")
+wait_click()
+
+-- 
+
+label("レン")
+voice("talk", "partvoice_mysekai_39_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_tilthead_02r, 0)
+text("んー、ここってDJセットあるのかな？\nちょっと聞いてみようか！")
+wait_click()
+
+-- 

@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_015_0056
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0056_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03l, 0)
+text("紅茶か……コーヒーよりはよく飲むよ")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0056_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile03)
+change_animation(Characters.Nene, Motions.w_silent_fun_02, 0)
+text("そういえば、ホワイトデーに星乃さん達が選んでくれたのも\n紅茶だったっけ")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0056_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_joy_03, 0)
+text("あのお茶会、楽しかったな……")
+wait_click()
+
+

@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_005_0192
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0192_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.sparkling, 0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_joy_02, 0)
+emoticon(Characters.Minori, Emoticons.emo_kirakira , 0 )
+text("はっ……！\n鏡の中のわたし、なんだか顔がキラキラしてる！？")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0192_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile_sad)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 0)
+text("……って、魔法の鏡じゃないんだし、\nさすがに気のせいだよね")
+wait_click()
+
+

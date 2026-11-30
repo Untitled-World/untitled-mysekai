@@ -1,0 +1,39 @@
+-- シナリオID : mysekai_talk_wlband02_004_0001
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_wlband02_004_0001_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_normal_nod_01, 0)
+text("この前、妙に現実っぽい変な夢を見たんだ")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_wlband02_004_0001_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal,7.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_02r, 0)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_01, 4.5)
+text("病気で入院してたはずの咲希が一緒に中学に通えてたり、\nLeo/needを結成してなかったり、\n今とは結構違う生活を送ってて……")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_wlband02_004_0001_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Shiho, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_cool_nod_02, 0)
+text("だけど、そんな夢の世界でも私はベースを弾いてた。\nそれはちょっと嬉しかったな")
+wait_click()
+
+-- 

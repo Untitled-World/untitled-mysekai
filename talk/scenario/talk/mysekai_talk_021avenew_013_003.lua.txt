@@ -1,0 +1,28 @@
+-- シナリオID : mysekai_talk_021avenew_013_003
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_021avenew_013_003_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02)
+change_animation(Characters.Tsukasa, Motions.m_normal_joy_01, 0)
+text("いい匂いがすると思ったら、\n美味しそうなパンがあるじゃないか！")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_021avenew_013_003_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01,3.0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,7.0)
+change_animation(Characters.Tsukasa, Motions.m_normal_tilthead_04, 0)
+change_animation(Characters.Tsukasa, Motions.m_cool_tilthead_02l, 3.0)
+text("フランスパンとクロワッサンと……\nこの大きいのはなんという名前なんだ？")
+wait_click()
+
+-- 

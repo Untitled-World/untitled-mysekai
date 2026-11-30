@@ -1,0 +1,24 @@
+-- シナリオID : mysekai_talk_016resort_029_002
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_43_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_cool_joy_01, 0)
+text("プールか、いいね。\nレンやリンが見たら喜びそう")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_cool_nod_02, 0)
+text("あ、カイトやルカも喜ぶだろうな。\nあのふたり、こういうので遊ぶの好きだから")
+wait_click()
+
+-- 

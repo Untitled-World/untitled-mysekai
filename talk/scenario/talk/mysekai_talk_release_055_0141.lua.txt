@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_055_0141
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_12_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_normal_tilthead_02l, 0)
+text("このセカイはすごく広いけど、\n手入れは君ひとりでやってるのかい？")
+wait_click()
+
+
+
+label("KAITO")
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_normal)
+change_npc_eye(Characters.WnsKAITO, EyePresets.sparkling,0.3)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal01)
+change_animation(Characters.WnsKAITO, Motions.m_cool_nod_01, 0)
+emoticon(Characters.WnsKAITO, Emoticons.emo_talk, 0 , 1)
+text("そうなんだ、すごいね……")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_05_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_cool_tilthead_02l, 0)
+text("もし助けが必要なら、いつでも言ってほしいな。\nうまくできるかはわからないけど……\nなんでも手伝わせてもらうからね")
+wait_click()
+
+

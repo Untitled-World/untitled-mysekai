@@ -1,0 +1,45 @@
+﻿-- シナリオID : mysekai_talk_release_008_0013
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0013_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_02l, 0)
+text("お茶をしたり、お食事をしたり、\nなんにでも使えそうなテーブルね")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0013_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal,3.3)
+change_npc_eye(Characters.Shizuku, EyePresets.normal,6.0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile03,3.3)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01,6.0)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_02r, 0)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_01,6.0)
+text("……え、私だったら？\nそうねえ……やっぱり、お茶かしら")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0013_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal,0)
+change_npc_eye(Characters.Shizuku, EyePresets.smile, 0.5)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_03l, 0)
+emoticon(Characters.Shizuku, Emoticons.emo_joy)
+text("こんなにすごしやすい素敵なおうちがあるんだもの。\nお茶を楽しみながら、のんびりお話したいわ")
+wait_click()
+

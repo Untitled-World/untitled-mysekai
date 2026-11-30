@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_003_0140
+
+
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0140_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_cute_tilthead_03l, 0)
+text("ふふっ、今日一歌ちゃん、\n授業中にウトウトしちゃったみたいで……\n体がビクッてなって、ちょっと可愛いかったんだ")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0140_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.surprise)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01)
+change_animation(Characters.Honami, Motions.w_adult_nod_01, 0)
+text("あっ、でもこれ話したって知ったら\n一歌ちゃん恥ずかしがるかな？")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0140_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal)
+change_npc_eye(Characters.Honami, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_joy_02, 0)
+emoticon(Characters.Honami,Emoticons.emo_sweat,0,1.7)
+text("ごめん、ナイショにしてもらえる……？")
+wait_click()
+
+
+

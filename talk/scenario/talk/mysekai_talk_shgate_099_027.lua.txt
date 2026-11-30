@@ -1,0 +1,64 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_027
+
+-- look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Haruka, 0.5)
+wait_time(0.5,false)
+-- ※チュートリアル内で体験
+-- 
+-- 
+label("遥")
+voice("talk", "voice_mysekai_talk_shgate_099_027_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal, 0)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01,0)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03r, 0)
+text("望月さんは、このセカイの変わった天気\nもう体験した？")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_027_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal, 0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,0)
+change_animation(Characters.Honami, Motions.w_silent_nod_04, 0)
+change_animation(Characters.Honami, Motions.w_silent_joy_13, 3.7)
+text("うん。天気って言っていいかわからないけど……\n最初にここに来た時、流星群を見たの")
+change_animation(Characters.Haruka, Motions.w_normal_idl_01, 1.5)
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_027_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal, 0)
+change_npc_eye(Characters.Honami, EyePresets.smile, 6.1)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,0)
+change_animation(Characters.Honami, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Honami, Motions.w_silent_joy_09, 5.3)
+text("わたし達のセカイでもたまに見られるんだけど、\n星の見え方とか全然違って、おもしろかったな")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_shgate_099_027_04_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal, 0)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal, 5)
+change_npc_eye(Characters.Haruka, EyePresets.normal, 5.5)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01,0)
+change_animation(Characters.Haruka, Motions.w_cool_tilthead_02, 0)
+change_animation(Characters.Haruka, Motions.w_cool_nod_01, 4)
+text("そういえば、望月さんは星とか詳しかったよね。\nその時の話、いろいろ聞いてみたいな")
+change_npc_eye(Characters.Honami, EyePresets.normal, 1.5)
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_027_05_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile, 0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,0)
+change_animation(Characters.Honami, Motions.w_adult_joy_02, 0)
+text("ふふ。わたしでよければ、喜んで")
+wait_click()

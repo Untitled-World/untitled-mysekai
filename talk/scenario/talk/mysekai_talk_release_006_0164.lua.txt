@@ -1,0 +1,43 @@
+﻿-- シナリオID : mysekai_talk_release_006_0164
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.6)
+look_at_body(Characters.Haruka, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0164_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_normal_nod_02, 0)
+text("雫って、本当に努力家だよね。\nダンスも歌も、私達の中で誰よりも練習してるんじゃないかな")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0164_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal)
+change_npc_eye(Characters.Haruka, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03l, 0)
+text("雫自身は『要領がよくないから』なんて言ってるけど……")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0164_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal)
+change_npc_eye(Characters.Haruka, EyePresets.normal,0.3)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Haruka, EyePresets.hohoemi,1.5)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03)
+change_animation(Characters.Haruka, Motions.w_cool_nod_01, 0)
+text("そうやって苦しいことから逃げずに頑張ってきたからこそ、\n今の雫はあんなにも輝いてるんだろうね")
+wait_click()
+
+

@@ -1,0 +1,20 @@
+﻿-- シナリオID : mysekai_talk_release_011_0057
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0057_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_happy_tilthead_01, 0)
+
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01, 8.7)
+change_animation(Characters.Akito, Motions.m_smart_nod_01, 8.7)
+text("ヨガか……。走り込みはよくするが、\nストレッチ系はそこまでしてねえな。\nたまにはもう少しやってみるか")
+wait_click()
+
+

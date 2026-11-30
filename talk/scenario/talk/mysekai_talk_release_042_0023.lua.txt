@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_042_0023
+
+
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_51_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.close_normal)
+change_npc_eye(Characters.LonLuka, EyePresets.surprise,0.3)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.normal01)
+change_animation(Characters.LonLuka, Motions.w_adult_surprise_01, 0)
+text("ここで洗濯もできちゃうなんて……！")
+wait_click()
+
+
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.close_normal)
+change_npc_eye(Characters.LonLuka, EyePresets.normal,0.3)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_03r, 0)
+text("乾燥機はついてるのかしら？\n急な雨に降られた時に、借りたいなと思って")
+wait_click()
+
+

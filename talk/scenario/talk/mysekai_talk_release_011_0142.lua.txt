@@ -1,0 +1,51 @@
+﻿-- シナリオID : mysekai_talk_release_011_0142
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0142_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_smart_tilthead_02l, 0)
+text("……好きなもの？　チーズケーキだな")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0142_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_smart_nod_02, 0)
+text("一番はベイクドチーズケーキだが、\nレアもスフレも結構好きだぞ")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0142_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal_angry)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02l, 0)
+text("あとはニューヨークチーズケーキも濃厚でいいよな。\nバスクチーズケーキもレアみたいな食感が……")
+wait_click()
+
+
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0142_04_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_angry)
+change_npc_eye(Characters.Akito, EyePresets.uniq1_akito,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_happy_tilthead_01, 0)
+text("……なんだよ。\nお前が聞いたから答えたんだぞ")
+wait_click()
+
+
+

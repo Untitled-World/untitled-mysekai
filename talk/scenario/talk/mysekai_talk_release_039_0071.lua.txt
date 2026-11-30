@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_039_0071
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_43_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_nod_01, 0)
+emoticon(Characters.VbsLen,Emoticons.emo_joy)
+text("マイクを見ると、つい歌いたくなっちゃうよ")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_02l, 0)
+text("まあ、マイクなしでも全然歌ってるけどな")
+wait_click()
+
+

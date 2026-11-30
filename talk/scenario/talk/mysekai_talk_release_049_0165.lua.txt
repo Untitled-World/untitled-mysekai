@@ -1,0 +1,36 @@
+﻿-- シナリオID : mysekai_talk_release_049_0165
+
+
+
+look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_35_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_cool_tilthead_01, 0)
+text("……私達のセカイ？\n人によっては、少し怖いと思うかもしれないわね")
+wait_click()
+
+
+
+label("MEIKO")
+change_npc_eye(Characters.VbsMEIKO, EyePresets.close_sad)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_normal_tilthead_05, 0)
+text("通りのあちこちにグラフィティアートが描かれていて\nちょっと圧があるというか……")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_05_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_normal_nod_02, 0)
+text("でも、そういう雰囲気が好きな人にとっては、\nお気に入りを探してみたくなるようなセカイだと思うわ")
+wait_click()
+
+

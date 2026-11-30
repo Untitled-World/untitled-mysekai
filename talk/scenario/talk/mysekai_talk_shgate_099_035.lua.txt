@@ -1,0 +1,61 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_035
+
+-- look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Ena, 0.5)
+wait_time(0.5,false)
+
+-- ※チュートリアルでのこと
+-- 
+-- 
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_035_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal, 0)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,0)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04r, 0)
+text("私が奏達とここに来た時は、庭も部屋も\n引っ越ししたばっかりって感じでシンプルだったな")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_035_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal, 0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,0)
+change_animation(Characters.Honami, Motions.w_silent_nod_04, 0)
+text("そうなんですね。\n……わたし達が来た時には、公園みたいなスペースがありましたよ")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_035_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal, 0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,0)
+change_animation(Characters.Honami, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Honami, Motions.w_silent_joy_13, 3.4)
+text("あ、あと、お部屋には\n壁掛け時計や小さめの植物もあった気がします")
+change_animation(Characters.Ena, Motions.w_normal_idl_01, 1.5)
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_035_04_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.surprise, 0)
+change_npc_eye(Characters.Ena, EyePresets.close_normal, 1.7)
+change_npc_eye(Characters.Ena, EyePresets.normal, 2)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01,0)
+change_animation(Characters.Ena, Motions.w_cute_notice_01, 0)
+text("え？　それ、もしかしたら私と瑞希がお節介焼いて\n飾ったら？って言ったやつかも")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_035_05_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad, 0)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,0)
+change_animation(Characters.Ena, Motions.w_cool_tilthead_02, 0)
+text("まさか、その頃からニアミスしてたってこと？")
+wait_click()

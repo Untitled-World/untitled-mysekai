@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_039_0166
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_24_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal_angry)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_normal_fun_01, 0)
+text("今日も頑張ってるみたいだな！\nキミを見てると、オレも負けてられないって思うよ")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal01)
+change_animation(Characters.VbsLen, Motions.m_cool_tilthead_02r, 0)
+text("ん？　でもここに来てるってことは、\n遊んでるってことになるのか？\nってことは、頑張るためには帰らないといけなくて——")
+wait_click()
+
+
+
+label("レン")
+voice("talk", "partvoice_mysekai_35_023_street", Characters.VbsLen)
+emoticon(Characters.VbsLen, Emoticons.emo_sweat, 0 , 2.7)
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal)
+change_npc_eye(Characters.VbsLen, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.surprise)
+change_animation(Characters.VbsLen, Motions.m_happy_talk_01, 0)
+change_animation(Characters.VbsLen, Motions.m_normal_tilthead_04, 2.7)
+text("……そ、そんなことないよな！？\nだって、ここでも歌の練習できるし！　")
+wait_click()
+
+

@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_017seacastle_007_002
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_017seacastle_007_002_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_adult_nod_04r, 0)
+text("あら、素敵な珊瑚の飾りね！")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_017seacastle_007_002_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_adult_tilthead_03r, 0)
+text("知ってる？　珊瑚って、３月の誕生石のひとつなのよ。\nつまり、わたしの誕生石ってこと！")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_017seacastle_007_002_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_eye(Characters.Airi, EyePresets.smile,3.0)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02,3.0)
+change_animation(Characters.Airi, Motions.w_silent_joy_13, 0)
+change_animation(Characters.Airi, Motions.w_silent_joy_03, 2.8)
+text("『確実な成長』って石言葉なのよね。\nふふ、負けないように、わたしも成長していかなくちゃ！")
+wait_click()
+
+-- 

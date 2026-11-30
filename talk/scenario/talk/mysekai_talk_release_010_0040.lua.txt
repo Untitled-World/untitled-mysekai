@@ -1,0 +1,66 @@
+﻿-- シナリオID : mysekai_talk_release_010_0040
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0040_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal, 0)
+change_npc_eye(Characters.An, EyePresets.surprise, 0.3)
+change_npc_eye(Characters.An, EyePresets.close_normal, 2.0)
+change_npc_eye(Characters.An, EyePresets.normal_sad, 2.3)
+change_npc_mouth(Characters.An, LipSyncPresets.normal02)
+
+change_animation(Characters.An, Motions.w_cool_surprise_01, 0)
+change_animation(Characters.An, Motions.w_silent_nod_01, 2.0)
+text("あ、この電話！\nうっかり見ちゃったホラー映画で使われてたなあ")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0040_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal_sad)
+change_npc_eye(Characters.An, EyePresets.close_sad, 4.0)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_adult_nod_01, 0)
+change_animation(Characters.An, Motions.w_silent_joy_02, 4.0)
+
+
+text("古い電話だから繋がってないはずなのに、何度も鳴るの。\n出るたびに女の人が『今、通りにいるよ』、\n『家の前にいるよ』って近づいてきてて——")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0040_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile_sad, 0)
+change_npc_eye(Characters.An, EyePresets.sad, 1.2)
+change_npc_eye(Characters.An, EyePresets.close_angry, 3.5)
+change_npc_mouth(Characters.An, LipSyncPresets.hawawa)
+change_animation(Characters.An, Motions.w_happy_shakehead_01, 0)
+change_animation(Characters.An, Motions.w_cute_tilthead_05, 3.5)
+emoticon(Characters.An, Emoticons.emo_gakuburu , 0 ,3)
+text("最後には『あなたの後ろにいるわ』って……！\nヤバい！と思って、目をつむって耳をふさいだよ")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0040_04_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.surprise, 0.3)
+change_npc_eye(Characters.An, EyePresets.close_sad, 3.0)
+change_npc_eye(Characters.An, EyePresets.normal_sad_r, 3.3)
+change_npc_eye(Characters.An, EyePresets.close_sad, 3.6)
+change_npc_eye(Characters.An, EyePresets.normal_sad_r, 3.9)
+change_npc_mouth(Characters.An, LipSyncPresets.normal02, 0)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01, 3)
+change_animation(Characters.An, Motions.w_silent_surprise_01, 0)
+change_animation(Characters.An, Motions.w_cool_sad_01, 3)
+text("……あ、別に怖かったわけじゃないよ！？\nえっと、反射でやっちゃったみたいな？　あはは……！")
+wait_click()
+
+

@@ -1,0 +1,16 @@
+-- シナリオID : mysekai_talk_release_005_0103
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0103_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile03)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 0)
+emoticon(Characters.Minori,Emoticons.emo_joy)
+text("橋の上ってなんでワクワクするんだろ……。\nおっきな橋でも、上から川とか見るの楽しいよね")
+wait_click()
+
+-- 

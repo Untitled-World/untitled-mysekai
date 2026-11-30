@@ -1,0 +1,61 @@
+-- シナリオID : mysekai_talk_024sweets_099_011
+
+-- look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_51_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.surprise)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal01)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01,1.5)
+emoticon(Characters.VbsLen,Emoticons.emo_kirakira)
+text("おおー！　どんどんチョコがついてく！\n面白いな、これ！")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_024sweets_099_011_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+text("おい、あんまりはしゃぐなよ。\nチョコがとぶぞ")
+
+
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal,0.5)
+change_npc_eye(Characters.VbsLen, EyePresets.normal,0.8)
+
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_eye(Characters.VbsLen, EyePresets.normal,2.0)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+text("わかってるって！\nねえ、オレ達だけで食べるのも悪いし、\nリン達の分も作ってあげようよ！")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_024sweets_099_011_04_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+text("とか言って、もっとやりたいだけだろ")
+wait_click()
+
+-- 
+
+label("レン")
+voice("talk", "partvoice_mysekai_23_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile_sad)
+change_npc_eye(Characters.VbsLen, EyePresets.normal,2.0)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+text("ちぇー、バレたか。\nあ、チョコいい感じだよ！　いただきまーす")
+wait_click()
+
+-- 

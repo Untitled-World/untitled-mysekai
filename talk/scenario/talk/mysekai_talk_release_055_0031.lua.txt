@@ -1,0 +1,36 @@
+﻿-- シナリオID : mysekai_talk_release_055_0031
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_13_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_cool_nod_01, 0)
+text("クマの遊具だね。\nこれは……そっか、背中に乗って遊ぶんだね")
+wait_click()
+
+
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal01)
+change_animation(Characters.WnsKAITO, Motions.m_smart_tilthead_01, 0)
+text("ということは、金太郎のショーに使えたり——")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_21_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile_sad)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_smart_tilthead_02l)
+text("ああ、ごめん。\n次のショーのことを考えていたところだから、つい……")
+wait_click()
+
+

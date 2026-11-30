@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_ensta_016_0001
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_ensta_016_0001_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 0)
+text("奇跡のような出会いが化学反応を起こして、\nまさに夢のようなショーになったんじゃないかな")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_ensta_016_0001_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_smart_nod_02, 0)
+text("これからも、観客の想像を超えたステージを届けていきたいね")
+wait_click()
+
+-- 

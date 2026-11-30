@@ -1,0 +1,19 @@
+﻿-- シナリオID : mysekai_talk_release_027_0007
+
+
+
+look_at_body(Characters.Player, Characters.LonMiku, 0.5)
+look_at_body(Characters.LonMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("ミク")
+voice("talk", "partvoice_10_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.normal01)
+change_animation(Characters.LonMiku, Motions.w_cool_tilthead_01, 0)
+text("このゲートが私達のセカイとつながってるなんて……\nやっぱり不思議だよね")
+wait_click()
+
+

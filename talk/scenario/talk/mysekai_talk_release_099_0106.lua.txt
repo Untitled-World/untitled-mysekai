@@ -1,0 +1,52 @@
+﻿-- シナリオID : mysekai_talk_release_099_0106
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0106_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_normal)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry,0.2)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+text("よーし！　いくよ、寧々ちゃん……")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0106_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile_angry,1.5)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+text("ん〜……よいしょ〜！")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_099_0106_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+text("わっ……思ったより勢いが……！")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0106_04_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_eye(Characters.Emu, EyePresets.close_normal,1.8)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry,2)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+text("まだまだいくよー！　お空に届くまでっ☆")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_099_0106_05_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_sad)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad,0.2)
+change_npc_eye(Characters.Nene, EyePresets.smile_angry,2.6)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+text("ひゃっ！\nちょ、ちょっとえむ！　高すぎるってば～！")
+wait_click()
+
+

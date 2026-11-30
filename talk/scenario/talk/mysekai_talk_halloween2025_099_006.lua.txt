@@ -1,0 +1,52 @@
+-- シナリオID : mysekai_talk_halloween2025_099_006
+
+-- look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Shizuku, 0.6)
+look_at_body(Characters.Shizuku, Characters.MmjMiku, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_11_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_tilthead_03l, 0)
+text("そういえば、雫ちゃん達はハロウィンの日、\n生配信をするんだよね。仮装はするの？")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_halloween2025_099_006_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_01, 0)
+text("いくつか準備しているわ。\nやっぱり、見てくれるみんなに楽しんでもらいたいから")
+wait_click()
+
+-- 
+
+label("ミク")
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_02, 0)
+
+change_npc_eye(Characters.MmjMiku, EyePresets.smile,3)
+
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 0.6)
+change_animation(Characters.Shizuku, Motions.w_adult_idl_01, 0.6)
+text("ねえ、わたし達も何か仮装しちゃう？\nせっかくのハロウィンだし")
+wait_click()
+
+-- ユーザーに
+
+label("雫")
+voice("talk", "voice_mysekai_talk_halloween2025_099_006_04_008", Characters.Shizuku)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_03r, 0)
+text("そうね！　仮装なんてなかなかできないから\nふたりにも思い切り楽しんでもらいたいわ")
+wait_click()
+
+-- 

@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_020onsen_009_003
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_020onsen_009_003_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal)
+change_npc_eye(Characters.Kohane, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_04r, 0)
+text("あ……！\n私、このふた開けるのすごく苦手だったな")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_020onsen_009_003_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal_sad)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_04l, 0)
+text("でも、その頃の私は『助けてほしい』って\n周りの子に言うこともできなくって……")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_020onsen_009_003_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile_sad)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Kohane, Motions.w_silent_joy_13, 4.2)
+text("声をかけなくてもいいように、開けるのを上手になろうって\nちょっと変な頑張り方をしてたんだよね")
+wait_click()
+
+-- 

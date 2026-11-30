@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_009_0035
+
+
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0035_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_tilthead_02r, 0)
+text("ブランコ、なつかしいな。\n小さい頃よく遊んだよ")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0035_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal)
+change_npc_eye(Characters.Kohane, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_tilthead_04, 0)
+text("……え、最近？　全然乗ってないな。\n私達がよく使ってる公園にはないし、\n小さい子達に見られるのちょっと恥ずかしいから……")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0035_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_nod_04, 0)
+text("あ、でもここなら杏ちゃん達とあなたしかいないし、\nちょっとくらいならいいかな")
+wait_click()
+
+
+

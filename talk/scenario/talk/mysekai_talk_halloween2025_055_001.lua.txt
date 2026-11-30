@@ -1,0 +1,24 @@
+-- シナリオID : mysekai_talk_halloween2025_055_001
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_43_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_cool_nod_02, 0)
+text("ハロウィンの準備はバッチリみたいだね！")
+wait_click()
+
+-- 
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_adult_joy_01, 0)
+text("あとはお菓子も忘れないようにね。\n多分、うちのミクが張り切っていたずらしに来るだろうから\n防ぐにはたくさん必要になると思うよ")
+wait_click()
+
+-- 

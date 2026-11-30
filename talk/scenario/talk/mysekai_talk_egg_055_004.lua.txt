@@ -1,0 +1,65 @@
+-- シナリオID : mysekai_talk_egg_055_004
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.WnsKAITO)
+look_at_to_npc(840,Characters.WnsKAITO, 0.5)
+wait_time(0.5, false)
+
+label("めめっち")
+fixture_voice("partvoice_02_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_normal)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile01)
+change_fixture_timeline(840, "tl_egg4_nod_01")
+text("——へえ。それじゃあカイトくん達がいるセカイでは、\nカイトくんが座長をしているのね")
+wait_click()
+
+-- 
+
+label("めめっち")
+change_fixture_character_eye(840, EyePresets.egg4_normal)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile01)
+change_fixture_timeline(840, "tl_egg4_tilthead_04")
+text("でも、『ああして』『こうして』って言っているイメージは\nあんまりわかないわ")
+wait_click()
+
+-- 
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_47_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile02)
+change_animation(Characters.WnsKAITO, Motions.m_cool_nod_02, 0)
+text("僕はどちらかというと指示役じゃなくて、\n責任を持つためのリーダーっていう感じかな。\nミク達には、なるべく自由に楽しんでほしいからね")
+wait_click()
+
+-- 
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile_sad)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_happy_tilthead_02r, 0)
+text("そのおかげで、みんなに振り回されることも多いんだけど……")
+wait_click()
+
+-- 
+
+label("めめっち")
+fixture_voice("partvoice_08_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_smile)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_pose_01")
+text("ふふ。そっちの姿はすぐにイメージがついちゃったわ")
+wait_click()
+
+-- 
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_35_026_wonder",Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal_sad)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.angry)
+change_animation(Characters.WnsKAITO, Motions.m_cool_tilthead_02r, 0)
+emoticon(Characters.WnsKAITO,Emoticons.emo_sweat,0,2.7)
+text("え！　それはさすがに座長として、格好がつかないな")
+wait_click()
+
+-- 

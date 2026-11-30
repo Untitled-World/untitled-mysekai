@@ -1,0 +1,42 @@
+-- シナリオID : mysekai_talk_017seacastle_015_002
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_017seacastle_015_002_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.sparkling,0.2)
+change_npc_eye(Characters.Nene, EyePresets.close_normal,4.0)
+change_npc_eye(Characters.Nene, EyePresets.normal,4.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_notice_01, 0)
+change_animation(Characters.Nene, Motions.w_silent_fun_02, 4.3)
+text("わ……人魚姫のベッドみたい。\n小さい頃、こういうのにすごく憧れてたな")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_017seacastle_015_002_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.surprise)
+change_npc_eye(Characters.Nene, EyePresets.close_normal,2.5)
+change_npc_eye(Characters.Nene, EyePresets.normal,2.8)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01,2.5)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03l, 0)
+text("え、今？\n……そうだね、欲しいなっていう気持ちはあるよ")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_017seacastle_015_002_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03r, 0)
+text("でも、わたしの部屋には合わないし……。\n憧れのままでいいかなって")
+wait_click()
+
+-- 

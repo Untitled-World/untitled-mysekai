@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_027_0116
+
+
+
+look_at_body(Characters.Player, Characters.LonMiku, 0.5)
+look_at_body(Characters.LonMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_47_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_normal_nod_01, 0)
+text("前来た時と少し様子が変わったかなって気がしたら、\nいろいろ見て回ってたんだ")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_adult_tilthead_02l, 0)
+text("この調子で、たくさんの想いを見つけていってほしいな")
+wait_click()
+
+

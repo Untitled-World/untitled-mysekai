@@ -1,0 +1,47 @@
+﻿-- シナリオID : mysekai_talk_release_031_0156
+
+
+
+look_at_body(Characters.Player, Characters.NigMiku, 0.5)
+look_at_body(Characters.NigMiku, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_27_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_tilthead_02, 0)
+text("……材料、集めるの大変そう。\nわたしも手伝えればいいのに")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.NigMiku, EyePresets.normal,0)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_tilthead_03, 0)
+text("……え、嬉しい？\nわたし、ここにいるだけしかできてないけど……")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_47_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_nod_03, 0)
+text("そっか……。それだけでも、いいんだ……")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_09_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.close_normal)
+change_npc_eye(Characters.NigMiku, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.smile03)
+change_animation(Characters.NigMiku, Motions.w_silent_joy_03, 0)
+text("……じゃあ、また次も会いに来る。\nその次も、その次の次も。\nそれで、あなたが喜んでくれるなら")
+wait_click()
+
+

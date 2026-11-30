@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_025marche_028_001
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_51_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_joy_01, 0)
+emoticon(Characters.MmjMiku, Emoticons.emo_kirakira)
+text("わあ、いろんなパンがあるね。\n全部おいしそうで、選ぶ時に迷っちゃいそうだなあ")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.smile_sad)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_05, 0)
+text("わたしはお土産とかをもらう時、\nどれにするかいつも悩んじゃうんだ")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "voice_mysekai_talk_025marche_028_001_03_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_02, 0)
+text("あなたはそういう時ってすぐに決められる？")
+wait_click()
+
+-- 

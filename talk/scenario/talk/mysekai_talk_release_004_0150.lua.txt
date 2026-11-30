@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_004_0150
+
+
+
+look_at_body(Characters.Player, Characters.Shiho, 0.6)
+look_at_body(Characters.Shiho, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0150_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_02r, 0)
+text("なんかこのセカイって、\n私が今ハマってるゲームの世界に似てるかも")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0150_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho,EyePresets.close_normal)
+change_animation(Characters.Shiho, Motions.w_silent_joy_11, 0)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+
+text("見渡す限り草原で、景色も綺麗で——")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0150_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.hohoemi)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03)
+change_animation(Characters.Shiho,Motions.w_normal_nod_01)
+text("……動物がいたら、もっといいかもね")
+wait_click()
+
+
+

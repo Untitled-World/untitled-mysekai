@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_005_0154
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.6)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0154_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal04)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_01, 0)
+text("え、わたしの特技？　んー。\n自分では、キャッチコピーをつけることって思ってるんだけど……")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0154_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile_sad)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_adult_nod_02, 0)
+emoticon(Characters.Minori, Emoticons.emo_sweat , 0 , 1.8)
+text("愛莉ちゃんにはダサいって言われちゃうんだよね……。\nだから、もっとセンスを磨かないと！")
+wait_click()
+

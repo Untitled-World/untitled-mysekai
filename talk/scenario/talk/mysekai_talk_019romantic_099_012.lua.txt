@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_019romantic_099_012
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_019romantic_099_012_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+text("洋風の庭園か。なんか憧れちゃうな")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_019romantic_099_012_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+text("宮殿とかお城とか、ものすごい庭があるもんね。\nここもそのうちそうなるのかな？")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_019romantic_099_012_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.uniq1_ena)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+text("こら。プレッシャーになるようなこと言わないの")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_019romantic_099_012_04_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+text("いやー、だってセンスあるし\nやれそうな気がするんだけどなあ")
+wait_click()
+
+-- 

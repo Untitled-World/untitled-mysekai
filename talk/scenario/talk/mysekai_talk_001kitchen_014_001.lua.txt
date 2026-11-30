@@ -1,0 +1,28 @@
+-- シナリオID : mysekai_talk_001kitchen_014_001
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_001kitchen_014_001_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_nod_01, 0)
+text("おいしそうな野菜がいっぱいだねっ☆")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_001kitchen_014_001_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_eye(Characters.Emu, EyePresets.smile,3.0)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02,3.0)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_05, 3.0)
+text("あたしは苦手な野菜なんてないよ。\nみ～んな、大好き♪")
+wait_click()
+
+-- 

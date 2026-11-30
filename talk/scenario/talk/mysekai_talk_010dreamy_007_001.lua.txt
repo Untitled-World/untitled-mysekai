@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_010dreamy_007_001
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_010dreamy_007_001_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_silent_tilthead_03, 0)
+change_animation(Characters.Airi, Motions.w_normal_nod_02, 4.5)
+text("うちは３姉妹っていう話はしたかしら？\nわたしは真ん中なんだけど、\nおさがりのベビーベッドを使ってたのよ")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_010dreamy_007_001_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_adult_tilthead_03l, 0)
+text("で、一番下の妹も同じベッドを使ってたんだけど……")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_010dreamy_007_001_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile_sad)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_adult_tilthead_03r, 0)
+text("わたしはもう使わないくせに、取られた！みたいな\n気持ちがちょっとあったのよね。\nふふ、懐かしいわ")
+wait_click()
+
+-- 

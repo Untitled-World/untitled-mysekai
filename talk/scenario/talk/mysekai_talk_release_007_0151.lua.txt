@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_007_0151
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.6)
+look_at_body(Characters.Airi, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0151_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01, 0)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_03r, 0)
+text("あなたは買い物をする時、予算を決めておくタイプ？\nわたしはしっかり決めておくわ")
+wait_click()
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0151_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_normal_tilthead_01, 0)
+text("……っていう話をすると、だいたい意外って言われるのよね")
+wait_click()
+
+
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0151_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_normal_nod_01, 0)
+text("こう見えてお金にはうるさいわよ。\n事務所に所属しないで活動するってことを決めた時にも、\n管理の方法とか勉強したんだから")
+wait_click()
+
+
+
+

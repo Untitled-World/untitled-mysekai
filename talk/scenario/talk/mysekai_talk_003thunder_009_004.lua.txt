@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_003thunder_009_004
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_003thunder_009_004_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_nod_04, 0)
+text("稲荷神社の入口でよく見かける狐さんだね")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_003thunder_009_004_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.normal01)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_03l, 0)
+text("そういえば、口に何かをくわえてる狐さんもいるけど\nあれって何をくわえてるんだろ？\nちょっと調べてみようかな")
+wait_click()
+
+-- 

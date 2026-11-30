@@ -1,0 +1,33 @@
+-- シナリオID : mysekai_talk_halloween2026_020_002
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_halloween2026_020_002_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_adult_nod_02, 0)
+
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal, 3.1)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad, 3.4)
+
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_04l, 5.1)
+text("へえ、棺桶型のベッドかあ。\nオシャレだけど、寝相よくないと\n腕とか足とかあちこちぶつけそうじゃない？")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_halloween2026_020_002_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal01)
+change_animation(Characters.Mizuki, Motions.w_normal_tilthead_05, 0)
+
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01, 4)
+
+text("ボクは結構、寝相いいほうだと思うけど……。\nもしかして、キミも同じタイプ？")
+wait_click()
+
+-- 

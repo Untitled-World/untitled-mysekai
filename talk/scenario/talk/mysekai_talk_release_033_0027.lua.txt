@@ -1,0 +1,36 @@
+﻿-- シナリオID : mysekai_talk_release_033_0027
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_51_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.normal_r,0.3)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal,1.1)
+change_npc_eye(Characters.MmjRin, EyePresets.normal_l,1.4)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal,2.2)
+change_npc_eye(Characters.MmjRin, EyePresets.normal_r,2.5)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal,3.1)
+change_npc_eye(Characters.MmjRin, EyePresets.normal,3.4)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_normal_lookaway_01, 0)
+change_animation(Characters.MmjRin, Motions.w_normal_idl_01, 3.1)
+emoticon(Characters.MmjRin, Emoticons.emo_kirakira, 0 )
+text("こういうところでご飯食べてみたかったんだ～！")
+wait_click()
+
+
+
+label("リン")
+
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_02, 0)
+text("あとでお菓子持ってこようかな？\n……あ、紅茶もいいかも！")
+wait_click()
+
+

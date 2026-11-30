@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_005garage_030_001
+
+look_at_body(Characters.Player, Characters.WnsMiku, 0.5)
+look_at_body(Characters.WnsMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_53_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.close_normal)
+change_npc_eye(Characters.WnsMiku, EyePresets.sparkling,0.3)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_happy_joy_01, 0)
+emoticon(Characters.WnsMiku,Emoticons.emo_kirakira)
+text("わあっ！　かっこいい車がある！\nねえねえ、運転してもいい？")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.WnsMiku, EyePresets.close_normal)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal,0.3)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01)
+change_animation(Characters.WnsMiku, Motions.w_cute_tilthead_03r, 0)
+text("……ん？　ミク、車運転したことあるよ？")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01)
+change_animation(Characters.WnsMiku, Motions.w_cute_fun_01, 0)
+text("ミク達がいるセカイに、ゴーカートがあるんだ♪\nミク、得意だよ！　コースじゃなくても、ここ行けそう！\nってところ見つけて、ばびゅーんって走れちゃうから☆")
+wait_click()
+
+-- 

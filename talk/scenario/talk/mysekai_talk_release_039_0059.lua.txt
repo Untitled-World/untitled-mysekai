@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_039_0059
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_52_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_joy_01, 0)
+text("これすごいよね。\n冷たい水も熱いお湯もすぐに飲めるなんて")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile03)
+change_animation(Characters.VbsLen, Motions.m_normal_tilthead_03l, 0)
+text("あ、お湯は冷ましてから飲まないと火傷するけどね")
+wait_click()
+
+

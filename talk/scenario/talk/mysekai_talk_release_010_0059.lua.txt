@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_010_0059
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0059_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.normal01)
+change_animation(Characters.An, Motions.w_adult_tilthead_02l, 0)
+text("香水か……。服に掛けるいい香りのスプレーとか、\nボディミストは使ったことあるけど……")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0059_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_tilthead_03, 0)
+text("あれはさすがに香水には入らないよね")
+wait_click()
+
+

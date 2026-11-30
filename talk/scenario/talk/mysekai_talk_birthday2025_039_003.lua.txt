@@ -1,0 +1,56 @@
+-- シナリオID : mysekai_talk_birthday2025_039_003
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "voice_mysekai_talk_birthday2025_039_003_01_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_joy_01, 0)
+text("今日はパーティーを開いてくれてありがとう！")
+wait_click()
+
+-- 
+
+label("レン")
+voice("talk", "voice_mysekai_talk_birthday2025_039_003_02_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_nod_03r, 0)
+
+change_npc_eye(Characters.VbsLen, EyePresets.smile, 3.6)
+text("いろいろ話もできたし、記念写真も撮れて\nすっごく楽しかったよ！")
+wait_click()
+
+-- 
+
+label("レン")
+voice("talk", "voice_mysekai_talk_birthday2025_039_003_03_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_tilthead_01, 0)
+text("気分いいし、あっちのセカイに戻ったら\n彰人達と歌の練習でもしよっかな")
+wait_click()
+
+-- 
+
+label("レン")
+voice("talk", "voice_mysekai_talk_birthday2025_039_003_04_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_nod_01, 0)
+
+change_npc_eye(Characters.VbsLen, EyePresets.smile,8)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02,6.7)
+change_animation(Characters.VbsLen, Motions.m_happy_shakehand_01, 6.7)
+text("でさ、そのうちでいいから\n今度はキミがオレの歌を聴きに来てよ。\nそれじゃあ、またなー！")
+wait_click()
+
+-- 
+
+hide_talk_window()
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+wait_time(3, false)

@@ -1,0 +1,79 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_074
+
+-- look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Shizuku, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("雫")
+voice("talk", "voice_mysekai_talk_shgate_099_074_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01,0)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_03r, 0)
+text("絵名ちゃんは、ここではどんな風に過ごしてるの？")
+wait_click()
+
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_074_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Ena, EyePresets.normal_r, 0.3)
+change_npc_eye(Characters.Ena, EyePresets.normal, 3.5)
+change_npc_eye(Characters.Ena, EyePresets.close_normal, 4.5)
+change_npc_eye(Characters.Ena, EyePresets.normal, 5)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,3.5)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_01, 0)
+change_animation(Characters.Ena, Motions.w_cool_nod_01, 3.5)
+text("んー、息抜きに来てることが多いけど……\n何か増えてるかなとか変わったところあるかなって、\n間違い探し感覚で散歩することもあるよ")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_shgate_099_074_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.surprise, 0)
+change_npc_eye(Characters.Shizuku, EyePresets.smile, 0.8)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01,0)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_02, 0)
+text("あ、私もよくするわ。\nレイアウトとか、すごく素敵よね")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_074_04_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.smile, 0)
+change_npc_eye(Characters.Ena, EyePresets.normal, 1)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,0)
+change_animation(Characters.Ena, Motions.w_silent_joy_13, 0)
+text("そうそう。\n置いてあるもののセンスとか、デザインもいい感じだし")
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 2)
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_074_05_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal, 0)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,0)
+change_animation(Characters.Ena, Motions.w_silent_joy_03, 0)
+text("ねえ、よかったらちょっとふたりで歩かない？\n雫がどんな風に見てるのかも気になるんだよね")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_shgate_099_074_06_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile, 0)
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 2.2)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01,0)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_02, 0)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_01, 2.2)
+emoticon(Characters.Shizuku,Emoticons.emo_happy, 0)
+text("ええ、もちろん！\nまずはどこから見ましょうか？")
+wait_click()

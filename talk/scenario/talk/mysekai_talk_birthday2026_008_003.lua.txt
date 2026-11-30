@@ -1,0 +1,56 @@
+-- シナリオID : mysekai_talk_birthday2026_008_003
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_birthday2026_008_003_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_04r, 0)
+
+change_npc_eye(Characters.Shizuku, EyePresets.smile, 3.5)
+text("今日は私のためにパーティーを開いてくれて、本当にありがとう")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_birthday2026_008_003_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_13, 0)
+text("ここからの１年、\nあなたのおかげで素敵なスタートが切れたわ")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_birthday2026_008_003_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_cute_tilthead_04r, 0)
+
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 1.5)
+text("ふふ、このパーティーのこと\n他のみんなに話すのが楽しみだわ")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_birthday2026_008_003_04_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_02, 0)
+text("それじゃあ、また遊びに来るわね")
+wait_click()
+
+-- 
+
+hide_talk_window()
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_animation(Characters.Shizuku, Motions.w_adult_shakehand_01, 0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+wait_time(3, false)
+

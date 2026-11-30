@@ -1,0 +1,49 @@
+﻿-- シナリオID : mysekai_talk_release_020_0026
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0026_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal01)
+change_animation(Characters.Mizuki, Motions.w_cool_tilthead_01, 0)
+text("あー、多分小学校にあったよ。\n跳び箱みたいに遊べるやつだよね")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0026_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_adult_tilthead_02r, 0)
+text("そういえば、違うクラスの女の子達がひとつのタイヤに\n何人座れるかって試して遊んでたなあ")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0026_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_adult_nod_01, 0)
+text("今思うとくだらないけど、あの子達はすごく楽しそうだったし、\n見ててボクも、おもしろいことしてるなって思ったよ")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0026_04_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile03)
+
+change_animation(Characters.Mizuki, Motions.w_normal_talk_01, 0)
+change_animation(Characters.Mizuki, Motions.w_normal_tilthead_05,3.5)
+text("あるよね、そういう子供だからこそ楽しめたことって。\n大人になるとそういうの自然と減っちゃうし、\nなんかもったいないよね")
+wait_click()
+
+

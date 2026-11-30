@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_001_0174
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0174_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03)
+change_animation(Characters.Ichika, Motions.w_silent_joy_08, 0)
+text("私、雨の音が好きなんだ。\nずっと聞いてるとリラックスできる感じがして")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0174_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_02l, 0)
+text("……だけど、楽器を持ってる時に降られると困るんだよね……\n楽器が雨で濡れたら大変だから")
+wait_click()
+
+

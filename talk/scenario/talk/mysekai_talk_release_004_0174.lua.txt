@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_004_0174
+
+
+
+look_at_body(Characters.Player, Characters.Shiho, 0.6)
+wait_time(0.5,false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0174_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho,EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_normal_lookup_02, 0)
+text("…………")
+wait_click()
+
+look_at_body(Characters.Shiho, Characters.Player,0.5)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0174_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03)
+change_animation(Characters.Shiho, Motions.w_silent_tilthead_03)
+text("あ、ごめん。すごく大きな月だったから、つい")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0174_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_silent_joy_08, 0)
+text("小さい頃は、月にうさぎがいるって思ってたっけ。\nなんだか懐かしいな")
+wait_click()
+
+
+

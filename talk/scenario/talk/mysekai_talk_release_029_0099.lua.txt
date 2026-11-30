@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_029_0099
+
+
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_33_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_eye(Characters.VbsMiku, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal,1.5)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_cool_nod_01, 0)
+text("そういえば、ここは夕方や夜にもなるし、\n天気の変化もあるみたいだね")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_cool_tilthead_02, 0)
+text("私達のセカイはだいたい明るいし、\n雨とかも降ったことないんじゃないかな")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_47_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_cool_joy_01, 0)
+text("ま、セカイは想いで変化していくから、\nこれからもそうとは限らないけどね")
+wait_click()
+
+

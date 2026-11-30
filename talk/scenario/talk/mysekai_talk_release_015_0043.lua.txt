@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_015_0043
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0043_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_fun_02, 0)
+text("……このチェスト、可愛いな")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0043_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_sad)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad_l,0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile03)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_05, 0)
+text("わ、わたしの部屋に……？\nどうだろ。ちょっと置いてみたいけど……\nさすがに雰囲気合わない気がするな")
+wait_click()
+
+

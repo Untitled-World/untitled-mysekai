@@ -1,0 +1,67 @@
+-- シナリオID : mysekai_talk_egg_031_001
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.NigMiku)
+look_at_to_npc(837,Characters.NigMiku, 0.5)
+wait_time(0.5, false)
+
+label("まめっち")
+fixture_voice("partvoice_01_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_nod_02")
+text("こんにちは！　ぼく、まめっちといいます。\nあの……ミクさん、ですよね？")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_19_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_nod_04, 0)
+text("……うん。わたしのこと、誰かから聞いたの？")
+wait_click()
+
+-- 
+
+label("まめっち")
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_tilthead_01")
+text("いえ、ここでいろんなセカイのミクさんにお会いしたので、\nあなたもそうなのかなって")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_15_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_smile)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_nod_01")
+text("でも、不思議です。どのミクさんも個性的なのに、\nなんとなく『ミクさんだ』ってわかるなんて")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_tilthead_02, 0)
+text("……なんでだろうね？")
+
+change_fixture_character_eye(837, EyePresets.egg1_normal,1.0)
+
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_05_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.smile01)
+change_animation(Characters.NigMiku, Motions.w_silent_joy_03, 0)
+text("でも、『ミク』だってわかってもらえるのは、嬉しい")
+wait_click()
+
+-- 

@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_019_0124
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0124_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_eye(Characters.Ena, EyePresets.close_sad,0.9)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad,1.4)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_silent_nod_06, 0)
+text("焚火に火をつけるのって、\n熱かったり煙かったりして大変だよね")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0124_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_sad)
+change_npc_eye(Characters.Ena, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_silent_fun_02, 0)
+text("でも、ぱちぱちって木がはぜる音は\nなんか好きだな")
+wait_click()
+
+

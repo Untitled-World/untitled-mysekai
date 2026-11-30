@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_018_0157
+
+
+
+look_at_body(Characters.Player, Characters.Mafuyu, 0.6)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0157_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_03, 0)
+text("……ニーゴのメンバーについて知りたいの？")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0157_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_04, 0)
+text("曲は奏が作って、私は歌詞を書いたり、ミックスしたりしてる。\nそれから、イラストを絵名が描いて、それを瑞希が動画にしてるよ")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0157_03_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_06, 0)
+text("でも、サークル名でアップしてるから\n聴いてる人達は、私達のことほとんど何も知らないと思う")
+wait_click()
+
+
+

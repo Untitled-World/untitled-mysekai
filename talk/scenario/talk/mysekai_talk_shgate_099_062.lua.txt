@@ -1,0 +1,64 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_062
+
+-- look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Airi, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shgate_099_062_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal, 0)
+change_npc_eye(Characters.Airi, EyePresets.smile_sad, 3.4)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01,0)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_04r, 0)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_04l, 3.4)
+text("あら、彰人くん！\nやっぱりここで会うと、ちょっと変な感じがするわね")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_shgate_099_062_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal, 0)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01,0)
+change_animation(Characters.Akito, Motions.m_adult_nod_02r, 0)
+text("オレもです。\n桃井さんも、よくここに来てるんすか？")
+change_npc_eye(Characters.Airi, EyePresets.normal, 1.5)
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shgate_099_062_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal, 0)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01,0)
+change_animation(Characters.Airi, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Airi, Motions.w_silent_joy_03, 3.2)
+text("ええ、とっても居心地がいい場所だから\nついつい息抜きに来ちゃうのよ")
+wait_click()
+
+-- ２行目ユーザーへ
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_shgate_099_062_04_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal, 0)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01,0)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02r, 0)
+text("まあ、その気持ちはわかるような気がします")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shgate_099_062_05_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile, 0)
+change_npc_eye(Characters.Airi, EyePresets.normal, 1.5)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01,0)
+change_animation(Characters.Airi, Motions.w_silent_joy_13, 0)
+change_animation(Characters.Airi, Motions.w_silent_tilthead_03, 1.5)
+text("でしょ？\nこれからも、お邪魔させてちょうだいね")
+wait_time_on_auto_mode(1.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_click()

@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_011musichall_018_002
+
+look_at_body(Characters.Player, Characters.Mafuyu, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_011musichall_018_002_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_03, 0)
+text("マリンバなら、触ったことがあるよ。\n音楽の授業で、少しだけ")
+wait_click()
+
+-- ※汎用モーション有
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_011musichall_018_002_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_03, 0)
+text("音板の真ん中を叩くといいみたいだね。\n吹奏楽部の子が言ってた")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_011musichall_018_002_03_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Mafuyu, Motions.w_silent_joy_13, 2.0)
+text("……叩いてみてほしい？\nわかった")
+wait_click()
+
+-- セリフ後、モーション

@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_004rainbow_033_001
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_51_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_cute_joy_02, 0)
+emoticon(Characters.MmjRin, Emoticons.emo_kirakira, 0 , 3 ,false)
+text("すっごく綺麗！\n……あ、今歌ったら最高のステージ演出になるかも♪")
+wait_click()
+
+-- 
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_02, 0)
+text("マイクあるかな？\nセトリは……虹に関係する歌を集めたいな！")
+wait_click()
+
+-- 
+
+label("リン")
+voice("talk", "partvoice_mysekai_24_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_cute_fun_01, 0)
+emoticon(Characters.MmjRin, Emoticons.emo_joy, 0 , 3 ,false)
+text("衣装もカラフルなのにして、それから——")
+wait_click()
+
+-- るんるん

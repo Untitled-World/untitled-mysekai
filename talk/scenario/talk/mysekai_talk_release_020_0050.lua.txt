@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_020_0050
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0050_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_02, 0)
+text("おおー、たくさん入ってるね！\nどれどれ……")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0050_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_nod_01, 0)
+text("あ、このメーカーの化粧水さらさらで使い心地いいよね！\nこっちの乳液も、手があんまりべたつかなくて好きだな")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0050_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_adult_joy_02, 0)
+emoticon(Characters.Mizuki, Emoticons.emo_happy , 0 )
+text("化粧品って本当にたくさんあるけど、\nその中からお気に入りを見つけてくっていうのが好きで\nいろいろ試したくなっちゃうんだよね")
+wait_click()
+
+

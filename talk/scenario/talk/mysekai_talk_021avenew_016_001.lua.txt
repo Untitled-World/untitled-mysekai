@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_021avenew_016_001
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_021avenew_016_001_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+text("コーヒーのいい香りがしてくるね")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_021avenew_016_001_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02l, 0)
+text("演出の案出しに困ったら、\nこの店に来てリフレッシュするのもよさそうだ")
+wait_click()
+
+-- 

@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_002_0131
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0131_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+emoticon(Characters.Saki, Emoticons.emo_talk,0.2,1)
+change_animation(Characters.Saki, Motions.w_cute_notice_01, 0)
+text("あ、このランプ！\n昔、家族でキャンプした時のこと思い出すなあ")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0131_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile03)
+change_animation(Characters.Saki, Motions.w_silent_joy_13, 0)
+text("夜はすっごく暗かったけど、\nランプがあったから安心で——")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0131_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal_l)
+change_npc_mouth(Characters.Saki, LipSyncPresets.normal02)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_01, 0)
+text("なんか、すごくおもしろいことがあった気がするんだけど……。\n……なんだったっけ？")
+wait_click()
+
+
+

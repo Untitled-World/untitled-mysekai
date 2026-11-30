@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_099_0126
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_099_0126_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+text("カイトさん、さっき咲いてる花に挨拶してたけど、\nあれって……")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_23_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_normal)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+text("あはは。司くんのセカイでは、花達とも会話が出来るからね。\nたまにやってしまうんだ")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_099_0126_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+text("そっかそれで……。\nあ、じゃあミクがたまにやってるのもそのせいかな？")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_45_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+text("いや、ミクはきっと関係なくやっているんだと思うよ。\nあの子は、そういう子だからね")
+wait_click()
+
+

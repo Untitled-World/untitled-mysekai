@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_011musichall_030_002
+
+look_at_body(Characters.Player, Characters.WnsMiku, 0.5)
+look_at_body(Characters.WnsMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01)
+change_animation(Characters.WnsMiku, Motions.w_happy_nod_01, 0)
+text("ミクね、トランペット好きなんだー☆")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "voice_mysekai_talk_011musichall_030_002_02_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01)
+change_animation(Characters.WnsMiku, Motions.w_happy_fun_01, 0)
+emoticon(Characters.WnsMiku, Emoticons.emo_happy, 0.5)
+text("パッパラー！って、元気になれる音だから♪")
+wait_click()
+
+-- 

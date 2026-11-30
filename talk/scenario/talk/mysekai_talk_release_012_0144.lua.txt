@@ -1,0 +1,35 @@
+﻿-- シナリオID : mysekai_talk_release_012_0144
+
+
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0144_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_adult_tilthead_02l, 0)
+text("素材を集めるという話を聞いたが、\nもしや、木に登ったりもするんだろうか？")
+wait_click()
+
+
+
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0144_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_eye(Characters.Toya, EyePresets.close_normal,0.3)
+change_npc_eye(Characters.Toya, EyePresets.normal_sad,2.0)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_smart_shakehead_01, 0)
+text("ああ、いや……特に深い意味はない。\nケガがあってはいけないからな、\nもしも木に登る時は、十分に気をつけてくれ")
+wait_click()
+
+
+
+
+

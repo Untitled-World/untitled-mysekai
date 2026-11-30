@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_003thunder_015_001
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_003thunder_015_001_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_02, 0)
+text("主人公が樽に乗って、空気砲で宇宙人と戦うっていう\nFPSをやったんだけど……")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_003thunder_015_001_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01,5.8)
+change_animation(Characters.Nene, Motions.w_silent_joy_13, 0)
+text("ちょうどこの太鼓みたいに、\n上に主人公が乗る場所があって——え、そのゲームの感想？")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_003thunder_015_001_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01,2.0)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03r, 0)
+text("ヌル……簡単すぎて、\nちょっと物足りなかったな。\n対人要素も、特になかったしね")
+wait_click()
+
+-- 
+

@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_004rainbow_018_002
+
+look_at_body(Characters.Player, Characters.Mafuyu, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_004rainbow_018_002_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_02, 0)
+text("……描いてあるの、チューリップだよね")
+wait_click()
+
+-- デザインを見て
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_004rainbow_018_002_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_04, 0)
+text("後輩に花が好きな子がいるんだけど、\n前にチューリップの話をしたなって、少し思い出して")
+wait_click()
+
+-- 一歌のこと
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_004rainbow_018_002_03_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_07, 0)
+text("……ううん。部活の後輩じゃなくて、同じ委員会だったの。\n今は別々の委員会になったけど、会えば普通に話すよ")
+wait_click()
+
+-- 

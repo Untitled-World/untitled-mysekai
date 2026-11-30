@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_birthday2026_009_001
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_birthday2026_009_001_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal)
+change_npc_eye(Characters.Kohane, EyePresets.surprise,0.3)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.normal02)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_04r, 0)
+text("え？　写真撮ってくれるの？")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_birthday2026_009_001_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_nod_01, 0)
+text("ありがとう！　ちょうど、カメラ持ってくればよかったって\n思ってたところなんだ")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_birthday2026_009_001_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_nod_04, 0)
+text("それじゃあ、よろしくお願いします")
+wait_click()
+
+-- 

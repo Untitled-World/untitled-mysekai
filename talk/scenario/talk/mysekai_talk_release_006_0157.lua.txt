@@ -1,0 +1,43 @@
+﻿-- シナリオID : mysekai_talk_release_006_0157
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.6)
+look_at_body(Characters.Haruka, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0157_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_silent_lookaway_01)
+change_npc_eye(Characters.Haruka, EyePresets.normal_r,0.3)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal,1.3)
+change_npc_eye(Characters.Haruka, EyePresets.normal_l,1.6)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal,2.3)
+change_npc_eye(Characters.Haruka, EyePresets.normal,2.6)
+change_animation(Characters.Haruka, Motions.w_adult_nod_02,2.3)
+
+
+text("このセカイも、物がいろいろ増えたりして\n賑やかになってきたね")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0157_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_eye(Characters.Haruka, EyePresets.smile,7.6)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03r)
+change_animation(Characters.Haruka, Motions.w_silent_nod_04,7.6)
+text("それだけあなたが頑張ってるってことだね。\nおかげで私も、楽しい時間をすごさせてもらってるよ。\n本当にありがとう")
+wait_click()
+
+
+
+
+
+

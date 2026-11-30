@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_001_0036
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.6)
+look_at_body(Characters.Ichika, Characters.Player, 0.6)
+wait_time(0.5)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0036_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_adult_nod_02, 0)
+text("シーソーってすごく単純な遊びだけど、\nなんか『楽しい』って感覚があるんだよね")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0036_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03r, 0)
+text("それってきっと、シーソーが\nひとりで遊ぶものじゃないからなんだろうな")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0036_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.smile)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03)
+change_animation(Characters.Ichika, Motions.w_silent_joy_05)
+emoticon(Characters.Ichika,Emoticons.emo_happy)
+text("友達と向かい合って、\n一緒にシーソーに乗ってることが楽しいんだろうね")
+wait_click()
+
+

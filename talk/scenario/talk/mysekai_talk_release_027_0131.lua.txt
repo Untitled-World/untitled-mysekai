@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_027_0131
+
+
+
+look_at_body(Characters.Player, Characters.LonMiku, 0.5)
+look_at_body(Characters.LonMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_20_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_cute_tilthead_04l, 0)
+text("今日はすごく天気がいいね。\n咲希やリンなら、ピクニックしたいって言いそうだな")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal)
+change_npc_eye(Characters.LonMiku, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_normal_nod_02, 0)
+text("でも、案外ありかもね。\n……キミが作ったピクニックセット持って、出かけてみる？")
+wait_click()
+
+

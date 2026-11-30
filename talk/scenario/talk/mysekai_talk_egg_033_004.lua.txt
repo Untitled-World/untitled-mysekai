@@ -1,0 +1,55 @@
+-- シナリオID : mysekai_talk_egg_033_004
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.MmjRin)
+look_at_to_npc(840,Characters.MmjRin, 0.5)
+wait_time(0.5, false)
+
+label("めめっち")
+fixture_voice("partvoice_10_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_normal)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile01)
+change_fixture_timeline(840, "tl_egg4_talk_01")
+change_fixture_timeline(840, "tl_egg4_idle_02",5.0)
+text("リンちゃんがつけてるリボン、とっても可愛いわね！")
+wait_click()
+
+-- 
+
+label("リン")
+voice("talk", "partvoice_mysekai_21_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_adult_nod_02, 0)
+text("えへへ、ありがとう！\n実はこのリボン、わたしのトレードマークなんだ♪")
+wait_click()
+
+-- 
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_04r, 0)
+text("他にもいろんな衣装があるけど、\nやっぱりこのリボンをつけてる時が一番しっくりくる気がするの")
+wait_click()
+
+-- 
+
+label("めめっち")
+change_fixture_character_eye(840, EyePresets.egg4_smile)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_nod_02")
+text("それ、ちょっとわかるわ！")
+wait_click()
+
+-- 
+
+label("めめっち")
+fixture_voice("partvoice_03_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_normal_angry)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_nod_01")
+text("あたしの場合はぐるぐるヘアーの巻き具合だけど、\nコレっていうのがあるのよね！")
+wait_click()
+
+-- 

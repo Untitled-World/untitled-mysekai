@@ -1,0 +1,50 @@
+﻿-- シナリオID : mysekai_talk_release_005_0025
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0025_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_adult_nod_01, 0)
+text("漫画やアニメで、トーストをくわえて\nダッシュで登校するシーンってあるよね！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0025_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_hawawa_01, 0)
+text("『遅刻、遅刻〜〜！』って角を曲がったら、\n転校生の遥ちゃんとぶつかって転んじゃうんだけど、\n『大丈夫？』って遥ちゃんに手を差し伸べられて——")
+wait_click()
+
+
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0025_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.hawawa)
+change_animation(Characters.Minori, Motions.w_cute_surprise_01, 0)
+text("……はっ、ごめん！\nつい、いろいろ妄想しちゃった……！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0025_04_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile_sad, 0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_shakehead_01, 0)
+emoticon(Characters.Minori, Emoticons.emo_sweat, 0, 2.7)
+text("えっと、恥ずかしいので今のは忘れてくださーい！")
+wait_click()
+

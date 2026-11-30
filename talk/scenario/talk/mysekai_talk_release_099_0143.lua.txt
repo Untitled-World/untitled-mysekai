@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_099_0143
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_099_0143_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+text("このセカイの、風がとおり抜けてく感覚とか\n草のにおいとかいいよね。\nいろいろ刺激がもらえる気がする")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_099_0143_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+text("……ここに来なくても、\n外に出ればそういう感覚は味わえると思うけど")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_099_0143_03_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal)
+change_npc_eye(Characters.Kanade, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+text("う……でも、セカイは想いでできた場所だし、\n人も全然いなくてのんびりできるし、えっとそれから——")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_099_0143_04_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.lip01)
+text("（そんなに、外に出るの嫌なんだ……）")
+wait_click()
+
+

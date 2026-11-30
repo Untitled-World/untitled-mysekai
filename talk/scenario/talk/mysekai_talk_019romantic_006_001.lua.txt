@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_019romantic_006_001
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_019romantic_006_001_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_cool_tilthead_02, 0)
+text("馬車か。\nASRUNのライブで馬車風のトロッコに乗ったなあ")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_019romantic_006_001_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_nod_02, 0)
+text("私達の曲に、『王子様が迎えに来てくれないなら\nこっちから探しに行くわ』っていう感じの歌詞があって、\nその曲を歌う時に使ったの")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_019romantic_006_001_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03r, 0)
+
+change_npc_eye(Characters.Haruka, EyePresets.smile,8.7)
+change_animation(Characters.Haruka, Motions.w_silent_fun_02, 8.7)
+text("馬車の形もちょうどこんな感じで、『探しに来たよ』\n『見つかりたい人～』ってお客さんに手を振りながら声をかけて。\nふふ、楽しかったな")
+wait_click()
+
+-- 

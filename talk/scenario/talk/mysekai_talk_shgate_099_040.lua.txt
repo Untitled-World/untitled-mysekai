@@ -1,0 +1,65 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_040
+
+-- look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Shiho, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_040_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_angry, 0)
+change_npc_eye(Characters.Shiho, EyePresets.uniq1_shiho, 0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01,0)
+change_animation(Characters.Shiho, Motions.w_normal_tilthead_05, 0)
+text("……なんでここまで来て\nお姉ちゃんと顔合わせなくちゃいけないの")
+wait_click()
+
+-- ※他人＝ひと（ユーザー）
+
+label("雫")
+voice("talk", "voice_mysekai_talk_shgate_099_040_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile, 0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile02,0)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_02, 0)
+emoticon(Characters.Shizuku,Emoticons.emo_happy, 0)
+text("あら、私はとっても嬉しいわ！")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_040_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_angry, 0)
+change_npc_eye(Characters.Shiho, EyePresets.normal_angry, 0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01,0)
+change_animation(Characters.Shiho, Motions.w_normal_nod_01, 0)
+text("それ以上、こっち来ないでくれる？\n他人が見てるんだから")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_shgate_099_040_04_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile, 0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01,0)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_01, 0)
+text("ふふ。しぃちゃんってば、ここでも恥ずかしがり屋さんなのね")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_040_05_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_angry, 0)
+change_npc_eye(Characters.Shiho, EyePresets.surprise, 0.2)
+change_npc_eye(Characters.Shiho, EyePresets.close_sad, 2)
+change_npc_eye(Characters.Shiho, EyePresets.uniq1_shiho, 4)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01,0)
+change_animation(Characters.Shiho, Motions.w_cool_notice_01, 0)
+change_animation(Characters.Shiho, Motions.w_cool_sad_01, 1.5)
+change_animation(Characters.Shiho, Motions.w_silent_nod_06, 4)
+emoticon(Characters.Shiho,Emoticons.emo_bless, 2.3)
+text("ちが……！　はあ、もうそういうことでいいや")
+wait_click()

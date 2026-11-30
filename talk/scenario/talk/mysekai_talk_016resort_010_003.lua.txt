@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_016resort_010_003
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_016resort_010_003_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_normal_joy_01, 0)
+text("あ、ハンモックあるじゃん！")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_016resort_010_003_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.sad,0)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cute_tilthead_04l, 0)
+text("前に、みんなでキャンプに行こうってなった時は、\n荷物が多くなりそうだったからやめたんだよね")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_016resort_010_003_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.normal,0.3)
+change_npc_eye(Characters.An, EyePresets.smile,3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_joy_02, 0)
+text("でも、おかげでハンモックリベンジができそう！\nありがたく使わせてもらうね！")
+wait_click()
+
+-- 

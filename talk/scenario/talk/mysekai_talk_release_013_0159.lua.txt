@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_013_0159
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0159_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_animation(Characters.Tsukasa, Motions.m_adult_tilthead_02r, 0)
+text("オレ達４人は、それぞれ違った夢を持っている。\nそれを叶えるためには、別々の道を歩かねばならんと\n離れる覚悟をしたこともあったが……")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0159_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.hohoemi)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_adult_nod_02r, 0)
+text("今は、皆で一緒に夢を追いかけることができている。\n共に切磋琢磨できる仲間がいるということは、\n本当にありがたいことだ")
+wait_click()
+
+

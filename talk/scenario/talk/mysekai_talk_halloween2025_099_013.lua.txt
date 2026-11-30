@@ -1,0 +1,47 @@
+-- シナリオID : mysekai_talk_halloween2025_099_013
+
+-- look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Emu, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_halloween2025_099_013_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_04l, 0)
+text("このおばけさん見てると、\n学校のみんなでやった肝試しを思い出すなあ♪")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_halloween2025_099_013_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02l, 0)
+text("ふむ。でもたしかその時は、\nとても可愛らしいおばけに扮したと聞いたよ")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_halloween2025_099_013_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_happy_nod_01, 0)
+change_animation(Characters.Emu, Motions.w_silent_tilthead_03,0.8)
+text("うん！　あっ、あの時の衣装持って来て、\nこのおばけさんに着せてあげようかな？")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_halloween2025_099_013_04_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_nod_02l, 0)
+text("フフ。それはいいサプライズになりそうだね")
+wait_click()
+
+-- 

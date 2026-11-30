@@ -1,0 +1,25 @@
+﻿-- シナリオID : mysekai_talk_tutorial_016_002
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_tutorial_016_002_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 0)
+text("やあ、準備は順調かな？\n司くんも言っていたけど、僕達でよければ協力するよ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_tutorial_016_002_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile02)
+change_animation(Characters.Rui, Motions.m_smart_nod_02, 0)
+text("ちなみに、ものすごく高く跳べるバネ付きの装置が\nあるんだけど、それも庭に置くかい？")
+wait_click()

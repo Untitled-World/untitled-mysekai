@@ -1,0 +1,39 @@
+-- シナリオID : mysekai_talk_wlshuffle05_011_001
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_wlshuffle05_011_001_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02r, 0)
+text("……なあ、お前、筋トレはしてるか？")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_wlshuffle05_011_001_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_adult_joy_01, 0)
+text("たまにはやっとけよ。\nジャンプ力とか、いつ必要になるかわかんねえからな")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_wlshuffle05_011_001_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_eye(Characters.Akito, EyePresets.close_normal,2.6)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad,2.9)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01,2.6)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02r, 0)
+change_animation(Characters.Akito, Motions.m_happy_tilthead_01, 2.6)
+text("なんでそんなこと言うのかって？\nまあ……いろいろあってな……")
+wait_click()
+
+-- ２行目苦笑

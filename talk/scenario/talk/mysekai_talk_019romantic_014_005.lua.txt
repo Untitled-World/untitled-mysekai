@@ -1,0 +1,20 @@
+-- シナリオID : mysekai_talk_019romantic_014_005
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_019romantic_014_005_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal,0)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry,4.0)
+change_npc_eye(Characters.Emu, EyePresets.smile_angry,6.2)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02,6.2)
+change_animation(Characters.Emu, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_04r, 4.0)
+change_animation(Characters.Emu, Motions.w_cute_fun_01, 6.2)
+text("このびよ～んって細長い木、おもしろいね！\nあたしもマネしてみよっかな！　びよんびよ～ん！")
+wait_click()
+
+-- 

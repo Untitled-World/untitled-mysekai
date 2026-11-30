@@ -1,0 +1,49 @@
+-- シナリオID : mysekai_talk_idol25_007_001
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_idol25_007_001_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_silent_nod_04, 0)
+text("実はこの前、ドラマに出演させてもらったの")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_idol25_007_001_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_silent_tilthead_07, 0)
+change_animation(Characters.Airi, Motions.w_silent_nod_06, 5.2)
+text("わたしとは全然性格が違う役だし、\n実力派の俳優さん達の中に飛び込むのは大変だったんだけど……")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_idol25_007_001_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal)
+change_npc_eye(Characters.Airi, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Airi, Motions.w_silent_joy_05, 3.2)
+text("まわりの人達にたくさん助けてもらって\n最後は、納得のいく演技ができたのよ")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_idol25_007_001_04_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile03)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_04l, 0)
+text("ふふっ、挑戦の機会をもらえたことに感謝しなくちゃね！")
+wait_click()
+
+-- 

@@ -1,0 +1,17 @@
+﻿-- シナリオID : mysekai_talk_release_007_0001
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0001_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_adult_tilthead_02l, 0)
+text("あら、かわいらしいチェストじゃない！\nわたしも、自分の部屋にこういうのを置こうかしら")
+wait_click()
+
+

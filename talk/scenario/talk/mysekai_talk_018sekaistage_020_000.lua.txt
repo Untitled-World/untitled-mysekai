@@ -1,0 +1,31 @@
+-- シナリオID : mysekai_talk_018sekaistage_020_000
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_018sekaistage_020_000_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.sparkling,0.2)
+change_npc_eye(Characters.Mizuki, EyePresets.smile,4.1)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02)
+change_animation(Characters.Mizuki, Motions.w_cool_lookaway_02, 0)
+change_animation(Characters.Mizuki, Motions.w_normal_nod_01, 4.1)
+text("おおー。青にピンクに紫、\nグラデーションがめちゃくちゃ綺麗だね！")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_018sekaistage_020_000_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,0.3)
+change_npc_eye(Characters.Mizuki, EyePresets.smile,5.4)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_03r, 0)
+change_animation(Characters.Mizuki, Motions.w_adult_nod_01, 4.6)
+text("アニメとか創作の世界では\nこういう不思議な色の空も普通にあったりするけど、\n自分の目で見られるなんて思わなかったよ")
+wait_click()
+
+-- 

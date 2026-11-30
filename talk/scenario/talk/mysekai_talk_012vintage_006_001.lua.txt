@@ -1,0 +1,27 @@
+-- シナリオID : mysekai_talk_012vintage_006_001
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_012vintage_006_001_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_02l, 0)
+text("へえ、アロエを育ててるの？")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_012vintage_006_001_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal,5.8)
+change_npc_eye(Characters.Haruka, EyePresets.normal,7.0)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_02r, 0)
+text("私、前にアロエの花を見たことがあるんだけど、\n赤い……まるで炎みたいな形で、かっこいいよね")
+wait_click()
+
+-- 

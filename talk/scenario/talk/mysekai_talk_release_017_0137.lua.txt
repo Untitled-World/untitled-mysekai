@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_017_0137
+
+
+
+look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0137_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_nod_04, 0)
+text("……ここは広いし、気持ちいい風が吹いていいね")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0137_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal)
+change_npc_eye(Characters.Kanade, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_adult_tilthead_02r, 0)
+text("天気によっては、ちょっとまぶしすぎる時もあるけど")
+wait_click()
+
+
+

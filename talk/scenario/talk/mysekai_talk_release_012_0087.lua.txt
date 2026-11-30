@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_012_0087
+
+
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0087_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.sparkling)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal02)
+change_animation(Characters.Toya, Motions.m_smart_surprise_01, 0)
+emoticon(Characters.Toya, Emoticons.emo_odoroki, 0 , 1)
+text("これは——ぷよぷよか！")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0087_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_nod_02l, 0)
+text("……すまない。もしよければ、やってみてもいいだろうか？")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0087_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.sparkling,0.2)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile02)
+change_animation(Characters.Toya, Motions.m_smart_nod_02, 0)
+text("ありがとう！　練習が忙しくて\nしばらくゲームセンターに行けていなかったんだ。\n腕が鈍ってしまっていないといいんだが")
+wait_click()
+
+
+

@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_013bubble_031_001
+
+look_at_body(Characters.Player, Characters.NigMiku, 0.5)
+look_at_body(Characters.NigMiku, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_52_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_nod_06, 0)
+text("このお風呂、泡でいっぱい……")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_joy_10, 0)
+emoticon(Characters.NigMiku,Emoticons.emo_hatena,0,1.7)
+text("浮かんでる星は……飾り？\n星と一緒に入れるお風呂なんて、不思議だね")
+wait_click()
+
+-- 

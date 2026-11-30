@@ -1,0 +1,29 @@
+-- シナリオID : mysekai_talk_024sweets_015_001
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_024sweets_015_001_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.surprise)
+change_npc_eye(Characters.Nene, EyePresets.close_normal,3.0)
+change_npc_eye(Characters.Nene, EyePresets.normal,3.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_animation(Characters.Nene, Motions.w_cute_notice_01, 0)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03l, 3.0)
+text("わ、わたあめの木……。\nこのセカイ、わたあめも生えてくるの……？")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_024sweets_015_001_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03r)
+text("文化祭でわたあめを作った時、\n作り置きしてたのはしぼんじゃったけど\nこれは大丈夫なのかな……")
+wait_click()
+
+-- 

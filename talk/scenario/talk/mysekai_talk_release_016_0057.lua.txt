@@ -1,0 +1,24 @@
+﻿-- シナリオID : mysekai_talk_release_016_0057
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0057_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_eye(Characters.Rui, EyePresets.surprise,0.2)
+change_npc_eye(Characters.Rui, EyePresets.close_normal,3.7)
+change_npc_eye(Characters.Rui, EyePresets.normal_sad,4)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,3.7)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_01, 0)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_05l, 3.7)
+text("この大きさで、本当にしまいきれるのかい……？\n僕だったら、絶対に無理だな")
+wait_click()
+
+

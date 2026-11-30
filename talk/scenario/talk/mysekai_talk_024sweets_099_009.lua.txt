@@ -1,0 +1,50 @@
+-- シナリオID : mysekai_talk_024sweets_099_009
+
+-- look_at_body(Characters.Player, Characters.WnsMiku, 0.5)
+look_at_body(Characters.WnsMiku, Characters.Player, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+emoticon(Characters.WnsMiku,Emoticons.emo_joy_loop,0,5.0)
+text("チョコチョコ～♪\nちょこっとじゃなくて、いっぱいつけて～♪")
+wait_click()
+
+-- 
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_44_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+text("楽しそうだね、ミク")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.WnsMiku, EyePresets.sparkling)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+text("す～っごく楽しいよ☆\nぬいぐるみさんともやりたいなあ♪")
+wait_click()
+
+-- 
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+text("ふふ。じゃあ、僕達がいるセカイでもできないか、\n司くん達に相談してみようか")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_19_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+text("うんっ♪")
+wait_click()
+
+-- 

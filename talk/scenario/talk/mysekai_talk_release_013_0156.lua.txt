@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_013_0156
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0156_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_angry)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry,2.8)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_02, 0)
+text("オレの夢、それは——世界中を笑顔にするスターになることだ！")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0156_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_angry)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+text("スターへの道は、長く険しい……\nしかし、信頼できる仲間達とともに\n必ずや夢を叶えてみせようではないか！")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0156_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_normal_joy_01, 0)
+emoticon(Characters.Tsukasa, Emoticons.emo_kirakira)
+text("オレがスターになるその時を、お前も楽しみにしていてくれ！")
+wait_click()
+
+

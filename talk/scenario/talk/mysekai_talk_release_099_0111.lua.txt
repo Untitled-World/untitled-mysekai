@@ -1,0 +1,63 @@
+﻿-- シナリオID : mysekai_talk_release_099_0111
+
+
+
+
+look_at_body(Characters.Nene, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Nene, 0.6)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_099_0111_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03r, 0)
+text("……これ、ラベンダーかな？\nすごくいい香りで、ホッとするな……")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_11_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_joy_01, 0)
+
+change_animation(Characters.Nene, Motions.w_cute_idl_01, 1)
+text("そういえば、前に寧々ちゃんがプレゼントしてくれた\nアロマキャンドルもすごくよかったな")
+wait_click()
+
+
+
+label("KAITO")
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_smart_joy_01, 0)
+text("見た目も花が入って綺麗だったし、\n寧々ちゃんの想いもしっかり込められていたね")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_099_0111_04_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_nod_01, 0)
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal, 1)
+change_animation(Characters.WnsKAITO, Motions.m_normal_idl_01, 1)
+text("それは、日頃の感謝を伝えるための物だったし……")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_099_0111_05_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.lip05)
+change_animation(Characters.Nene, Motions.w_silent_joy_08, 0)
+text("（なんか、こうやって改めて言われると\nやっぱり照れちゃうな）")
+wait_click()
+
+

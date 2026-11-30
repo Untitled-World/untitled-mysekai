@@ -1,0 +1,27 @@
+-- シナリオID : mysekai_talk_004rainbow_014_001
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_004rainbow_014_001_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_normal)
+change_npc_eye(Characters.Emu, EyePresets.sparkling, 0.3)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_happy_joy_01, 0)
+emoticon(Characters.Emu, Emoticons.emo_kirakira, 0 , 3 ,false)
+text("わあ……！　見て見て、虹だよ！")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_004rainbow_014_001_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_cute_fun_01, 0)
+text("すっごく綺麗！　あ、寧々ちゃん達は見たかな？\n教えてあげなくっちゃ☆")
+wait_click()
+
+-- 

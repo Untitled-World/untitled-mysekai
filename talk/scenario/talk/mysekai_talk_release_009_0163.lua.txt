@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_009_0163
+
+
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0163_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_04l, 0)
+text("……東雲くんの印象？\nストイックで誰よりも努力してる人、かな")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0163_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_nod_02, 0)
+text("杏ちゃんと一緒に歌い始めたばっかりの頃、\n本気でやってるのか、覚悟あるのかって聞かれたことがあって")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0163_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets. close_normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_joy_05, 0)
+text("本当に、誰よりも真剣に音楽と向き合ってる感じだったよ")
+wait_click()
+
+
+

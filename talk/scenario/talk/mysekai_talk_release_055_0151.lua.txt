@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_055_0151
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_40_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_normal_tilthead_02l, 0)
+text("喜劇にも悲劇にも、それぞれのよさがあると思うけど……")
+wait_click()
+
+
+
+label("KAITO")
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_cool_nod_01, 0)
+text("やっぱり僕は、最後にはみんなが笑顔になれるような\nハッピーエンドの物語が好きかな")
+wait_click()
+
+

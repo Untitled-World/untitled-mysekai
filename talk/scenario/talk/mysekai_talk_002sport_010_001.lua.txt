@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_002sport_010_001
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_002sport_010_001_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_nod_02, 0)
+text("テニスって、なんかかっこいいよね")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_002sport_010_001_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_cool_joy_02, 0)
+text("アニメとかだとスコートがヒラッとして優雅だけど、\n実際の試合じゃ、コートを駆け回って\nすごい気迫で打ち合ってて、見てて熱かった！")
+wait_click()
+
+-- 

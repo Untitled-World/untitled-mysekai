@@ -1,0 +1,29 @@
+-- シナリオID : mysekai_talk_018sekaistage_016_000
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_018sekaistage_016_000_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02l, 3.4)
+text("これはまた、変わった空だね。\n水色に、紫がかったピンク色が混ざっているといったところか")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_018sekaistage_016_000_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_eye(Characters.Rui, EyePresets.normal,2.0)
+change_npc_eye(Characters.Rui, EyePresets.smile,4.8)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_smart_tilthead_01, 0)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 4.5)
+text("あのキラキラしているものも\n僕が知っているものと同じか気になるし、\nしばらく観察させてもらおうかな")
+wait_click()
+
+-- 

@@ -1,0 +1,19 @@
+﻿-- シナリオID : mysekai_talk_release_001_0044
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.6)
+look_at_body(Characters.Ichika, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0044_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01)
+emoticon(Characters.Ichika, Emoticons.emo_hatena,0,1.5)
+change_animation(Characters.Ichika, Motions.w_cool_tilthead_01, 0)
+text("これ、テレビだよね……？\n電子レンジ……じゃないよね……？")
+wait_click()
+
+
+

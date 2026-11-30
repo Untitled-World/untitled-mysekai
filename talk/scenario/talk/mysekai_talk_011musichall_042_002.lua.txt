@@ -1,0 +1,24 @@
+-- シナリオID : mysekai_talk_011musichall_042_002
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_43_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_nod_02, 0)
+text("ハープって音もそうだけれど、演奏する人の指の動きも\nとても優雅なイメージがあるわね")
+wait_click()
+
+-- 
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_03l, 0)
+text("でも、ちゃんと鑑賞したことはないから\n今度、誰かに頼んで動画や映像を見せてもらおうかしら？")
+wait_click()
+
+-- 

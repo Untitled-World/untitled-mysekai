@@ -1,0 +1,43 @@
+﻿-- シナリオID : mysekai_talk_release_016_0173
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0173_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.close_normal, 5)
+change_npc_eye(Characters.Rui, EyePresets.sparkling, 6.5)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile02, 5)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_01, 0)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 6.5)
+text("ネネロボに新しい機能をつけて進化させようと思うんだ。\n名付けて……『フライングネネロボ』！")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0173_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_eye(Characters.Rui, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02r, 0)
+text("背中に羽を取り付け、足裏にエンジン機能を搭載すれば、\nきっと飛行機のように飛べるはず……")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0173_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_sad)
+change_npc_eye(Characters.Rui, EyePresets.normal_sad,0.7)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_happy_tilthead_01, 0)
+text("——という話をしたら、\n変な改造をするなと司くんと寧々から怒られたよ。\nやれやれ、半分は冗談だったのにな")
+wait_click()
+
+

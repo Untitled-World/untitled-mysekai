@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_039_0153
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_01_023", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal_angry)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_joy_01, 0)
+text("こはねと杏や、彰人と冬弥みたいに、オレとリンも相棒なんだ")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_01, 0)
+text("ケンカもたまにしちゃうんだけど、\nやっぱ、リンと歌ってる時が一番楽しいって感じるなあ")
+wait_click()
+
+

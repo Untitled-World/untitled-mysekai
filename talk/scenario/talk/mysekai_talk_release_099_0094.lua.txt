@@ -1,0 +1,46 @@
+﻿-- シナリオID : mysekai_talk_release_099_0094
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_21_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+text("こはねちゃんもそうだけど、\nみんな、よくこっちのセカイでも歌ってるみたいね")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0094_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+text("そうですね。それぞれ自主練って感じですけど……\nなんだかここで歌うの、気持ちよくて")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_13_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+text("ミクやレンもよくそう言ってるわ。\n私も、今度ここで歌ってみようかしら")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0094_04_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+text("あ……！　それなら一緒に歌いませんか？")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_20_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+text("あら、いいの？\nそれじゃあ遠慮なくご一緒させてもらうわね")
+wait_click()
+
+

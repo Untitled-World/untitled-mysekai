@@ -1,0 +1,66 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_071
+
+-- look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Tsukasa, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_071_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 0)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile, 2.2)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,0)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_04, 0)
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_03, 2.2)
+text("おお、雫じゃないか！\nまさかこんなところで会うとは！")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_071_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 0)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal, 1.5)
+change_npc_eye(Characters.Tsukasa, EyePresets.uniq1_tsukasa, 1.8)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01,1.5)
+change_animation(Characters.Tsukasa, Motions.m_cool_tilthead_02l, 0)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_02l, 1.5)
+text("ところで……お前、まさかひとりなのか？\nどこからどうやってきたか覚えているか？")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_shgate_099_071_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile, 0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01,0)
+change_animation(Characters.Shizuku, Motions.w_silent_tilthead_02, 0)
+change_animation(Characters.Shizuku, Motions.w_silent_nod_04, 1.6)
+text("ふふ。大丈夫よ、しっかり覚えているわ。\nそれに——")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_shgate_099_071_04_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 0)
+change_npc_eye(Characters.Shizuku, EyePresets.smile, 3.7)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01,0)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_13, 3.7)
+text("迷ったとしても、散歩がてらぐるっと一周すれば、\nどこかには通ってきた扉があるはずだもの")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_071_05_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_angry, 0)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,0)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("……お前、案外パワーで解決しようとするところがあるな")
+wait_click()

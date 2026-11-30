@@ -1,0 +1,64 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_100
+
+-- look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Tsukasa, 0.5)
+wait_time(0.5,false)
+-- 
+-- 
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_100_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01,0)
+change_animation(Characters.Tsukasa, Motions.m_cool_tilthead_02r, 0)
+emoticon(Characters.Tsukasa,Emoticons.emo_hatena, 0,1.7)
+text("寧々、先程から周りを気にしているようだが\nどうかしたのか？")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_shgate_099_100_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01,0)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_04, 0)
+change_animation(Characters.Nene, Motions.w_silent_nod_01, 3)
+text("どうっていうわけじゃないけど……。\n最近、ここでわたし達以外の人にも会うでしょ？")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_shgate_099_100_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_sad, 0)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad, 3.9)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01,0)
+change_animation(Characters.Nene, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Nene, Motions.w_silent_joy_13, 4)
+text("あんまり話したことがない人と\nふたりきりになったら、ちょっと気まずそうだなって")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_100_04_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_sad, 0)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad, 0.3)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_angry, 5.1)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry, 5.4)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,0)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+change_animation(Characters.Tsukasa, Motions.m_happy_doya_01r, 5.1)
+text("なんだ、そんなことを気にしていたのか。\nお前はうちの歌姫なんだ、ドンと胸を張っていればいい！")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_shgate_099_100_05_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad, 0)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01,0)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_07, 0)
+text("いや、それとこれとは関係ないと思うけど……")
+wait_click()

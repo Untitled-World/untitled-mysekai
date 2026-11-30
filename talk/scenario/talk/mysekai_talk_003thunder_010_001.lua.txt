@@ -1,0 +1,29 @@
+-- シナリオID : mysekai_talk_003thunder_010_001
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_003thunder_010_001_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_nod_01, 0)
+text("こういう太鼓、地元のお祭りでも見るよ。\n私が小さい頃は、父さんが抱っこして叩かせてくれたなあ")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_003thunder_010_001_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_eye(Characters.An, EyePresets.smile,2.4)
+change_npc_mouth(Characters.An, LipSyncPresets.normal01)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02,2.4)
+change_animation(Characters.An, Motions.w_adult_surprise_01, 0)
+change_animation(Characters.An, Motions.w_cool_joy_02, 2.4)
+emoticon(Characters.An,Emoticons.emo_odoroki,0,1.5)
+text("……え、これ叩いていいの？\nやったー！　じゃあ、遠慮なく！")
+wait_click()
+
+-- 

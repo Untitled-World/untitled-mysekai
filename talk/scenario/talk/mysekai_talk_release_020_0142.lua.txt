@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_020_0142
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0142_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal01)
+change_animation(Characters.Mizuki, Motions.w_cool_tilthead_02, 0)
+text("……え、ボクならどんなセカイにするか？")
+wait_click()
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0142_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_01, 0)
+text("そうだなあ。自分の好きなものを、\nこれでもかってくらいたくさん置くかな！")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0142_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02)
+change_animation(Characters.Mizuki, Motions.w_cool_fun_01, 0)
+text("あはは、想像するだけでちょっと楽しくなってくるよ")
+wait_click()
+
+
+

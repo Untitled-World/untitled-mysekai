@@ -1,0 +1,15 @@
+-- シナリオID : mysekai_talk_019romantic_011_003
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_019romantic_011_003_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02l, 0)
+text("すげえ池だな。\nつーか、どうやって水引っ張ってきてんだ？")
+wait_click()
+
+-- 

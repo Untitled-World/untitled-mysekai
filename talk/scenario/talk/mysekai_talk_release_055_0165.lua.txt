@@ -1,0 +1,50 @@
+﻿-- シナリオID : mysekai_talk_release_055_0165
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_30_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal02)
+change_animation(Characters.WnsKAITO, Motions.m_cool_tilthead_02l, 0)
+text("ふあ…………")
+wait_click()
+
+
+
+label("KAITO")
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.sparkling)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile_sad,1.3)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal01)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01,1.3)
+emoticon(Characters.WnsKAITO, Emoticons.emo_odoroki, 0 , 1)
+change_animation(Characters.WnsKAITO, Motions.m_adult_notice_01, 0)
+text("あ……は、恥ずかしいところを見られちゃったな……")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_23_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile_sad)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile02)
+change_animation(Characters.WnsKAITO, Motions.m_adult_nod_02l, 0)
+text("君のセカイはすごくリラックスできるから、\nちょっと気が抜けちゃうみたいなんだ")
+wait_click()
+
+
+
+label("KAITO")
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal_sad)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_adult_tilthead_02l, 0)
+text("こんなだらしないところ、\nミク達に見られなくてよかったよ")
+wait_click()
+
+

@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_055_0161
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_23_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal_sad)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_normal_tilthead_02l, 0)
+text("この前、メイコの運転するオート三輪に乗ったんだけど、\nあれ、結構スピードが出るんだ。\nすごい勢いで角を曲がってて……ちょっと怖かったな")
+wait_click()
+
+
+
+label("KAITO")
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile_sad)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile02)
+change_animation(Characters.WnsKAITO, Motions.m_normal_nod_05, 0)
+text("みんなは喜びそうだけど、\nあんまりスピードを出すのも危ないし……\n安全運転でよろしく、って伝えておかなくちゃね")
+wait_click()
+
+

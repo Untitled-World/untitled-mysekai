@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_015_0163
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.6)
+look_at_body(Characters.Nene, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0163_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_animation(Characters.Nene, Motions.w_cute_tilthead_03r, 0)
+text("えむのことが聞きたい？\nそうだな……初めて会った時は、最初から距離感近いし、\n絶対自分とは合わないタイプだと思ったかな……")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0163_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_nod_01, 0)
+text("でも、えむの明るさとかに助けられることがたくさんあって……\n今では、大切な友達だよ")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0163_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.hohoemi, 0.3)
+change_npc_eye(Characters.Nene, EyePresets.close_normal, 1.5)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile03)
+change_animation(Characters.Nene, Motions.w_silent_joy_04, 0)
+text("えむには、ずっと笑っててほしいな")
+wait_click()
+
+
+

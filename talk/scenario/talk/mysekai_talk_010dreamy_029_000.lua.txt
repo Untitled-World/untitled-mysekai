@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_010dreamy_029_000
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_02_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_eye(Characters.VbsMiku, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal,1.5)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_cool_nod_02, 0)
+text("こはねが写真で見せてくれたんだけど\n高い山の上って、こういう感じの景色らしいね")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile03)
+change_animation(Characters.VbsMiku, Motions.w_cool_tilthead_01, 0)
+text("こうやって実際に見れるなんて思わなかったな")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_normal_nod_01, 0)
+text("ま、ここは高い山ってわけじゃないし、\n雰囲気とかも全然違うんだろうけどね")
+wait_click()
+
+-- 

@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_010_0146
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0146_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_eye(Characters.An, EyePresets.smile,2.5)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_adult_tilthead_03r, 0)
+change_animation(Characters.An, Motions.w_adult_nod_02, 2.5)
+text("……好きな食べ物？　ラムレーズンのアイス！")
+wait_click()
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0146_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_eye(Characters.An, EyePresets.smile,4.0)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_tilthead_02, 0)
+text("答えると『大人っぽいね』って言われることあるけど、\n私も『大人っぽくてなんかいいな』ってちょっと思ってるんだ")
+wait_click()
+
+
+

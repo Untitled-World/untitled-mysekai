@@ -1,0 +1,53 @@
+﻿-- シナリオID : mysekai_talk_release_006_0169
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.6)
+look_at_body(Characters.Haruka, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0169_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.normal01)
+change_animation(Characters.Haruka, Motions.w_cute_tilthead_03l, 0)
+text("……１日のルーティーン？\nないわけじゃないけど、基本はその日にできることをやってるよ")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0169_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_02r, 0)
+text("特に筋トレとかは、学校や仕事の都合で\nどうしてもメニューをやり切れない時もあって……")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0169_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal)
+change_npc_eye(Characters.Haruka, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_nod_01, 0)
+text("そういうのってプレッシャーやストレスになっちゃうから、\nよくないなって思うし")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0169_04_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_sad)
+change_npc_eye(Characters.Haruka, EyePresets.normal,0.3)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Haruka, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_cool_nod_02, 0)
+text("だから、あんまりきっちりしたメニューは組まないで、\nスケジュールに合わせて、できることを選んでやるようにしてるよ")
+wait_click()
+
+

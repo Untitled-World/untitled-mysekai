@@ -1,0 +1,21 @@
+﻿-- シナリオID : mysekai_talk_release_013_0137
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0137_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile,3.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_02, 3.0)
+emoticon(Characters.Tsukasa,Emoticons.emo_kirakira,3.7)
+text("爽やかな空気に広い空……うむ、素晴らしいセカイだ！")
+wait_click()
+
+
+

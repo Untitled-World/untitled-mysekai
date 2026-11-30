@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_039_0081
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_52_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_fun_01, 0)
+text("すごいな！\nフルーツがいっぱい入ってる！")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal01)
+change_animation(Characters.VbsLen, Motions.m_normal_tilthead_04, 0)
+emoticon(Characters.VbsLen,Emoticons.emo_hatena,0,1.5)
+text("そういえばこういうドリンクって、\n全部飲んだあとは、中に入ってるフルーツとかも食べるのかな？")
+wait_click()
+
+

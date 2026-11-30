@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_tutorial_021_005
+
+
+
+look_at_body(Characters.Player, Characters.Miku, 0.5)
+look_at_body(Characters.Miku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_03_021_piapro", Characters.Miku)
+change_npc_eye(Characters.Miku, EyePresets.normal)
+change_npc_mouth(Characters.Miku, LipSyncPresets.smile01)
+change_animation(Characters.Miku, Motions.w_adult_nod_02, 0)
+text("キミの想いから生まれたものは、\nいろいろな姿かたちになっているみたいだね")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.Miku, EyePresets.normal)
+change_npc_mouth(Characters.Miku, LipSyncPresets.normal01)
+change_animation(Characters.Miku, Motions.w_adult_tilthead_03r, 0)
+text("さっき見かけた木とか石とかも、そうなのかな？")
+wait_click()
+
+

@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_009_0086
+
+
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0086_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_nod_02, 0)
+text("モンステラって聞くと、私はハワイアンキルトが浮かぶな")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0086_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_04l, 0)
+text("何かの本か雑誌で読んだことがあるんだけど、\n『モンステラ』っていう名前は、水が湧き出るっていう意味で\n命と文明の繁栄をもたらすっていわれてるみたい")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0086_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_nod_01, 0)
+text("それと、葉の隙間からさす光が希望を導くっていわれてたり、\nハワイではすごく縁起がいい植物なんだって")
+wait_click()
+
+

@@ -1,0 +1,17 @@
+﻿-- シナリオID : mysekai_talk_release_030_0024
+
+
+
+look_at_body(Characters.Player, Characters.WnsMiku, 0.5)
+look_at_body(Characters.WnsMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_34_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_cute_fun_01, 0)
+text("びよんびよ〜んって、すっごくおもしろい動きだよね！")
+wait_click()
+
+

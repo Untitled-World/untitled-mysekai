@@ -1,0 +1,44 @@
+﻿-- シナリオID : mysekai_talk_release_004_0137
+
+
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0137_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_01, 0)
+text("……どうしようかな")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0137_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Shiho, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_cool_nod_02, 0)
+text("あ……たいしたことじゃなくて。\n明日ラーメン食べに行こうと思ってるんだけど、\n豚骨にするか、白湯にするか悩んでるだけ")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0137_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal_r,0.3)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,4.0)
+change_npc_eye(Characters.Shiho, EyePresets.normal,4.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,4.0)
+change_animation(Characters.Shiho, Motions.w_normal_tilthead_05, 0)
+text("でも、普通に醤油もありか……。\nまあ、明日の気分で決めてもいいかな")
+wait_click()
+
+
+

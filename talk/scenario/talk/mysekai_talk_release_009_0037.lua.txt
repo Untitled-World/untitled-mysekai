@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_009_0037
+
+
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0037_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_tilthead_03r, 0)
+text("砂場か……。\nあ、そういえばお父さんと宝探しみたいなことして遊んだよ")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0037_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_nod_02, 0)
+text("クイズを解いていくと、砂場のどの辺りに宝物が\n埋まってるかがだんだんわかっていくの")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0037_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile_sad)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_fun_02, 0)
+text("でもお父さん、すぐにヒントをくれるから\nクイズを解くのも簡単だったし、\n宝物を見つけるのもすごく簡単だったな")
+wait_click()
+
+
+

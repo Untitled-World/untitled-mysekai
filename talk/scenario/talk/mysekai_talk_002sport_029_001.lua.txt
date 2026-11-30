@@ -1,0 +1,15 @@
+-- シナリオID : mysekai_talk_002sport_029_001
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_02_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_cool_tilthead_01, 0)
+text("バスケって、杏が得意なんじゃなかったっけ？\nルールとかいろいろ聞いてみようかな")
+wait_click()
+
+-- 

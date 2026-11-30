@@ -1,0 +1,20 @@
+﻿-- シナリオID : mysekai_talk_release_027_0028
+
+
+
+look_at_body(Characters.Player, Characters.LonMiku, 0.5)
+look_at_body(Characters.LonMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_35_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.normal01)
+emoticon(Characters.LonMiku,Emoticons.emo_talk,0,1.5)
+change_animation(Characters.LonMiku, Motions.w_adult_surprise_01, 0)
+text("え、これ、回るんだ……。\n知らずに入って動いたら、びっくりするな")
+wait_click()
+
+

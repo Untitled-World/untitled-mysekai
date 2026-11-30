@@ -1,0 +1,40 @@
+-- シナリオID : mysekai_talk_021avenew_008_002
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_021avenew_008_002_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_eye(Characters.Shizuku, EyePresets.normal,1.0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_02l, 0)
+text("ふふ。なんだか、小さい頃に遊んだ\n剣を刺すおもちゃを思い出すわ")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_021avenew_008_002_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal,0)
+change_npc_eye(Characters.Shizuku, EyePresets.normal_sad,0.3)
+change_npc_eye(Characters.Shizuku, EyePresets.smile_sad,9.8)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_02r, 0)
+text("不思議なくらい、私ばっかりピエロさんを飛ばしちゃって……。\nしぃちゃんに『お姉ちゃんがいるとつまらない』って、\n怒られたこともあるのよ")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_021avenew_008_002_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal,0)
+change_npc_eye(Characters.Shizuku, EyePresets.smile,8.0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01,8.0)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_01, 0)
+text("でも私が抜けると、\n今度は穂波ちゃんがピエロさんを飛ばし始めるのよね。\nどうしてあんなに偏ってしまうのかしら？")
+wait_click()
+
+-- 

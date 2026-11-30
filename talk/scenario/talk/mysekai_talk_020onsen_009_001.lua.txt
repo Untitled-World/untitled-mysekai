@@ -1,0 +1,41 @@
+-- シナリオID : mysekai_talk_020onsen_009_001
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_020onsen_009_001_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal)
+change_npc_eye(Characters.Kohane, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_nod_06, 0)
+text("旅館の大浴場に入る時、結構緊張するんだ")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_020onsen_009_001_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal_sad)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_tilthead_05, 0)
+change_animation(Characters.Kohane, Motions.w_silent_nod_02, 6.0)
+text("落としちゃうかもしれないから、\nコンタクト外して眼鏡で入るんだけど……\nすぐに曇っちゃって、足元見えづらくなっちゃうし")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_020onsen_009_001_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal_sad)
+change_npc_eye(Characters.Kohane, EyePresets.close_sad,6.0)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.normal04,6.0)
+change_animation(Characters.Kohane, Motions.w_silent_joy_13, 0)
+change_animation(Characters.Kohane, Motions.w_silent_joy_03, 6.0)
+text("お母さんだと思って話しかけたら、\n全然知らない人だったこともあって……。\nうう、あの時は本当に恥ずかしかったな")
+wait_click()
+
+-- 
+

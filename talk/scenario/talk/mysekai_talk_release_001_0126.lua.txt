@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_001_0126
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0126_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01)
+change_animation(Characters.Ichika, Motions.w_cute_tilthead_04l, 0)
+emoticon(Characters.Ichika,Emoticons.emo_hatena,0,1.5)
+text("薪を見るとキャンプファイヤーを思い出すけど……\nあれって、なんで周りで踊ったりするんだろうね？")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0126_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03)
+change_animation(Characters.Ichika, Motions.w_cool_tilthead_02, 0)
+text("普通に受け入れてたけど、\nよく考えると、ちょっと不思議な気がしてきたよ")
+wait_click()
+
+

@@ -1,0 +1,29 @@
+-- シナリオID : mysekai_talk_021avenew_013_002
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_021avenew_013_002_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,1.2)
+change_animation(Characters.Tsukasa, Motions.m_cool_tilthead_02r, 0)
+change_animation(Characters.Tsukasa, Motions.m_cool_nod_02, 3.0)
+text("これは電話ボックスだな。\nしかも、ダイヤル式ではないか？")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_021avenew_013_002_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile,4.4)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_smart_tilthead_02r, 0)
+change_animation(Characters.Tsukasa, Motions.m_adult_nod_02r, 3.7)
+text("めったに見ないが、\nあの輪っかを回してかけるというのは、面白くて好きだぞ")
+wait_click()
+
+-- 

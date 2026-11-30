@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_017_0148
+
+
+
+look_at_body(Characters.Player, Characters.Kanade, 0.6)
+look_at_body(Characters.Kanade, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0148_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+change_animation(Characters.Kanade, Motions.w_adult_tilthead_03l, 0)
+text("ん……特技か……")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0148_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal)
+change_npc_eye(Characters.Kanade, EyePresets.surprise,0.3)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal02)
+change_animation(Characters.Kanade, Motions.w_silent_joy_10, 0)
+text("あ、そういえば前に、５分くらいなら正確に計れるって\n絵名達に話したらびっくりされたな")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0148_03_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal)
+change_npc_eye(Characters.Kanade, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile03)
+change_animation(Characters.Kanade, Motions.w_silent_joy_09, 0)
+text("結構便利だよ。\nカップ麺にお湯をいれた時とか、タイマーいらないし")
+wait_click()
+
+
+

@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_010_0063
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0063_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_joy_02, 0)
+text("いいね、ふたり掛けのソファ！\n寝転んでマンガとか読めそうで")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0063_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cute_tilthead_04l, 0)
+text("まあ、ベッドでも同じことできるんだけど……。\nソファはほら、ひじ掛けがあるでしょ？")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0063_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_adult_nod_02, 0)
+text("そこに頭置いたり、足乗せたり\nいろんな寝方ができるから、羨ましいよ")
+wait_click()
+
+

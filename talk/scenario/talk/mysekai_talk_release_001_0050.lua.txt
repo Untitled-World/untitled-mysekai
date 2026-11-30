@@ -1,0 +1,31 @@
+﻿-- シナリオID : mysekai_talk_release_001_0050
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.6)
+look_at_body(Characters.Ichika, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0050_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_02r, 0)
+emoticon(Characters.Ichika,Emoticons.emo_hatena,0,1.5)
+text("あなたって、セカイで勉強したりするの？")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0050_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Ichika, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_cool_nod_02, 0)
+text("……でも、たしかにここなら集中できそうだよね。\nテスト前の追い込みとかにいいのかも……")
+wait_click()
+
+
+

@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_005garage_029_002
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_38_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_eye(Characters.VbsMiku, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal,1.5)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_cool_nod_01, 0)
+text("可愛い車があるね。\nこれ動くの？")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.VbsMiku, EyePresets.close_sad,0.7)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_cool_sad_01, 0)
+text("……なんだ、オブジェなんだ。\nセカイでドライブできるかもって思ったのに")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_35_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_adult_tilthead_03r, 0)
+text("え、運転？　それは君に任せるよ。\nだって、運転してたら景色を楽しむ余裕ないでしょ？")
+wait_click()
+
+-- 

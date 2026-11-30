@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_014space_016_002
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_014space_016_002_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_nod_01, 0)
+text("ホログラムが出るテーブルか……。\nシステム的には僕達のスマホと似ていそうだけれど……")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_014space_016_002_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02l, 0)
+text("フフ、ちょっと分解して仕組みを見てみたいねえ")
+wait_click()
+
+-- 

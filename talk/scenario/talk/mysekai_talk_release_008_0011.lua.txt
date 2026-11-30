@@ -1,0 +1,33 @@
+﻿-- シナリオID : mysekai_talk_release_008_0011
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0011_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_01, 0)
+text("落ち着いた雰囲気で、どんな場所にも合いそうな\nチェストね。素敵なセンスだと思うわ")
+wait_click()
+
+
+
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0011_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_02, 0)
+text("私の部屋の家具も、あなたに選んでもらおうかしら")
+wait_click()
+
+
+
+

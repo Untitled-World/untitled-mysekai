@@ -1,0 +1,50 @@
+﻿-- シナリオID : mysekai_talk_release_015_0139
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0139_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal02)
+change_animation(Characters.Nene, Motions.w_adult_notice_01, 0)
+text("え……庭の手入れとか、ひとりでやってるの？")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0139_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_02r, 0)
+
+change_npc_eye(Characters.Nene, EyePresets.close_normal, 2.3)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad, 2.6)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01, 2.3)
+text("そうなんだ……大変だね")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0139_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_nod_01, 0)
+
+change_npc_eye(Characters.Nene, EyePresets.close_normal, 5.2)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad, 5.5)
+
+text("えっと……もし手伝いが必要なら言ってね。\n力になれるかはわからないけど……")
+wait_click()
+
+
+

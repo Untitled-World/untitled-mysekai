@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_011_0135
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0135_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_happy_tilthead_02l, 0)
+text("まさか他のセカイに迷い込むなんてな。\nまあ、ちゃんと戻れるみてえだけど……")
+wait_click()
+
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0135_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_smart_tilthead_01, 0)
+text("……ん？　せっかく知り合ったし、いつでも来てほしい？")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0135_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_normal_nod_03l, 0)
+text("そうだな。ここはここでなんか気持ちいいし、\n気が向いたら遊びに来てやるよ")
+wait_click()
+
+
+

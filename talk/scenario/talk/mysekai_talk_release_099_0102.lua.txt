@@ -1,0 +1,58 @@
+﻿-- シナリオID : mysekai_talk_release_099_0102
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_099_0102_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+text("こうして自由にセカイで過ごさせてもらっていることへの\nお礼をしたいんだが、何がいいだろうか？")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_41_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.normal01)
+text("そうだね……。歌……はよく聴いてもらってるし、\n料理でもてなすとか？")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_099_0102_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+text("なるほど。しかし、俺はお世辞にも\n料理ができるとは言えないからな……")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_34_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+text("だからこそだよ。得意じゃないけど、\n喜んでもらうために頑張ったっていう、特別な感じが出るでしょ")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_099_0102_05_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+text("たしかに……。さすがミクだ、相談してよかった")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_18_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.close_normal)
+change_npc_eye(Characters.VbsMiku, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+text("ふふ。もし料理をするって決まったら私も手伝うから、\n遠慮なく誘ってね")
+wait_click()
+
+

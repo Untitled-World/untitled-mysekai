@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_002sport_017_002
+
+look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_002sport_017_002_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_nod_04, 0)
+text("野球とは少し違うけど、\nストラックアウトっていう的当てゲームはしたことがあるよ")
+wait_click()
+
+-- ※奏運動イベ
+
+label("奏")
+voice("talk", "voice_mysekai_talk_002sport_017_002_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_joy_04, 0)
+text("最初は的に当てるのもできなかったんだけど……。\n小さい頃、お父さんとやった時のことを思い出して\nなんとか頑張って当てたんだ")
+wait_click()
+
+-- 

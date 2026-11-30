@@ -1,0 +1,45 @@
+﻿-- シナリオID : mysekai_talk_release_013_0155
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0155_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+
+change_npc_eye(Characters.Tsukasa, EyePresets.close_sad, 2.4)
+
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry, 6)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02, 6.0)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 6.0)
+text("……機嫌がよさそう？\nふっ、気づかれてしまったか……。\nそう、オレは今、この上なく気分が高揚している！")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0155_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.uniq1_tsukasa)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02)
+change_animation(Characters.Tsukasa, Motions.m_normal_joy_01, 0)
+emoticon(Characters.Tsukasa, Emoticons.emo_happy , 0 , 3)
+text("なぜならば——先ほど妹から、\n手作りのクッキーを渡されたからな！！")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0155_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_angry)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry,0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("調理実習の授業で作ったそうだ。\nこればっかりは、たとえ相手がお前でも\n１枚たりとも譲ることはできん！")
+wait_click()
+
+

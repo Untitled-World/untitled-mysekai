@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_055_0068
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_24_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_smart_joy_02, 0)
+text("僕、こう見えてしっかり身体は鍛えているんだ。\nダンベルを使った筋トレもいろいろ知ってるよ")
+wait_click()
+
+
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_tilthead_02r, 0)
+emoticon(Characters.WnsKAITO, Emoticons.emo_joy , 0 )
+text("……興味があるのかい？\nそれなら、簡単なのから教えるね")
+wait_click()
+
+

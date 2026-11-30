@@ -1,0 +1,36 @@
+﻿-- シナリオID : mysekai_talk_release_019_0167
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.6)
+look_at_body(Characters.Ena, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0167_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_tilthead_02r, 0)
+text("ここって、いい感じに自然もあるし\nピクニックとかキャンプしたら楽しいだろうな")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0167_02_019", Characters.Ena)
+change_animation(Characters.Ena, Motions.w_cute_lookaway_01, 0)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+
+change_npc_eye(Characters.Ena,EyePresets.close_sad)
+change_npc_eye(Characters.Ena,EyePresets.normal_sad_r,0.3)
+change_npc_eye(Characters.Ena,EyePresets.close_sad,1.3)
+change_npc_eye(Characters.Ena,EyePresets.normal_sad_l,1.7)
+change_npc_eye(Characters.Ena,EyePresets.close_sad,2.6)
+change_npc_eye(Characters.Ena,EyePresets.normal_sad,2.9)
+
+change_animation(Characters.Ena,Motions.w_cute_tilthead_01,2.6)
+text("……ちなみに、虫とか出ないよね？\nそれによって話が変わってくるんだけど……")
+wait_click()
+
+
+

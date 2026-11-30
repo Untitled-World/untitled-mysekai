@@ -1,0 +1,56 @@
+﻿-- シナリオID : mysekai_talk_release_099_0127
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_11_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+text("類くんは、このセカイに興味津々みたいだね。\n誰よりも熱心にあちこち見てまわってるって、\n司くん達が言っていたよ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_099_0127_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+text("フフ。セカイへの興味はもともとあったけれど、\n司くんのセカイとこことで、比較できるようになったからね")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_099_0127_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+text("検証や推論の幅が広がって、\n考えるのが楽しくて仕方ないんだ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_099_0127_04_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile02)
+text("そうだ……！　カイトさんにもセカイの住民として\nいろいろ話を聞きたいと思っていたんだ！\nせっかくだし、今聞いてもいいかな？")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_35_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_normal)
+change_npc_eye(Characters.WnsKAITO, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal02)
+text("う、うん、もちろん……")
+wait_click()
+
+
+
+label("KAITO")
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile_sad)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile02)
+text("（これは、長くなりそうだなあ……）")
+wait_click()
+
+

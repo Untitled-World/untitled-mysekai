@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_016resort_012_002
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_016resort_012_002_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_02r, 0)
+text("……突然なんだが、君は泳げるか？")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_016resort_012_002_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.sad,0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_normal_tilthead_02r, 0)
+text("俺は……ほとんど経験がなくてな。\n自分が泳げるかどうかもわからないんだ")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_016resort_012_002_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_sad)
+change_npc_eye(Characters.Toya, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_01, 0)
+text("水に顔をつけることに抵抗感はないから\nおそらく大丈夫だと思うんだが……")
+wait_click()
+
+-- 

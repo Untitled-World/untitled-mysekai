@@ -1,0 +1,22 @@
+﻿-- シナリオID : mysekai_talk_release_005_0174
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.6)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0174_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_happy_joy_02, 0,0.5)
+change_npc_eye(Characters.Minori, EyePresets.normal,1.9)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 1.9)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02,1.9)
+
+text("ん〜〜〜〜〜、今日はいいお天気だね～！\n太陽の光を浴びて、思いっきり伸びをすると気持ちいいよね。\nあなたも一緒にやってみようよ！")
+wait_click()
+
+
+

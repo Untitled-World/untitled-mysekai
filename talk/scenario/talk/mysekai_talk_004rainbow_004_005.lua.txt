@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_004rainbow_004_005
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_004rainbow_004_005_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_03r, 0)
+text("……なんかいっぱい置いてあるけど、\nこういう絵の具や筆って、箱とかに入れておく物じゃないの？")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_004rainbow_004_005_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_tilthead_04, 0)
+text("まあ、この方が取りやすいのかもだけど、\n棚から落ちてきそうじゃない？")
+wait_click()
+
+-- 

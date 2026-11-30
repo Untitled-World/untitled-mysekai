@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_099_0097
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_30_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.close_normal)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+text("ここは、本当に穏やかね……")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_07_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.hohoemi)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+text("冬弥くんが好きな読書をするにも、\nピッタリな場所なんじゃないかしら？")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_099_0097_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.hohoemi)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+text("そうですね。木漏れ日の下で\n風に揺れる草の音を聞きながら読書ができて、\n普段よりも本の世界にのめり込めている気がします")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_21_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+text("ふふ。集中しすぎて、帰りが遅くならないようにね")
+wait_click()
+
+

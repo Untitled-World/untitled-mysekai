@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_008_0045
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0045_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_02r, 0)
+text("大きな噴水ね。\n見て、水しぶきがキラキラして、とっても綺麗よ")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0045_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal)
+change_npc_eye(Characters.Shizuku, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_fun_01, 0)
+text("涼やかで、見ているだけで癒やされるわね")
+wait_click()
+
+

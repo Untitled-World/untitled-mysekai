@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_010_0023
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0023_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_nod_01, 0)
+text("私達、公園でよく歌の練習するんだけど、前にいつもと違う\nブランコがある公園で練習したことがあってさ。\nメンバーがそろうまで、暇つぶしにブランコ乗ってたんだよね")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0023_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_tilthead_01, 0)
+text("そしたら彰人が、『いい歳して何やってんだ？』って\n笑いながらバカにしてきてさ")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0023_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal_sad)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_tilthead_05, 0)
+text("別にいいよね、ブランコくらい乗ったって")
+wait_click()
+
+
+

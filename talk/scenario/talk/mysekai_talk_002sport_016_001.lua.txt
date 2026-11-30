@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_002sport_016_001
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_002sport_016_001_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_01, 0)
+text("体育の授業でくらいしかやったことはないけれど、\nシュートを打つのはとても楽しいよ")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_002sport_016_001_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02r, 0)
+text("特に、ボードにボールを当てて入れるシュートは\nボールの速度や回転、角度を考慮して\nいろいろ試してみたりしてね")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_002sport_016_001_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_smart_joy_01, 0)
+text("あの時ほど、紙とペンが欲しくなった体育の授業はないよ")
+wait_click()
+
+-- 

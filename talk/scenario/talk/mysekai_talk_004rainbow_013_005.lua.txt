@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_004rainbow_013_005
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_004rainbow_013_005_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_normal_tilthead_04, 0)
+text("昔から思っていたが、異なる色を混ぜて\n別の色を作るというのは、まるで魔法のようだな")
+wait_click()
+
+-- 苦笑
+
+label("司")
+voice("talk", "voice_mysekai_talk_004rainbow_013_005_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_03, 0)
+text("特に、小さい頃気に入っていたのは\n黄色と青を混ぜて作る緑と、赤と黄色を混ぜて作るオレンジだ")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_004rainbow_013_005_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_02, 0)
+text("元の色とはかなり違う色味になるのがおもしろくて、\n絵を描く時はよく使ったものだ！")
+wait_click()
+
+-- 

@@ -1,0 +1,39 @@
+-- シナリオID : mysekai_talk_004rainbow_004_002
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_004rainbow_004_002_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal, 2.9)
+change_npc_eye(Characters.Shiho, EyePresets.normal, 4.5)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_normal_tilthead_03, 0)
+change_animation(Characters.Shiho, Motions.w_cool_shakehead_01, 2.6)
+text("あ……。\n……ううん、なんでもない")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_004rainbow_004_002_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_cute_tilthead_03l, 0)
+text("……本当に、なんでもないよ。\nそこのイス、美術室にあるやつじゃんって思っただけ")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_004rainbow_004_002_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_tilthead_05, 0)
+text("でも、咲希も言ってそうだなって思ったら……。\nなんか、リアクション同じなの恥ずかしいなって")
+wait_click()
+
+-- 

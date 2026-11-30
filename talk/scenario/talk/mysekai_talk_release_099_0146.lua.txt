@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_099_0146
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_099_0146_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+text("ここにもちょっと慣れてきたかも。\nまふゆはどう？")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_099_0146_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+text("普通、かな……")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_099_0146_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+text("ふーん。他の人のセカイって考えたら、\n普通でいられるのは慣れたってことじゃない？")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_099_0146_04_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+text("……そうなのかもしれない")
+wait_click()
+
+

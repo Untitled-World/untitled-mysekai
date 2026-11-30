@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_003thunder_010_004
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_003thunder_010_004_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal_sad)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_adult_tilthead_03l, 0)
+text("石の灯籠はちょっと怖い雰囲気あるけど、木の灯籠なら……")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_003thunder_010_004_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile_sad)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_adult_tilthead_03r, 0)
+emoticon(Characters.An,Emoticons.emo_sweat,0,2.7)
+text("……でも、真っ暗な中にこれがずらっと並んでたら、\nちょっと不気味かも")
+wait_click()
+
+-- 

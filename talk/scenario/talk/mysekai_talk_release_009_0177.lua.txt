@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_release_009_0177
+
+
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0177_01_009", Characters.Kohane)
+
+change_npc_eye(Characters.Kohane,EyePresets.close_normal)
+change_npc_eye(Characters.Kohane,EyePresets.normal_r,0.3)
+change_npc_eye(Characters.Kohane,EyePresets.close_normal,1.2)
+change_npc_eye(Characters.Kohane,EyePresets.normal_l,1.5)
+change_npc_eye(Characters.Kohane,EyePresets.close_normal,2.4)
+change_npc_eye(Characters.Kohane,EyePresets.normal_r,2.7)
+change_npc_eye(Characters.Kohane,EyePresets.close_normal,3.6)
+change_npc_eye(Characters.Kohane,EyePresets.normal,3.9)
+change_npc_eye(Characters.Kohane,EyePresets.smile,4.5)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_lookaway_01, 0)
+change_animation(Characters.Kohane, Motions.w_cute_nod_01, 3.9)
+
+text("これが、このセカイの雨？\nキラキラしてて、綺麗……")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0177_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.normal01)
+change_animation(Characters.Kohane, Motions.w_adult_tilthead_03r, 0)
+text("あれ？　雨粒に触ったのに、濡れてない。\nここがセカイだから、かな？")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0177_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile_sad)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_joy_05, 0)
+text("すごいな。現実の世界の雨も、\n濡れなかったらいいのにって思っちゃうよ")
+wait_click()
+
+

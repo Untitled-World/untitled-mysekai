@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_013bubble_033_001
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_36_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.sparkling,0.2)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_happy_joy_01, 0)
+emoticon(Characters.MmjRin,Emoticons.emo_kirakira)
+text("えーっ！　このお湯、\nどうしてこんなにかわいい色してるの？")
+wait_click()
+
+-- 
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_happy_fun_01, 0)
+text("入ったら、体もこの色になっちゃわないかな？")
+wait_click()
+
+-- 

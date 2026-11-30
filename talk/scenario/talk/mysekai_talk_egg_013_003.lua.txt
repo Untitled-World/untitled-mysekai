@@ -1,0 +1,65 @@
+-- シナリオID : mysekai_talk_egg_013_003
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.Tsukasa)
+look_at_to_npc(839,Characters.Tsukasa, 0.5)
+wait_time(0.5, false)
+
+label("みみっち")
+fixture_voice("partvoice_03_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_normal)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_talk_01")
+change_fixture_timeline(839, "tl_egg3_idle_02",5.0)
+text("あ、きみがくちぱっちが言ってた司くんぴょん？\nこんにちは！　みみっちだぴょん！")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_egg_013_003_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_angry,3.0)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal,3.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01,3.0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,5.0)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+change_animation(Characters.Tsukasa, Motions.m_cool_tilthead_02r, 3.0)
+text("よろしくな、みみっち！\n……ところで、お前達が練習していた合唱はうまくいったのか？")
+wait_click()
+
+-- 
+
+label("みみっち")
+
+change_fixture_character_eye(839, EyePresets.egg3_smile)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_joy_01")
+show_fixture_emoticon(839,Emoticons.emo_joy)
+text("とってもうまくいったぴょん！\n先生、感動して泣いちゃってたぴょん！")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_egg_013_003_04_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal,3.0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_joy_03, 0)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_02r, 3.0)
+text("おお、それはすごいな！\nでは、しっかり息も合わせられたんだな")
+wait_click()
+
+-- 
+
+label("みみっち")
+fixture_voice("partvoice_12_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_smile)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal03)
+change_fixture_timeline(839, "tl_egg3_nod_02")
+text("そうだぴょん！\n綺麗に声が重なって、歌ってて気持ちよかったぴょん！\nまたみんなで歌いたいぴょん♪")
+wait_click()
+
+-- 

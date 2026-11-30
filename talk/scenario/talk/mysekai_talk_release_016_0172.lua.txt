@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_016_0172
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0172_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_nod_01, 0)
+text("この前、屋上で昼食をとろうと思ったら先客がいてね。\n特に約束をしていたわけではないけれど、\n久しぶりに顔が見れて嬉しかったよ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0172_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 0)
+text("そのあと、司くん達も屋上に来たから、\nみんなで食べたんだ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0172_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_nod_02l, 0)
+emoticon(Characters.Rui,Emoticons.emo_joy)
+text("ああいう賑やかな昼休みも、たまにはいいものだね")
+wait_click()
+
+

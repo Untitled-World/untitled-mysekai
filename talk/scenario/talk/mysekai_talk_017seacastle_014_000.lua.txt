@@ -1,0 +1,28 @@
+-- シナリオID : mysekai_talk_017seacastle_014_000
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_017seacastle_014_000_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_happy_joy_01, 0)
+change_animation(Characters.Emu, Motions.w_happy_tilthead_01, 3.5)
+text("わー！　お魚さんが泳いでるね！\nここでなら、お魚さん達と一緒にショーができるかなあ？")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_017seacastle_014_000_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_nod_01, 0)
+change_animation(Characters.Emu, Motions.w_happy_fun_01, 4.4)
+emoticon(Characters.Emu,Emoticons.emo_happy)
+text("海の中でショーができたら、きっとすっごく楽しいよね☆\nあなたも一緒にやろーっ！")
+wait_click()
+
+-- 

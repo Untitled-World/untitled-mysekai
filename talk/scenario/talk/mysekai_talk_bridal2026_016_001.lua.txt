@@ -1,0 +1,40 @@
+-- シナリオID : mysekai_talk_bridal2026_016_001
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_bridal2026_016_001_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02l, 0)
+text("このウェディングケーキ、随分大きいね。\nひとりくらいなら隠れることもできそうだ")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_bridal2026_016_001_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.surprise)
+change_npc_eye(Characters.Rui, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Rui, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_nod_02l, 0)
+emoticon(Characters.Rui,Emoticons.emo_hirameki,0,1.5)
+text("……そうだ。中を空洞にしたケーキの模型を作って、\nショーで使ってみるのもいいかもしれないね")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_bridal2026_016_001_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.smile,4.8)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 0)
+change_animation(Characters.Rui, Motions.m_cool_nod_01, 4.4)
+text("まさかケーキに人が隠れているだなんて、誰も思わないだろう？\n意表を突くための、いい『トロイのケーキ』になるはずだよ")
+wait_click()
+
+-- 

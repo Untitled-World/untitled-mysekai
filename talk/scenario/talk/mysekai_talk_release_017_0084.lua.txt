@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_017_0084
+
+
+
+look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0084_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal)
+change_npc_eye(Characters.Kanade, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile03)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_06, 0)
+text("フルーツジュースって、ときどきすごく酸っぱいのない？\n柑橘系とか特に……")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0084_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_sad)
+change_npc_eye(Characters.Kanade, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+emoticon(Characters.Kanade, Emoticons.emo_talk,0,2)
+change_animation(Characters.Kanade, Motions.w_silent_notice_01, 0)
+text("……え、ビタミンが足りてないほど酸っぱく感じる？")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0084_03_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal)
+change_npc_eye(Characters.Kanade, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile03)
+change_animation(Characters.Kanade, Motions.w_silent_joy_10, 0)
+text("それ本当？\nだったら、わたしはあんまり足りてないのかも……")
+wait_click()
+
+

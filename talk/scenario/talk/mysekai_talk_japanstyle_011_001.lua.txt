@@ -1,0 +1,18 @@
+-- シナリオID : mysekai_talk_japanstyle_011_001
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_japanstyle_011_001_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal,6.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01,6.7)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02r, 0)
+change_animation(Characters.Akito, Motions.m_cool_nod_02, 6.0)
+text("あー……こういう店ってなんて言うんだっけか……\nああ、甘味処だ。お前も甘いもんが好きなのか？")
+wait_click()
+
+-- 

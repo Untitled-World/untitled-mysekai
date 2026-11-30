@@ -1,0 +1,27 @@
+-- シナリオID : mysekai_talk_birthday2026_055_001
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "voice_mysekai_talk_birthday2026_055_001_01_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_normal_tilthead_02r, 0)
+text("え？　写真を撮ってくれるの？")
+wait_click()
+
+-- 
+
+label("KAITO")
+voice("talk", "voice_mysekai_talk_birthday2026_055_001_02_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_nod_01, 0)
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal,1.6)
+text("ありがとう！\nうーん、ポーズはどうしようかな……")
+wait_click()
+
+-- 

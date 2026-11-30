@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_007_0147
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.6)
+look_at_body(Characters.Airi, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0147_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal02)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_01, 0)
+text("……わたしの好きな食べ物？")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0147_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_adult_tilthead_03l, 0)
+text("んー。いろいろあるけど、やっぱり和菓子かしら！\n見て楽しい、食べておいしい、最強スイーツなのよ")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0147_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile_sad)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_silent_joy_03, 0)
+text("あ、でも……前に見かけた猫の練りきりは\nあまりにもかわいすぎて、食べる時の罪悪感がすごかったわ")
+wait_click()
+
+

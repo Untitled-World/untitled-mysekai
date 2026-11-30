@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_006_0076
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0076_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03,6.8)
+change_animation(Characters.Haruka, Motions.w_cute_tilthead_03r, 0)
+text("リズムに合わせて動くゲームか……\nそれって、ダンスみたいな感じなのかな？　\nだったら、なんとかなりそうなんだけど……")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0076_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_normal_nod_01, 0)
+text("今度、やってみてもいいかも")
+wait_click()
+
+

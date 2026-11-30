@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_029_0068
+
+
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_eye(Characters.VbsMiku, EyePresets.close_normal,0.5)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal,0.9)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_normal_nod_01, 0)
+text("これ、斜めになってるね。\nまっすぐに戻してあげようか？")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.normal)
+change_animation(Characters.VbsMiku, Motions.w_cute_tilthead_03l, 0)
+text("……え、斜めになってるのが正解なの？")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_13_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.close_normal,1)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal,1.4)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_cool_nod_02, 0)
+text("そうだったんだ。\n勝手に触らなくてよかった")
+wait_click()
+
+

@@ -1,0 +1,28 @@
+-- シナリオID : mysekai_talk_release_013_0176
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0176_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_02l, 0)
+text("小さい頃、雷が鳴ると\n雷さまに取られるからと、咲希と一緒にヘソを隠していたな……")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0176_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.hohoemi)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_normal_tilthead_02l, 0)
+text("音を怖がる咲希のために、\n家族みんなで童謡を歌ったこともあったし……\n考えてみれば、雷にも思い出がたくさんあるな")
+wait_click()
+
+

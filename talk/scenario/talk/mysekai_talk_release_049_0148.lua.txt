@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_049_0148
+
+
+
+look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_35_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_tilthead_03l, 0)
+text("……カフェのメニュー？\n飲み物も食べ物も、いろいろあるわよ")
+wait_click()
+
+
+
+label("MEIKO")
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_normal_nod_03, 0)
+emoticon(Characters.VbsMEIKO,Emoticons.emo_joy)
+text("育ち盛りのあの子達のために、ランチも用意したの。\nなかなか好評なのよ")
+wait_click()
+
+

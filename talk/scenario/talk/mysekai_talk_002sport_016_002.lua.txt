@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_002sport_016_002
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_002sport_016_002_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_smart_nod_01, 0)
+text("バドミントンといえば、\n前に体育の授業で司くんと勝負をしたよ")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_002sport_016_002_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_01, 0)
+text("司くんはなかなかクレバーなプレイを見せてくれたけど、\n熱が入ってくると力加減がおろそかになっていって、\n何度も僕にとっていいロブを上げてくれたんだよ")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_002sport_016_002_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 0)
+
+change_npc_eye(Characters.Rui, EyePresets.normal_sad, 3.6)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_01, 3.6)
+text("ロブがきたなら、スマッシュで応えるしかないだろう？\nでも、コースの打ちわけはできなかったから、\n何度か読まれて、綺麗に拾われたりもしたね")
+wait_click()
+
+-- 最後苦笑

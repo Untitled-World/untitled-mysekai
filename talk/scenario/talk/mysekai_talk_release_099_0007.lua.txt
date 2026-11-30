@@ -1,0 +1,62 @@
+﻿-- シナリオID : mysekai_talk_release_099_0007
+
+
+
+
+look_at_body(Characters.LonLuka, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.LonLuka, 0.5)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_37_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_eye(Characters.LonLuka, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.LonLuka, EyePresets.normal,1.5)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.normal01)
+change_animation(Characters.LonLuka, Motions.w_cool_nod_02, 0)
+text("こんなものまであるなんて……\nこのセカイには、本当になんでもあるのね")
+wait_click()
+
+
+
+label("ルカ")
+
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile03)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_02l, 0)
+text("一歌達は、砂場で遊んだりしたの？")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_099_0007_04_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_02r, 0)
+text("えっと、お城を作ってみたり、\nとにかく高い山を作ってみたりとか……")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_099_0007_05_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.surprise)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal,1.2)
+change_npc_eye(Characters.Ichika, EyePresets.hohoemi,1.5)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03)
+change_animation(Characters.Ichika, Motions.w_silent_joy_08, 0)
+text("あ、４人で別々の方向から山を掘っていって、\n真ん中でつながるトンネルを作ったこともあったっけ")
+wait_click()
+
+
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_21_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.smile)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile03)
+change_animation(Characters.LonLuka, Motions.w_adult_nod_01, 0)
+text("ふふ。なんだか一歌達らしい遊びね")
+wait_click()
+
+

@@ -1,0 +1,44 @@
+﻿-- シナリオID : mysekai_talk_release_016_0154
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0154_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.close_normal, 3.5)
+change_npc_eye(Characters.Rui, EyePresets.normal_sad, 3.8)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01, 3.5)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_01, 0)
+change_animation(Characters.Rui, Motions.m_adult_nod_02r, 3.5)
+text("え、疲れているのかって？\n……少し、寝不足ではあるかもしれないな")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0154_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_sad)
+change_npc_eye(Characters.Rui, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02r, 0)
+text("実は、昨日みんなで舞台を見に行ったのだけれど、\n自分ならあの舞台にどんな演出をつけるかと考え始めたら\n止まらなくなってしまってね")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0154_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 0)
+text("気づいたら朝になっていたというわけさ。\nやはり舞台のことを考えていると、\nつい時間を忘れてしまうね")
+wait_click()
+
+

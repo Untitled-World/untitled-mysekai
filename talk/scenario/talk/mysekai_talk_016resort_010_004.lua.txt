@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_016resort_010_004
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_016resort_010_004_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cute_tilthead_03r, 0)
+text("へえ、こういうオシャレなテーブルがあるんだ。\nお店にあったらかっこいいだろうな")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_016resort_010_004_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.sad,1.2)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_tilthead_01, 0)
+text("んー。でもWEEKEND GARAGEじゃ\nこんなに可愛いデザインは合わないかな")
+wait_click()
+
+-- 

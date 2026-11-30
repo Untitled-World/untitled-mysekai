@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_026classroom_011_003
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_026classroom_011_003_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_cool_nod_01, 0)
+text("そういや、アメリカで知り合ったやつに\n日本の学校には掃除当番があるって話したら驚いてたな")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_026classroom_011_003_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_01, 0)
+text("向こうの高校は、清掃員が掃除してくれるんだと。\nま、文化の違いってやつか")
+wait_click()
+
+-- 

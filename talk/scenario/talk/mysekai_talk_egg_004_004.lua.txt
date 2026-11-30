@@ -1,0 +1,59 @@
+-- シナリオID : mysekai_talk_egg_004_004
+
+-- look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_fixture(Characters.Shiho)
+look_at_to_npc(840,Characters.Shiho, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_egg_004_004_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_02, 0)
+text("……めめっちとは知り合ったばっかりだけど、\nなんだか、お姉ちゃんの友達を思い出すな")
+wait_click()
+
+-- 
+
+label("めめっち")
+fixture_voice("partvoice_10_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_normal)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile01)
+change_fixture_timeline(840, "tl_egg4_tilthead_01")
+text("あら、どんな人なの？")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_egg_004_004_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Shiho, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_cool_nod_01, 0)
+change_animation(Characters.Shiho, Motions.w_silent_joy_13, 3.9)
+text("いつでも明るく前向きで、すごくパワフルな人だよ。\nアイドルとしての誇りを持って、\nたくさんの人に希望を届けてるんだ")
+wait_click()
+
+-- 
+
+label("めめっち")
+change_fixture_character_eye(840, EyePresets.egg4_smile)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_pose_01")
+text("ア、アイドル！？\nそんな人に似てるなんて、嬉しいわ！")
+show_fixture_emoticon(840,Emoticons.emo_kirakira)
+wait_click()
+
+-- 
+
+label("めめっち")
+fixture_voice("partvoice_08_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_smile)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_nod_02")
+text("明日たまごっちスクールに行ったら、\nみんなに自慢しちゃおうかな！")
+wait_click()
+
+-- 

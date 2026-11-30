@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_033_0024
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_02_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_adult_nod_01, 0)
+text("歯磨き粉っていろんな味があるよね！")
+wait_click()
+
+
+
+label("リン")
+
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile03)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_05, 0)
+text("子供っぽいって思われちゃうかもしれないけど……\nわたしは、フルーツみたいなあまい味のが好きだなあ")
+wait_click()
+
+

@@ -1,0 +1,64 @@
+﻿-- シナリオID : mysekai_talk_release_099_0120
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_099_0120_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile	)
+change_npc_eye(Characters.Rui, EyePresets.normal,5)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+text("本当にこのセカイは、興味深いものがたくさんあるね。\n演出家として、いい刺激をたくさんもらっているよ")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_099_0120_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+text("それでいつにもまして、上機嫌だったのか")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_099_0120_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile	)
+change_npc_eye(Characters.Rui, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+text("フフ、そう見えるかい？")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_099_0120_04_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal,2)
+change_npc_eye(Characters.Tsukasa, EyePresets.uniq2_tsukasa	,2.2)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01,2.2)
+text("ああ。あと、何かよからぬことを企んでいるように見える")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_099_0120_05_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_angry)
+change_npc_eye(Characters.Rui, EyePresets.normal,3)
+change_npc_eye(Characters.Rui, EyePresets.smile,6)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile02,6)
+text("よからぬことだなんて、そんな！\nただ、司くんに実験……挑戦してみてほしい演出があるだけだよ？")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_099_0120_06_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.round_eyes,0.2)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal04)
+text("おい！　今、思いきり実験と聞こえたんだが！？")
+wait_click()
+
+

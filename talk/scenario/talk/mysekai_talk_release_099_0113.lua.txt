@@ -1,0 +1,79 @@
+﻿-- シナリオID : mysekai_talk_release_099_0113
+
+look_at_body(Characters.WnsMiku, Characters.WnsKAITO, 0.6)
+look_at_body(Characters.WnsKAITO, Characters.WnsMiku, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_37_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01)
+change_animation(Characters.WnsMiku, Motions.w_happy_joy_01, 0)
+text("ミク、これ知ってる〜！\nバカンスで使うやつだよねっ☆")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_38_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_cool_tilthead_02r, 0)
+text("バカンス？")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01)
+change_animation(Characters.WnsMiku, Motions.w_cute_tilthead_02, 0)
+text("この前、司くん達に見せてもらった映画で、\n砂浜にこういうの立ててバカンスしてたんだ〜☆")
+wait_click()
+
+
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile_sad)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.lip13)
+change_animation(Characters.WnsKAITO, Motions.m_happy_tilthead_02r, 0)
+text("（それは多分、ビーチパラソルだけど……。\n休憩するためのテーブルと椅子っていうのは同じか）")
+wait_click()
+
+
+
+look_at_body(Characters.WnsMiku, Characters.WnsKAITO, 0.4)
+look_at_body(Characters.WnsKAITO, Characters.WnsMiku, 0.6)
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_66_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.hohoemi)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01)
+change_animation(Characters.WnsMiku, Motions.w_normal_joy_01, 0)
+text("ほらほらカイトも！\nここで休憩しちゃお〜♪")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_35_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_normal)
+change_npc_eye(Characters.WnsKAITO, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal02)
+emoticon(Characters.WnsKAITO,Emoticons.emo_odoroki,0,1.5)
+change_animation(Characters.WnsKAITO, Motions.m_normal_surprise_01, 0)
+text("え、休憩？")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_12_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_happy_nod_01, 0)
+text("うん！　ここにいるあいだは、座長はお休み！\nゆ〜っくりしなくちゃダメだよっ☆")
+wait_click()
+
+

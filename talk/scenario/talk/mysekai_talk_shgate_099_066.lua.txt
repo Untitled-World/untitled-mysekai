@@ -1,0 +1,60 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_066
+
+-- look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Mafuyu, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Airi, 0.5)
+wait_time(0.5,false)
+change_npc_eye(Characters.Mafuyu, EyePresets.hl_normal, 0)
+-- 
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shgate_099_066_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal, 0)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal01,0)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_04r, 0)
+text("朝比奈さんって、ここではどんな風に過ごしてるの？")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_shgate_099_066_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.hl_close_normal, 0)
+change_npc_eye(Characters.Mafuyu, EyePresets.hl_normal_r, 0.3)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01,0)
+change_animation(Characters.Mafuyu, Motions.w_cool_tilthead_02, 0)
+text("うーん……特に何もしてないかな")
+change_animation(Characters.Airi, Motions.w_normal_idl_01, 1.5)
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_shgate_099_066_03_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.hl_close_normal, 0)
+change_npc_eye(Characters.Mafuyu, EyePresets.hl_normal_sad, 0.3)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.smile01,0)
+change_animation(Characters.Mafuyu, Motions.w_adult_nod_02, 0)
+text("ここにいると、いい意味で気が抜けちゃうっていうか……")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shgate_099_066_04_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile, 0)
+change_npc_eye(Characters.Airi, EyePresets.normal, 1.5)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01,0)
+change_animation(Characters.Airi, Motions.w_cool_joy_02, 0)
+change_animation(Characters.Airi, Motions.w_silent_joy_13, 7)
+text("いいわね！　朝比奈さん、学校ではみんなから頼りにされて\nすごく大変そうだし、ここでくらいのんびりしてほしいもの")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_shgate_099_066_05_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.hl_smile, 0)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.smile01,0)
+change_animation(Characters.Mafuyu, Motions.w_adult_tilthead_03l, 0)
+text("ふふ、ありがとう。桃井さん")
+wait_click()

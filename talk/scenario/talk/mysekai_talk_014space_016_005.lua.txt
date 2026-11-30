@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_014space_016_005
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_014space_016_005_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_nod_01, 0)
+text("……なるほど。完全に自動で花を育ててくれるようだね")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_014space_016_005_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02l, 0)
+text("この仕組みを使って、食料も育てられるはずだ")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_014space_016_005_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_eye(Characters.Rui, EyePresets.normal,2.5)
+change_npc_eye(Characters.Rui, EyePresets.smile,8.5)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_shakehead_01, 0)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 3.0)
+text("ただし……野菜はやめよう。\n実験前でも、これだけは間違いなく\n絶対的な自信を持って君に言えるよ")
+wait_click()
+
+-- 

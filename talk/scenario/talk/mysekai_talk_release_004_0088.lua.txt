@@ -1,0 +1,20 @@
+-- シナリオID : mysekai_talk_release_004_0088
+
+
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0088_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+emoticon(Characters.Shiho,Emoticons.emo_hatena,0,1.5)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_02, 0)
+text("こんな大きな太鼓、何に使うの？\nここで祭りをやるとか？")
+wait_click()
+
+

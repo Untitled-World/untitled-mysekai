@@ -1,0 +1,64 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_059
+
+-- look_at_body(Characters.Player, Characters.Airi, 0.5)
+-- キリッ
+look_at_body(Characters.Airi, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Airi, 0.5)
+wait_time(0.5,false)
+-- ふたりきりなので砕けた口調
+-- 
+-- 
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shgate_099_059_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal01,0)
+change_animation(Characters.Airi, Motions.w_normal_tilthead_01, 0)
+text("……ちょっと、雫。\nみんなに迷子にならないか心配されてるって本当なの？")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_shgate_099_059_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_sad, 0)
+change_npc_eye(Characters.Shizuku, EyePresets.normal_sad, 2)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01,0)
+change_animation(Characters.Shizuku, Motions.w_adult_shakehead_01, 0)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_02, 2)
+text("みんなじゃないよ。\nまだ会ってない人もいるから")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shgate_099_059_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad, 0)
+change_npc_eye(Characters.Airi, EyePresets.close_sad, 4)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad, 4.5)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal01,0)
+change_animation(Characters.Airi, Motions.w_happy_angry_01, 0)
+change_animation(Characters.Airi, Motions.w_normal_tilthead_05, 4)
+text("それ、会った人みんなに言われてるってことじゃない！\nまあ実際、ここにも慣れてきてるだろうから\n迷子にはならないと思うけど……")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_shgate_099_059_04_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile, 0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01,0)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_04r, 0)
+text("うん！　大丈夫だから安心してね")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shgate_099_059_05_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_sad, 0)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad, 1.6)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal01,0)
+change_animation(Characters.Airi, Motions.w_silent_nod_01, 0)
+text("……なんでかしら。\n自信満々に言われると、逆に心配になってくるわ")
+wait_click()

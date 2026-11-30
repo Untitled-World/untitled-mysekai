@@ -1,0 +1,46 @@
+-- シナリオID : mysekai_talk_birthday2026_017_003
+
+look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_birthday2026_017_003_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_nod_04, 0)
+
+change_npc_eye(Characters.Kanade, EyePresets.smile, 3.8)
+change_npc_eye(Characters.Kanade, EyePresets.normal,4.3)
+text("今日は、いい誕生日になったと思う。\n……あなたのおかげだね")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_birthday2026_017_003_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_02, 0)
+text("準備してくれてるなんて知らなかったから\nすごく驚いたけど、とても楽しかった")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_birthday2026_017_003_03_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_cute_tilthead_04r, 0, 0.8)
+
+change_npc_eye(Characters.Kanade, EyePresets.smile, 4.4)
+change_npc_eye(Characters.Kanade, EyePresets.normal,4.9)
+change_animation(Characters.Kanade, Motions.w_silent_joy_05, 4.1)
+text("このお礼は、また今度させて。\n本当に、今日はありがとう")
+wait_click()
+
+--
+
+hide_talk_window()
+change_animation(Characters.Kanade, Motions.w_silent_shakehand_01, 0)
+wait_time(3, false)

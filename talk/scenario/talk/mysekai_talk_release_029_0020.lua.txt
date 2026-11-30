@@ -1,0 +1,17 @@
+﻿-- シナリオID : mysekai_talk_release_029_0020
+
+
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_39_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_cool_tilthead_02, 0)
+text("パンが縦に入ってるのって、なんか新鮮だよ。\nオーブンレンジとかを見慣れてるせいかな？")
+wait_click()
+
+

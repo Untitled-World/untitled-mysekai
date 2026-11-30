@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_016_0063
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0063_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02l, 0)
+text("今のままでも十分いい動きをするけれど、\nモーターや駆動部分を僕が持っているパーツに交換すれば、\nもっと思いどおりの動きを再現することができるかもしれないよ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0063_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+text("ああ。もし興味があれば改造するから、\nいつでも言ってほしいな")
+wait_click()
+
+

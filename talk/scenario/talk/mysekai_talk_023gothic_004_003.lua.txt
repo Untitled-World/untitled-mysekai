@@ -1,0 +1,32 @@
+-- シナリオID : mysekai_talk_023gothic_004_003
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_023gothic_004_003_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad,1.8)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,2.7)
+change_animation(Characters.Shiho, Motions.w_silent_nod_03, 0)
+change_animation(Characters.Shiho, Motions.w_silent_tilthead_07, 2.0)
+text("……この子、ちょっと触ってみていい？\n今、ちょっと目が合って……")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_023gothic_004_003_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal,0.3)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,2.8)
+change_npc_eye(Characters.Shiho, EyePresets.normal,5.0)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_03l, 0)
+change_animation(Characters.Shiho, Motions.w_silent_joy_03, 2.8)
+text("え、抱っこしてもいいの？\n……ふーん、そっか")
+wait_click()
+
+-- 

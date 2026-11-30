@@ -1,0 +1,21 @@
+﻿-- シナリオID : mysekai_talk_release_002_0039
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.6)
+look_at_body(Characters.Saki, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0039_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.normal04)
+emoticon(Characters.Saki, Emoticons.emo_hatena,0,3)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_01, 0)
+text("びっくり箱でびっくりする人って、いるのかな……？")
+wait_click()
+
+
+

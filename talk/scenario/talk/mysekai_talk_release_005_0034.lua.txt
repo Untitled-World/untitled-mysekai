@@ -1,0 +1,51 @@
+﻿-- シナリオID : mysekai_talk_release_005_0034
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0034_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_03l, 0)
+text("時計がまだ読めないくらい小さい頃って、\n街灯がついたら帰る、みたいなルールなかった？")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0034_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_adult_nod_01)
+text("弟がまだ帰りたくないってよくぐずってたから、\n手を繋いで帰ろとか、おんぶしてあげるよって言って\nあやしながら帰ったなあ")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0034_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal, 0)
+change_npc_eye(Characters.Minori, EyePresets.smile, 2)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02, 0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01, 2)
+change_animation(Characters.Minori, Motions.w_adult_tilthead_02r, 0)
+change_animation(Characters.Minori, Motions.w_normal_tilthead_01, 2)
+emoticon(Characters.Minori, Emoticons.emo_kirakira , 2 )
+text("……ん、偉い？\nえへへ、こう見えてお姉ちゃんなので！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0034_04_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_silent_tilthead_01)
+text("でも、今では弟のほうがしっかりしてて、\nなかなか『お姉ちゃん』できないけどね")
+wait_click()
+
+

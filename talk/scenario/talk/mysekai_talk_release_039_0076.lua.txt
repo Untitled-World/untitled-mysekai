@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_039_0076
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_10_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal,0.9)
+change_npc_eye(Characters.VbsLen, EyePresets.normal,1.2)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile03)
+change_animation(Characters.VbsLen, Motions.m_happy_nod_01, 0)
+text("実はさ、彰人にお願いしてゲームセンターに連れていって\nもらったことがあるんだけど、\nこのゲーム、オレが見たいって言ったら彰人がやってくれてさ")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_talk_01, 0)
+change_animation(Characters.VbsLen, Motions.m_normal_nod_03r, 3.3)
+text("そしたら彰人、最初はオレにいろいろ曲を\n聴かせてくれようとしてたんだけど、\nだんだんプレイに熱が入ってって！")
+wait_click()
+
+
+
+label("レン")
+voice("talk", "partvoice_mysekai_22_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_normal_joy_01, 0)
+emoticon(Characters.VbsLen, Emoticons.emo_joy, 0 )
+text("途中から、彰人が頑張ってるのをオレが応援するって感じで、\nふたりで盛り上がったなあ")
+wait_click()
+
+

@@ -1,0 +1,50 @@
+-- シナリオID : mysekai_talk_002sport_099_014
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_002sport_099_014_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+text("カイト、卓球の経験はないと言っていたが\n上手いじゃないか")
+wait_click()
+
+-- 
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_46_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+text("きっと先生がいいからじゃないかな")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_002sport_099_014_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.uniq1_tsukasa	, 0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02)
+text("はーはっはっはっはっ！\n持ち上げても何も出ないぞ")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_002sport_099_014_04_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_angry)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry, 0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02)
+text("では、先ほど教えたスマッシュで決めてくれ！")
+wait_click()
+
+-- 
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_25_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile02)
+text("わかった。じゃあ、遠慮なくいくよ！")
+wait_click()
+
+-- セリフ後、スマッシュ

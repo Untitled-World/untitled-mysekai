@@ -1,0 +1,49 @@
+-- シナリオID : mysekai_talk_024sweets_099_004
+
+-- look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_024sweets_099_004_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+text("えへへ。楽しいね、寧々ちゃん！\nもっといっぱいやりたいな～♪")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_024sweets_099_004_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+text("せっかくだし、イチゴとかマシュマロ以外も\nいろいろ試してみたいね")
+
+change_npc_eye(Characters.Emu, EyePresets.normal,0.5)
+
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_024sweets_099_004_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry)
+change_npc_eye(Characters.Emu, EyePresets.smile,3.3)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+text("寧々ちゃんの好きなグレープフルーツとか！\nあっ、たい焼きだったらあるよ☆")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_024sweets_099_004_04_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_eye(Characters.Nene, EyePresets.surprise,5.8)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01,5.8)
+emoticon(Characters.Nene,Emoticons.emo_odoroki,5.8,3.0)
+text("グレープフルーツはちょっと気になるな。\nたい焼きは……って、なんで普通に持ってるわけ？")
+wait_click()
+
+-- 

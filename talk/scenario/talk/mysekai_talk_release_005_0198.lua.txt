@@ -1,0 +1,31 @@
+﻿-- シナリオID : mysekai_talk_release_005_0198
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0198_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal04)
+change_animation(Characters.Minori, Motions.w_cute_notice_01, 0)
+emoticon(Characters.Minori, Emoticons.emo_talk , 0 ,3)
+text("わ、ここにも本がいっぱい！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0198_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_eye(Characters.Minori, EyePresets.close_normal,0.7)
+change_npc_eye(Characters.Minori, EyePresets.normal,1.2)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+text("勉強熱心なんだね！\nわたしも見習わなくっちゃ！")
+wait_click()
+
+

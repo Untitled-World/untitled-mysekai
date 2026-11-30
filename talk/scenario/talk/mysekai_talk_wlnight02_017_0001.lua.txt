@@ -1,0 +1,41 @@
+-- シナリオID : mysekai_talk_wlnight2_017_0001
+
+look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_wlnight02_017_0001_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_joy_06, 0)
+text("……そういえば、すごく不思議な夢を見たんだ")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_wlnight02_017_0001_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal)
+change_npc_eye(Characters.Kanade, EyePresets.normal_sad,5.4)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_joy_01, 0)
+text("お父さんが家にいて、わたしは学校に通ってて……\n現実じゃないみたいで")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_wlnight02_017_0001_03_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_sad)
+change_npc_eye(Characters.Kanade, EyePresets.normal,0.3)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal,3.7)
+change_npc_eye(Characters.Kanade, EyePresets.hohoemi,6.8)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile03,6.8)
+change_animation(Characters.Kanade, Motions.w_adult_tilthead_02l, 0)
+change_animation(Characters.Kanade, Motions.w_adult_tilthead_02r, 6.8)
+text("夢だから当然なんだけど。\nでも、なんだか……キラキラしてたな")
+wait_click()
+
+-- 

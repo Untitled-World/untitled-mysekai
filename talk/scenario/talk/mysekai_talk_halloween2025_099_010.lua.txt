@@ -1,0 +1,49 @@
+-- シナリオID : mysekai_talk_halloween2025_099_010
+
+-- look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Akito, 0.6)
+look_at_body(Characters.Akito, Characters.VbsLen, 0.5)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_01_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_tilthead_05r, 0)
+text("ねえねえ！　このおばけの後ろに隠れて\n『トリック・オア・トリート！』っておどかしたら、\nみんなびっくりしてくれるかな？")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_halloween2025_099_010_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_01, 0)
+text("あー……。するんじゃねえの？")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_halloween2025_099_010_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_nod_01, 0)
+text("少なくとも、杏なら本気で怖がるかもな")
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal_sad)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_02r, 0)
+
+change_npc_eye(Characters.VbsLen, EyePresets.smile, 3)
+change_animation(Characters.VbsLen, Motions.m_happy_nod_01, 3)
+text("……オレ、いたずらしたいだけで、\n怖がらせたいわけじゃないしなあ。\nじゃあ、杏以外のみんなにやろーっと！")
+wait_click()
+
+-- 

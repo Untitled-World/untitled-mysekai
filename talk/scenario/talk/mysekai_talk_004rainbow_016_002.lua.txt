@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_004rainbow_016_002
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_004rainbow_016_002_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_smart_nod_01, 0)
+text("背もたれがあると姿勢は楽になるけれど、\nこういう背もたれがないイスも有用だし、必要なんだよ")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_004rainbow_016_002_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_01, 0)
+text("例えば、何か物を運ぶ時\n背もたれにぶつけたり、引っかかってしまったら\n思わぬ事故につながるかもしれないだろう？")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_004rainbow_016_002_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_eye(Characters.Rui, EyePresets.normal, 1.2)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_nod_02, 0)
+text("フフ。普通ならあるものがない、というのは\nそれなりの理由があるものだからね。\n調べてみると、きっとおもしろいと思うよ")
+wait_click()
+
+-- 

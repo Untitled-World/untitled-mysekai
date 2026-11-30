@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_002_0102
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0102_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_adult_nod_02, 0)
+text("アタシこれ知ってるよ！\n星座を見るのだよね！")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0102_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_joy_01, 0)
+emoticon(Characters.Saki, Emoticons.emo_joy_loop , 0 , 3)
+text("じゃあまずは、しし座から確認しなくちゃ！\nアタシ達にとって大事な星だからね～♪")
+wait_click()
+
+

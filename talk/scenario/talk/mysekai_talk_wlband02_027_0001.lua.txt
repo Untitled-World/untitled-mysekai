@@ -1,0 +1,34 @@
+-- シナリオID : mysekai_talk_wlband02_027_0001
+
+look_at_body(Characters.Player, Characters.LonMiku, 0.5)
+look_at_body(Characters.LonMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_40_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.normal01)
+change_animation(Characters.LonMiku, Motions.w_adult_tilthead_03l, 0)
+text("最近、私達がいるセカイでちょっとした事件があったんだ")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_adult_nod_02)
+text("でも……そのおかげで、一歌達の絆を再確認できたよ")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_47_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_cool_tilthead_02, 0)
+text("辛いことや苦しいことなんて、ないほうがいいけど……。\nそういうものを乗り越えてきたから、\nみんなの絆は生まれたんだろうな")
+wait_click()
+
+-- 

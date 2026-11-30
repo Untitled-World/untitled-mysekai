@@ -1,0 +1,30 @@
+-- シナリオID : mysekai_talk_019romantic_020_005
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_019romantic_020_005_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.sparkling, 0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02)
+change_animation(Characters.Mizuki, Motions.w_cute_joy_01, 0)
+emoticon(Characters.Mizuki, Emoticons.emo_kirakira, 0 , 3 ,false)
+text("な、なにこのオシャレアーチ！　めちゃくちゃいいじゃん！\n動画の素材として使わせてもらいたいくらいだよ")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_019romantic_020_005_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,1.7)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_shakehead_01, 0)
+
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_02, 2.7)
+text("……いやいや、冗談じゃなくて！\nねえねえ、写真撮らせてもらってもいいかな？")
+wait_click()
+
+-- 

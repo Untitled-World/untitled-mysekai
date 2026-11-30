@@ -1,0 +1,31 @@
+﻿-- シナリオID : mysekai_talk_release_005_0011
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0011_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 0)
+text("ふかふかのお布団だ。\n寝心地、良さそうだなあ")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0011_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile_angry, 0)
+change_npc_eye(Characters.Minori, EyePresets.normal_angry, 1.5)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02)
+change_animation(Characters.Minori, Motions.w_cute_shakehead_01, 0)
+emoticon(Characters.Minori,Emoticons.emo_sweat,0,1.8)
+text("……って、寝ちゃダメ！\nこのあと、遥ちゃん達とダンス練習あるんだから！")
+wait_click()
+
+
+
+

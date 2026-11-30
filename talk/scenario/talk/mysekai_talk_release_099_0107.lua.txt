@@ -1,0 +1,72 @@
+﻿-- シナリオID : mysekai_talk_release_099_0107
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0107_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_happy_nod_01, 0)
+text("見て見て類くん！\nお花、すっごくきれいに咲いてるよ！")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_099_0107_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_01, 0)
+text("ああ、これは見事だね。\nしかし、少し雑草も生えてきてしまっているみたいだ")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0107_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.normal03)
+change_animation(Characters.Emu, Motions.w_happy_tilthead_01, 0)
+text("本当だ。……この雑草さん、抜かなきゃダメかな？\nせっかく生えてきたのに")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_099_0107_04_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_animation(Characters.Rui, Motions.m_cool_nod_02, 0)
+text("そうだね。抜いたほうが、花壇の見栄えも良くなるし、\n花ももっとたくさん咲くと思うよ")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0107_05_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_normal)
+change_npc_eye(Characters.Emu, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Emu, LipSyncPresets.normal03)
+change_animation(Characters.Emu, Motions.w_adult_tilthead_03r, 0)
+text("そっか……")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_099_0107_06_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 0)
+text("気になるなら、影響がなさそうな場所に\n抜いた草を植え直させてもらえないか、あとで聞きに行こう")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0107_07_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_cute_joy_01, 0)
+text("……！　うん、そうしたいな！")
+wait_click()
+
+

@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_004rainbow_028_001
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_51_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_joy_02, 0)
+emoticon(Characters.MmjMiku, Emoticons.emo_kirakira, 0 , 3 ,false)
+text("虹、素敵だね……")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_nod_01, 0)
+text("わたし達がいるセカイにお花畑があるんだけど、\nこんな風に虹がかかったらすごく綺麗だろうな")
+wait_click()
+
+-- 

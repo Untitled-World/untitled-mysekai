@@ -1,0 +1,42 @@
+-- シナリオID : mysekai_talk_bridal2026_014_001
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_bridal2026_014_001_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_angry)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry,0.5)
+change_npc_eye(Characters.Emu, EyePresets.smile,8.5)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_happy_joy_01, 0)
+change_animation(Characters.Emu, Motions.m_happy_doya_01r, 3.0)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_04l, 8.0)
+emoticon(Characters.Emu,Emoticons.emo_focus,0,7.5)
+text("『その結婚、ちょっと待ったー！\n花嫁はワガハイ、オオトリ伯爵が頂いていくぞ！』……てへっ☆")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_bridal2026_014_001_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_04r, 7.5)
+text("これね、『結婚式体験特別ショー～狙われた花嫁～』っていう、\nみんなで考えたショーなんだ！\nウェディングケーキ見てたら思い出しちゃった！")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_bridal2026_014_001_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_cute_joy_01, 0)
+emoticon(Characters.Emu,Emoticons.emo_joy,0,1.5)
+text("すっごく楽しいショーだったし、またやりたいな～♪")
+wait_click()
+
+-- 

@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_014_0071
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.6)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0071_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_joy_01, 0)
+text("落書きとかスタンプとかでキラキラさせるの\nすっごく楽しいよね☆\nまた寧々ちゃんと一緒に撮りたいな〜♪")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0071_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_normal_joy_01, 0)
+text("その時は、あなたも一緒に撮ろうね！\nにこにこ笑顔のポーズ、練習しておこーうっ♪")
+wait_click()
+
+
+

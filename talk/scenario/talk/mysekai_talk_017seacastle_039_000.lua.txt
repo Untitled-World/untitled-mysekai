@@ -1,0 +1,28 @@
+-- シナリオID : mysekai_talk_017seacastle_039_000
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_52_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal)
+change_npc_eye(Characters.VbsLen, EyePresets.sparkling,0.2)
+change_npc_eye(Characters.VbsLen, EyePresets.smile,5.7)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_normal_lookaway_01, 0)
+change_animation(Characters.VbsLen, Motions.m_normal_nod_04, 5.0)
+text("すげー！　ここって水の中？")
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.smile_angry)
+change_npc_eye(Characters.VbsLen, EyePresets.normal_angry,0.2)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_happy_angry_01, 0)
+text("うわ！　なんかでっかい魚も泳いでる！\n名前わかんないけど、すっごくカッコイイな！")
+wait_click()
+
+-- 

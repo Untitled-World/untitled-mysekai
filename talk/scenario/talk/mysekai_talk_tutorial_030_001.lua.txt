@@ -1,0 +1,47 @@
+﻿-- シナリオID : mysekai_talk_tutorial_030_001
+
+
+show_talk_window()
+look_at_body(Characters.Player, Characters.WnsMiku, 0.5)
+look_at_body(Characters.WnsMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+emoticon(Characters.WnsMiku, Emoticons.emo_star, 0, 3)
+voice("talk", "partvoice_mysekai_02_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_normal_joy_01, 0)
+text("こんにちは！　ミクだよーっ☆\nここ、とっても広そうなセカイだね！")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.WnsMiku, EyePresets.normal)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile03)
+change_animation(Characters.WnsMiku, Motions.w_cute_nod_01, 0)
+text("……ふむふむ。\nまだできたてのセカイなんだ？")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_cute_tilthead_02, 0)
+text("そっか！　じゃあ、お庭も今は何もないけど、\nこれからいっぱいいろいろなものが増えて、楽しいお庭になる？")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_51_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.sparkling)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_cute_fun_01, 0)
+emoticon(Characters.WnsMiku,Emoticons.emo_kirakira)
+text("わあ……！　どんな風になるんだろ！\nすっごく楽しみだな♪")
+wait_click()
+
+

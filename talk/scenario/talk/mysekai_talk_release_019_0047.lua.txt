@@ -1,0 +1,31 @@
+﻿-- シナリオID : mysekai_talk_release_019_0047
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0047_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Ena, EyePresets.surprise, 0.2)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile02)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_02, 0)
+text("なにこのチェスト！\nデザイン、最高に可愛いんだけど！")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0047_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.normal,0.3)
+change_npc_eye(Characters.Ena, EyePresets.close_sad,2.5)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01,2.5)
+change_animation(Characters.Ena, Motions.w_normal_tilthead_05, 0)
+text("これもここで作ったやつだよね。\nうーん、どうにかして持って帰れないかな……")
+wait_click()
+
+
+

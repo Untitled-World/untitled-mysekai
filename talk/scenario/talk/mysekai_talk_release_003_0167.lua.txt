@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_003_0167
+
+
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0167_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01)
+change_animation(Characters.Honami, Motions.w_silent_nod_04, 0)
+text("もう何度かここに来て、\nリフレッシュさせてもらってるけど……")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0167_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal)
+change_npc_eye(Characters.Honami, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.hawawa)
+change_animation(Characters.Honami, Motions.w_adult_nod_03l, 0)
+text("ここって、あなたのセカイだもんね。\nわたし、邪魔になってないかな？")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0167_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_sad)
+change_npc_eye(Characters.Honami, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile03)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_02l, 0)
+text("……ふふっ、よかった。\nわたしもこの場所が好きだから、\nこれからも来させてもらえたら嬉しいな")
+wait_click()
+
+

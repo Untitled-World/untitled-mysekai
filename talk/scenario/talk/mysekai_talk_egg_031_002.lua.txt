@@ -1,0 +1,62 @@
+-- シナリオID : mysekai_talk_egg_031_002
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.NigMiku)
+look_at_to_npc(838,Characters.NigMiku, 0.5)
+wait_time(0.5, false)
+
+label("くちぱっち")
+fixture_voice("partvoice_02_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_normal)
+change_fixture_timeline(838, "tl_egg2_tilthead_03")
+show_fixture_emoticon(838,Emoticons.emo_hatena_egg2,0,1.5)
+text("ねえ、ミクちゃん。\nミクちゃんがいるセカイは、どんな感じだっち？")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_23_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_nod_03, 0)
+text("……すごく静かで、湖以外は何もない")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_tilthead_03, 0)
+text("あと、ちょっとだけ暗い")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+change_fixture_character_eye(838, EyePresets.egg2_normal_sad)
+change_fixture_timeline(838, "tl_egg2_tilthead_01")
+text("んー。なんだか、さびしそうなセカイだっち……。\nミクちゃん、大丈夫だっち？")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_19_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.smile01)
+change_animation(Characters.NigMiku, Motions.w_silent_nod_04, 0)
+text("……うん。まふゆ達が来てくれるし、リン達もいるから。\n心配してくれて、ありがとう")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+fixture_voice("partvoice_11_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_smile)
+change_fixture_timeline(838, "tl_egg2_nod_01")
+text("ううん。\nぼくも、ミクちゃんがひとりぼっちじゃなくて安心しただっち！")
+wait_click()
+
+-- 

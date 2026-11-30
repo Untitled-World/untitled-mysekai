@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_002_0026
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.6)
+look_at_body(Characters.Saki, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0026_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_fun_01, 0)
+text("タイヤの上をぴょんぴょんするのも好きだったけど、\n端から跳び箱飛びして、ぶつかったら\nじゃんけんする遊びも好きだったな～")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0026_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_05, 0)
+emoticon(Characters.Saki,Emoticons.emo_hirameki,0,1)
+text("あ、ふたりでやってみる！？")
+wait_click()
+
+
+

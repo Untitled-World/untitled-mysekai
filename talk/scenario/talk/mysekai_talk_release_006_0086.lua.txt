@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_006_0086
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0086_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_02r, 0)
+text("綺麗なタンス……これって、もしかして桐かな？")
+wait_click()
+
+
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0086_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.smile)
+change_npc_eye(Characters.Haruka, EyePresets.normal,1.2)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_nod_01, 0)
+text("ふふ。私も名前に『桐』が入ってるから、\nちょっと気になっちゃった")
+wait_click()
+
+

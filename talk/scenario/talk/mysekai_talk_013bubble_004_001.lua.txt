@@ -1,0 +1,31 @@
+-- シナリオID : mysekai_talk_013bubble_004_001
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_013bubble_004_001_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,2.6)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_03r, 0)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_03l, 2.8)
+text("すごいファンシー……。\nけど、咲希とか穂波は喜びそうだな")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_013bubble_004_001_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad,0.3)
+change_npc_eye(Characters.Shiho, EyePresets.close_sad,3.7)
+change_npc_eye(Characters.Shiho, EyePresets.normal,4.0)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_silent_joy_11, 0)
+change_animation(Characters.Shiho, Motions.w_silent_joy_05, 4.0)
+text("私は、こういうのは柄じゃないんだけど……\nふたりの喜んでるところは目に浮かぶよ")
+wait_click()
+
+-- 

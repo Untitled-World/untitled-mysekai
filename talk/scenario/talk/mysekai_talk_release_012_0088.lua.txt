@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_012_0088
+
+
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0088_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile03)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_02l, 0)
+text("…………")
+wait_click()
+
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0088_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal_sad)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_sad_01, 0)
+text("ああ、すまない。\n以前、いろいろあって彰人と撮ったことがあって、\nその時のことを思い出していた")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0088_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.sad)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile03)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_01, 0)
+text("俺はとても楽しかったが、彰人は恥ずかしがってしまって\nあれ以来、寄り付かなくなってしまっているんだ")
+wait_click()
+
+

@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_008_0075
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.6)
+look_at_body(Characters.Shizuku, Characters.Player, 0.7)
+wait_time(0.5)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0075_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_01, 0)
+text("バランスボールの上に座ってトレーニングをすると\n効果があがるって、遥ちゃんが話していたわ")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0075_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_sad)
+change_npc_eye(Characters.Shizuku, EyePresets.normal_sad_r, 0.3)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_02r, 0)
+text("私、この上に座って跳ねたりバランスを取って\nみるような使いかたしかしたことがなくて……\nトレーニングに使うなんて知らなかったの")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0075_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_sad)
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_01, 0)
+text("……せっかくだから、ちょっと使ってみてもいいかしら？")
+wait_click()
+
+

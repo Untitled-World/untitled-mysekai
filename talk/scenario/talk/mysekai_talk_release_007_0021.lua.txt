@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_007_0021
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0021_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_adult_nod_01, 0)
+text("油汚れは、お湯につけておくと落としやすくなるわよ！")
+wait_click()
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0021_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cool_nod_02, 0)
+text("あとは、重曹なんかも使えるわね。\n水で薄めた重曹を霧吹きでスプレーすると、\n汚れが取れやすくなるの。大掃除の時に活用してみて！")
+wait_click()
+
+
+
+

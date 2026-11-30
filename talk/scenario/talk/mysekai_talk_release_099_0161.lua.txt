@@ -1,0 +1,47 @@
+﻿-- シナリオID : mysekai_talk_release_099_0161
+
+
+look_at_body(Characters.MmjRin, Characters.MmjMiku, 0.6)
+look_at_body(Characters.MmjMiku, Characters.MmjRin, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_21_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_02, 0)
+text("星がきらきらしてて、すてきなベッドだなあ。\nここで寝たら、星空でライブしてる夢見れたりするかな？")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_33_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_nod_01, 0)
+text("あ！　わたしもこのベッドで寝たら、\n宇宙で冒険する夢が、見られるんじゃないかなって思ってたの♪")
+wait_click()
+
+
+
+label("リン")
+emoticon(Characters.MmjRin, Emoticons.emo_joy, 0 , 0 ,false)
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_cute_nod_01, 0)
+text("わあ！　いいね、冒険♪\nじゃあ、わたし達でたくさんの星を旅して歌っちゃおう！")
+wait_click()
+
+
+label("ミク・リン")
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile02)
+change_animation(Characters.MmjMiku, Motions.w_adult_joy_02, 0)
+
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_cute_fun_01, 0)
+text("『ふふっ』\n『えへへ』")
+wait_click()
+

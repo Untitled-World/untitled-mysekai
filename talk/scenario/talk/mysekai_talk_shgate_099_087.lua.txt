@@ -1,0 +1,56 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_087
+
+-- look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Tsukasa, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_087_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile, 0)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 2.4)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,0)
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_01, 0)
+text("おおっ、彰人ではないか！\nここで会うとは奇遇だな。何をしているんだ？")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_shgate_099_087_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Akito, EyePresets.uniq1_akito, 0.3)
+change_npc_eye(Characters.Akito, EyePresets.close_normal, 1.2)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad, 1.5)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01,1.2)
+change_animation(Characters.Akito, Motions.m_smart_surprise_01, 0)
+change_animation(Characters.Akito, Motions.m_normal_nod_03l, 1.5)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02r, 4.8)
+text("げっ……いや、ちょっと気分転換で。\n司センパイこそ、何してるんすか")
+wait_click()
+
+-- ユーザーへ
+
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_087_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 0)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry, 5)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,0)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+change_animation(Characters.Tsukasa, Motions.m_happy_joy_03, 5)
+text("オレは最近考案したカッコいいポーズを披露しにな。\nせっかくだ、彰人も一緒に見ていくといい！")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_shgate_099_087_04_011", Characters.Akito)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad, 0)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01,0)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_01, 0)
+text("なんつーか、お前も大変だな……")
+wait_click()

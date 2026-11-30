@@ -1,0 +1,24 @@
+-- シナリオID : mysekai_talk_005garage_012_002
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_005garage_012_002_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_01, 0)
+text("今は、この設計図に描かれた物を作っているんだな……")
+wait_click()
+
+-- ひとりごちる感じで
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_005garage_012_002_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_normal_tilthead_02l, 0)
+text("丸い物が描かれているが、\n何かのパーツ……土台になる部分だろうか？")
+wait_click()
+
+-- ふむ

@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_027_0059
+
+
+
+look_at_body(Characters.Player, Characters.LonMiku, 0.5)
+look_at_body(Characters.LonMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal)
+change_npc_eye(Characters.LonMiku, EyePresets.sparkling,0.3)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.normal01)
+change_animation(Characters.LonMiku, Motions.w_silent_joy_03, 0)
+emoticon(Characters.LonMiku,Emoticons.emo_kirakira,0.3)
+text("これ……やってみてもいい？")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.sparkling)
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal,0.7)
+change_npc_eye(Characters.LonMiku, EyePresets.normal,1.0)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile03,0.7)
+change_animation(Characters.LonMiku, Motions.w_silent_joy_05, 0)
+text("前からみんなが話してるの聞いてて、\nちょっと興味あるから……")
+wait_click()
+
+

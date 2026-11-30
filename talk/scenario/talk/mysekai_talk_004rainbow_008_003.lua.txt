@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_004rainbow_008_003
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_004rainbow_008_003_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_02, 0)
+text("そういえば、私の知り合いにすごい絵を描く子がいるのよ。\n妹のしぃちゃんの、幼馴染みの子なんだけれど……")
+wait_click()
+
+-- 穂波のこと
+
+label("雫")
+voice("talk", "voice_mysekai_talk_004rainbow_008_003_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_01, 0)
+text("その子の絵は、見る人を引きつける力があるの")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_004rainbow_008_003_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile02)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_02, 0)
+text("私は絵についてはさっぱりなんだけれど……\nきっと、あれがセンスっていうものなのね")
+wait_click()
+
+-- とても感心しながら

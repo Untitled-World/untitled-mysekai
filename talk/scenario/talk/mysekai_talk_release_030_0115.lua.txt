@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_030_0115
+
+
+
+look_at_body(Characters.Player, Characters.WnsMiku, 0.5)
+look_at_body(Characters.WnsMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_16_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile03)
+change_animation(Characters.WnsMiku, Motions.w_silent_tilthead_03, 0)
+text("風がとっても気持ちいいなあ……\nお昼寝したら、ぐっすり眠れちゃいそうだよ〜")
+wait_click()
+
+
+
+
+label("ミク")
+
+change_npc_eye(Characters.WnsMiku, EyePresets.normal)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.normal01)
+change_animation(Characters.WnsMiku, Motions.w_happy_tilthead_01, 0)
+text("え、お昼寝していいの……？")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_23_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.close_normal)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile03)
+change_animation(Characters.WnsMiku, Motions.w_adult_sad_01, 0)
+emoticon(Characters.WnsMiku, Emoticons.emo_zzz, 0,1.3)
+text("えへへ、ありがと〜……。\nじゃあ、キミも一緒に……すう……")
+wait_click()
+
+

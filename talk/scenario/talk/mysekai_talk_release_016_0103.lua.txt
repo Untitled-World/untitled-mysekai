@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_016_0103
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0103_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_02r, 0)
+text("小さい頃、望遠鏡を作ったことがあるんだ。\nお菓子の丸い箱なんかに黒い画用紙やコップ、\nあとは老眼鏡が主な素材だったかな")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0103_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02r, 0)
+text("今なら、あの頃よりもっと高性能なものを作れるだろうし……\n今度、久しぶりに試してみてもいいかもしれないな。\nショーにも使えるかもしれないしね")
+wait_click()
+
+

@@ -1,0 +1,57 @@
+-- シナリオID : mysekai_talk_newyear2026_099_004
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_newyear2026_099_004_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_adult_nod_01, 0)
+text("あけましておめでとうございます")
+wait_click()
+
+-- 挨拶として、丁寧に
+
+label("雫")
+voice("talk", "voice_mysekai_talk_newyear2026_099_004_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_04r, 0)
+text("これからの新しい１年も、どうぞよろしくお願いします")
+wait_click()
+
+-- 挨拶として、丁寧に
+
+label("リン")
+voice("talk", "partvoice_mysekai_43_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_nod_01, 0)
+text("お互い、充実した楽しい１年になるといいね！")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_newyear2026_099_004_04_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_01, 0)
+text("そうね。そのためには、やっぱり健康でいたいわ")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_newyear2026_099_004_05_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_normal_nod_01, 0)
+text("あなたも、ゆっくり休むのは大事だけど、\n寝正月とかいって、\n生活リズムが崩れ過ぎないように気をつけてちょうだいね")
+wait_click()
+
+-- 

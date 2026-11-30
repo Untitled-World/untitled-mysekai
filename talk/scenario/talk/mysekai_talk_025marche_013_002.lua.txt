@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_025marche_013_002
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_025marche_013_002_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_cool_nod_02, 0)
+text("こんなにオシャレではないが、\nうちの高校にもパンを売っている購買があるぞ")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_025marche_013_002_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_cool_tilthead_02r, 0)
+text("まあ、一瞬で完売するのを見るに、\n欲しいパンを手に入れるのは至難の業だろうがな……")
+wait_click()
+
+-- 

@@ -1,0 +1,29 @@
+-- シナリオID : mysekai_talk_018sekaistage_019_000
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_018sekaistage_019_000_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_normal_lookup_02, 0)
+text("……空が綺麗。\nピンクだったり紫だったり、きらきらしてて")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_018sekaistage_019_000_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad,0.3)
+change_npc_eye(Characters.Ena, EyePresets.close_normal,3.5)
+change_npc_eye(Characters.Ena, EyePresets.normal,3.8)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.Ena, Motions.w_silent_joy_13, 3.5)
+text("まあ、普通じゃないし、さすがにびっくりするけど\nこういう綺麗なのは大歓迎かな")
+wait_click()
+
+-- 

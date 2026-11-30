@@ -1,0 +1,20 @@
+﻿-- シナリオID : mysekai_talk_release_001_0007
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0007_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01)
+emoticon(Characters.Ichika, Emoticons.emo_hatena,0,1)
+change_animation(Characters.Ichika, Motions.w_cool_tilthead_01, 0)
+text("なんで針を落としたら音楽が流れるんだろう……？")
+wait_click()
+
+

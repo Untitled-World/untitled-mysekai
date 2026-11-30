@@ -1,0 +1,58 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_125
+
+-- look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Kohane, 0.5)
+wait_time(0.5,false)
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_shgate_099_125_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal, 0)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01,0)
+change_animation(Characters.Kohane, Motions.w_silent_nod_04, 0)
+text("ここって、他のどんな場所よりも\n時間がゆっくり流れてるような気がします")
+wait_click()
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_125_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal, 0)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,0)
+change_animation(Characters.Ena, Motions.w_silent_joy_13, 0)
+text("わかるな……。\n私達がいるセカイと同じくらい居心地いいっていうか")
+wait_click()
+-- 
+change_animation(Characters.Kohane, Motions.w_normal_idl_01, 1.5)
+
+-- ユーザーに
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_125_03_019", Characters.Ena)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+change_npc_eye(Characters.Ena, EyePresets.normal, 0)
+change_npc_eye(Characters.Ena, EyePresets.smile, 4.2)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,0)
+change_animation(Characters.Ena, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Ena, Motions.w_adult_nod_02, 3.7)
+text("それに……初めて会った時から\nあなたがずっと歓迎してくれてるしね")
+wait_time_on_auto_mode(1.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_click()
+label("こはね")
+voice("talk", "voice_mysekai_talk_shgate_099_125_04_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal, 0)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01,0)
+change_animation(Characters.Kohane, Motions.w_silent_joy_13, 0)
+text("あ、たしかに。\nだからこんなに居心地いいんですね")
+change_npc_eye(Characters.Ena, EyePresets.normal, 1)
+wait_click()
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_125_05_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.smile, 0)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,0)
+change_animation(Characters.Ena, Motions.w_silent_nod_04, 0)
+change_animation(Characters.Ena, Motions.w_silent_tilthead_02, 3.5)
+text("いつもありがとね。\nいい休憩場所をもらえて、ほんと助かってるよ")
+wait_click()

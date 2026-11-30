@@ -1,0 +1,122 @@
+-- シナリオID : mysekai_talk_newyear2026_099_008
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+look_at_body(Characters.WnsMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みんな")
+voice("talk", "voice_mysekai_talk_newyear2026_099_008_01_090", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02)
+change_animation(Characters.Tsukasa, Motions.m_happy_joy_03, 0)
+
+change_npc_eye(Characters.Emu, EyePresets.smile)
+
+change_npc_mouth(Characters.Emu, LipSyncPresets.lip06)
+change_npc_mouth(Characters.Emu, LipSyncPresets.lip08,0.1)
+change_npc_mouth(Characters.Emu, LipSyncPresets.lip06,0.3)
+change_npc_mouth(Characters.Emu, LipSyncPresets.lip08,0.4)
+change_npc_mouth(Characters.Emu, LipSyncPresets.lip06,0.6)
+change_npc_mouth(Characters.Emu, LipSyncPresets.lip08,0.7)
+change_npc_mouth(Characters.Emu, LipSyncPresets.lip06,0.8)
+
+
+change_npc_mouth(Characters.Emu, LipSyncPresets.lip08,1.1)
+change_npc_mouth(Characters.Emu, LipSyncPresets.lip06,1.3)
+change_npc_mouth(Characters.Emu, LipSyncPresets.lip08,1.4)
+change_npc_mouth(Characters.Emu, LipSyncPresets.lip06,1.6)
+change_npc_mouth(Characters.Emu, LipSyncPresets.lip08,1.7)
+change_npc_mouth(Characters.Emu, LipSyncPresets.lip06,2.0)
+
+change_animation(Characters.Emu, Motions.w_happy_joy_01, 0)
+
+
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_cute_fun_01, 0)
+
+
+
+text("『あけましておめでとう！』")
+wait_click()
+
+-- ユーザーに
+
+label("司")
+voice("talk", "voice_mysekai_talk_newyear2026_099_008_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_04, 0)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 3.0)
+text("……うむ！　やはり新年の挨拶は、\nしっかり腹から声を出さねばな！")
+
+
+change_npc_eye(Characters.Emu, EyePresets.normal,1.2)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02,1.2)
+change_animation(Characters.Emu, Motions.w_happy_idl_01,1.2)
+
+change_npc_eye(Characters.WnsMiku, EyePresets.normal,0.8)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01,0.8)
+change_animation(Characters.WnsMiku, Motions.w_cute_idl_01,0.8)
+
+
+
+
+
+
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_newyear2026_099_008_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry,2.5)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_happy_nod_01, 0)
+change_animation(Characters.Emu, Motions.w_normal_joy_01, 2.5)
+text("うんうんっ☆　でもあたし、も～っと大きな声出るよ！")
+
+change_npc_eye(Characters.Tsukasa, EyePresets.normal,0.7)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02,0.7)
+change_animation(Characters.Tsukasa, Motions.m_happy_idl_01,0.7)
+
+
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_43_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01)
+change_animation(Characters.WnsMiku, Motions.w_cute_tilthead_02, 0)
+text("ミクもミクもー！")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_newyear2026_099_008_05_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry,3.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_normal_joy_01, 0)
+change_animation(Characters.Tsukasa, Motions.m_cool_angry_01, 3.0)
+text("ほう、ではもう一度挨拶をして\n誰が一番声が出ているか勝負だ！")
+
+change_npc_eye(Characters.Emu, EyePresets.normal_angry,1.2)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02,1.2)
+change_animation(Characters.Emu, Motions.w_happy_idl_01,1.2)
+
+change_npc_eye(Characters.WnsMiku, EyePresets.smile,0.8)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01,0.8)
+change_animation(Characters.WnsMiku, Motions.w_cute_idl_01,0.8)
+
+
+
+wait_click()
+
+-- 

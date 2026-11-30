@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_009_0193
+
+
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0193_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_tilthead_03l, 0)
+text("この望遠鏡はどこまで拡大できるの？")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0193_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.surprise)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.normal02)
+change_animation(Characters.Kohane, Motions.w_cute_notice_01, 0)
+text("え？　星に触れるくらいまで？")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0193_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_joy_01, 0)
+change_npc_eye(Characters.Kohane, EyePresets.normal,6.0)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_04l, 6.0)
+text("ふふ。そんなに拡大して見られるなんて、すごい迫力だろうね。\nいいな、金星や土星とか見てみたいな")
+wait_click()
+
+

@@ -1,0 +1,39 @@
+-- シナリオID : mysekai_talk_021avenew_006_002
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_021avenew_006_002_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03)
+change_animation(Characters.Haruka, Motions.w_silent_joy_03, 0)
+text("こういう海外の電話ボックスを見ると、\n昔撮影したMVを思い出すな")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_021avenew_006_002_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03)
+change_animation(Characters.Haruka, Motions.w_silent_joy_13, 0)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03r, 6.3)
+text("大切な人に何度も電話を掛けるんだけど、\nずっと留守電で、最後は電話ボックスを\n思いきり蹴るっていうシーンを撮ったんだけど——")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_021avenew_006_002_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal)
+change_npc_eye(Characters.Haruka, EyePresets.normal_sad,0.3)
+change_npc_eye(Characters.Haruka, EyePresets.smile_sad,6.0)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_silent_nod_02, 0)
+change_animation(Characters.Haruka, Motions.w_silent_tilthead_05, 6.0)
+text("『遥だけ蹴り方が本気すぎ』『絶対に怒らせてはいけない』って\nファンから言われて、ちょっと恥ずかしかったんだよね")
+wait_click()
+
+-- 

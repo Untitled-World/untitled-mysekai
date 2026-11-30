@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_007_0168
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.6)
+look_at_body(Characters.Airi, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0168_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal01)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_04l, 0)
+text("……４人で普段どんな話をするのか？\nんー、仕事の話以外でってことよね")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0168_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_01, 0)
+text("最近多いのは、おもしろかった番組やドラマの話かしら。\nあとは、欲しい服の話とか流行ってるものの話とか……")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0168_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_silent_fun_02, 0)
+text("わたし達も、アイドルの前に高校生だもの。\nそういうなんでもない話で、盛り上がることだってあるわよ？")
+wait_click()
+
+

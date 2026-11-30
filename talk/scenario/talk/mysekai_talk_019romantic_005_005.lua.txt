@@ -1,0 +1,15 @@
+-- シナリオID : mysekai_talk_019romantic_005_005
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_019romantic_005_005_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 0)
+text("バラのアーチって素敵だし、なんか憧れるな。\nうちの庭も、こういうのが似合う庭だったらよかったのに")
+wait_click()
+
+-- 

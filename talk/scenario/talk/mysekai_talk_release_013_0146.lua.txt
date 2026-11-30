@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_013_0146
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0146_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal03)
+change_animation(Characters.Tsukasa, Motions.m_smart_tilthead_01, 0)
+text("苦手な食べ物か。\nここだけの話、ピーマンが少し苦手でな……")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0146_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal03)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("絶対に食べられないというわけではないが、\nどうにもあの苦味が、オレの口には合わんのだ。\n……あまり口外はしないでくれよ")
+wait_click()
+
+
+

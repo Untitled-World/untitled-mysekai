@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_010_0004
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0004_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_adult_nod_01, 0)
+text("私も部屋にラグ……っていうか、\nじゅうたん？いくつか敷いてるんだ")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0004_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_nod_01, 0)
+text("やっぱあれこれ家具を置くってなると、\n下に敷いておきたくなるよね")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0004_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_sad)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_silent_tilthead_04, 0)
+emoticon(Characters.An, Emoticons.emo_moyamoya , 0 ,3)
+text("まあ、ジュースをこぼした時はふくの大変だけど……")
+wait_click()
+
+
+

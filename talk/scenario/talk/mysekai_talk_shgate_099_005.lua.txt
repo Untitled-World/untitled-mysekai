@@ -1,0 +1,61 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_005
+
+-- look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+wait_time(0.5,false)
+-- 
+-- 
+label("遥")
+voice("talk", "voice_mysekai_talk_shgate_099_005_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal, 0)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01,0)
+change_animation(Characters.Haruka, Motions.w_normal_nod_02, 0)
+text("こんにちは。お邪魔してるよ")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_shgate_099_005_02_001", Characters.Ichika)
+look_at_body(Characters.Ichika, Characters.Haruka, 0.5)
+change_npc_eye(Characters.Ichika, EyePresets.normal, 0)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01,0)
+change_animation(Characters.Ichika, Motions.w_silent_joy_03, 0)
+text("そういえば、遥達はどうやって知り合ったの？")
+wait_time_on_auto_mode(0.5)
+look_at_body(Characters.Haruka, Characters.Ichika, 0.5)
+change_animation(Characters.Haruka, Motions.w_normal_idl_01, 0)
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_shgate_099_005_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Haruka, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01,0)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03l, 0)
+text("それが……私達のセカイに急に扉ができて、\n入ったらここに繋がってたんだ")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_shgate_099_005_04_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal, 0)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01,0)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01,2)
+change_animation(Characters.Ichika, Motions.w_silent_fun_02, 0)
+text("あ、一緒だ！\nじゃあ、こはね達もそうなのかな？")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_shgate_099_005_05_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal, 0)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01,0)
+change_animation(Characters.Haruka, Motions.w_adult_nod_02, 0)
+text("そうかもね。\n今度、話を聞いてみたいな")
+wait_click()

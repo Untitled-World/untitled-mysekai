@@ -1,0 +1,31 @@
+-- シナリオID : mysekai_talk_020onsen_019_002
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_020onsen_019_002_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cute_nod_01, 0)
+text("あ、足湯があるじゃん！\nもしかして、私達も使っていいやつ？")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_020onsen_019_002_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal02)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_03l, 0)
+
+change_npc_eye(Characters.Ena, EyePresets.smile, 2.7)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,2.7)
+change_animation(Characters.Ena, Motions.w_adult_nod_01, 2.7)
+emoticon(Characters.Ena, Emoticons.emo_joy, 2.7 , 3 ,false)
+text("……え、本当にいいの？\nじゃあ遠慮なく入らせてもらおっかな")
+wait_click()
+
+-- 

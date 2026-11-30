@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_012vintage_003_003
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_012vintage_003_003_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_nod_05, 0)
+text("コーヒーのいい香りがするね")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_012vintage_003_003_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_03l, 3.0)
+text("……うん。コーヒーは飲めるよ。\nでも、牛乳を少し多めに入れて飲むことが多いかな")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_012vintage_003_003_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_eye(Characters.Honami, EyePresets.smile,4.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_joy_13, 0)
+change_animation(Characters.Honami, Motions.w_silent_joy_03, 3.8)
+text("実は紅茶も、よく牛乳を入れて飲むんだ。\nなんだかほっとするから")
+wait_click()
+
+-- 

@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_039_0101
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_41_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal)
+change_npc_eye(Characters.VbsLen, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal03)
+change_animation(Characters.VbsLen, Motions.m_normal_tilthead_04, 0)
+text("あーあー、こんなにいっぱい本積んでる……")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal_sad)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_tilthead_02l, 0)
+text("片付け面倒なのはわかるけど、\nメイコに見つかったらきっと怒られるよ？")
+wait_click()
+
+

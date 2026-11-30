@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_033_0152
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_02_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_04r, 0)
+text("さっきまで次のライブの練習をしてたんだけど、\n隣で踊ってるミクちゃん達を見てたら、\nなんだか元気もらっちゃった♪")
+wait_click()
+
+
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_joy_01, 0)
+text("やっぱり、アイドルって\n心を元気にする力があるよね")
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_24_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal_angry)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+emoticon(Characters.MmjRin, Emoticons.emo_meramera,0,3.0)
+change_animation(Characters.MmjRin, Motions.w_normal_joy_01, 0)
+text("わたしも、誰かを元気にできるように、\n一生懸命がんばらなくちゃ！")
+wait_click()
+
+

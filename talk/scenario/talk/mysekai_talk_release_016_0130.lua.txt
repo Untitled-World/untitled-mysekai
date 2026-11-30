@@ -1,0 +1,46 @@
+﻿-- シナリオID : mysekai_talk_release_016_0130
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0130_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03)
+change_animation(Characters.Rui, Motions.m_normal_nod_02r, 0)
+text("へえ。普段はここに\nキャンプに必要な道具をしまっているんだね")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0130_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_01, 0)
+text("たしかに、いろいろ入りそうではあるけれど……。\nここにすべて収められるイメージが、僕にはまったくわかないな")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0130_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_eye(Characters.Rui, EyePresets.normal_sad,0.3)
+change_npc_eye(Characters.Rui, EyePresets.close_normal, 5.8)
+change_npc_eye(Characters.Rui, EyePresets.sparkling, 6.3)
+change_npc_eye(Characters.Rui, EyePresets.close_normal, 8)
+change_npc_eye(Characters.Rui, EyePresets.normal, 8.5)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal04, 5.8)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01, 8)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02r, 0)
+change_animation(Characters.Rui, Motions.m_adult_surprise_01, 5.8)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02r, 8)
+text("僕があまり片付けが得意じゃないから、なんだろうけどね。\nなんていうか、そんなバカなっ！っていう恐ろしさを感じるよ")
+wait_click()
+
+

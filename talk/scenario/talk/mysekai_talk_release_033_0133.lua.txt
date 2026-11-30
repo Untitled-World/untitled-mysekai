@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_033_0133
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_01_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal,0.7)
+change_npc_eye(Characters.MmjRin, EyePresets.normal,1.2)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.normal02)
+change_animation(Characters.MmjRin, Motions.w_cute_nod_01, 0)
+text("いろいろ見させてもらってるんだけど、\nここってすっごく広いんだね……！")
+wait_click()
+
+
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.normal_l,0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.normal02)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_01, 0)
+text("ぐるっと１周するだけで、どれくらいかかるんだろ？")
+wait_click()
+
+

@@ -1,0 +1,66 @@
+﻿-- シナリオID : mysekai_talk_release_099_0070
+
+
+look_at_body(Characters.VbsLen, Characters.Toya, 0.6)
+look_at_body(Characters.Toya, Characters.VbsLen, 0.5)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_02_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_nod_03l, 0)
+text("オレ、これをずっとランプって言ってたけど、\nあんどん、っていうんだな")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_099_0070_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_smart_nod_01, 0)
+text("ああ、もともとは型枠に和紙を貼って、ろうそくを入れたり、\n油を吸わせた芯に火をつけて使っていたらしい")
+wait_click()
+
+
+
+label("レン")
+voice("talk", "partvoice_mysekai_47_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_02l, 0)
+text("へえ！　冬弥、そんなことまで知ってるなんてすごいな！")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_099_0070_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_02r, 0)
+text("歴史の教科書や、昔読んだ本に書かれていただけだ")
+wait_click()
+
+
+
+label("レン")
+voice("talk", "partvoice_mysekai_13_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_happy_nod_02, 0)
+text("そうなんだ")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal_l,0.3)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.lip01)
+change_animation(Characters.VbsLen, Motions.m_normal_tilthead_02l, 0)
+emoticon(Characters.VbsLen,Emoticons.emo_santen,0,3.0)
+text("（なんかかっこいいな……。\nオレも、何か本読んでみようかな）")
+wait_click()
+
+

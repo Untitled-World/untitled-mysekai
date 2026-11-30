@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_007_0073
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0073_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal01)
+change_animation(Characters.Airi, Motions.w_adult_tilthead_03l, 0)
+text("ランニングマシンか……。\nこれがあれば、外を走らなくてもいいのよね……")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0073_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cool_nod_01, 0)
+text("ほら、雫ってすぐ迷子になるでしょ？\nだからこれを使えば、ランニング中に迷子になる心配も\nなくなるんじゃないかって思ったの")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0073_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_sad)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_normal_tilthead_05, 0)
+text("ただあの子、機械が苦手だから\nそれはそれで別の問題が発生しそうなのよね……")
+wait_click()
+
+

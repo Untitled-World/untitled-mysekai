@@ -1,0 +1,53 @@
+﻿-- シナリオID : mysekai_talk_release_009_0158
+
+
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0158_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_eye(Characters.Kohane, EyePresets.smile,3.4)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_03l, 0)
+text("……杏ちゃんのこと聞きたいの？\nいいよ。……ふふ、何から話そうかな")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0158_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal,0.7)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_joy_02, 0)
+text("初めて杏ちゃんの歌を聴いた時のこととか、\n一緒に路上ライブしたこととか、\nイベントに出たこととか——")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0158_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_eye(Characters.Kohane, EyePresets.smile_sad,0.5)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_04r, 0)
+text("思い出がいっぱいあって全部話したくなっちゃうな")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0158_04_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.surprise)
+change_npc_eye(Characters.Kohane, EyePresets.smile,3.0)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_nod_01, 0)
+emoticon(Characters.Kohane, Emoticons.emo_joy)
+text("……え、全部聞いてくれるの？\nふふ、じゃあ覚えてること全部話しちゃうね！")
+wait_click()
+
+
+

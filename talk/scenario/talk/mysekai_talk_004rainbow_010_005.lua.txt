@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_004rainbow_010_005
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_004rainbow_010_005_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_nod_02, 0)
+text("この机の感じ、なんか小さい頃を思い出すな")
+wait_click()
+
+-- ※家具名表記に合わせて「机」
+
+label("杏")
+voice("talk", "voice_mysekai_talk_004rainbow_010_005_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_adult_tilthead_03r, 0)
+text("夏休みの宿題に絵日記とかなかった？\n休みの最後のほうに、全然書いてない！って\n慌てて思い出しながら書いてさ")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_004rainbow_010_005_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.normal03)
+change_animation(Characters.An, Motions.w_cool_notice_01, 0)
+text("……あれ、そんなことない？")
+wait_click()
+
+-- 

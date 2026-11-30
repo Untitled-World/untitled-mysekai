@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_039_0175
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_01_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_talk_01, 0)
+change_animation(Characters.VbsLen, Motions.m_normal_tilthead_05r, 3.3)
+text("なあなあ、冬弥が教えてくれたんだけど、\n雪って空高くにある氷の粒が、解けずに降ってきたものらしいよ")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_nod_04, 0)
+text("ぱっと見わかんないけど、\n雪は小さい氷の粒が集まってできてるんだって！")
+wait_click()
+
+
+
+label("レン")
+voice("talk", "partvoice_mysekai_21_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_happy_doya_01l, 0)
+emoticon(Characters.VbsLen,Emoticons.emo_joy)
+text("どうだ？　教えてもらったこと\nちゃんと覚えててすごくないか？")
+wait_click()
+
+

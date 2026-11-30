@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_003_0059
+
+
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+emoticon(Characters.Honami, Emoticons.emo_hatena, 0 , 1.5 ,false)
+voice("talk", "voice_mysekai_talk_release_003_0059_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_02l, 0)
+text("この棚の中のものって、あなたのコレクション？")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0059_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile03)
+change_animation(Characters.Honami, Motions.w_adult_joy_02, 0)
+text("お店みたいに綺麗に飾ってあるね")
+wait_click()
+
+

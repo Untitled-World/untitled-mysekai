@@ -1,0 +1,43 @@
+﻿-- シナリオID : mysekai_talk_release_005_0061
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0061_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.sparkling, 0.3)
+change_npc_eye(Characters.Minori, EyePresets.close_normal, 1)
+change_npc_eye(Characters.Minori, EyePresets.normal,1.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_05, 0)
+emoticon(Characters.Minori, Emoticons.emo_kirakira , 0 )
+text("おおー、いろいろなコスメが置いてあるね！\nこれがあなたのお気に入りなの？")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0061_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad)
+change_npc_eye(Characters.Minori, EyePresets.close_sad,0.7)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad,1.2)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+text("いいなあ。わたし、メイクの勉強はしてるけど、\n下地とかファンデとか、種類がありすぎて、\n自分にピッタリって思える物にまだ出会えてないんだ")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0061_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_joy_01, 0)
+text("いつか、これ！って思えるコスメに出会いたいな")
+wait_click()
+
+

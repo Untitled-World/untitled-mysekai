@@ -1,0 +1,52 @@
+﻿-- シナリオID : mysekai_talk_release_010_0027
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0027_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_silent_joy_05, 0)
+text("わ、懐かしい！\nこれも、凪さんと遊んだなあ")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0027_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_adult_tilthead_03l, 0)
+text("あ、どこかで話したかもしれないけど、\n凪さんは私の憧れの人なんだ")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0027_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_adult_tilthead_03r, 0)
+text("けど、たまに子供っぽいとこがあって\nシーソーで遊んだ時も、座ったまま全然動いてくれなくてさ")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0027_04_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_sad)
+change_npc_eye(Characters.An, EyePresets.normal,0.3)
+change_npc_eye(Characters.An, EyePresets.smile,5.0)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cute_tilthead_01, 0)
+change_animation(Characters.An, Motions.w_cool_nod_01, 5.0)
+text("だから、たしか……『重くて動けないんだ～』\nとかなんとか言ったら、『コラー！』って怒って！\n笑いながらダッシュで逃げたよ")
+wait_click()
+
+
+

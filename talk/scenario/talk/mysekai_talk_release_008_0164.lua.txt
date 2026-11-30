@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_008_0164
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0164_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_nod_04, 0)
+text("私、愛莉ちゃんのテンポのいいトークが大好きで、\nいろいろ見習おうと思っているの")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0164_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal_sad)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_03, 0)
+text("でも、しっかり勉強しようと思えば思うほど\nつい聞き入ってしまって、うっかり次の進行や\n自分のトーク内容を忘れそうになってしまうの")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0164_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal_sad)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.normal01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_03r, 0)
+text("これがいわゆる、ジレンマっていうものなのね")
+wait_click()
+
+
+

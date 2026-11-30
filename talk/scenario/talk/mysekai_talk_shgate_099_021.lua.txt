@@ -1,0 +1,69 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_021
+
+-- look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+look_at_body(Characters.Saki, Characters.Tsukasa, 0.5)
+wait_time(0.5,false)
+
+-- 2行目以降、ユーザーへ
+-- 本気の拒否ではない
+
+
+-- 
+-- 
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_021_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 0)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry, 9)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,0)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_02r, 0)
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_01, 4.5)
+change_animation(Characters.Tsukasa, Motions.m_cool_nod_02, 8.3)
+text("まさか、咲希もここに遊びにきていたとはな……。\n兄として礼を言うぞ。\nこれからも仲良くしてやってほしい！")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_021_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Saki, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,0)
+change_animation(Characters.Saki, Motions.w_happy_joy_01, 0)
+text("もう、お兄ちゃん。\nそういうのいいってば！")
+wait_time_on_auto_mode(1.5)
+look_at_body(Characters.Tsukasa, Characters.Saki, 0.5)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 0.3)
+change_animation(Characters.Tsukasa, Motions.m_normal_tilthead_04, 0)
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_021_03_002", Characters.Saki)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+change_npc_eye(Characters.Saki, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Saki, EyePresets.normal, 0.3)
+change_npc_eye(Characters.Saki, EyePresets.smile, 1)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,0)
+change_animation(Characters.Saki, Motions.w_normal_idl_01, 0)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 1)
+text("でも、これからは３人で遊べるんだね！")
+wait_time_on_auto_mode(1.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+change_animation(Characters.Tsukasa, Motions.m_normal_idl_01, 0)
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_021_04_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 0)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile, 3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,0)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+change_animation(Characters.Tsukasa, Motions.m_happy_joy_03, 3)
+emoticon(Characters.Tsukasa,Emoticons.emo_kirakira, 3.7)
+text("ああ！　今後もきょうだい共々、よろしく頼む！")
+wait_click()

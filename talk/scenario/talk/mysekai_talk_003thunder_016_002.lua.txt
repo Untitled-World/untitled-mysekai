@@ -1,0 +1,16 @@
+-- シナリオID : mysekai_talk_003thunder_016_002
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_003thunder_016_002_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 0)
+text("熱して糸状に溶かした糖で綿状のお菓子を作るなんて、\n発想がとてもおもしろいよね")
+wait_click()
+
+-- 

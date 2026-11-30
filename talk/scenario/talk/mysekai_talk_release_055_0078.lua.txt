@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_055_0078
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_40_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal01)
+change_animation(Characters.WnsKAITO, Motions.m_happy_tilthead_02l, 0)
+text("ショーで使うビンって、割れやすくできていてね。\n僕達がいるセカイのショーにはぬいぐるみ達も出るし、\n積極的には使ってないんだけど……")
+wait_click()
+
+
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_happy_nod_02, 0)
+text("ビンだからこそ、この爽やかさを出せるのかなって思うと\n使いたくなってくるな")
+wait_click()
+
+

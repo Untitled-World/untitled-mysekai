@@ -1,0 +1,43 @@
+-- シナリオID : mysekai_talk_wlshuffle01_014_001
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_wlshuffle01_014_001_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_eye(Characters.Emu, EyePresets.smile,5.6)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Emu, Motions.w_silent_joy_13, 5.6)
+text("この前ね、着ぐるみさんっていう、\nいつも一緒にいてくれる人と一緒に\nおじいちゃんのお墓参りに行ったんだっ☆")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_wlshuffle01_014_001_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_eye(Characters.Emu, EyePresets.smile,4.0)
+change_npc_eye(Characters.Emu, EyePresets.normal,7.0)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_04r, 4.0)
+text("命日とかじゃ全然ないんだけど、\n久しぶりに、お話しに行きたいなーって！")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_wlshuffle01_014_001_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile,0)
+change_npc_eye(Characters.Emu, EyePresets.normal,3.1)
+change_npc_eye(Characters.Emu, EyePresets.smile,7.9)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_02, 0)
+change_animation(Characters.Emu, Motions.w_cute_nod_01, 7.2)
+text("えへへ。最近あったこととか、\nおじいちゃんが好きだったたい焼き屋さんの新商品のお話とか\nいーっぱいできて楽しかったなっ♪")
+wait_click()
+
+-- 

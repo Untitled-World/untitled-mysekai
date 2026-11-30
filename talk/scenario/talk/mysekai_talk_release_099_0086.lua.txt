@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_099_0086
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_099_0086_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+text("このセカイは自然にあふれていて、\nみんなで行ったキャンプ場を思い出す")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_099_0086_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+text("ねっ！　あ、そういえばレンくん達がちゃんとしたキャンプを\nやってみたいって言ってたけど、ここなら体験できるのかな？")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_099_0086_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+text("そうかもしれないが、ここは俺達のセカイではないからな")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_099_0086_04_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+text("わかってるって！\nやるなら、まずあの子に相談しないとね！")
+wait_click()
+
+

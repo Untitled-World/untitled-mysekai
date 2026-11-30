@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_011_0143
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0143_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_happy_tilthead_01, 0)
+text("は、嫌いな食べ物？")
+wait_click()
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0143_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.uniq1_akito,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_cool_sad_01, 0)
+text("…………にんじんだな")
+wait_click()
+
+
+
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0143_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.uniq1_akito)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_cool_talk_01, 0)
+change_animation(Characters.Akito, Motions.m_normal_nod_03r, 3.0)
+text("……いや、嫌いなヤツ、それなりにいるだろ。\nうちの姉貴も親父も嫌いだしな")
+wait_click()
+
+

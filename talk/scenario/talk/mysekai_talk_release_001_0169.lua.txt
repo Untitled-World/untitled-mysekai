@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_001_0169
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.6)
+look_at_body(Characters.Ichika, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0169_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.smile_sad)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03)
+change_animation(Characters.Ichika, Motions.w_cute_tilthead_04l, 0)
+text("この前、友達に『焼きそばパンを見たら一歌を思い出す』って\n言われたんだけど……あれはちょっと恥ずかしかったな")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0169_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_silent_joy_11, 0)
+text("でも、誰かの好きなものを見たら\nその人のことを思い出すって、なんかいいよね")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0169_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.smile)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile02)
+change_animation(Characters.Ichika, Motions.w_silent_fun_02, 0)
+text("私もアップルパイとか、フェニーくんとか……\nあと、スナック菓子にも覚えあるよ")
+wait_click()
+
+
+

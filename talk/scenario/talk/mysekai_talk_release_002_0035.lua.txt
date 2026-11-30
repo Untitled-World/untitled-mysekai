@@ -1,0 +1,31 @@
+﻿-- シナリオID : mysekai_talk_release_002_0035
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.6)
+look_at_body(Characters.Saki, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0035_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal_angry)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+emoticon(Characters.Saki, Emoticons.emo_kirakira)
+change_animation(Characters.Saki, Motions.m_happy_fun_01, 0)
+text("『このペガサスに乗って、どこまでも行くぞ！』")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0035_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_05, 0)
+text("——って、昔お兄ちゃんがよく遊んでたよ")
+wait_click()
+
+
+

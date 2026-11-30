@@ -1,0 +1,24 @@
+-- シナリオID : mysekai_talk_004rainbow_027_003
+
+look_at_body(Characters.Player, Characters.LonMiku, 0.5)
+look_at_body(Characters.LonMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.smile)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_silent_fun_02, 0)
+text("……ふふ。この物があふれてる机の感じ、\n一歌や咲希が曲を作ってる時の雰囲気と似てるな")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_normal_nod_02, 0)
+text("あのふたりも、作業してる時は\nノートに楽譜、資料——いろいろと広げてるからね")
+wait_click()
+
+-- 

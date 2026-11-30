@@ -1,0 +1,24 @@
+-- シナリオID : mysekai_talk_003thunder_028_002
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_39_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.normal01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_04r, 0)
+text("おうちみたいな形をしてたから\nリンちゃんと、小鳥さん用のおうちかもって話してたんだけど……")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_nod_02, 0)
+text("そっか……灯籠だったんだね。\nリンちゃんはもう知ってるかな？\nまだだったら、教えてあげないと")
+wait_click()
+
+-- 

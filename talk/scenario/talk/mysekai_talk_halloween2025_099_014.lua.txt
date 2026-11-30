@@ -1,0 +1,62 @@
+-- シナリオID : mysekai_talk_halloween2025_099_014
+
+-- look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Mizuki, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_halloween2025_099_014_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_angry, 0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_joy_01, 0)
+text("トリック・オア・トリート！\nお菓子くれないと、イタズラしちゃうぞ～♪")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_halloween2025_099_014_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal)
+change_npc_eye(Characters.Kanade, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_07, 0)
+text("あ、えっと……")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_halloween2025_099_014_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_02, 0)
+text("あはは！　冗談だよ。\nボク、まだ仮装してないしね")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_halloween2025_099_014_04_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_nod_01, 0)
+text("でも、ちゃーんと用意しておかないとダメだよ。\nイタズラで、顔に落書きしちゃうからね♪")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_halloween2025_099_014_05_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal_sad)
+
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_nod_04, 0)
+
+change_npc_eye(Characters.Kanade, EyePresets.close_normal,2.9)
+change_npc_eye(Characters.Kanade, EyePresets.normal,3.2)
+text("地味だけど嫌なイタズラだね。\n……わかった。ちゃんとお菓子を持つようにするよ")
+wait_click()
+
+-- 

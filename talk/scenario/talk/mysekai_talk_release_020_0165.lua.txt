@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_020_0165
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0165_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_nod_02, 0)
+text("奏って、ものすごく髪が長いでしょ？\n自分で踏んで、転んだこともあるんだって")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0165_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_angry)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_adult_tilthead_03r, 0)
+text("あ、疑ってるな～？\n本人から聞いたんだから、間違いないって！")
+wait_click()
+
+

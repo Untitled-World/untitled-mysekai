@@ -1,0 +1,28 @@
+-- シナリオID : mysekai_talk_christmas2025_012_001
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_christmas2025_012_001_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,1.8)
+change_animation(Characters.Toya, Motions.m_normal_tilthead_02r, 0)
+text("これは……誰かにプレゼントを届けに行く準備か？")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_christmas2025_012_001_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.normal, 3.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_02r, 0)
+change_animation(Characters.Toya, Motions.m_adult_nod_02r, 4.3)
+text("……いや、あまり聞いてはいけないな。\n届けたい相手に、無事に渡せることを願っている")
+wait_click()
+
+-- 

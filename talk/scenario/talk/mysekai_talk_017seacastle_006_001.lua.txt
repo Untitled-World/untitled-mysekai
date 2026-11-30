@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_017seacastle_006_001
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_017seacastle_006_001_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03l, 0)
+change_animation(Characters.Haruka, Motions.w_adult_nod_02, 3.0)
+text("このベッド、貝殻モチーフなんだ。\n海っぽいデザインって、可愛いものが多いよね")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_017seacastle_006_001_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03r, 0)
+text("そういえば前に、みのりから\nペンギンの着ぐるみパジャマをもらったんだ")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_017seacastle_006_001_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.smile)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_silent_joy_05, 0)
+text("このベッドなら、モチーフも近いし\n組み合わせたら配信映えしそうだな")
+wait_click()
+
+-- 

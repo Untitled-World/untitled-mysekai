@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_009_0040
+
+
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0040_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal)
+change_npc_eye(Characters.Kohane, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_tilthead_05, 0)
+text("鉄棒……小学校の時やったけど、ちょっと苦手だったな")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0040_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal_sad)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_nod_02, 0)
+text("ぐるんって回るのが怖かったし、\n逆上がりができるようになったのも、高学年になってからだから")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0040_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_sad)
+change_npc_eye(Characters.Kohane, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_joy_05, 0)
+text("でも、同じように鉄棒が苦手な子達で集まって\n放課後に練習したことがあって……あの時は、すごく楽しかったな")
+wait_click()
+
+
+

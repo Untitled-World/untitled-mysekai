@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_012_0078
+
+
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0078_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_smart_nod_01, 0)
+text("電子楽器だからこそのおもしろさを\nシンセサイザーは持っていると思う")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0078_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile03)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_02r, 0)
+
+text("物によっては、\n名前を聞いただけではピンとこないようなマイナーな楽器の音や、\n口笛や犬の声まで音色として使えるそうだ")
+wait_click()
+
+

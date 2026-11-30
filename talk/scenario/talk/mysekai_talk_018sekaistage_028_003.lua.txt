@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_018sekaistage_028_003
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_40_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.normal01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_04l, 0)
+emoticon(Characters.MmjMiku,Emoticons.emo_hatena,0,1.5)
+text("DJブースがあるけど、もしかしてできるの？")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile02)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_04r, 0)
+text("ふふ。聴かせてくれたら、\nその音に合わせて踊っちゃおうかな")
+wait_click()
+
+-- 

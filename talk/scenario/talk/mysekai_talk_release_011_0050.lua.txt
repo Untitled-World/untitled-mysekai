@@ -1,0 +1,17 @@
+﻿-- シナリオID : mysekai_talk_release_011_0050
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0050_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_smart_tilthead_01, 0)
+text("本以外のもんも結構置いてあるな。\nまあオレも、棚に置いてんのCDとか服がほとんどだけどな")
+wait_click()
+
+

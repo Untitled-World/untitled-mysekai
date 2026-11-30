@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_016_0142
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0142_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_smart_nod_01, 0)
+text("想いの持ち主によって、セカイはこんなにも違うものなんだね……")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0142_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_smart_joy_01, 0)
+text("フフ。やはりセカイというのは、本当に興味深いな")
+wait_click()
+
+
+

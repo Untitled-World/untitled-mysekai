@@ -1,0 +1,54 @@
+-- シナリオID : mysekai_talk_street25_010_001
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_street25_010_001_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal_angry)
+change_npc_eye(Characters.An, EyePresets.smile_angry,1.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_cool_joy_02, 0.0)
+emoticon(Characters.An,Emoticons.emo_joy)
+
+text("Make some noise！　盛り上がっていこ～！")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_street25_010_001_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal_sad)
+change_npc_eye(Characters.An, EyePresets.smile_sad,0.7)
+change_npc_eye(Characters.An, EyePresets.normal,3.6)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.An, Motions.w_adult_nod_02, 3.6)
+text("って……ごめんごめん、びっくりさせちゃった？\n実は今、改めて英語強化中なんだよね！")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_street25_010_001_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_eye(Characters.An, EyePresets.close_normal,5.2)
+change_npc_eye(Characters.An, EyePresets.normal,5.7)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_tilthead_02, 0)
+change_animation(Characters.An, Motions.w_cool_nod_01, 4.2)
+text("言葉が通じれば、ガツンと感情が伝えられるし……\n今よりもっと、いろんな人と音楽が楽しめるって思ってさ！")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_street25_010_001_04_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile_angry)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_cool_angry_01, 0)
+text("ってことで……絶対ペラペラになるから、応援よろしくね！")
+wait_click()
+
+-- 

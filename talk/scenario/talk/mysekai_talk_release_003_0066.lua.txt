@@ -1,0 +1,31 @@
+﻿-- シナリオID : mysekai_talk_release_003_0066
+
+
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0066_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal)
+change_npc_eye(Characters.Honami, EyePresets.surprise,0.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01)
+change_animation(Characters.Honami, Motions.w_silent_joy_11, 0)
+text("ヨガマットがあるってことは、\n運動が習慣になってるんだね")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0066_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal)
+change_npc_eye(Characters.Honami, EyePresets.normal_angry,0.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01)
+change_animation(Characters.Honami, Motions.w_silent_joy_05, 0)
+text("……私も気を引き締めて筋トレやらなくちゃ")
+wait_click()
+
+

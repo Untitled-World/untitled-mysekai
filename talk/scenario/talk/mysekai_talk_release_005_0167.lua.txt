@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_005_0167
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.6)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0167_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_01, 0)
+text("そういえば、雫ちゃんってここに来てる？\nもし来たら、ちょっとだけ気をつけてあげてもらえるかな……")
+wait_click()
+
+
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0167_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_adult_tilthead_03l, 0)
+text("実は雫ちゃん、道に迷いやすくって。\nもしここで迷子になっちゃったら大変だなって——")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0167_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile_sad)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+emoticon(Characters.Minori, Emoticons.emo_sweat,0,1.5)
+change_animation(Characters.Minori, Motions.w_cute_shakehead_01, 0,1.5)
+text("ううん！　いくらなんでも、\nそんな心配したら雫ちゃんに失礼だよね。\nごめん、今のは忘れて！")
+wait_click()
+
+

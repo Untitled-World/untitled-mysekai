@@ -1,0 +1,55 @@
+-- シナリオID : mysekai_talk_birthday2026_049_003
+
+look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "voice_mysekai_talk_birthday2026_049_003_01_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_joy_02, 0)
+
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal, 4.4)
+text("今日は招待してくれて、本当にありがとう。\nとってもいい時間が過ごせたわ")
+wait_click()
+
+-- 
+
+label("MEIKO")
+voice("talk", "voice_mysekai_talk_birthday2026_049_003_02_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_nod_04r, 0)
+text("そうだ。今度お礼に、特製ドリンクをご馳走させてもらおうかしら")
+wait_click()
+
+-- 
+
+label("MEIKO")
+voice("talk", "voice_mysekai_talk_birthday2026_049_003_03_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_cute_tilthead_04r, 0)
+
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile, 5.2)
+text("あなたの好みに合わせて作りにくるから、\nまた今度、ゆっくり話を聞かせてちょうだい")
+wait_click()
+
+-- 
+
+label("MEIKO")
+voice("talk", "voice_mysekai_talk_birthday2026_049_003_04_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_nod_02, 0)
+text("それじゃあ、またね")
+wait_click()
+
+-- 
+
+hide_talk_window()
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_shakehand_01, 0)
+wait_time(3, false)
+

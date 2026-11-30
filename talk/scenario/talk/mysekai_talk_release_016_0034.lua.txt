@@ -1,0 +1,31 @@
+﻿-- シナリオID : mysekai_talk_release_016_0034
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0034_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_nod_01, 0)
+text("小さい頃、公園の砂場に水路を作ったことがあるんだ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0034_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02l, 0)
+
+change_npc_eye(Characters.Rui, EyePresets.close_normal, 5.3)
+change_npc_eye(Characters.Rui, EyePresets.normal_sad, 5.6)
+change_animation(Characters.Rui, Motions.m_happy_tilthead_01, 5.3)
+text("トンネルや橋を作ったり、水路のそばに町を作ってみたり……\n熱中していたらすっかり夜になっていて、\n母さんが慌てて探しに来たっけ")
+wait_click()
+
+

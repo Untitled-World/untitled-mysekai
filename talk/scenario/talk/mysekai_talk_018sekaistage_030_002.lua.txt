@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_018sekaistage_030_002
+
+look_at_body(Characters.Player, Characters.WnsMiku, 0.5)
+look_at_body(Characters.WnsMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_51_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_happy_nod_01, 0)
+text("大きなスピーカーだね！\nでも、大きな音を出すならミクも負けないよ！")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01)
+change_animation(Characters.WnsMiku, Motions.w_cute_tilthead_02, 0)
+text("聞きたい？\nじゃあ、いっっっっっちばん大きな声、出してみちゃおうかなっ☆")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_35_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.trouble)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.hawawa)
+change_animation(Characters.WnsMiku, Motions.w_cute_hawawa_01, 0)
+emoticon(Characters.WnsMiku,Emoticons.emo_sweat,0,2.7)
+text("……あっ！　カイトに、そばに人がいる時は\nダメって言われてたんだった！　まずは離れないと！")
+wait_click()
+
+-- 

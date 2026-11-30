@@ -1,0 +1,63 @@
+﻿-- シナリオID : mysekai_talk_release_003_0163
+
+
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+emoticon(Characters.Honami, Emoticons.emo_bless, 0.2 , 0 ,false)
+voice("talk", "voice_mysekai_talk_release_003_0163_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal)
+change_npc_eye(Characters.Honami, EyePresets.normal_sad,0.3)
+change_npc_eye(Characters.Honami, EyePresets.close_sad,1.0)
+
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01)
+change_animation(Characters.Honami, Motions.w_silent_sad_01, 0)
+text("はあ、わたしも志歩ちゃんみたいになれたらな……")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0163_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal_sad)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_nod_01, 0)
+text("あ、この前ファミレスに行った時、\nいちごパフェにするか、メロンパフェにするか\nなかなか決められなかったんだけど……")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0163_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal_sad)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01)
+change_animation(Characters.Honami, Motions.w_silent_joy_04, 0)
+text("志歩ちゃんはすぐにスパッと決めてて、\nかっこいいなって思ったの")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0163_04_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal_sad)
+change_npc_eye(Characters.Honami, EyePresets.close_sad,0.8)
+change_npc_eye(Characters.Honami, EyePresets.normal_sad,1.4)
+change_npc_mouth(Characters.Honami, LipSyncPresets.hawawa)
+change_animation(Characters.Honami, Motions.w_silent_nod_05, 0)
+text("わたしは今でも、\n『メロンパフェにしておけばよかったかな』\nなんて思っちゃうから……")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0163_05_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile_sad)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile03)
+change_animation(Characters.Honami, Motions.w_silent_tilthead_06, 0)
+text("志歩ちゃんみたいには、\nなかなかなれそうにないな……")
+wait_click()
+
+

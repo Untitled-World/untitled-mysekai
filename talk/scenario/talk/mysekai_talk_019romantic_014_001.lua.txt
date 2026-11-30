@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_019romantic_014_001
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_019romantic_014_001_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_happy_joy_01, 0)
+change_animation(Characters.Emu, Motions.w_happy_nod_01, 3.1)
+text("あ、馬車だー！\nあたしが小さい時、別荘にあったよ！")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_019romantic_014_001_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile03)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_04l, 0)
+text("ポニーちゃんが引いてくれる小さめのだったけど\nおじいちゃんとよく乗ったなあ")
+wait_click()
+
+-- 

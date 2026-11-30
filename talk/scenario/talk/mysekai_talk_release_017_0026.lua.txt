@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_017_0026
+
+
+
+look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0026_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal,0.8)
+change_npc_eye(Characters.Kanade, EyePresets.normal,1.3)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal,3.0)
+change_npc_eye(Characters.Kanade, EyePresets.normal_sad,3.3)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile03)
+change_animation(Characters.Kanade, Motions.w_silent_nod_05, 0)
+text("すごくオシャレな洗面台だね。\nでも、顔を洗うのが難しそう……")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0026_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal_sad)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile03)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_06, 0)
+text("えっと……。わたし、顔を洗うのが下手で\nどうしても洗面台の周りや足元が水で濡れるんだ")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0026_03_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal_sad)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile03)
+change_animation(Characters.Kanade, Motions.w_silent_joy_07, 0)
+emoticon(Characters.Kanade, Emoticons.emo_moyamoya , 0,2.0)
+text("まふゆは全然そんなことなさそうだったのに、\nなんでわたしはあんなに濡らしちゃうんだろう……")
+wait_click()
+
+

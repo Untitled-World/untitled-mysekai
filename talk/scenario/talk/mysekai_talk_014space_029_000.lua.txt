@@ -1,0 +1,15 @@
+-- シナリオID : mysekai_talk_014space_029_000
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_02_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_normal_tilthead_03, 0)
+text("空に見える大きな星……惑星、っていうんだっけ？\nなかなかの迫力だね")
+wait_click()
+
+-- 

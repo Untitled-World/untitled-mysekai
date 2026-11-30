@@ -1,0 +1,55 @@
+-- シナリオID : mysekai_talk_egg_004_002
+
+-- look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_fixture(Characters.Shiho)
+look_at_to_npc(838,Characters.Shiho, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_egg_004_002_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_03r, 0)
+text("えっと……くちぱっち、だっけ？\n口のはしっこに、何かついてるよ？")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+fixture_voice("partvoice_10_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_normal)
+change_fixture_timeline(838, "tl_egg2_tilthead_01")
+text("え？　あ、ほんとだっち！\nきっと、咲希ちゃんにもらったポリポリチップスだっち！")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_egg_004_002_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_nod_02, 0)
+text("ああ、咲希がよく食べてるやつね。\nお菓子好きなの？")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+change_fixture_character_eye(838, EyePresets.egg2_smile)
+change_fixture_timeline(838, "tl_egg2_talk_01")
+change_fixture_timeline(838, "tl_egg2_idle_02",5.0)
+text("食べ物はみ～んな好きだっち！\n最近は、咲希ちゃんがいろんなお菓子をくれるから、\n好きなものがどんどん増えてくだっち！")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_egg_004_002_05_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_nod_03, 0)
+text("……最近、よくセカイにお菓子持ってきてるなって思ったら。\nくちぱっちにあげるためだったんだ")
+wait_click()
+
+-- 

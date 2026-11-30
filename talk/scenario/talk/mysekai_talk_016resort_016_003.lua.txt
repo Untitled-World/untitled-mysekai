@@ -1,0 +1,40 @@
+-- シナリオID : mysekai_talk_016resort_016_003
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_016resort_016_003_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 0)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02l, 5)
+text("やあ！　このジェットバスなんだけれど、\n泡の勢いや量には満足できているかな？")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_016resort_016_003_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.uniq2_rui)
+change_npc_eye(Characters.Rui, EyePresets.close_sad,4.6)
+change_npc_eye(Characters.Rui, EyePresets.normal_sad,4.9)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_fun_01, 0)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02l, 4.9)
+text("僕に任せてもらえれば、いくらでも改良を——\n……おや、今のままで満足なのかい？")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_016resort_016_003_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal_sad)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02l, 0)
+change_animation(Characters.Rui, Motions.m_normal_nod_03l, 5.4)
+text("そうか……。試しに、体が跳ね上がるほど勢いのある\nジェットバブルバスを作ってみたかったんだけれどね")
+wait_click()
+
+-- 

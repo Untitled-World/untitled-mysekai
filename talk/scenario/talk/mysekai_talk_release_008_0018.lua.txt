@@ -1,0 +1,32 @@
+﻿-- シナリオID : mysekai_talk_release_008_0018
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0018_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_eye(Characters.Shizuku, EyePresets.normal,5.0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_03r, 0)
+change_animation(Characters.Shizuku, Motions.w_cute_tilthead_03l, 5.0)
+text("このソファ、ふかふかでとっても気持ちいいわ。\nあなたも隣にどう？")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0018_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_eye(Characters.Shizuku, EyePresets.smile,0.8)
+change_animation(Characters.Shizuku, Motions.w_cute_nod_01, 0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+text("一緒に、ゆっくり過ごしましょう")
+wait_click()
+
+

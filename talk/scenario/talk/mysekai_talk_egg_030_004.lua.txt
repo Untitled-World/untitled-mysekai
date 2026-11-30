@@ -1,0 +1,75 @@
+-- シナリオID : mysekai_talk_egg_030_004
+
+-- look_at_body(Characters.Player, Characters.WnsMiku, 0.5)
+look_at_fixture(Characters.WnsMiku)
+look_at_to_npc(840,Characters.WnsMiku, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01)
+change_animation(Characters.WnsMiku, Motions.w_cute_nod_01, 0)
+text("めめっちのキラキラおめめ、とってもかわいいねっ☆\nでも！　ミクもキラキラおめめなら、負けないよー！")
+wait_click()
+
+-- 
+
+label("めめっち")
+fixture_voice("partvoice_10_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_normal_angry)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_tilthead_03")
+text("あら、この目はあたしのチャームポイントなのよ♪\nおめめのキラキラで勝負しようだなんていい度胸ね！")
+wait_click()
+
+-- 
+
+label("めめっち")
+change_fixture_character_eye(840, EyePresets.egg4_normal_angry)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_angry_01")
+text("いいわ！　その勝負、受けて立とうじゃない！")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_19_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_happy_joy_02, 0)
+text("わーい！　じゃあ、いくよ！")
+wait_click()
+
+-- 
+
+label("ミク・めめっち")
+change_fixture_character_eye(840, EyePresets.egg4_smile)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_tilthead_01")
+
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_happy_fun_01, 0)
+
+text("『に～らめっこし～ましょ！　まぶしがったら負けよ！』")
+wait_click()
+
+-- 
+
+label("ミク・めめっち")
+change_fixture_character_eye(840, EyePresets.egg4_normal_sparkling)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_nod_01")
+show_fixture_emoticon(840,Emoticons.emo_kirakira)
+
+change_npc_eye(Characters.WnsMiku, EyePresets.sparkling)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_happy_joy_01, 0)
+emoticon(Characters.WnsMiku,Emoticons.emo_kirakira)
+
+text("『キラキラキラーーーっ！！』")
+wait_click()
+
+-- 
