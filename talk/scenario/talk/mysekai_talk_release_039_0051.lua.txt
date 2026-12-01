@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_039_0051
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_02_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.surprise)
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal,0.8)
+change_npc_eye(Characters.VbsLen, EyePresets.surprise,1.0)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_nod_02, 0)
+text("あ、偉いな！　ちゃんと勉強机置いてるなんて")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal)
+change_npc_eye(Characters.VbsLen, EyePresets.normal,0.3)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_tilthead_04, 0)
+text("ねえ、オレもちょ～っとだけど、勉強興味あるんだ。\n今度ここで勉強する時、\nどんな感じでやってるか見せてほしいな")
+wait_click()
+
+

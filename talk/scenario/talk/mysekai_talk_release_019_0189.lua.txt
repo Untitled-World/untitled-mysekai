@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_019_0189
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0189_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_adult_tilthead_03r, 0)
+
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01, 3.5)
+change_animation(Characters.Ena, Motions.w_adult_nod_02, 3.5)
+text("これ、踏み台か何か？\n……あ、椅子なんだね")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0189_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_silent_joy_03, 0)
+text("じゃあ、ちょっと休憩させてもらっちゃおうかな")
+wait_click()
+
+

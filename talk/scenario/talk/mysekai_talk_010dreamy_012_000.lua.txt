@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_010dreamy_012_000
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_010dreamy_012_000_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_normal_nod_02r, 0)
+text("まさか登山をすることなく、こんな景色が見られるとは……")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_010dreamy_012_000_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile03)
+change_animation(Characters.Toya, Motions.m_normal_tilthead_02r, 0)
+text("自分の足で登って見る景色とは\nきっと見え方も感動も違うんだろうが——")
+wait_click()
+
+-- 苦笑
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_010dreamy_012_000_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_sad)
+change_npc_eye(Characters.Toya, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_nod_02r, 0)
+text("それでも、とてもいいものを見せてもらった気分だ")
+wait_click()
+
+-- 

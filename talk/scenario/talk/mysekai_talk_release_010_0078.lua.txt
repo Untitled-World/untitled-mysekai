@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_010_0078
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0078_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cute_tilthead_04r, 0)
+text("ねえねえ、冬弥がクレーンゲーム得意なの知ってる？\n頼んだらなんだってとってくれるよ")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0078_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cute_tilthead_04l, 0)
+text("この間も、お菓子が山積みになったクレーンゲームがあって、\n試しにやってもらったら、\nものすごい量のお菓子もらえちゃってさ！")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0078_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_joy_01, 0)
+text("私もびっくりしたけど、お店の人も『えー！』って顔してて、\nすっごくおもしろかったよ！")
+wait_click()
+
+

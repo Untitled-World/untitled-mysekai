@@ -1,0 +1,51 @@
+﻿-- シナリオID : mysekai_talk_release_099_0045
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Shizuku, 0.6)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_099_0045_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_01, 0)
+text("あら、お花がこんなにたくさん……綺麗ね")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_51_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_joy_01, 0)
+text("本当だ……。\nどこかにお花がたくさん咲く場所があるのかな？")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_099_0045_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_03l, 0)
+text("そうかもしれないわ。\nもしかしたら、もっといろんな種類のお花が咲いているのかも")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_44_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_nod_01, 0)
+
+change_npc_eye(Characters.Shizuku, EyePresets.smile, 2)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_02, 2)
+text("このセカイにどんなお花があるのか、見てみたいね！")
+wait_click()
+
+

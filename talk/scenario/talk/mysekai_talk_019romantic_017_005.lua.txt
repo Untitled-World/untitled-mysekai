@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_019romantic_017_005
+
+look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_019romantic_017_005_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_nod_04, 0)
+text("紅茶の香りって、いいよね。\nうちにもいくつかあるんだけど、\n香りをかぐと、なんだか気分も落ち着く気がするんだ")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_019romantic_017_005_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_03, 0)
+text("そういえば、今うちに何種類くらいあるんだろう？\n今度数えてみようかな")
+wait_click()
+
+-- 

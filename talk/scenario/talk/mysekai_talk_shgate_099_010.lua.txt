@@ -1,0 +1,65 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_010
+
+-- look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Kanade, 0.5)
+wait_time(0.5,false)
+-- 
+-- 
+label("奏")
+voice("talk", "voice_mysekai_talk_shgate_099_010_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal, 0)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01,1)
+change_animation(Characters.Kanade, Motions.w_silent_fun_02, 0)
+text("あ……星乃さんも来てたんだね")
+wait_click()
+
+-- 
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_shgate_099_010_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal, 0)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01,0)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01,3.5)
+change_animation(Characters.Ichika, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03r, 3.5)
+text("はい。ちょっと練習の息抜きに。\n奏さんは……")
+wait_click()
+
+-- 
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_shgate_099_010_03_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal, 0)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01,0)
+change_animation(Characters.Kanade, Motions.w_silent_joy_09, 0)
+text("わたしもそうだよ。\nあと、インスピレーションをもらいに")
+change_npc_eye(Characters.Ichika, EyePresets.normal, 0)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01,0)
+change_animation(Characters.Ichika, Motions.w_normal_idl_01, 1.5)
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_shgate_099_010_04_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal, 0)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01,0)
+change_animation(Characters.Kanade, Motions.w_silent_joy_03, 0)
+text("ここ、たまに不思議な天気が体験できるから")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_shgate_099_010_05_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal, 0)
+change_npc_eye(Characters.Ichika, EyePresets.smile, 5.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01,0)
+change_animation(Characters.Ichika, Motions.w_adult_nod_04r, 0)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03l, 5.3)
+text("たしかにセカイじゃないとムリだろうなっていう\n天気がありますよね。実は、私も楽しみにしてるんです")
+wait_click()

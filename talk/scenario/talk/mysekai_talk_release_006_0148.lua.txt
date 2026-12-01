@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_006_0148
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.6)
+look_at_body(Characters.Haruka, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0148_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile02)
+change_animation(Characters.Haruka, Motions.w_normal_nod_01, 0)
+text("今は単位制に戻ってるけど、\n普通科にいた時にできた友達とは\n今でもたまにお昼を一緒に食べるよ")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0148_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_eye(Characters.Haruka, EyePresets.smile,4.2)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_02l, 0)
+text("少し前には、私の家にも遊びに来てもらったりして……。\nふふ、楽しかったな")
+wait_click()
+
+

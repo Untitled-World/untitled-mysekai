@@ -1,0 +1,17 @@
+-- シナリオID : mysekai_talk_014space_002_004
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_014space_002_004_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_05, 0)
+emoticon(Characters.Saki,Emoticons.emo_sweat,0,2.7)
+text("ちょ、ちょっと触ってみたいけど、\n変なとこ触ったら大変なことになりそうな気も……")
+wait_click()
+
+-- 

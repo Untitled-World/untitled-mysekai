@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_008_0155
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0155_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_01, 0)
+text("実は、散歩をするのが好きなの。\nよく道に迷っちゃうんだけど……\n好きなように歩いていいのなら、いくらでも歩けるわ")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0155_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_tilthead_01, 0)
+text("気がついたら３駅くらい歩いていたこともあるのよ。\n帰り道は、電車とかになっちゃうんだけど……")
+wait_click()
+
+
+
+

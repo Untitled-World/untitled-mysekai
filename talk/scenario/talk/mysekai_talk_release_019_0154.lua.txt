@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_019_0154
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.6)
+look_at_body(Characters.Ena, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0154_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_silent_tilthead_05, 0)
+text("私、弟いるんだけど、全然可愛げがないんだよね")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0154_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.normal_l,0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_normal_tilthead_05, 0)
+text("早い時間に用事がある時は\n朝起こしてもらったりするから、助かってるけど……")
+wait_click()
+
+
+

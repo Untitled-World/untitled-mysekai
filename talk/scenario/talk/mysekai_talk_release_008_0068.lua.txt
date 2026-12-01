@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_008_0068
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.6)
+look_at_body(Characters.Shizuku, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0068_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile03)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_03r, 0)
+text("お部屋に植物があると、それだけでとっても癒やされるわね")
+wait_click()
+
+
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0068_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal)
+change_npc_eye(Characters.Shizuku, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_03, 0)
+text("見ているだけでも癒やされるし、\nお世話の時間も好きなの")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0068_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal)
+change_npc_eye(Characters.Shizuku, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_02, 0)
+text("お水を替えたりしながら、自分自身の気持ちも\nすっきりリセットできる気がして。\nそういう時間って大切よね")
+wait_click()
+
+
+

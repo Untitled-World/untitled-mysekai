@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_release_009_0165
+
+
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0165_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_tilthead_02, 0)
+text("前に、青柳くんに歌がうまくなるために\nどんな練習をしたらいいか聞いたことがあるの")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0165_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_joy_01, 0)
+text("そうしたら、人前で歌うことって教えてくれたんだ。\n『本番に挑んだ数だけは誰にもごまかせない』って")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0165_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_nod_01, 0)
+text("青柳くんもイベントでの歌いかたを勉強するために、\nひとりでライブに参加したり、\n他のグループの練習にまぜてもらったりしたみたい")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0165_04_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_fun_01, 0)
+text("青柳くんって、クールでおとなしそうなイメージあるけど、\n東雲くんに負けないくらい行動派だよね")
+wait_click()
+
+
+

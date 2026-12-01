@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_055_0013
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_47_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_nod_01, 0)
+text("脚本の準備のために、僕もいろんな本を読むようにしているよ")
+wait_click()
+
+
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_smart_joy_01, 0)
+text("でも、どれだけ本を読んでも読み終わった時の\n『ああ、いいものに出会えた』っていう気持ちは\n１冊ごとに違っていて、いつも新鮮なんだ")
+wait_click()
+
+

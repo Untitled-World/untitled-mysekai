@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_019_0137
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0137_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_silent_fun_01, 0)
+text("想いを見つけて、形にして、いろいろ飾ってって、\n大変そうだけどおもしろそうだよね")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0137_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_nod_01, 0)
+text("ここがどんな風になってくか楽しみにしてるから、頑張ってね")
+wait_click()
+
+
+

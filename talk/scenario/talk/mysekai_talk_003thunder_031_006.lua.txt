@@ -1,0 +1,34 @@
+-- シナリオID : mysekai_talk_003thunder_031_006
+
+look_at_body(Characters.Player, Characters.NigMiku, 0.5)
+look_at_body(Characters.NigMiku, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_23_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_nod_03, 0)
+text("……鳥居は、知ってる。\n神社の入口に建ってるんだよね")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_tilthead_06, 0)
+text("まふゆが、見せてくれたことがある。\nでも、大きくて……ちょっと怖かった")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_05_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.smile01)
+change_animation(Characters.NigMiku, Motions.w_silent_joy_07, 0)
+text("ここの鳥居も、大きいけど……。\n明かりやお花の飾りがついてて、可愛いと思う")
+wait_click()
+
+-- 

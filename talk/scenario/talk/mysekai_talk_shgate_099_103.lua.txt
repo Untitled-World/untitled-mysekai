@@ -1,0 +1,58 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_103
+
+-- look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Mizuki, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shgate_099_103_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal, 0)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01,0)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_01, 0)
+text("ねえねえ、司先輩って好きな天気ある？")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_103_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 0)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal, 1.5)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad, 1.8)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,1.5)
+change_animation(Characters.Tsukasa, Motions.m_cool_tilthead_02r, 0)
+text("なんだ急に。そんな場繋ぎなどしなくとも、\n話の種ならいくらでも提供してやるぞ！")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shgate_099_103_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile_angry, 0)
+change_npc_eye(Characters.Mizuki, EyePresets.normal, 4)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal02,0)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01,4)
+change_animation(Characters.Mizuki, Motions.w_cute_angry_01, 0)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_04l, 4)
+emoticon(Characters.Mizuki,Emoticons.emo_punsuka, 0,3)
+text("もう、違うよ！　本当に天気の話がしたいの！\nほらここ、いろんな天気があるでしょ？")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_103_04_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 0.3)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal, 3)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad, 3.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,0)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_01, 0)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_02r, 3.2)
+change_animation(Characters.Tsukasa, Motions.m_normal_tilthead_02r, 6.6)
+text("ああ、なんだそういうことか！\nてっきり、話題に困っているのかと……\nまあ、冷静に考えたら、お前の場合それはないな")
+wait_click()

@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_002_0014
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.6)
+look_at_body(Characters.Saki, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0014_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_adult_joy_02, 0)
+text("ドレッサーって結構便利だよね！")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0014_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 0)
+text("アタシの部屋にもあるよ。\n髪巻いたりする時とか、洗面所よりやりやすいんだ～♪")
+wait_click()
+
+
+

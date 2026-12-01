@@ -1,0 +1,51 @@
+﻿-- シナリオID : mysekai_talk_release_016_0047
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0047_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02r, 0)
+text("おや、招き猫じゃないか。なかなか愛らしいね")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0047_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02r, 0)
+text("そのままでも十分だけれど、せっかくなら\nもう少し遊び心を加えるのもいいかもしれないよ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0047_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.close_normal,4.5)
+change_npc_eye(Characters.Rui, EyePresets.normal_angry,6.0)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile02,6.0)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 0)
+change_animation(Characters.Rui, Motions.m_smart_joy_02, 6.0)
+text("たとえば、福を招くほうの腕を飛ばす機能をつけるんだ。\n名付けて——『招福ロケットパンチ』！\n……これで、遠くにある福も君のものだ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0047_04_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_smart_joy_01, 0)
+text("フフ。パワーアップした招き猫が欲しくなったら、\nいつでも言ってほしいな")
+wait_click()
+
+

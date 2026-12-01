@@ -1,0 +1,51 @@
+﻿-- シナリオID : mysekai_talk_release_005_0147
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.6)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0147_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 0)
+text("ここって、なんだかあなたの秘密基地みたいでいいなあ")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0147_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal04)
+emoticon(Characters.Minori, Emoticons.emo_odoroki,0,3)
+change_animation(Characters.Minori, Motions.w_cute_surprise_01, 0)
+text("……はっ！\nでもそれだと、わたしはもう来れなくなっちゃうよね！？")
+wait_click()
+
+
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0147_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_05, 0)
+text("……ひとり占めするより、みんなで楽しみたい？")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0147_04_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+text("そっか！　たしかにここすっごく広いし、\nひとりだとちょっと寂しいもんね")
+wait_click()
+

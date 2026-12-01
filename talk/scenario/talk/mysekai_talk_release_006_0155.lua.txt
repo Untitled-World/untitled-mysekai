@@ -1,0 +1,44 @@
+﻿-- シナリオID : mysekai_talk_release_006_0155
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.6)
+look_at_body(Characters.Haruka, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0155_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_normal_nod_02, 0)
+text("前のオフの日に、みのりとサモちゃんと一緒に\nランニングをしたんだ。\nサモちゃん、ずっとはしゃいでて楽しそうだったな")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0155_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03r, 0)
+text("そういえばみのりが、『こういう時に限って雨になる』って\n言ってたけど、しっかり晴れてくれてよかった")
+wait_click()
+
+
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0155_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_eye(Characters.Haruka, EyePresets.smile,2.9)
+change_npc_eye(Characters.Haruka, EyePresets.normal,5.0)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01,2.8)
+change_animation(Characters.Haruka, Motions.w_cute_tilthead_01, 0)
+emoticon(Characters.Haruka,Emoticons.emo_hatena,0,1.5)
+text("……え、私が晴れ女？　ふふ、どうかな？\nサモちゃんが晴れ犬だったかもしれないよ。\nみのりによく似た、明るくて元気な子だからね")
+wait_click()
+

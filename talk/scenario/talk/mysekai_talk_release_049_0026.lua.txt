@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_049_0026
+
+
+
+look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_55_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal,1.5)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_cool_nod_02, 0)
+text("キチンと洗って片づけているのね。\nさすがだわ")
+wait_click()
+
+
+
+label("MEIKO")
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_cute_tilthead_03r, 0)
+text("そういえば、食器棚はあるのかしら？\n戻すの、私も手伝うわよ")
+wait_click()
+
+

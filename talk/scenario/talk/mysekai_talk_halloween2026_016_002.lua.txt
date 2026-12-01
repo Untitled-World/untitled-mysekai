@@ -1,0 +1,41 @@
+-- シナリオID : mysekai_talk_halloween2026_016_002
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_halloween2026_016_002_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02l, 0)
+text("ふむ……この羽のところに、モーターを取り付けて\n羽ばたけるようにしたら面白そうだね")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_halloween2026_016_002_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+text("音感センサーも搭載すれば、\n音に反応して一斉に飛び立つ……という動きもできそうだ")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_halloween2026_016_002_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_fun_01, 0)
+
+change_npc_eye(Characters.Rui, EyePresets.normal, 1.6)
+
+change_npc_eye(Characters.Rui, EyePresets.close_normal, 4.1)
+change_npc_eye(Characters.Rui, EyePresets.uniq1_rui, 4.4)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 4.1)
+text("フフフ、ただの飾りだと油断している観客に、\nいいサプライズができると思わないかい？")
+wait_click()
+
+-- 

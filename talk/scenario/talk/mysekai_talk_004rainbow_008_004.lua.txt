@@ -1,0 +1,15 @@
+-- シナリオID : mysekai_talk_004rainbow_008_004
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_004rainbow_008_004_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_02r, 0)
+text("いろいろな絵の具が置いてあるわね。\nこのかばんの中にも、たくさん入っているのかしら？")
+wait_click()
+
+-- 

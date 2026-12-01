@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_015_0075
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0075_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal_r,0.8)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_animation(Characters.Nene, Motions.w_cute_tilthead_03l, 0)
+text("そういえば昔、\n自転車で空を飛ぶミュージカルを見たことがあったっけ")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0075_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_06, 0)
+text("次の日から類が、どうにかして自転車を飛ばそうとしてて……。\nさすがに危険だからって、おばさんに全力で止められてたな")
+wait_click()
+
+

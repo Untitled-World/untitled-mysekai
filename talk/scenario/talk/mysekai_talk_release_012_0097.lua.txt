@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_012_0097
+
+
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0097_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile03)
+change_animation(Characters.Toya, Motions.m_normal_tilthead_02r, 0)
+text("綺麗だな。\nこういうのは花屋でしか見たことがないが……")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0097_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_smart_nod_01, 0)
+text("なるほど、摘んだ花をかごに入れただけなのか。\nそれなら俺でも作れそうだな")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0097_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_smart_joy_01, 0)
+text("次に作る時は、よければ声を掛けてくれ。\nせっかくこういう場所にいるからな。\nいろいろな経験がしたいんだ")
+wait_click()
+
+

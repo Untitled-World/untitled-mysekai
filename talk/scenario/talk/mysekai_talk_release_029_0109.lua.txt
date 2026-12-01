@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_029_0109
+
+
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_34_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_silent_tilthead_03, 0)
+text("メイコは基本カフェにいるから、\n歌の練習とかも参加しないことが多かったんだ")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_normal_nod_02, 0)
+text("けど、最近は練習にもよく顔を出すようになった気がするよ")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_eye(Characters.VbsMiku, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.VbsMiku, EyePresets.hohoemi,1.5)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile03)
+change_animation(Characters.VbsMiku, Motions.w_cool_nod_01, 0)
+text("こはね達を見守る中で、\nメイコもいろいろ思うところがあったんだろうな")
+wait_click()
+
+

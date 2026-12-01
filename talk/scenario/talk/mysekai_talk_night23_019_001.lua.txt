@@ -1,0 +1,46 @@
+-- シナリオID : mysekai_talk_night23_019_001
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_night23_019_001_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_nod_02, 0)
+text("実は私、進路を決めたの")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_night23_019_001_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04r, 0)
+text("画家を目指すっていうのは決めてたし、\n行くなら東美がいいなって思ってたんだけど……")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_night23_019_001_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_nod_02, 0)
+text("絵画教室の先生や奏達にも、ちゃんと話したんだ")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_night23_019_001_04_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.normal_angry, 0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_silent_joy_05, 0)
+text("だからあとはもう、合格できるように頑張るだけ。\n逃げないで、最後まで頑張ってみせるから")
+wait_click()
+
+-- 

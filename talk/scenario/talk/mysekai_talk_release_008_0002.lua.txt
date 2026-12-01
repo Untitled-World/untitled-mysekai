@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_008_0002
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0002_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_01, 0)
+text("緑色にはリラックス効果や疲労回復効果があるんですって")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0002_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal)
+change_npc_eye(Characters.Shizuku, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_01, 0)
+text("体も心も癒やしてくれる色だから、\nベッドにはぴったりな色ね")
+wait_click()
+
+

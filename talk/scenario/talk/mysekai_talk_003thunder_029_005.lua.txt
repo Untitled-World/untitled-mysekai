@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_003thunder_029_005
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_14_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_adult_tilthead_03l, 0)
+text("普段はコーヒーばっかり飲んでるけど、\nたまには緑茶もいいな")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.VbsMiku, EyePresets.close_normal)
+change_npc_eye(Characters.VbsMiku, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_adult_tilthead_03r, 0)
+text("せっかくだし、休憩ついでに一杯もらおうかな")
+wait_click()
+
+-- 

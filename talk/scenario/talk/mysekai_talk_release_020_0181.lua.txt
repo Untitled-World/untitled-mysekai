@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_020_0181
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0181_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_angry)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.hawawa)
+emoticon(Characters.Mizuki, Emoticons.emo_focus,0,11)
+change_animation(Characters.Mizuki, Motions.w_cute_nod_01, 0)
+text("進級に必要な出席日数とプリントが半分になりますように、\n進級に必要な出席日数とプリントが半分になりますように、\n進級に必要な出席日数とプリントが半分になりますように！")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0181_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal01)
+change_animation(Characters.Mizuki, Motions.w_cool_tilthead_01, 0)
+text("……あれ、もしかして呆れてる？")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0181_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.sad)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_tilthead_01, 0)
+text("ボクはこれでも譲歩してるんだよ？\nゼロにするんじゃなくて、半分でいいって言ってるんだから")
+wait_click()
+
+

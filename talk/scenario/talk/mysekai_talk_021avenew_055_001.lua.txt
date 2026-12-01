@@ -1,0 +1,34 @@
+-- シナリオID : mysekai_talk_021avenew_055_001
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_01_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_normal_nod_02r, 0)
+text("オシャレなブティックだね。\nプライベートで使えそうな物、あるかな……")
+wait_click()
+
+-- 
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile_sad)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_normal_tilthead_02r, 0)
+text("実は、衣装はいろいろ持っているんだけど\n私服は全然なくてね")
+wait_click()
+
+-- 
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_06_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_smart_nod_01, 0)
+text("休みの時に気持ちを切り替えるためにも、\n持っておくのがいいかなって思って")
+wait_click()
+
+-- 

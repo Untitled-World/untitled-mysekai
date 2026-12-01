@@ -1,0 +1,39 @@
+-- シナリオID : mysekai_talk_wlband02_003_0001
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_wlband02_003_0001_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_nod_04, 0)
+change_animation(Characters.Honami, Motions.w_silent_tilthead_01, 4.3)
+text("この間、少し不思議な夢を見たの。\n夢の中のわたしは、誰かの役に立てたらって\n将来のことを真剣に考えてて——")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_wlband02_003_0001_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.surprise)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal02)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_03l, 0)
+text("え？　もうみんなの力になれてる？")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_wlband02_003_0001_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal)
+change_npc_eye(Characters.Honami, EyePresets.normal,0.3)
+change_npc_eye(Characters.Honami, EyePresets.smile,3.5)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_03r, 0)
+change_animation(Characters.Honami, Motions.w_adult_nod_05, 2.7)
+text("ふふ、そうかな……。\nそうだったら、嬉しいな")
+wait_click()
+
+-- 

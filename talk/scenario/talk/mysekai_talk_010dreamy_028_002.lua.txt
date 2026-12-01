@@ -1,0 +1,24 @@
+-- シナリオID : mysekai_talk_010dreamy_028_002
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_49_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_nod_01, 0)
+text("木馬は知ってるけど、ひつじさんバージョンもあるんだね")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_adult_tilthead_02l, 0)
+text("他にはどんな動物のがあるんだろ？\n知ってたら教えてほしいな")
+wait_click()
+
+-- 

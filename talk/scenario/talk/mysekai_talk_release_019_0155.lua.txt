@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_019_0155
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.6)
+look_at_body(Characters.Ena, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0155_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_nod_02, 0)
+text("今一番力を入れてるのは、やっぱり絵の勉強かな")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0155_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_silent_joy_03, 0)
+text("昔、挫折しちゃったこともあるけど、\n今度こそちゃんと、自分が納得できるまでやろうと思ってる")
+wait_click()
+
+
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0155_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.smile)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_tilthead_03r, 0)
+text("……応援してくれるの？\nふふ、ありがと！")
+wait_click()
+
+
+

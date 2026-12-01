@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_033_0151
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_23_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_03l, 0)
+text("ちょっと前にね、衣装を機材にひっかけて\n破っちゃったことがあったの")
+wait_click()
+
+
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.close_sad)
+change_npc_eye(Characters.MmjRin, EyePresets.normal,0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_joy_01, 0)
+text("お気に入りの衣装だったから、\nすっごくショックだったんだけど……。\n雫ちゃんが、お裁縫セットですぐに直してくれたんだ！")
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_43_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+emoticon(Characters.MmjRin, Emoticons.emo_kirakira)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_02, 0)
+text("手先が器用で、すごいなあって思ったよ！\n……わたしも、お裁縫勉強しようかな？")
+wait_click()
+
+

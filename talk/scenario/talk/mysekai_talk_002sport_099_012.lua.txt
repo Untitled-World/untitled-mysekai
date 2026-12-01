@@ -1,0 +1,40 @@
+-- シナリオID : mysekai_talk_002sport_099_012
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_002sport_099_012_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+text("卓球って、ラリーしてる時が一番楽しい気がするなあ")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_002sport_099_012_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+text("……って言いながら、\nスマッシュのチャンス狙ってるでしょ")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_002sport_099_012_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal02)
+text("え！　よくわかったね……")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_002sport_099_012_04_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal_angry, 0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+text("私も狙ってるからね。\n——そろそろいくよ！")
+wait_click()
+
+-- セリフ後、スマッシュ

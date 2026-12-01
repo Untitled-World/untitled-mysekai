@@ -1,0 +1,28 @@
+-- シナリオID : mysekai_talk_christmas2025_013_001
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_christmas2025_013_001_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_smart_tilthead_02r, 0)
+text("プレゼントがたくさんあるな。\nもしや、これから配りにいくのか？")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_christmas2025_013_001_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_angry,6.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02,6.3)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+change_animation(Characters.Tsukasa, Motions.m_happy_doya_01r, 6.3)
+text("人手が必要なら言ってくれ。\nなにせ、オレはショーでサンタをやった経験があるからな。\nプレゼント配りも慣れたものだぞ！")
+wait_click()
+
+-- 

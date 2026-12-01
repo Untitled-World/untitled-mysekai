@@ -1,0 +1,51 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_037
+
+-- look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Minori, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_037_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal, 0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal01,0)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_01, 0)
+emoticon(Characters.Minori,Emoticons.emo_hatena, 0,1.7)
+text("ねえ、志歩ちゃん。\nこのセカイって動物とかいるのかなあ")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_037_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal, 0)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01,0)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_03l, 0)
+text("そういうのは想いの持ち主に聞いたら？")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_037_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad, 0.3)
+change_npc_eye(Characters.Minori, EyePresets.smile, 4.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01,0)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.Minori, Motions.w_adult_nod_02, 4)
+text("そうなんだけど……木とか草むらとかあるし、\n志歩ちゃんなら調べてそうだなって思って！")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_037_04_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,0)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_02, 0)
+text("……まあ、たしかに気になったけど……")
+wait_click()

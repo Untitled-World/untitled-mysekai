@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_020_0156
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0156_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_adult_tilthead_02r, 0)
+text("ボク、めちゃくちゃ猫舌でさ……")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0156_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad)
+change_npc_eye(Characters.Mizuki, EyePresets.close_sad,4.5)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cool_tilthead_01, 0)
+change_animation(Characters.Mizuki, Motions.w_cute_nod_01, 3.8)
+text("この前、ニーゴの打ち上げでファミレス行った時も\n頼んだグラタンがすっごい熱くて、全然食べられなかったんだ")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0156_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_sad)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,3.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal03)
+change_animation(Characters.Mizuki, Motions.w_silent_tilthead_04, 0)
+text("食べたいんだけど、火傷も怖いし……。\n猫舌にはつらいよね")
+wait_click()
+
+

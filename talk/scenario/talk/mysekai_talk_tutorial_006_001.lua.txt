@@ -1,0 +1,47 @@
+﻿-- シナリオID : mysekai_talk_tutorial_006_001
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_tutorial_006_001_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_silent_joy_13, 0)
+text("はじめまして、桐谷遥です。\n実は、私達がいたセカイに不思議な門が出来て、\nそれをくぐったらここに——")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_tutorial_006_001_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.normal01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03r, 0)
+text("あれ、なんだか緊張してる？")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_tutorial_006_001_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_nod_02, 0)
+text("……そっか！　\nMORE MORE JUMP！のこと、知ってるんだね")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_tutorial_006_001_04_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.smile)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile02)
+change_animation(Characters.Haruka, Motions.w_silent_joy_03, 0)
+text("ふふ。こんな形で、応援してくれてる人に会えるなんて\nびっくりだな")
+wait_click()
+
+

@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_020_0160
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0160_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_adult_tilthead_02l, 0)
+text("えへへ。\nボクがご機嫌なの、わかっちゃった？")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0160_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_angry)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_02, 0)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_05, 4.5)
+text("実は、好きなブランドの\n新作コスメをゲットできちゃったんだよね！\nしかも、数量限定のミニポーチつき！")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0160_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02)
+emoticon(Characters.Mizuki, Emoticons.emo_joy)
+change_animation(Characters.Mizuki, Motions.w_normal_tilthead_01, 0)
+text("いやー、早起きして並んだ甲斐があったよ♪")
+wait_click()
+
+

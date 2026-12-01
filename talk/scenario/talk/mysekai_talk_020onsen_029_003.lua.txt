@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_020onsen_029_003
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_39_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.normal01)
+change_animation(Characters.VbsMiku, Motions.w_cute_tilthead_04r, 0)
+emoticon(Characters.VbsMiku,Emoticons.emo_hatena,0,1.5)
+text("そういえば、こういうタルみたいな形で\n下から火であぶって入るお風呂もあったよね？")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_normal_nod_02, 0)
+text("……そうそう、五右衛門風呂。狭いのは好きじゃないから、\n足が伸ばせるくらい大きな鍋を用意して、ちょっとやってみたいな")
+wait_click()
+
+-- 

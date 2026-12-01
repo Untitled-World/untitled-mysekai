@@ -1,0 +1,19 @@
+﻿-- シナリオID : mysekai_talk_release_004_0128
+
+
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0128_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Shiho, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03)
+change_animation(Characters.Shiho, Motions.w_cool_nod_01, 0)
+text("アウトドア用品ってかさばるし持ち運ぶ量が多いから、\nこれくらいの大きいリュックがあったほうがいいね")
+wait_click()
+
+

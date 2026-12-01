@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_016_0067
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0067_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 0)
+text("おや、腹筋を鍛えているのかい？\nそれなら、腹筋ローラーより\nもっと効率的に鍛えることができるものを紹介するよ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0067_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03)
+change_animation(Characters.Rui, Motions.m_adult_nod_01, 0)
+emoticon(Characters.Rui, Emoticons.emo_kirakira , 0 )
+text("僕が作った筋トレマシンなんだけれど、効果は実証済みだ。\nなにせ司くんは、使った次の日から全身筋肉痛で\n１週間はまともに動けなかったみたいだからね")
+wait_click()
+
+
+

@@ -1,0 +1,34 @@
+-- シナリオID : mysekai_talk_026classroom_033_001
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_37_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_nod_01, 0)
+text("わあっ、勉強ノートだ！\nあなたもここで勉強してるの？")
+wait_click()
+
+-- 
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_02, 0)
+text("わたしも、カイトくんに教えてもらって\nアイドルの勉強してるんだ！")
+wait_click()
+
+-- 
+
+label("リン")
+voice("talk", "partvoice_mysekai_17_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_adult_joy_02, 0)
+text("その時に聞いたんだけど……\n大事なところは、マーカーを引くと覚えやすいんだって！\nえへへ、一緒にがんばろうね♪")
+wait_click()
+
+-- にこにこ

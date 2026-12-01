@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_002_0163
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.6)
+look_at_body(Characters.Saki, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0163_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_joy_01, 0)
+emoticon(Characters.Saki,Emoticons.emo_kirakira)
+text("はあ～、やっぱり、いっちゃんの歌詞っていいなあ")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0163_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_eye(Characters.Saki, EyePresets.close_normal,1)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_sad_01)
+text("まっすぐで、いっちゃんの気持ちがたくさんつまってて……\n胸がぎゅってなるの")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0163_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal_angry)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_normal_joy_02, 0)
+text("ううっ、アタシもいっちゃんの歌詞に負けないくらい、\nいい曲を作らなくちゃ！")
+wait_click()
+
+
+

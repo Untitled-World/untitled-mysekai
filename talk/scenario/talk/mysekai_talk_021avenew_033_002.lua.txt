@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_021avenew_033_002
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_25_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_cute_forward_01, 0)
+change_animation(Characters.MmjRin, Motions.w_cute_pose_01, 3.0,1.2)
+emoticon(Characters.MmjRin,Emoticons.emo_joy,3.7)
+text("りんりり～ん♪　お届けものです！\n両手い～っぱいのスマイルだよ♪\n勇気も凛々♪　鏡音リンです！")
+wait_click()
+
+-- 
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.hohoemi)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_04l, 0)
+text("——えへへ、なんちゃって♪")
+wait_click()
+
+-- 
+
+label("リン")
+voice("talk", "partvoice_mysekai_21_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_adult_nod_02, 0)
+text("電話を見てたら、ライブの自己紹介言いたくなっちゃったんだ。\n本当は電話のりんりーんじゃなくて、ドアベルの方だけどね！")
+wait_click()
+
+-- 

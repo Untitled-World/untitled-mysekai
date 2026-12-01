@@ -1,0 +1,54 @@
+﻿-- シナリオID : mysekai_talk_release_002_0165
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0165_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile03)
+change_animation(Characters.Saki, Motions.w_silent_tilthead_04, 0)
+
+change_npc_eye(Characters.Saki, EyePresets.close_sad, 6.7)
+change_npc_eye(Characters.Saki, EyePresets.normal, 7)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01, 6.5)
+change_animation(Characters.Saki, Motions.w_silent_joy_04, 6.5)
+text("今日、テストで悪い点取っちゃって……。\nちょっと落ち込んでたら、ほなちゃんが声をかけてくれたんだ")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0165_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_adult_joy_01, 0)
+text("ほなちゃんって、みんなのこといつも気にかけてくれるし、\n演奏でもアタシ達のことを引っ張ってくれて……")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0165_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02, 0)
+text("思えば、小さい時からずっと甘えっぱなしだなあ")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0165_04_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal_angry)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_normal_joy_02, 0)
+text("アタシも、もっとしっかりしなくちゃだよね！")
+wait_click()
+
+
+

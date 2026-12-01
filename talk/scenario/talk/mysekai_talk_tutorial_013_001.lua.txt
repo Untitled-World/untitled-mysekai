@@ -1,0 +1,44 @@
+﻿-- シナリオID : mysekai_talk_tutorial_013_001
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_tutorial_013_001_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,1.7)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_02r, 0)
+text("オレとしたことが、自己紹介がまだだったな")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_tutorial_013_001_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_angry,5.2)
+change_npc_eye(Characters.Tsukasa, EyePresets.uniq1_tsukasa,7.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_doya_01r, 0)
+change_animation(Characters.Tsukasa, Motions.m_happy_joy_03, 3.3)
+change_animation(Characters.Tsukasa, Motions.u_tsukasa_pose_01, 5.2)
+emoticon(Characters.Tsukasa,Emoticons.emo_kirakira,7.3)
+text("天翔けるペガサスと書き、天馬！\n世界を司ると書き、司！\nその名も――天馬司！")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_tutorial_013_001_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_angry)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_01, 0)
+text("ワンダーランズ×ショウタイムの座長にして、\n未来のスターだ！　よろしく頼むぞ！")
+wait_click()
+
+

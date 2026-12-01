@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_049_0168
+
+
+
+look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_41_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.normal01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_tilthead_01, 0)
+text("そろそろ新メニューを作りたいんだけど、\n何がいいかしらね……")
+wait_click()
+
+
+
+label("MEIKO")
+change_npc_eye(Characters.VbsMEIKO, EyePresets.close_normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.normal01)
+change_animation(Characters.VbsMEIKO, Motions.w_cool_tilthead_01, 0)
+text("スイーツ系はカイトのリクエストが多くて、もう十分あるし。\nランチもそれなりに種類増えたし")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_38_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile03)
+change_animation(Characters.VbsMEIKO, Motions.w_normal_understand_01, 0)
+emoticon(Characters.VbsMEIKO,Emoticons.emo_hirameki,0,1.5)
+text("あ、そうだ。あの子達が世界に飛び出していくように、\n私も世界の料理をもっと勉強するっていうのも\nいいかもしれないわね")
+wait_click()
+
+

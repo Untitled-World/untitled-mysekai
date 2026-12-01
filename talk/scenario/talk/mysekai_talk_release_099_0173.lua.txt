@@ -1,0 +1,63 @@
+﻿-- シナリオID : mysekai_talk_release_099_0173
+
+
+
+
+look_at_body(Characters.WnsMiku, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.WnsMiku, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01)
+change_animation(Characters.WnsMiku, Motions.w_normal_joy_01, 0)
+text("鉄棒って、いろんなアクロバットできるから\nミク、大好きなんだー♪")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_099_0173_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_02r, 0)
+text("アクロバットって、そんな新体操じゃないんだから……")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_25_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal_angry)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile_angry, 1)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_happy_angry_01, 0)
+text("えへへ、この鉄棒でやってみようか？\nまず『ぐるぐる大回転☆宇宙までひとっ飛び！』からいくね！")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_099_0173_04_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_sad)
+change_npc_eye(Characters.Nene, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal02)
+change_animation(Characters.Nene, Motions.w_cute_surprise_01, 0)
+text("ちょ、ちょっと待って、ミク！")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_099_0173_05_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal04)
+change_animation(Characters.Nene, Motions.w_cute_tilthead_05, 0)
+
+text("名前がもう嫌な予感しかしない！\n本当に飛んでいくのはダメだからね！？")
+wait_click()
+
+

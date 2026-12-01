@@ -1,0 +1,55 @@
+-- シナリオID : mysekai_talk_idol22_005_0001
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_idol22_005_0001_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_eye(Characters.Minori, EyePresets.smile,2.2)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 0)
+change_animation(Characters.Minori, Motions.w_cool_joy_02, 2.0)
+text("よーし！　今日も、もあもあ笑顔でがんばるぞ〜！")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_idol22_005_0001_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01,2.6)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.Minori, Motions.w_adult_nod_02, 2.0)
+text("……えっ、どうしたのって？\nこの前、いろんなアイドルさんの信念を聞く機会があってね")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_idol22_005_0001_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_eye(Characters.Minori, EyePresets.close_sad,7.0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_silent_joy_13, 0)
+change_animation(Characters.Minori, Motions.w_adult_joy_01, 7.0)
+
+text("みんな、希望を届けるために一生懸命輝こうとしてたんだ！\n話を聞いてて、わたしも胸にジーンときちゃって……！")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_idol22_005_0001_04_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_eye(Characters.Minori, EyePresets.smile,5.0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+change_animation(Characters.Minori, Motions.w_cute_joy_01, 4.7)
+emoticon(Characters.Minori,Emoticons.emo_kirakira,5.5)
+text("わたしも、もっとがんばろうって思ったんだ！\nたくさんの希望を届けて、夢を叶えられるように！")
+wait_click()
+
+-- 

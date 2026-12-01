@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_033_0148
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_01_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_04l, 0)
+text("このあいだ、みんなでMORE MORE JUMP！の\n最初の頃の配信を見直してたんだけど……")
+wait_click()
+
+
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+emoticon(Characters.MmjRin, Emoticons.emo_kirakira)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_02, 0)
+text("今のみのりちゃん、\nすっごくダンス上達してるなって思ったよ！")
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_52_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_joy_01, 0)
+text("きっと、がんばってきた成果だよね。\n……がんばるみのりちゃん、すっごくすてきだな♪")
+wait_click()
+
+

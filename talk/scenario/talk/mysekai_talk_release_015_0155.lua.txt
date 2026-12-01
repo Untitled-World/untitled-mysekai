@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_015_0155
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.6)
+look_at_body(Characters.Nene, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0155_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_nod_04, 0)
+text("えっと……憧れの人がいるの。\n風祭さんっていってね、世界で活躍するミュージカル俳優なんだ")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0155_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_joy_03, 0)
+text("わたしに夢をくれて、歌う楽しさも\n世界で活躍する厳しさも教えてくれた……")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0155_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile03)
+change_animation(Characters.Nene, Motions.w_adult_nod_02, 0)
+text("いつかあの人みたいに\n世界で歌うミュージカル俳優になるのが、わたしの夢なの")
+wait_click()
+
+
+

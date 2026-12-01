@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_halloween2025_002_001
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_halloween2025_002_001_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.surprise,0.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_happy_joy_01, 0)
+text("わっ！　ハロウィン用のお菓子がこんなにたくさん！")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_halloween2025_002_001_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.normal_r, 0.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.normal01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_01, 0)
+text("うーん。これじゃあ、イタズラするのは難しいかな。\nでも、そう簡単にあきらめるわけには……")
+wait_click()
+
+-- ぼそりと
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_halloween2025_002_001_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_shakehead_01, 0)
+emoticon(Characters.Saki, Emoticons.emo_sweat, 0 , 3 ,false)
+text("……あ！　なんでもないよ～♪\nハロウィン楽しみだなー！")
+wait_click()
+
+-- 

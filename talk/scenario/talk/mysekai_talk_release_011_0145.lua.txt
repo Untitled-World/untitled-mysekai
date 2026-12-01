@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_011_0145
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0145_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_adult_tilthead_01, 0)
+text("……オレが通ってる学校？\n冬弥や杏と同じ神山高校だ")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0145_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_normal_nod_03l, 0)
+text("そこそこ校則もゆるくて、服装も自由度高くていいぞ。\nセンター街とかビビッドストリートにも、行きやすい場所だしな")
+wait_click()
+
+

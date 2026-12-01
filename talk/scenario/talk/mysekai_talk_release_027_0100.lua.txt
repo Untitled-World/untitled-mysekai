@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_027_0100
+
+
+
+look_at_body(Characters.Player, Characters.LonMiku, 0.5)
+look_at_body(Characters.LonMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_40_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile03)
+change_animation(Characters.LonMiku, Motions.w_cool_tilthead_01, 0)
+text("私はキミのことをよく知らないけど……\nキミにとっての私もそうだよね")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_eye(Characters.LonMiku, EyePresets.smile,1.0)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_cool_nod_02, 0)
+emoticon(Characters.LonMiku,Emoticons.emo_happy,1.0)
+text("これからいろんな話をして、仲良くなれるといいな")
+wait_click()
+
+

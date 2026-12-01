@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_010_0147
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0147_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.normal01)
+change_animation(Characters.An, Motions.w_cute_tilthead_03r, 0)
+change_npc_eye(Characters.An, EyePresets.close_sad, 2.5)
+change_npc_eye(Characters.An, EyePresets.normal_sad, 3.7)
+change_npc_mouth(Characters.An, LipSyncPresets.angry, 2.5)
+change_animation(Characters.An, Motions.w_happy_shakehead_01, 2.5)
+emoticon(Characters.An,Emoticons.emo_sweat,2.5,4.2)
+text("え、苦手な食べ物？　トマトトマトトマト！！\n食べる時の青臭さがどうしてもダメでさ……！")
+wait_click()
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0147_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_sad, 0)
+change_npc_eye(Characters.An, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01, 0)
+change_animation(Characters.An, Motions.w_adult_nod_01, 0)
+change_npc_eye(Characters.An, EyePresets.close_normal, 3)
+change_npc_eye(Characters.An, EyePresets.normal_sad, 3.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01, 3)
+change_animation(Characters.An, Motions.w_normal_nod_03, 3)
+text("あ、でもミートソースとかケチャップは平気！\nホント、あの匂いだけが敵って感じ！")
+wait_click()
+
+
+

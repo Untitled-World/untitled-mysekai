@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_013_0163
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0163_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_cool_nod_01, 0)
+text("寧々の歌を初めて聴いたのは、ネネロボ越しだったな")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0163_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_01, 0)
+text("最初は、ショーもネネロボ越しに出演していたが、\n今ではともに舞台に立っている……\nそう考えると、寧々もあれからいろいろと変わったものだな")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0163_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 0)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile, 0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_normal_joy_01, 0)
+text("もちろん、歌もあの時より進化しているぞ！\nお前にもいつか、聴かせてやりたいものだ！")
+wait_click()
+
+

@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_wlstreet02_012_0001
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_wlstreet02_012_0001_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_normal_tilthead_02l, 0)
+text("……『もしも』という思考は、未来の話はともかく、\n過去の話については少し怖さを感じてしまうな")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_wlstreet02_012_0001_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_sad,1.0)
+change_npc_eye(Characters.Toya, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_normal_nod_02l, 0)
+text("きっと、過去についての悪い夢を見たせいだろうが——")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_wlstreet02_012_0001_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_nod_02l, 0)
+text("なるべく後悔がないように、\n今を大切にしていかなくてはな")
+wait_click()
+
+-- 

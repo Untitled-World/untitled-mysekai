@@ -1,0 +1,46 @@
+-- シナリオID : mysekai_talk_019romantic_099_001
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+text("この休憩所、ガゼボっていうんだっけ？\nどういう意味なんだろう")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_019romantic_099_001_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+text("うん。私も気になって\n調べたことがあるんだけど——")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_019romantic_099_001_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+text("フランス語で『なんて美しいんだろう』っていう意味の\n『ク・セ・ボー』が変化したとか、いくつか説があるみたいだよ")
+wait_click()
+
+-- 「Que c'est beau!」
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.smile)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+text("ふふ。言葉の由来や意味をちゃんと調べてるなんて、\nさすがだね。やっぱり、歌詞を書いてるから？")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_019romantic_099_001_05_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+text("それはあるかも。こういうちょっとした知識が\nいつか役に立つかもしれないしね")
+wait_click()
+
+-- 

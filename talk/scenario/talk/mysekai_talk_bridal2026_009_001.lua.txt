@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_bridal2026_009_001
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_bridal2026_009_001_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_nod_02, 0)
+text("このケーキ、リボンの飾りがついてて\nドレスみたいだね")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_bridal2026_009_001_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_04l, 0)
+text("そういえば、杏ちゃんが前に\n写真家さんの撮影のお手伝いで\nウェディングドレスを着たことがあったんだ")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_bridal2026_009_001_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_nod_01, 0)
+emoticon(Characters.Kohane,Emoticons.emo_happy)
+text("すごく綺麗だったんだよ。\nいつもよりもっと大人っぽくて、ドキドキしちゃった")
+wait_click()
+
+-- 

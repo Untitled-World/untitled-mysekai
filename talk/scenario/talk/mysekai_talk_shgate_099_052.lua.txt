@@ -1,0 +1,72 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_052
+
+-- look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Minori, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_052_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_angry, 0)
+change_npc_eye(Characters.Minori, EyePresets.surprise, 0.2)
+change_npc_mouth(Characters.Minori, LipSyncPresets.hawawa,0)
+change_animation(Characters.Minori, Motions.w_normal_surprise_01, 0)
+emoticon(Characters.Minori,Emoticons.emo_odoroki, 0,3)
+text("か、奏ちゃんがお出かけしてる！？")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_shgate_099_052_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal, 0)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01,0)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_03, 0)
+text("え？　うん……。\nそんなに意外だった？")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_052_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01,0)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+text("ご、ごめんね！　奏ちゃんって、曲作りに集中してる時は\nあんまりお外に出ないイメージがあって……！")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_shgate_099_052_04_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal, 0)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01,0)
+change_animation(Characters.Kanade, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Kanade, Motions.w_silent_joy_13, 5)
+text("それは合ってるけど……。\nセカイを外として数えていいなら、そこそこ外出はしてると思うよ")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_shgate_099_052_05_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal, 0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal01,0)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_01, 0)
+emoticon(Characters.Minori,Emoticons.emo_hatena, 0,1.7)
+text("えっと……ちなみに、セカイを数えなかったら？")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_shgate_099_052_06_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Kanade, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01,0)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_06, 0)
+text("１週間に１回出たらいい方、かな……？")
+wait_click()

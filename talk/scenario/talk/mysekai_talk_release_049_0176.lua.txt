@@ -1,0 +1,18 @@
+﻿-- シナリオID : mysekai_talk_release_049_0176
+
+
+
+look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_52_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.close_normal)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.sparkling,0.3)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile03)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_tilthead_02l, 0)
+text("すごいわね。こんなに大きくて綺麗な満月、\n私達のセカイでは見られないんじゃないかしら")
+wait_click()
+
+

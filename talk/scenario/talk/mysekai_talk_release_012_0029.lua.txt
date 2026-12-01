@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_012_0029
+
+
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0029_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile03)
+change_animation(Characters.Toya, Motions.m_smart_joy_01, 0)
+text("……懐かしいな。\n昔、司先輩達とよく乗った")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0029_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_smart_nod_01, 0)
+text("ああ……小さい頃から仲良くしてもらっている人がいるんだが、\nその人が、俺を乗せてよくこいでくれたんだ")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0029_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.smile)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile03)
+change_animation(Characters.Toya, Motions.m_smart_fun_01, 0)
+text("自分だけでは見られない景色が見られて、\nとても楽しかったのを覚えている")
+wait_click()
+
+

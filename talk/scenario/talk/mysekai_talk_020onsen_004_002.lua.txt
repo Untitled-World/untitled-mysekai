@@ -1,0 +1,41 @@
+-- シナリオID : mysekai_talk_020onsen_004_002
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_020onsen_004_002_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_nod_02, 0)
+text("足湯か。いいね、気持ちよさそうで")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_020onsen_004_002_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_normal_tilthead_04, 0)
+
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01, 2.3)
+
+change_npc_eye(Characters.Shiho, EyePresets.close_normal, 6.7)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad,7)
+change_animation(Characters.Shiho, Motions.w_normal_tilthead_05, 6.7)
+text("え、入っていいの？\nありがとう。でも、さすがに遠慮して——\nって、そんな悲しそうな目で見ないでよ")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_020onsen_004_002_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_nod_03, 0)
+text("……はあ、しょうがないな。\nせっかくだし、ちょっとだけ入らせてもらうね")
+wait_click()
+
+-- セリフ後足湯in

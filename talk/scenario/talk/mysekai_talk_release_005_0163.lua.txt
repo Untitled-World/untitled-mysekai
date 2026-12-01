@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_005_0163
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.6)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0163_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_fun_01, 0)
+text("サモちゃんの動画、最新作だよ！\nほら、見て見て！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0163_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 0)
+text("弟がテレビの前でうとうとしてたんだけど、\nほら、サモちゃんがそっと寄って行って、\n支えてあげてるように見えるよね！")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0163_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+emoticon(Characters.Minori, Emoticons.emo_happy)
+change_animation(Characters.Minori, Motions.w_cute_joy_02, 0)
+text("このあと、晩ご飯の時間まで仲良く寝てたんだ。\n見ててニコニコしちゃった！")
+wait_click()
+
+

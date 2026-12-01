@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_026classroom_002_003
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_026classroom_002_003_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_04l, 0)
+text("移動教室の時、机の落書きを\n消し忘れちゃったことがあるんだけど……")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_026classroom_002_003_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_sad)
+change_npc_eye(Characters.Saki, EyePresets.sparkling, 0.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_normal_joy_01, 0)
+text("次の週でアタシの落書きに\nメッセージが書いてあったの！")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_026classroom_002_003_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_fun_01, 0)
+text("えへへ。手紙を交換してるみたいで、\nちょっとワクワクしちゃったなあ♪")
+emoticon(Characters.Saki, Emoticons.emo_joy, 0 , 3 ,false)
+wait_click()
+
+-- 笑顔

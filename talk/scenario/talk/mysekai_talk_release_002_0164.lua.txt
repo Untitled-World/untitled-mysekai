@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_002_0164
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.6)
+look_at_body(Characters.Saki, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0164_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_joy_01, 0)
+text("この前、いっちゃんと一緒にアイス食べに行ったんだ～♪")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0164_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02, 0)
+emoticon(Characters.Saki, Emoticons.emo_joy)
+text("キッチンカーのソフトクリーム屋さんだよ。\n……えへへ、アタシにとっては結構特別な食べ物なんだ")
+wait_click()
+
+
+

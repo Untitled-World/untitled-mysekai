@@ -1,0 +1,36 @@
+﻿-- シナリオID : mysekai_talk_release_049_0171
+
+
+
+look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "partvoice_24_025", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_silent_nod_04, 0)
+text("こんにちは。また様子を見に来させてもらったわ")
+wait_click()
+
+
+
+label("MEIKO")
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile_sad)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile02)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_tilthead_02l, 0)
+text("といっても、あなたもすっかりここに慣れて、\n私が心配することなんて何もないと思うけど……")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_49_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.hohoemi)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_nod_01, 0)
+text("これからも、見守らせてもらえたら嬉しいわ")
+wait_click()
+
+

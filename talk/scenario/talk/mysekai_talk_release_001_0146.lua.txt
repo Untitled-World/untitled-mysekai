@@ -1,0 +1,47 @@
+﻿-- シナリオID : mysekai_talk_release_001_0146
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0146_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01)
+change_animation(Characters.Ichika, Motions.w_cute_tilthead_03l, 0)
+text("このセカイにあるものって、あなたが作ってるんだよね？")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0146_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03)
+change_animation(Characters.Ichika, Motions.w_silent_joy_04, 0)
+text("りんごの皮剥きにはちょっと自信あるから、\n木を削る作業とかあったら、手伝えるかも")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0146_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_adult_nod_01, 0)
+text("うさぎの形とか、木の葉切りとか……\nいろんな剥きかたができるよ")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0146_04_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.smile_sad)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03)
+change_animation(Characters.Ichika, Motions.w_silent_tilthead_04, 0)
+text("でも、木は硬いし、そう簡単にいかないか……")
+wait_click()
+
+

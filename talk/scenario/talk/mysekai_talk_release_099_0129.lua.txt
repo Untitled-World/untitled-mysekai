@@ -1,0 +1,46 @@
+﻿-- シナリオID : mysekai_talk_release_099_0129
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_099_0129_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+text("ミク、先程外で何かの練習をしていたようだが、\n何をしていたんだ？")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01)
+text("あのね、バレエみたいにぐるぐるぎゅーんって\n回りながら跳ぶ練習をしてたの♪")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_33_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+text("次のショーでやるんだけど、ナイショで練習して、\nみんなをびっくりさせるんだ～☆")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_099_0129_04_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+text("なるほど、そうだったのか")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_099_0129_05_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.lip05)
+text("（ナイショと言いつつ思い切りしゃべっているが……。\n……よし。聞かなかったことにしよう！）")
+wait_click()
+
+

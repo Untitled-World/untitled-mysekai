@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_005garage_039_002
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_52_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal)
+change_npc_eye(Characters.VbsLen, EyePresets.sparkling,0.3)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_happy_angry_01, 0)
+emoticon(Characters.VbsLen,Emoticons.emo_kirakira)
+text("うわ、オープンカーだ！\nなあこれ動くの？　オレも運転できる？")
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal)
+change_npc_eye(Characters.VbsLen, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_sad_01, 0)
+text("……な～んだ、動かないのかあ。\n残念……")
+wait_click()
+
+-- 
+
+label("レン")
+voice("talk", "partvoice_mysekai_05_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.close_sad)
+change_npc_eye(Characters.VbsLen, EyePresets.normal,0.3)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_happy_nod_02, 0)
+text("あ、でも動かないなら運転席に座っても怒られないよな？\nやったー！")
+wait_click()
+
+-- 

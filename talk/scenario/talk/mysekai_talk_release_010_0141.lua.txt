@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_010_0141
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0141_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_adult_nod_02, 0)
+text("本当にセカイっていろいろあるんだね。\nミクから想いの数だけあるって聞いて知ってはいたけど、\n実際見てやっとわかったっていうか")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0141_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_silent_fun_02, 0)
+text("ここは、君のどんな想いから生まれた場所なんだろうね？")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0141_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_normal_tilthead_04, 0)
+text("ふふ、それも気になるし、\nここがどう変わっていくのかも楽しみだな！")
+wait_click()
+
+
+

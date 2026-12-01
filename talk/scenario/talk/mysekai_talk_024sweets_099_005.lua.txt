@@ -1,0 +1,58 @@
+-- シナリオID : mysekai_talk_024sweets_099_005
+
+-- look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_024sweets_099_005_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02)
+text("お～！　チョコ、ついたついた！")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_024sweets_099_005_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+text("最初見た時はびっくりしたけど、\nセカイにチョコファウンテンがあるのって、ちょっと羨ましいかも")
+
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01,0.4)
+
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_024sweets_099_005_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+text("楽しいし美味しいし、ホットチョコも飲み放題だもんね♪\nボク達のセカイにもほしいくらいだよ！")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_024sweets_099_005_04_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+text("……でも、私達のセカイにこれがあったら、\nファンシーすぎて浮きそうだな")
+
+change_npc_eye(Characters.Mizuki, EyePresets.normal,1.0)
+
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_024sweets_099_005_05_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+text("あはは、それもそっか！")
+wait_click()
+
+-- 

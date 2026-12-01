@@ -1,0 +1,77 @@
+-- シナリオID : mysekai_talk_christmas2025_099_008
+
+look_at_body(Characters.Player, Characters.WnsMiku, 0.5)
+look_at_body(Characters.WnsMiku, Characters.Player, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_22_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile,1.2)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_happy_pose_01, 0)
+emoticon(Characters.WnsMiku,Emoticons.emo_star,1.2)
+text("あ、こんにちは……じゃなくて！\nメリークリスマーーースっ☆")
+wait_click()
+
+-- 
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_01_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_joy_01, 0)
+text("大きくて豪華なツリーだねって、ミクと話していたところなんだ")
+wait_click()
+
+-- 
+
+label("KAITO")
+--voice("talk", "voice_mysekai_talk_christmas2025_099_008_03_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_cool_tilthead_02r, 0)
+text("これは僕達も負けていられないな。\n向こうに戻ったら、メイコに飾りつけの相談をしないと")
+
+change_npc_eye(Characters.WnsMiku, EyePresets.normal, 0.8)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01, 0.8)
+change_animation(Characters.WnsMiku, Motions.w_happy_idl_01, 0.8)
+
+
+wait_click()
+
+-- 
+
+label("ミク")
+--voice("talk", "voice_mysekai_talk_christmas2025_099_008_04_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal_angry)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01)
+change_animation(Characters.WnsMiku, Motions.w_cute_tilthead_02, 0)
+text("ねえ、カイト！　ミクね、ミクがお星さまになって、\nツリーの飾りになりたい！")
+wait_click()
+
+-- 
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_21_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_tilthead_02r, 0)
+text("ふふ。面白いけど、それだとミクは\nずっとツリーにいなくちゃいけなくなって、\nクリスマスパーティーに参加できないよ？")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_35_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.surprise)
+change_npc_eye(Characters.WnsMiku, EyePresets.trouble,2.0)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.normal03)
+change_animation(Characters.WnsMiku, Motions.w_happy_notice_01, 0)
+change_animation(Characters.WnsMiku, Motions.w_happy_shakehead_01, 2.0)
+emoticon(Characters.WnsMiku,Emoticons.emo_sweat,2.0,1.5)
+text("はっ！　そ、それはやだーっ！\n一緒にケーキ食べたいよー！")
+wait_click()
+
+-- 

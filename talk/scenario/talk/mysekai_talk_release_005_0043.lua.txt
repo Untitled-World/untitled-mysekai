@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_005_0043
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0043_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 0)
+text("ふふ、ぬいぐるみが一緒に寝てくれるんだね。\nわたしもよく抱っこしながら寝てたよ")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0043_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+text("でもね、朝起きたらぬいぐるみがどこにもなくて、\nかわりにサモちゃんがいたってこともあるんだ")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0043_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_adult_tilthead_03l, 0)
+text("サモちゃんもふもふだし、昔は今よりも小さかったから、\nぬいぐるみと入れ替わっても全然気がつかなかったなあ")
+wait_click()
+
+

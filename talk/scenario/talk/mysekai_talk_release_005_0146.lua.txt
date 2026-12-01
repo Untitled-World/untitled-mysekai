@@ -1,0 +1,32 @@
+﻿-- シナリオID : mysekai_talk_release_005_0146
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.6)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0146_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+text("ここって、ランニングしたら気持ちよさそうだね！")
+wait_click()
+
+
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0146_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+emoticon(Characters.Minori, Emoticons.emo_joy)
+change_animation(Characters.Minori, Motions.w_cute_joy_01, 0)
+text("え、ランニングしてもいいの？\nありがとう！　えへへ、楽しみだなあ")
+wait_click()
+
+

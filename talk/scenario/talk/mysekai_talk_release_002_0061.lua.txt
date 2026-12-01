@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_002_0061
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0061_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal_sad)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_03r, 0)
+text("これ、自転車みたいなものだと思ってたけど、全然違うよね……")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0061_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.trouble)
+change_npc_mouth(Characters.Saki, LipSyncPresets.hawawa)
+change_animation(Characters.Saki, Motions.w_cute_hawawa_01, 0)
+text("ペダル漕ぐ重さ変えられるなんて、反則だよ～！")
+wait_click()
+
+

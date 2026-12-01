@@ -1,0 +1,65 @@
+﻿-- シナリオID : mysekai_talk_release_099_0039
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Airi, 0.6)
+look_at_body(Characters.Airi, Characters.MmjRin, 0.5)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_54_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_adult_tilthead_03l, 0)
+text("かわいい動物の乗り物だね！\n愛莉ちゃん、小さい頃こういうので遊んだりした？")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0039_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_normal_nod_01, 0)
+
+change_animation(Characters.MmjRin, Motions.w_cute_idl_01, 0.8)
+text("ええ。よく行く公園に、\nこういう遊具があったから遊んでたわ！")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0039_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal)
+change_npc_eye(Characters.Airi, EyePresets.normal,2.8)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_03l, 0)
+change_animation(Characters.Airi, Motions.w_normal_joy_01, 4.1)
+text("そこにあったのはウサギの遊具だったんだけど、\n馬に乗ったつもりで『ハイヨー！』なんて言ったりして……")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0039_04_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_adult_tilthead_02r, 0)
+text("小さい頃の話とはいえ、ちょっと恥ずかしいわね")
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_22_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_adult_joy_02, 0)
+
+change_animation(Characters.Airi, Motions.w_normal_tilthead_03, 2)
+text("あはは、愛莉ちゃんらしいね！")
+wait_click()
+
+

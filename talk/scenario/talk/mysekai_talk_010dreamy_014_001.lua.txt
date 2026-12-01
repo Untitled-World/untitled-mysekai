@@ -1,0 +1,27 @@
+-- シナリオID : mysekai_talk_010dreamy_014_001
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_010dreamy_014_001_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_03r, 0)
+text("あ、これって赤ちゃん用のベッドだよね！\n赤ちゃんはいるの？")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_010dreamy_014_001_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry)
+change_npc_eye(Characters.Emu, EyePresets.smile_angry,4.0)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_normal_joy_01, 0)
+change_animation(Characters.Emu, Motions.u_emu_wandahoi_01, 4.0)
+text("あたし、笑わせるのすっごく得意なんだよ！\nべろべろわんだほ～いって！")
+wait_click()
+
+-- 

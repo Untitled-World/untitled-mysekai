@@ -1,0 +1,54 @@
+-- シナリオID : mysekai_talk_shuffle63_020_001
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shuffle63_020_001_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_lookup_02, 0)
+text("……元気にしてるかなあ")
+wait_click()
+
+-- 独り言
+
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shuffle63_020_001_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,0.3)
+change_npc_eye(Characters.Mizuki, EyePresets.smile_sad,5.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile03,5.0)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_04r, 5.0)
+text("ん？　なんで空を見て笑ってるのかって？\n……ふふ、ボクいま笑ってたんだね")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shuffle63_020_001_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_adult_nod_02, 0)
+text("ちょっと、この前会った小鳥さんのことを考えてたんだ")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shuffle63_020_001_04_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.hohoemi,0.3)
+change_npc_eye(Characters.Mizuki, EyePresets.smile,4.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_silent_joy_11, 0)
+change_animation(Characters.Mizuki, Motions.w_adult_joy_01, 4.3,0.8)
+text("今はもう会えないんだけど……。\nでもきっと、あの空の向こうで、\n気持ちよく飛んでるんじゃないかって思うんだ")
+wait_click()
+
+-- 微笑む

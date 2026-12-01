@@ -1,0 +1,48 @@
+-- シナリオID : mysekai_talk_halloween2025_099_009
+
+-- look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.An, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_halloween2025_099_009_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.sad, 0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.normal01)
+change_animation(Characters.An, Motions.w_silent_tilthead_04, 0)
+text("ねえ、こはね。\nこのおばけのカカシ、なんか怖くない？")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_halloween2025_099_009_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.normal01)
+change_animation(Characters.Kohane, Motions.w_cute_nod_01, 0)
+text("そうだね。目を見てると\nなんだか吸い込まれそうっていうか……")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_halloween2025_099_009_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal)
+change_npc_eye(Characters.Kohane, EyePresets.normal_angry, 0.3)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.normal02)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_02, 0)
+text("あ……大丈夫だよ、杏ちゃん。\nもしこのおばけが杏ちゃんをおどかそうとしたら、\n私が守るから！")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_halloween2025_099_009_04_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile_sad)
+change_npc_mouth(Characters.An, LipSyncPresets.normal04)
+change_animation(Characters.An, Motions.w_normal_joy_01, 0)
+text("こ、こはね～～～っ！！！")
+wait_click()
+
+-- 

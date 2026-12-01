@@ -1,0 +1,18 @@
+﻿-- シナリオID : mysekai_talk_release_007_0044
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0044_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+emoticon(Characters.Airi, Emoticons.emo_joy)
+change_animation(Characters.Airi, Motions.w_cute_tilthead_03r, 0)
+text("ふふ。こういうミニチュアのおもちゃって、\n飾るだけでも楽しいわよね！")
+wait_click()
+
+

@@ -1,0 +1,32 @@
+﻿-- シナリオID : mysekai_talk_release_014_0147
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0147_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.normal02)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01, 2)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_04r, 0)
+change_animation(Characters.Emu, Motions.w_adult_nod_02, 2)
+text("あたしの家族？　お父さんと、お母さんと、\n慶介お兄ちゃんと、晶介お兄ちゃんと〜、ひなたお姉ちゃん！\n６人家族なんだ♪")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0147_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_eye(Characters.Emu, EyePresets.smile, 5.3)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+emoticon(Characters.Emu, Emoticons.emo_kirakira, 5.3)
+change_animation(Characters.Emu, Motions.w_adult_joy_02, 0)
+change_animation(Characters.Emu, Motions.w_cute_joy_02, 4.2)
+text("みんなお仕事とか勉強で忙しいけど、\n最近はたまに、みんなでごはんが食べられるんだよ！\nみんなで食べると、ごはんってすっごくおいしく感じるよね☆")
+wait_click()
+
+

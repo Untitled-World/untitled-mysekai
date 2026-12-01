@@ -1,0 +1,27 @@
+-- シナリオID : mysekai_talk_003thunder_028_005
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_23_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.close_normal)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_silent_joy_03, 0)
+text("鳥居って大きいから、自然と見上げる感じになるけど——\n気づいたら口まで少しあいちゃってて……")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.close_normal)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_04r, 0)
+emoticon(Characters.MmjMiku,Emoticons.emo_sweat,0,2.7)
+text("み、見てない……よね？")
+wait_click()
+
+-- 

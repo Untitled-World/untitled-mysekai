@@ -1,0 +1,166 @@
+-- シナリオID : mysekai_talk_christmas2025_099_001
+
+look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Honami, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Honami, 0.5)
+look_at_body(Characters.Ichika, Characters.Honami, 0.5)
+look_at_body(Characters.Shiho, Characters.Saki, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_christmas2025_099_001_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_cute_tilthead_04r, 0)
+text("……せーのっ！")
+wait_click()
+
+
+
+label("みんな")
+voice("talk", "voice_mysekai_talk_christmas2025_099_001_02_090",Characters.Ichika )
+
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_adult_nod_02, 0)
+
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_animation(Characters.Saki, Motions.w_happy_joy_01, 0)
+change_npc_mouth(Characters.Saki, LipSyncPresets.lip07)
+change_npc_mouth(Characters.Saki, LipSyncPresets.lip05, 0.1)
+change_npc_mouth(Characters.Saki, LipSyncPresets.lip07, 0.2)
+
+change_npc_mouth(Characters.Saki, LipSyncPresets.lip05, 0.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.lip07, 0.4)
+
+change_npc_mouth(Characters.Saki, LipSyncPresets.lip05, 0.6)
+change_npc_mouth(Characters.Saki, LipSyncPresets.lip07, 0.7)
+change_npc_mouth(Characters.Saki, LipSyncPresets.lip05, 0.8)
+change_npc_mouth(Characters.Saki, LipSyncPresets.lip07, 0.9)
+change_npc_mouth(Characters.Saki, LipSyncPresets.lip05, 1.1)
+change_npc_mouth(Characters.Saki, LipSyncPresets.lip07, 1.3)
+
+change_npc_mouth(Characters.Saki, LipSyncPresets.lip05, 1.8)
+
+
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_animation(Characters.Honami, Motions.w_adult_joy_02, 0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.lip07)
+change_npc_mouth(Characters.Honami, LipSyncPresets.lip05, 0.1)
+change_npc_mouth(Characters.Honami, LipSyncPresets.lip07, 0.2)
+
+change_npc_mouth(Characters.Honami, LipSyncPresets.lip05, 0.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.lip07, 0.4)
+
+change_npc_mouth(Characters.Honami, LipSyncPresets.lip05, 0.6)
+change_npc_mouth(Characters.Honami, LipSyncPresets.lip07, 0.7)
+change_npc_mouth(Characters.Honami, LipSyncPresets.lip05, 0.8)
+change_npc_mouth(Characters.Honami, LipSyncPresets.lip07, 0.9)
+change_npc_mouth(Characters.Honami, LipSyncPresets.lip05, 1.1)
+change_npc_mouth(Characters.Honami, LipSyncPresets.lip07, 1.3)
+
+change_npc_mouth(Characters.Honami, LipSyncPresets.lip05, 1.8)
+
+
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_animation(Characters.Shiho, Motions.w_normal_nod_02, 0)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.lip07)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.lip05, 0.1)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.lip07, 0.2)
+
+change_npc_mouth(Characters.Shiho, LipSyncPresets.lip05, 0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.lip07, 0.4)
+
+change_npc_mouth(Characters.Shiho, LipSyncPresets.lip05, 0.6)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.lip07, 0.7)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.lip05, 0.8)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.lip07, 0.9)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.lip05, 1.1)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.lip07, 1.3)
+
+change_npc_mouth(Characters.Shiho, LipSyncPresets.lip05, 1.8)
+
+text("『メリークリスマース！』")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_christmas2025_099_001_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02, 0)
+
+change_npc_eye(Characters.Ichika, EyePresets.normal, 0.5)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01, 0.5)
+change_animation(Characters.Ichika, Motions.w_normal_idl_01, 0.5)
+
+change_npc_eye(Characters.Honami, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01, 0.3)
+change_animation(Characters.Honami, Motions.w_adult_idl_01, 0.3)
+
+change_npc_eye(Characters.Shiho, EyePresets.normal, 0.7)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01, 0.7)
+change_animation(Characters.Shiho, Motions.w_normal_idl_01,0.7)
+
+text("びっくりした？　綺麗なツリーが置いてあったから、\nなんだか言いたくなっちゃって♪")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_christmas2025_099_001_04_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_cute_tilthead_04r, 0)
+
+change_npc_eye(Characters.Saki, EyePresets.normal, 0.8)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01, 0.8)
+change_animation(Characters.Saki, Motions.w_cute_idl_01, 0.8)
+text("それにしても大きなツリーだよね。\n運んでくるの大変そうだし、\nオーナメントとか飾るのも大変だったんじゃない？")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_christmas2025_099_001_05_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_cool_nod_01, 0)
+
+change_animation(Characters.Ichika, Motions.w_normal_idl_01, 0.6)
+
+text("言ってくれれば私達も手伝ったのに")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_christmas2025_099_001_06_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_fun_01, 0)
+
+change_animation(Characters.Shiho, Motions.w_normal_idl_01, 0.6)
+text("うんうん♪　こういうのって、\nみんなで飾って準備するのすっごく楽しいし！")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_christmas2025_099_001_07_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_joy_01, 0)
+
+change_npc_eye(Characters.Saki, EyePresets.normal, 0.6)
+change_animation(Characters.Saki, Motions.w_cute_idl_01, 0.6)
+text("もしそういう機会があったら、次はみんなでやれたらいいね")
+wait_click()
+
+-- 

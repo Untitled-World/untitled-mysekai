@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_014_0148
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0148_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_normal_tilthead_01, 0)
+text("フェニックスワンダーランドは、\nあたしのおじいちゃんが作った遊園地なんだよ☆")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0148_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_eye(Characters.Emu, EyePresets.smile, 4)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02,4)
+change_animation(Characters.Emu, Motions.w_cute_joy_01, 0)
+change_animation(Characters.Emu, Motions.w_cute_nod_01, 4)
+text("ここに来る人が、みんな笑顔になれるように——\nたっくさんの笑顔が生まれる場所になるようにって\n想いが込められてるの！")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0148_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_02, 0)
+text("あたしも、おじいちゃんみたいに\nあの場所を笑顔でいっぱいにしたいから、\n今はいーっぱいいろんなことを勉強してるんだ！")
+wait_click()
+
+

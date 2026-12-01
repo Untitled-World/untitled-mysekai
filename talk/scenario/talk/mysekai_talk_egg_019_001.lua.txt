@@ -1,0 +1,76 @@
+-- シナリオID : mysekai_talk_egg_019_001
+
+-- look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_fixture(Characters.Ena)
+look_at_to_npc(837,Characters.Ena, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_egg_019_001_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_eye(Characters.Ena, EyePresets.smile,9.0)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_03r, 0)
+change_animation(Characters.Ena, Motions.w_adult_nod_01, 6.0)
+text("へえ、あなたが睡眠学習装置を作った、まめっち？\n私は東雲絵名。\n気軽に絵名って呼んでくれていいからね")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_14_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_smile)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_bow_01")
+text("ありがとうございます！\nでは、絵名さんとお呼びしますね")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_egg_019_001_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_eye(Characters.Ena, EyePresets.close_normal,5.0)
+change_npc_eye(Characters.Ena, EyePresets.normal,5.5)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cool_tilthead_01, 0)
+change_animation(Characters.Ena, Motions.w_cool_nod_02, 4.0)
+text("はじめましてだけど、別に敬語じゃなくてもいいんだよ？\nその方が、私も気が楽だし")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_03_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_smile_sad)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_tilthead_01")
+text("すみません、ぼくはいつもこういうしゃべり方で……")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_egg_019_001_05_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_silent_tilthead_03, 0)
+change_animation(Characters.Ena, Motions.w_silent_tilthead_02, 2.2)
+text("そう？　……あ、そうだ！\nたまごっち星のこと聞いていい？\nどんなところなのか、興味があって")
+
+change_fixture_character_eye(837, EyePresets.egg1_normal,1.0)
+
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_11_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_talk_01")
+change_fixture_timeline(837, "tl_egg1_idle_02",5.0)
+text("大丈夫ですよ！\nえー、たまごっち星とはですね——")
+wait_click()
+
+-- 

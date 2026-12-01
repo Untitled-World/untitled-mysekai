@@ -1,0 +1,64 @@
+﻿-- シナリオID : mysekai_talk_release_099_0167
+
+
+
+
+look_at_body(Characters.An, Characters.VbsMEIKO, 0.5)
+look_at_body(Characters.VbsMEIKO, Characters.An, 0.6)
+wait_time(0.5, false)
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_31_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.close_normal)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_tilthead_01, 0)
+text("あら、杏ちゃん？　そろそろ家に戻って\n宿題をやるんじゃなかったかしら？")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_099_0167_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_sad)
+change_npc_eye(Characters.An, EyePresets.surprise, 0.2)
+change_npc_mouth(Characters.An, LipSyncPresets.angry)
+change_animation(Characters.An, Motions.w_cool_notice_01, 0)
+text("ぎくっ……")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_099_0167_04_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_tilthead_02, 0)
+
+change_animation(Characters.VbsMEIKO, Motions.w_cute_idl_01, 0)
+text("い、いやこのクッション、ほんとにやばいんですって！\n座り心地が忘れられなくて、\n自然と吸い寄せられるっていうか……！")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_099_0167_05_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.sad)
+change_npc_mouth(Characters.An, LipSyncPresets.smile03)
+change_animation(Characters.An, Motions.w_normal_joy_01, 0)
+text("メイコさんも、一度座ってみてください！\nそしたらわかると思うので！")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_09_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile_sad)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_tilthead_02l, 0)
+text("ふふ、そうね。気が向いたら試してみるわ")
+wait_click()
+
+

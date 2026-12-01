@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_009_0018
+
+
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0018_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_nod_01, 0)
+text("すごく大きな冷蔵庫だね。\nいろんな物が入りそう")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0018_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal,5.5)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.normal02)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_03r, 0)
+change_animation(Characters.Kohane, Motions.w_adult_tilthead_01, 5.5)
+text("……もし私が、自分の冷蔵庫を持ったら？\nんー、そうだな……")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0018_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_joy_01, 0)
+emoticon(Characters.Kohane, Emoticons.emo_joy , 0 )
+text("練習のあとに飲む飲み物とか、チョコみたいな甘い物とか……。\nあと、小腹が減った時に\n温めて食べられる物とかを入れると思うな")
+wait_click()
+
+
+

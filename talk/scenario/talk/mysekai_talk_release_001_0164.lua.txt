@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_001_0164
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.6)
+look_at_body(Characters.Ichika, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0164_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_normal_nod_02, 0)
+text("スタジオ練習する時って、\n志歩が一番に入ってることが多いんだよね")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0164_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_silent_joy_05, 0)
+text("ずっと、まっすぐに音楽と向き合って、\n自分の理想の演奏を目指してて……")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0164_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal_angry)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile03)
+change_animation(Characters.Ichika, Motions.w_adult_nod_02, 0)
+text("志歩を見てると気が引き締まって、\n私も、もっと頑張らなくちゃって思うんだ")
+wait_click()
+
+
+

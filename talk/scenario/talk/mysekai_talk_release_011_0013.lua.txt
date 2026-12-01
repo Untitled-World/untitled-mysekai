@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_011_0013
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0013_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_smart_tilthead_01, 0)
+text("ハンガーにかけねえと、しわになる生地の服とかあるよな。\n特に制服とか、毎日着るから余計に気をつけねえと")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0013_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02l, 0)
+text("ん？　そりゃ自分の服くらい、毎日ハンガーにかけるだろ。\nあー、いや。面倒くさがるヤツもいるのか……")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0013_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_happy_tilthead_01, 0)
+text("しわが味になる服ならともかく、\n制服にしわができてんのはただかっこ悪ぃだけだし、\nできるだけ避けてえんだよな")
+wait_click()
+
+

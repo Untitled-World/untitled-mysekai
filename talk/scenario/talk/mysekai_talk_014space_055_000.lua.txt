@@ -1,0 +1,24 @@
+-- シナリオID : mysekai_talk_014space_055_000
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_01_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_joy_01, 0)
+text("やあ、気分はまるで宇宙旅行だね")
+wait_click()
+
+-- 
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_cool_nod_02, 0)
+text("本当の宇宙にはいろいろな危険があるみたいだけど、\nセカイなら安全だし、心行くまでこの景色を堪能できるよ")
+wait_click()
+
+-- 

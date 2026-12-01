@@ -1,0 +1,18 @@
+﻿-- シナリオID : mysekai_talk_release_016_0040
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0040_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_eye(Characters.Rui, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Rui, LipSyncPresets.uniq_rui)
+change_animation(Characters.Rui, Motions.m_cool_nod_01, 0)
+text("さて……今日はこれで何を作ろうかな？")
+wait_click()
+
+

@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_019_0169
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.6)
+look_at_body(Characters.Ena, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0169_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal02)
+change_animation(Characters.Ena, Motions.w_cute_notice_01, 0,0.5)
+text("ふあ……")
+wait_click()
+
+
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0169_04_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04r, 0)
+text("……そう、寝不足。どうしてもキリがいいところまで\nイラスト進めておきたくて")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0169_05_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile03)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_01, 0)
+text("なんか描ける時とそうじゃない時の波があってさ。\n進められる時に進めておかないとつまりそうで嫌なんだよね")
+wait_click()
+
+
+

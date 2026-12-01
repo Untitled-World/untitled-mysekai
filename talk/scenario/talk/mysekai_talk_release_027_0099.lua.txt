@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_027_0099
+
+
+
+look_at_body(Characters.Player, Characters.LonMiku, 0.5)
+look_at_body(Characters.LonMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_11_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile03)
+change_animation(Characters.LonMiku, Motions.w_normal_nod_01, 0)
+text("そういえば、突然私達がセカイに来ても、\nキミはそこまで驚いてなかったね")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal)
+change_npc_eye(Characters.LonMiku, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_normal_tilthead_05, 0)
+text("もし私だったら、想いの持ち主じゃない人がセカイに来たら\nちょっとびっくりするかも")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_05_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.close_sad)
+change_npc_eye(Characters.LonMiku, EyePresets.normal, 0.3)
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal, 1.0)
+change_npc_eye(Characters.LonMiku, EyePresets.normal, 1.5)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_cool_nod_01, 0)
+text("でも実は、絶対起こらないわけじゃないんだよね。\n本当の想いを見つけるために必要な人なら、\n想いの持ち主じゃない人でもセカイに来られるらしいから")
+wait_click()
+
+

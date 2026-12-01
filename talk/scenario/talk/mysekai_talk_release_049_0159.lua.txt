@@ -1,0 +1,36 @@
+﻿-- シナリオID : mysekai_talk_release_049_0159
+
+
+
+look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_02_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_normal_nod_01, 0)
+text("少しこっちで息抜きをさせてもらおうと思って、\nまたカイトにお店を任せてきたの")
+wait_click()
+
+
+
+label("MEIKO")
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile03)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_tilthead_02r, 0)
+text("いつもと違うのは、お手伝いがリンやレンじゃなくて\nルカっていうところかしら")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_21_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile03)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_nod_01, 0)
+text("ルカもやる時はやってくれるから、\nきっと立派にホール係をしてくれていると思うわ")
+wait_click()
+
+

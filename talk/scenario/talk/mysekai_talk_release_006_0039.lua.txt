@@ -1,0 +1,17 @@
+﻿-- シナリオID : mysekai_talk_release_006_0039
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0039_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03)
+change_animation(Characters.Haruka, Motions.w_cool_tilthead_01, 0)
+text("数字の穴に指を入れて回したら電話がつながるなんて、\n不思議だよね。どんな仕組みなんだろう……")
+wait_click()
+
+

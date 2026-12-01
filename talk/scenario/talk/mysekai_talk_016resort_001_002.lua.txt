@@ -1,0 +1,16 @@
+-- シナリオID : mysekai_talk_016resort_001_002
+
+look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_016resort_001_002_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_eye(Characters.Ichika, EyePresets.smile,2.5)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_cute_tilthead_03l, 0)
+text("綺麗な色のジュースだね。\nふふ。咲希、こういうの好きそう")
+wait_click()
+
+-- 

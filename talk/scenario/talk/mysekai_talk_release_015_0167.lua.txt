@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_015_0167
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.6)
+look_at_body(Characters.Nene, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0167_01_015", Characters.Nene)
+change_animation(Characters.Nene,Motions.w_adult_lookaway_01,0)
+change_npc_mouth(Characters.Nene,LipSyncPresets.smile01)
+
+change_npc_eye(Characters.Nene,EyePresets.close_normal)
+change_npc_eye(Characters.Nene,EyePresets.normal_l,0.3)
+change_npc_eye(Characters.Nene,EyePresets.close_normal,1.2)
+change_npc_eye(Characters.Nene,EyePresets.normal_r,1.5)
+change_npc_eye(Characters.Nene,EyePresets.close_normal,2.4)
+change_npc_eye(Characters.Nene,EyePresets.normal_l,2.7)
+change_npc_eye(Characters.Nene,EyePresets.close_normal,3.6)
+change_npc_eye(Characters.Nene,EyePresets.normal_r,3.9)
+change_npc_eye(Characters.Nene,EyePresets.close_normal,4.5)
+change_npc_eye(Characters.Nene,EyePresets.normal,4.8)
+
+change_animation(Characters.Nene,Motions.w_silent_nod_04,4.8)
+text("このセカイも、最初に比べるとすごく変わったね。\nいろんな物が増えたし、あなたのこだわりを感じるっていうか……")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0167_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_nod_01, 0)
+text("きっとここから、\nもっとあなたらしいセカイになっていくんだよね。楽しみだな")
+wait_click()
+
+
+

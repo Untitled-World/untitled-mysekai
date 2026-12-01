@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_077
+
+-- look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Kohane, 0.5)
+wait_time(0.5,false)
+
+-- 司さん達のセカイはあえて
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_shgate_099_077_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal, 0)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01,0)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_04r, 0)
+text("司さん達のセカイには、空飛ぶ汽車とか\nショーステージがあるんだって")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_shgate_099_077_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01,0)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02r, 0)
+text("ステージはわかるが、空飛ぶ汽車ってなんだよ。\n本当、なんでもアリだな")
+change_animation(Characters.Kohane, Motions.w_normal_idl_01, 2)
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_shgate_099_077_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad, 0)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01,0)
+change_animation(Characters.Akito, Motions.m_cool_nod_02, 0)
+text("まあ、あいつらのセカイだし想像つくが……")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_shgate_099_077_04_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile, 0)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01,0)
+change_animation(Characters.Kohane, Motions.w_silent_joy_03, 0)
+text("ふふ。きっとみんなが笑顔になれる\n楽しいところなんだろうな")
+wait_click()

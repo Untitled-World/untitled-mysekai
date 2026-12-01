@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_017_0152
+
+
+
+look_at_body(Characters.Player, Characters.Kanade, 0.6)
+look_at_body(Characters.Kanade, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0152_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_nod_03, 0)
+text("……あなたはすごいね。自分で材料を取りに行って\n家具を作って、飾るところまで全部ひとりでやるなんて")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0152_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal)
+change_npc_eye(Characters.Kanade, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile03)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_04, 0)
+text("わたしは体力がないから……。\nひとつの家具を作るのにも、何日もかかりそうだな")
+wait_click()
+

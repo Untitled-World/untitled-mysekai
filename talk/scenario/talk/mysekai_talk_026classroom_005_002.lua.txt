@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_026classroom_005_002
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_026classroom_005_002_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_04l, 0)
+text("授業によっては、使うものがいっぱいだったりしない？\nノートとか教科書もそうだし、資料集とかも！")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_026classroom_005_002_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+text("でも全部並べて使おうとすると、\n机の上がぎゅうぎゅうになっちゃうんだ")
+wait_click()
+
+-- 困り
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_026classroom_005_002_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_sad)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad, 1)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_01, 0)
+text("うーん……。\nもっと上手に使う方法、ないかなあ")
+wait_click()
+
+-- 

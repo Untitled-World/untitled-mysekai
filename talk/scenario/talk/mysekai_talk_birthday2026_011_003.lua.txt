@@ -1,0 +1,61 @@
+-- シナリオID : mysekai_talk_birthday2026_011_003
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_birthday2026_011_003_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_normal_tilthead_05l, 0)
+
+
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01, 2.9)
+change_animation(Characters.Akito, Motions.m_normal_nod_03l, 2.9)
+text("お……もうこんな時間か。\nこっちは楽しませてもらったが、そっちはどうだ？")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_birthday2026_011_003_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_normal_nod_04, 0)
+text("……そりゃよかった")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_birthday2026_011_003_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_nod_02, 0)
+
+change_npc_eye(Characters.Akito, EyePresets.close_normal,2.5)
+change_npc_eye(Characters.Akito, EyePresets.normal_l, 2.8)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01, 2.5)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02r, 2.5)
+text("今日は、ほんとありがとな。\nそのうち、なんか礼をしねえと……")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_birthday2026_011_003_04_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_adult_joy_01, 0)
+text("何がいいか考えとけよ。\nそれじゃあ、またな")
+wait_click()
+
+-- 
+
+hide_talk_window()
+change_animation(Characters.Akito, Motions.m_other_greeting_01, 0)
+wait_time(3, false)
+
+--

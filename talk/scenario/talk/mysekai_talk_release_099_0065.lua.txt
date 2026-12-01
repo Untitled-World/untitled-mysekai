@@ -1,0 +1,67 @@
+﻿-- シナリオID : mysekai_talk_release_099_0065
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_099_0065_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_smart_joy_02, 0)
+text("よし、切れた……！")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_099_0065_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_eye(Characters.An, EyePresets.normal, 1.8)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_joy_02, 0)
+text("すごいじゃん冬弥！\n包丁使うの、だいぶ慣れてきたね")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_099_0065_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_smart_nod_01, 0)
+
+change_animation(Characters.An, Motions.w_normal_idl_01, 1)
+text("ああ。白石達が教えてくれたおかげだ")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_099_0065_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_02r, 0)
+text("それにしても、キッチンを貸してもらえるとは。\n感謝しなくてはな")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_099_0065_05_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_adult_nod_02)
+change_animation(Characters.An, Motions.w_adult_tilthead_03r,1.5)
+
+text("ほんとだよね。……そうだ！\nお礼に、冬弥が切ってくれたパプリカを入れて、\n野菜炒めを作るっていうのはどう？")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_099_0065_06_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_nod_01, 0)
+text("それはいいな。では、美味しく食べてもらうために、\n心を込めて残りのパプリカも切ろう")
+wait_click()
+
+

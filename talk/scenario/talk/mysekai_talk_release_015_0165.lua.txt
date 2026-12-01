@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_015_0165
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.6)
+look_at_body(Characters.Nene, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0165_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_nod_01, 0)
+text("ワンダーランズ×ショウタイムのなかでは、\n類が一番つきあいが長いかな。家が隣の、幼馴染みってやつ")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0165_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene,EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal_l,0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_cute_tilthead_03r, 0)
+text("小さい時は、よく一緒にミュージカルの練習とかしてたな。\nまあ練習って言っても、遊びの延長みたいな感じだったけど")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0165_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene,EyePresets.close_normal)
+change_npc_eye(Characters.Nene,EyePresets.normal,0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_joy_04, 0)
+text("そのあと、お互いいろいろあったけど……\n今こうして一緒の劇団で活動できてるのは、\nなんだかんだよかったなって思うよ")
+wait_click()
+
+
+

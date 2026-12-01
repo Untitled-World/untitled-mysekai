@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_018sekaistage_017_001
+
+look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_018sekaistage_017_001_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_03, 0)
+text("音符……")
+wait_click()
+
+-- 
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_018sekaistage_017_001_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+change_animation(Characters.Kanade, Motions.w_silent_joy_04, 0)
+text("こういうのを見ると、なんだか不思議な気分になるんだ。\n普段、曲を作ってるからかな")
+wait_click()
+
+-- 

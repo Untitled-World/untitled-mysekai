@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_018_0066
+
+
+
+look_at_body(Characters.Player, Characters.Mafuyu, 0.6)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0066_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_04, 0)
+text("……ちゃんと動くんだね。\n中の景品もあなたが用意したの？")
+wait_click()
+
+
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0066_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_05, 0)
+text("……こういうの経験ないから、私は取れるかわからないけど……")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0066_03_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_joy_09, 0)
+text("とりあえず、どれが取りやすいか\n教えてもらってからやろうかな")
+wait_click()
+
+
+
+
+

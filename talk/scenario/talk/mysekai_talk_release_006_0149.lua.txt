@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_006_0149
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.6)
+look_at_body(Characters.Haruka, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0149_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_nod_01, 0)
+text("私、ペンギンが好きなんだけど\nフェニックスワンダーランドのフェニーくんも好きなんだ")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0149_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_02l, 0)
+text("あの子はフェニックスで、本当はペンギンじゃないんだけどね。\nでもシルエットが似てるから、\n『フェニックスペンギン』なんて言われてるんだよ")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0149_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.smile)
+
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03)
+change_animation(Characters.Haruka, Motions.w_normal_understand_02, 0)
+text("歩く姿とか仕草とか、本当に可愛くて\nフェニランに行った時はまずあの子を探しちゃうな")
+wait_click()
+
+

@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_004_0086
+
+
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0086_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_02r, 0)
+text("盆栽って職人の技ってイメージあるけど、\n剪定して形を整えたりするのはちょっと楽しそうだな")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0086_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal_l, 0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_01, 0)
+text("やってみたら、意外にハマるかも？\n……今度チャレンジしてみようかな")
+wait_click()
+
+

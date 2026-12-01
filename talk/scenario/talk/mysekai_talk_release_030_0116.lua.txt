@@ -1,0 +1,35 @@
+﻿-- シナリオID : mysekai_talk_release_030_0116
+
+
+
+look_at_body(Characters.Player, Characters.WnsMiku, 0.5)
+look_at_body(Characters.WnsMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_52_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.close_normal)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal_r,0.2)
+change_npc_eye(Characters.WnsMiku, EyePresets.close_normal,0.9)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal_l,1.1)
+change_npc_eye(Characters.WnsMiku, EyePresets.close_normal,1.5)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal_r,1.7)
+change_npc_eye(Characters.WnsMiku, EyePresets.close_normal,2.1)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal,2.2)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_happy_lookaway_01, 0)
+change_animation(Characters.WnsMiku, Motions.w_happy_fun_01, 2.1)
+text("すごーい！\nこのセカイ、天気もいろいろ変わるんだね☆")
+wait_click()
+
+
+
+label("ミク")
+
+change_npc_eye(Characters.WnsMiku, EyePresets.normal)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_cute_tilthead_02, 0)
+text("ミクもお願いしたら、雨が降ったり晴れたりするかなあ？\nちょっとやってみよーっと♪")
+wait_click()
+
+

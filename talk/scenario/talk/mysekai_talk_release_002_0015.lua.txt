@@ -1,0 +1,23 @@
+﻿-- シナリオID : mysekai_talk_release_002_0015
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.6)
+look_at_body(Characters.Saki, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0015_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_normal_joy_01, 0)
+emoticon(Characters.Saki,Emoticons.emo_kirakira)
+
+change_npc_eye(Characters.Saki, EyePresets.normal_sad,2.5)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,2.5)
+change_animation(Characters.Saki, Motions.w_adult_tilthead_03l, 2.5)
+text("ソファいいなあ～！\nアタシも自分の部屋に置こうか悩んでるんだよね……")
+wait_click()
+
+
+

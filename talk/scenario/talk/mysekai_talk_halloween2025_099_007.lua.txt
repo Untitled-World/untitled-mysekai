@@ -1,0 +1,46 @@
+-- シナリオID : mysekai_talk_halloween2025_099_007
+
+-- look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Toya, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_halloween2025_099_007_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_joy_01, 0)
+text("今日、メイコさんのカフェのメニューに\nパンプキンスープが追加されていたな")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_halloween2025_099_007_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_cool_nod_02, 0)
+text("ああ。多分ハロウィンにちなんだメニューなんだろ")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_halloween2025_099_007_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_tilthead_02r, 0)
+text("なるほど。では少し前に彰人がメイコさんに\nパンプキンパイをリクエストしていたのもハロウィンのためか？")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_halloween2025_099_007_04_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_sad)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_01, 0)
+text("……いや、普通に食いたかっただけだよ")
+wait_click()
+
+-- 

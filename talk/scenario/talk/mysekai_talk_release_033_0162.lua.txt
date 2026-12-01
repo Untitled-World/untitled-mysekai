@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_033_0162
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_02_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_adult_nod_02, 0)
+text("わたし達がライブやる時は、\n照明のあてかたとかも自分達で考えてるんだよ！")
+wait_click()
+
+
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_05, 0)
+text("同じ曲でも、使う色とかによって\nすっごく雰囲気変わるから、照明の演出は奥が深いんだ～！")
+wait_click()
+
+

@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_release_099_0103
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_099_0103_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.sparkling,0.2)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal02)
+text("うぉおおおおおお！")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0103_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_normal	)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry	,0.2)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+text("あともうちょっと……！")
+wait_click()
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_099_0103_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.angry,0.2)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal02)
+text("うぉおおおおおお！")
+wait_click()
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0103_04_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile	)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+text("——おお！　司くん、ゴール！！")
+wait_click()
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_099_0103_05_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_angry)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal,2)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal,7)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry,7.2)
+
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,2)
+text("はあはあ……さすがショーのために培ったオレの脚力！\nこれで目標距離、走破だな！")
+wait_click()
+
+

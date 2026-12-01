@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_049_0158
+
+
+
+look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_14_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_silent_joy_12, 0)
+text("冬弥くん、今では笑うことも多くなっているけど、\n少し前までは、杏ちゃんに『表情筋が死んでる』\nなんて言われるくらい、表情があまり変わらなかったのよ")
+wait_click()
+
+
+
+label("MEIKO")
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_silent_joy_08, 0)
+text("きっかけは、自分の本当の想いに気づけたことや\nお父さんとの和解かしら？")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_49_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.hohoemi,1.5)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_cool_nod_02, 0)
+text("やっぱり、冬弥くんの中で\nお父さんの存在は大きかったんでしょうね")
+wait_click()
+
+

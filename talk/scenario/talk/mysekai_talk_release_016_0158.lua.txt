@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_016_0158
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0158_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02r, 0)
+text("僕達はもともと、ワンダーステージでショーをしていたんだ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0158_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.close_normal, 3.7)
+change_npc_eye(Characters.Rui, EyePresets.hohoemi, 8)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03)
+change_animation(Characters.Rui, Motions.m_adult_nod_01, 0)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02r, 7.9)
+text("今は外の劇団で修行をしているけれど、\nあの場所はやっぱり、ワンダーランズ×ショウタイムにとって\n特別で、大切な場所なんだ")
+wait_click()
+
+

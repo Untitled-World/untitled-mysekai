@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_002_0016
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.6)
+look_at_body(Characters.Saki, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0016_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_adult_nod_02, 0)
+change_npc_eye(Characters.Saki, EyePresets.close_normal,3.5)
+change_npc_eye(Characters.Saki, EyePresets.normal_sad,3.8)
+text("自分の部屋にテレビあるのっていいよね！\nアタシも欲しかったけど……")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0016_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal_sad)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile03)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_01, 0)
+text("それぞれの部屋にテレビがあると、\n家族団らんできないからダメってお父さんに言われてるんだ……")
+wait_click()
+
+
+

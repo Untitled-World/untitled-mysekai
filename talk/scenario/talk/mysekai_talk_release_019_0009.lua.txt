@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_019_0009
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0009_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_nod_02, 0)
+text("こういう収納、やっぱり必要だよね")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0009_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_tilthead_03r, 0)
+text("けど、なんでもかんでもしまっちゃって、\n必要な時にどこにやったかわからなくて、\nあちこち探すまでがセットじゃない？")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0009_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Ena, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal02)
+change_animation(Characters.Ena, Motions.w_adult_surprise_01, 0)
+emoticon(Characters.Ena, Emoticons.emo_odoroki , 0,1 )
+text("……え、まさか私だけ？")
+wait_click()
+
+
+

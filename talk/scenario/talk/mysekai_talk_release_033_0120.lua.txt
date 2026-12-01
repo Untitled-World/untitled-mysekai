@@ -1,0 +1,19 @@
+﻿-- シナリオID : mysekai_talk_release_033_0120
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_33_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.normal,1)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_silent_joy_11, 0)
+emoticon(Characters.MmjRin,Emoticons.emo_bless)
+text("ふう……\nちょっと疲れたから休憩しようかなあ")
+wait_click()
+
+

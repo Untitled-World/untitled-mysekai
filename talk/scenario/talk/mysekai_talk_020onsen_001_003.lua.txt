@@ -1,0 +1,41 @@
+-- シナリオID : mysekai_talk_020onsen_001_003
+
+look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_020onsen_001_003_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03l, 0)
+text("こういうビンに入ってる牛乳、珍しいね。\nよく銭湯や旅館にあったんだっけ？")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_020onsen_001_003_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_cute_tilthead_04r, 0)
+
+change_animation(Characters.Ichika, Motions.w_normal_nod_02, 2.5)
+text("きっと咲希は好きだろうな。『お風呂上がりの一杯！』って言って\nノリノリで腰に手を当てて飲みそうだし")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_020onsen_001_003_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal02)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03l, 0)
+
+change_npc_eye(Characters.Ichika, EyePresets.close_normal, 2.4)
+change_npc_eye(Characters.Ichika, EyePresets.normal_sad, 2.7)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01, 2.4)
+text("……え、私？　フルーツ牛乳を飲むのはいいけど、\n腰に手を当てるのは、ちょっと恥ずかしいかな……")
+wait_click()
+
+-- 

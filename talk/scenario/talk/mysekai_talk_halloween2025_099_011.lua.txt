@@ -1,0 +1,48 @@
+-- シナリオID : mysekai_talk_halloween2025_099_011
+
+look_at_body(Characters.Tsukasa, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Tsukasa, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_halloween2025_099_011_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+text("おお、ジャック・オ・ランタンか！\nハロウィンといえばこれだな！")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_halloween2025_099_011_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 0)
+text("おや、僕のゾンビロボくん達も\n忘れてもらっては困るよ？")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_halloween2025_099_011_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_02r, 0)
+text("フェニックスワンダーランドのハロウィンイベントで\n活躍してくれているみたいだからね")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_halloween2025_099_011_04_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_02r, 0)
+text("そうなのか。では、どこかで時間を作って\nみんなでその雄姿を見に行くとするか！")
+
+change_npc_eye(Characters.Rui, EyePresets.normal,1.0)
+
+wait_click()
+
+-- 

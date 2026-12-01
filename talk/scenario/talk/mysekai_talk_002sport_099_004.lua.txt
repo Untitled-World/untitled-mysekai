@@ -1,0 +1,45 @@
+-- シナリオID : mysekai_talk_002sport_099_004
+
+look_at_body(Characters.Kohane, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Kohane, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_002sport_099_004_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_tilthead_03l, 0)
+text("そういえば、杏ちゃんってバスケ上手なんだよね。\n試合してるところとか、見てみたいな")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_002sport_099_004_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.normal02)
+change_animation(Characters.An, Motions.w_cool_tilthead_02, 0)
+text("試合かあ。最低でも６人は必要かな")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_002sport_099_004_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_cool_joy_02, 0)
+text("でも、こはねにかっこいいところ見せるチャンスだし、\n今度の休みにやってみるのもいいかもね")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_002sport_099_004_04_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile02)
+change_animation(Characters.Kohane, Motions.w_cute_nod_01, 0)
+text("ありがとう！\nあ、その時はカメラも持っていかなくちゃ！")
+wait_click()
+
+-- 

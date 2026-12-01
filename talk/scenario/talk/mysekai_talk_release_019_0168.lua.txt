@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_019_0168
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.6)
+look_at_body(Characters.Ena, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0168_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+emoticon(Characters.Ena, Emoticons.emo_talk,0,2)
+change_animation(Characters.Ena, Motions.w_adult_notice_01, 0)
+text("……いたいた！\nねえ、またスケッチさせてもらってもいい？")
+wait_click()
+
+
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0168_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.smile)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile02)
+change_animation(Characters.Ena, Motions.w_adult_nod_01, 0)
+text("ありがとう！")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0168_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_tilthead_01, 0)
+text("んー。あちこち変わってるし、\nビフォーとアフターって感じで、同じ場所から描こうかな")
+wait_click()
+
+
+

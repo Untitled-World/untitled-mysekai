@@ -1,0 +1,56 @@
+-- シナリオID : mysekai_talk_christmas2025_099_010
+
+-- look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+look_at_body(Characters.NigMiku, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_christmas2025_099_010_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_joy_01, 0)
+text("こんなに立派なツリーを見せてくれてありがとう")
+wait_click()
+
+-- ユーザー
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_christmas2025_099_010_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_joy_02, 0)
+emoticon(Characters.Mizuki, Emoticons.emo_joy, 0 , 3 ,false)
+text("今まで小さいツリーしか\nミクに見せてあげられなかったから、\nこんなすごいのを見せられて、めちゃくちゃ嬉しいよ！")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_52_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.smile01)
+change_animation(Characters.NigMiku, Motions.w_silent_joy_13, 0)
+text("大きいツリー、すごいね。\nキラキラしてまぶしい")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_tilthead_03, 0)
+text("……瑞希達が暮らしている街には、これがたくさんあるの？")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_christmas2025_099_010_05_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_nod_01, 0)
+text("うん、いっぱいね！\nまた今度、見せてあげるよ")
+wait_click()
+
+-- 

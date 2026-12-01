@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_015_0166
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.6)
+look_at_body(Characters.Nene, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0166_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_nod_01, 0)
+text("実は、ネネロボも類の発明品なんだ。\n舞台に立てなくなったわたしの代わりにって、作ってくれて……\n小さい時から、ああいうロボットとか作るのすごくうまかったな")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0166_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_02l, 0)
+text("よくわからないものも、たくさん作ってたけどね。\nジャンプする姿がリアルすぎるバッタのロボットとか、\n押すと雷の音が延々に再生されるボタンとか……")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0166_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_fun_01, 0)
+text("そういうところは、全然変わってないな。\n今もいろいろ作っては爆発させたりして、\n学校で先生に追いかけ回されてるもんね")
+wait_click()
+
+
+

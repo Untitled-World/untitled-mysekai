@@ -1,0 +1,24 @@
+-- シナリオID : mysekai_talk_014space_039_002
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_02_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal01)
+change_animation(Characters.VbsLen, Motions.m_cool_tilthead_02r, 0)
+text("このストロー刺さってるやつって\nもしかして飲み物なの？")
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_02r, 0)
+text("え……宇宙で食べるご飯？\nなにそれすごい！　ねえ、オレにもちょっと味見させて！")
+wait_click()
+
+-- 

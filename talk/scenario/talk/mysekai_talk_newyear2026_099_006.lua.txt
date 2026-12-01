@@ -1,0 +1,59 @@
+-- シナリオID : mysekai_talk_newyear2026_099_006
+
+-- look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_22_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_cool_joy_02, 0)
+emoticon(Characters.VbsLen,Emoticons.emo_happy,1.0)
+text("やっほー！　あけましておめでとう！")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_newyear2026_099_006_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02r, 0)
+text("『やっほー』のせいで、\n新年の挨拶っぽさがなくなってねえか？")
+
+change_npc_eye(Characters.VbsLen, EyePresets.normal,1.2)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01,1.2)
+change_animation(Characters.VbsLen, Motions.m_happy_idl_01, 1.2)
+
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal, 0)
+change_npc_eye(Characters.VbsLen, EyePresets.smile,2.7)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal01)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01,2.0)
+change_animation(Characters.VbsLen, Motions.m_adult_tilthead_01, 0)
+change_animation(Characters.VbsLen, Motions.m_happy_nod_01, 2.0)
+text("え、そう？\nでもせっかく新しい年がきたんだし、楽しくいこうよ")
+
+change_animation(Characters.Akito, Motions.m_cool_idl_01, 1.0)
+
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_newyear2026_099_006_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_nod_02r, 0)
+text("たしかに。あまり堅苦しくなりすぎても、俺達らしくないからな")
+wait_click()
+
+-- 

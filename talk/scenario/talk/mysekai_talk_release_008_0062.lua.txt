@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_008_0062
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.6)
+look_at_body(Characters.Shizuku, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0062_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_nod_04, 0)
+text("毎朝、学校やお仕事へ行く時にやることがあるの。\n全身鏡で身だしなみを確認してから……")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0062_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_eye(Characters.Shizuku, EyePresets.normal,0.5)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_01, 0)
+text("ピンと背筋を伸ばして、鏡に向かって気合いを入れるのよ。\n朝のルーティンってほどのことじゃないけれど、\nこうすると１日頑張ろうって思えるの\n")
+wait_click()
+
+
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0062_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_01, 0)
+emoticon(Characters.Shizuku,Emoticons.emo_kirakira)
+text("あなたもやってみて。\nきっと、１日元気に過ごせるはずよ")
+wait_click()
+
+
+

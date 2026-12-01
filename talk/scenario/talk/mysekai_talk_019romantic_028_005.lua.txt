@@ -1,0 +1,17 @@
+-- シナリオID : mysekai_talk_019romantic_028_005
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_52_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.close_normal)
+change_npc_eye(Characters.MmjMiku, EyePresets.sparkling, 0.3)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_joy_01, 0)
+emoticon(Characters.MmjMiku, Emoticons.emo_kirakira, 0 , 3 ,false)
+text("すごいね！　このアーチ、バラのつるが巻き付いてる。\nこうやってお花を育てる方法もあるんだね")
+wait_click()
+
+-- 

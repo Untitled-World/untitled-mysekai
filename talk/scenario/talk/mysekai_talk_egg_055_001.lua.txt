@@ -1,0 +1,66 @@
+-- シナリオID : mysekai_talk_egg_055_001
+
+-- look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_fixture(Characters.WnsKAITO)
+look_at_to_npc(837,Characters.WnsKAITO, 0.5)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_13_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_cool_nod_02, 0)
+text("……なるほど。もう迷子にならないように、\nここに集まることになったんだね")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_11_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_smile_sad)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile01)
+change_fixture_timeline(837, "tl_egg1_nod_01")
+text("はい。……でも、なんだか申し訳ないです。\nセカイは想いでできていて、とても大切な場所だと聞きました……")
+wait_click()
+
+-- 
+
+label("まめっち")
+change_fixture_character_eye(837, EyePresets.egg1_smile_sad)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_normal01)
+change_fixture_timeline(837, "tl_egg1_tilthead_02")
+show_fixture_emoticon(837,Emoticons.emo_sweat,0,2.7)
+text("なのに、ぼく達がみんなに会える場所として\n使わせてもらうなんて……")
+wait_click()
+
+-- 
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_tilthead_02r, 0)
+text("……どう思っているかは、本人に聞かないとわからないけれど。\nあの子は、ここでの出会いを大切にしてくれている気がするんだ")
+wait_click()
+
+-- 
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_06_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_joy_01, 0)
+text("だから、君達との出会いも——\n君達と僕達の再会も、きっと喜んでくれていると思うよ")
+wait_click()
+
+-- 
+
+label("まめっち")
+fixture_voice("partvoice_10_175_egg", 837)
+change_fixture_character_eye(837, EyePresets.egg1_normal)
+change_fixture_character_eye(837, EyePresets.egg1_smile,0.5)
+change_fixture_character_mouth(837, LipSyncPresets.egg1_smile02)
+change_fixture_timeline(837, "tl_egg1_nod_02")
+text("……！　そうだったら嬉しいです。\n少しドキドキしますが、今度お話してみようかな")
+wait_click()
+
+-- 

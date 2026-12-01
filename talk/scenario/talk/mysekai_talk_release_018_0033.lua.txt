@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_018_0033
+
+
+
+look_at_body(Characters.Player, Characters.Mafuyu, 0.6)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0033_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_04, 0)
+text("シーソーもそうだけど、ジャングルジムも\nうちの近所の公園にはなかったな")
+wait_click()
+
+
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0033_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_04, 0)
+text("……うん、それなりに大きな公園にあるイメージがある")
+wait_click()
+
+
+

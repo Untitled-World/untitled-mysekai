@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_010_0032
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0032_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_tilthead_01, 0)
+text("へえ、回るタイプのヤツだ！\n……これ、大人が乗っても大丈夫なやつ？")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0032_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cute_fun_01, 0)
+emoticon(Characters.An, Emoticons.emo_joy , 0 )
+text("助走をつけて飛び乗ったら、いい感じに回れそうだよね！")
+wait_click()
+
+
+

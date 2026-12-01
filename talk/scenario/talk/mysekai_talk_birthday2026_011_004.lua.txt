@@ -1,0 +1,30 @@
+-- シナリオID : mysekai_talk_birthday2026_011_004
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_birthday2026_011_004_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.surprise, 0.3)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02r, 0)
+text("なんだよこれ……。\nいや、すげえけど……")
+wait_click()
+
+-- 純粋な驚きとして
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_birthday2026_011_004_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_normal_nod_03l, 0)
+
+change_npc_eye(Characters.Akito, EyePresets.close_normal,4.5 )
+change_npc_eye(Characters.Akito, EyePresets.normal, 4.8)
+
+text("まさかこんなセンスまで持ってるとはな……。\nせっかくだし、しばらく見ていくか")
+wait_click()
+
+-- 苦笑

@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_010_0170
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0170_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile, 0)
+change_npc_eye(Characters.An, EyePresets.normal_sad, 2)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_shakehand_01, 0)
+change_animation(Characters.An, Motions.w_cute_tilthead_04l, 2)
+text("やっほー！\n……って、気軽にここ来すぎかな？")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0170_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_sad)
+change_npc_eye(Characters.An, EyePresets.normal,0.3)
+change_npc_eye(Characters.An, EyePresets.smile,1.8)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_silent_joy_03, 0)
+text("……そんなことない？\nよかった……！")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0170_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_adult_nod_02, 0)
+text("なんかここ、居心地いいからつい来たくなるんだよね。\nこれからも遠慮なく遊びに来させてもらうよ")
+wait_click()
+
+

@@ -1,0 +1,56 @@
+-- シナリオID : mysekai_talk_002sport_099_010
+
+look_at_body(Characters.WnsMiku, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.WnsMiku, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01)
+change_animation(Characters.WnsMiku, Motions.w_cute_tilthead_02, 0)
+text("ねえねえ、カイト！\nミク達がいるセカイのみんなが集まったら、サッカーできるかな？")
+wait_click()
+
+-- 
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_19_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_nod_01, 0)
+text("ぬいぐるみのみんなにも参加してもらえれば、\nいくつかチームが作れると思うよ")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.WnsMiku, EyePresets.close_normal)
+change_npc_eye(Characters.WnsMiku, EyePresets.sparkling, 0.3)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_happy_nod_01, 0)
+text("ほんと！？　じゃあ、ミク達でサッカーの大会出来る！？")
+wait_click()
+
+-- 
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_14_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_tilthead_01, 0)
+text("ちょっと大変そうだけど、\nやろうと思えばできるんじゃないかな")
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_51_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_cute_fun_01, 0)
+emoticon(Characters.WnsMiku, Emoticons.emo_kirakira, 0)
+text("わあ……！　ミク、あっちのセカイに戻ったら\nみんなにサッカーの大会やりたいか聞いてみる！")
+wait_click()
+
+-- 

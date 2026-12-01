@@ -1,0 +1,61 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_101
+
+-- look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Tsukasa, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_101_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,0)
+change_animation(Characters.Tsukasa, Motions.m_cool_tilthead_02r, 0)
+text("初めてここに来た時と比べると、\nこのセカイも賑やかになってきたな")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_101_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal, 0)
+change_npc_eye(Characters.Rui, EyePresets.close_sad, 5)
+change_npc_eye(Characters.Rui, EyePresets.normal_sad, 7.2)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_adult_nod_02r, 0)
+change_animation(Characters.Rui, Motions.m_adult_shakehead_01, 5)
+text("ああ。ここをひとりで管理しているなんて、尊敬するよ。\n僕には真似できそうにないからね")
+wait_click()
+
+-- 笑顔
+
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_101_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad, 1.5)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,0)
+change_animation(Characters.Tsukasa, Motions.m_cool_nod_02, 0)
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_01, 1.5)
+text("うむ……類ならば、\n１日で足の踏み場もなくなりそうだな")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_101_04_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile, 0)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_smart_joy_01, 0)
+text("フフ。自分の部屋の管理もままならないからねえ")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_101_05_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad, 0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01,0)
+change_animation(Characters.Tsukasa, Motions.m_normal_tilthead_04, 0)
+text("そんな堂々と言うようなことじゃないと思うが")
+wait_click()

@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_049_0023
+
+
+
+look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_20_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_normal_nod_01, 0)
+text("たくさん入りそうな冷蔵庫ね。\n一番下が冷凍室かしら")
+wait_click()
+
+
+
+label("MEIKO")
+
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.normal01)
+change_animation(Characters.VbsMEIKO, Motions.w_cute_tilthead_03l, 0)
+text("……え、カフェの冷蔵庫？\nんー、これよりもひと回り大きい気がするわ")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_26_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.close_normal)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_normal_tilthead_05, 0)
+text("大きいだけあって冷蔵室は多少余裕があるんだけど、\n冷凍庫は満杯なのよね。\n誰かさん達が冷凍庫にアイスをたくさん入れるから……")
+wait_click()
+
+

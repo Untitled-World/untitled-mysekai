@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_042_0061
+
+
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_21_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_02l, 0)
+text("紅茶って、もちろんお茶自体も好きだけれど、\nこの缶が可愛くていいのよね")
+wait_click()
+
+
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_eye(Characters.LonLuka, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.LonLuka, EyePresets.normal,1.5)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile03,1.0)
+change_animation(Characters.LonLuka, Motions.w_cool_nod_02, 0)
+text("特に使い道がなくても、ついとっておいちゃうわ")
+wait_click()
+
+

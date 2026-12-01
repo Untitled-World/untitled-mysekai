@@ -1,0 +1,36 @@
+﻿-- シナリオID : mysekai_talk_tutorial_042_002
+
+
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_37_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_nod_02, 0)
+text("お疲れさま。順調に進んでいるみたいね")
+wait_click()
+
+
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_03r, 0)
+text("疲れてきたら、いつでも休んで大丈夫よ。\n私達、しばらくここにいるから")
+wait_click()
+
+
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_43_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile03)
+change_animation(Characters.LonLuka, Motions.w_silent_joy_13, 0)
+text("……ええ。自分のペースで、\nまずはできることから進めていきましょ")
+wait_click()
+
+

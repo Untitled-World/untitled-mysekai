@@ -1,0 +1,65 @@
+-- シナリオID : mysekai_talk_egg_001_002
+look_at_fixture(Characters.Ichika)
+look_at_to_npc(838,Characters.Ichika, 0.5)
+wait_time(0.5, false)
+
+
+label("くちぱっち")
+fixture_voice("partvoice_01_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_smile)
+change_fixture_timeline(838, "tl_egg2_talk_01")
+change_fixture_timeline(838, "tl_egg2_idle_02",5.0)
+text("はじめましてだっち！　ぼく、くちぱっちだっち！\n一歌ちゃんって呼んでもいいだっち？")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_egg_001_002_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.smile)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_silent_nod_04, 0)
+text("うん、いいよ。私も、くちぱっちって呼ばせてもらうね")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+change_fixture_character_eye(838, EyePresets.egg2_smile)
+change_fixture_timeline(838, "tl_egg2_nod_01")
+text("どうぞだっち！\nえっと、あとは何を話せば自己紹介になるだっち？")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_egg_001_002_04_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01,3.8)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03r, 0)
+change_animation(Characters.Ichika, Motions.w_adult_nod_02, 3.8)
+text("んー、好きな食べ物とかかな……。\nちなみに、私は焼きそばパンが大好きだよ")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+change_fixture_character_eye(838, EyePresets.egg2_sparkling)
+change_fixture_timeline(838, "tl_egg2_cheeks_01")
+show_fixture_emoticon(838,Emoticons.emo_kirakira_egg2)
+text("好きな食べ物……！　最高の話だっち！\nぼくはえっと……えっと……")
+wait_click()
+
+
+-- 
+
+label("くちぱっち")
+fixture_voice("partvoice_13_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_happy)
+change_fixture_timeline(838, "tl_egg2_tilthead_03")
+show_fixture_emoticon(838,Emoticons.emo_sweat_egg2, 0,2.7)
+text("いっぱいありすぎて、ひとつに絞れないだっち！")
+wait_click()
+
+-- 

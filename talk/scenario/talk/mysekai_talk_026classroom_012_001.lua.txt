@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_026classroom_012_001
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_026classroom_012_001_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_adult_tilthead_02r, 0)
+text("…………")
+wait_click()
+
+-- じっと見る
+
+label("冬弥")
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+voice("talk", "voice_mysekai_talk_026classroom_012_001_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_nod_02r, 0)
+text("……ああ、テストが近いなと思っていたんだ")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_026classroom_012_001_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.normal_r, 0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_02r, 0)
+text("よく彰人と白石のために勉強会をしていたんだが、\n今回は大丈夫だろうか")
+wait_click()
+
+-- ぼそ

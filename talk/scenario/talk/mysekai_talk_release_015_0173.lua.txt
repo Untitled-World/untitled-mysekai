@@ -1,0 +1,32 @@
+﻿-- シナリオID : mysekai_talk_release_015_0173
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.6)
+look_at_body(Characters.Nene, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0173_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_01, 0)
+text("日が暮れてからのほうが、集中力って上がるよね")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0173_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_eye(Characters.Nene, EyePresets.close_normal, 4)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad_r,4.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile03,4)
+change_animation(Characters.Nene, Motions.w_silent_nod_04, 0)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_06, 4)
+text("ゲームも夜のほうがいいスコア出やすい気がするし……\nまあ、おかげでやめるタイミング失って、\nたまに徹夜しちゃったりするんだけど")
+wait_click()
+
+
+

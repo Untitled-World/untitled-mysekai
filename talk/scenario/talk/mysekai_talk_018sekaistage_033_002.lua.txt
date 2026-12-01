@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_018sekaistage_033_002
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_27_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.normal01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_03r, 0)
+text("こういうイスって、高さが変えられるのもあるって\n聞いたことあるけど、これもできるの？")
+wait_click()
+
+-- 
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.smile_sad)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_03l, 0)
+emoticon(Characters.MmjRin,Emoticons.emo_sweat,0,2.7)
+text("足がつかないと落ち着かないから\n座る時、ちょっと低くしたくて……")
+wait_click()
+
+-- 

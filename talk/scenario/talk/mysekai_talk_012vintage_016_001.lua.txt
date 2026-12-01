@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_012vintage_016_001
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_012vintage_016_001_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_01, 0)
+text("身だしなみは大事だよね。\n僕も学校に出かける前は、ちゃんと鏡で見るようにしているよ")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_012vintage_016_001_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_smart_joy_01, 0)
+text("と言っても、制服のボタンやネクタイを\nちゃんとしめたことはないけれどね")
+wait_click()
+
+-- 

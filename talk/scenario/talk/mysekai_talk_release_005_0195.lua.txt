@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_005_0195
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0195_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.trouble)
+change_npc_mouth(Characters.Minori, LipSyncPresets.hawawa)
+change_animation(Characters.Minori, Motions.w_cute_hawawa_01, 0)
+emoticon(Characters.Minori, Emoticons.emo_sweat , 0 ,2.7)
+text("む、難しそうな本がたくさん！\n書いてること、わかる気がしないよ〜")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0195_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+text("……あ、写真集もあるんだね！\nこれならわたしも読めそうだな")
+wait_click()
+
+

@@ -1,0 +1,19 @@
+﻿-- シナリオID : mysekai_talk_release_012_0027
+
+
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0027_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,7.5)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_01, 0)
+change_animation(Characters.Toya, Motions.m_smart_fun_01, 7.5)
+text("これは、花を運んでいる途中……ではなく、\nこういうインテリアなのか。なるほど……")
+wait_click()
+
+

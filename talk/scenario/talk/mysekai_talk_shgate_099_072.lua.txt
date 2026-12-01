@@ -1,0 +1,67 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_072
+
+-- look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Rui, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_072_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal, 0)
+change_npc_eye(Characters.Rui, EyePresets.smile, 2)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02l, 0)
+change_animation(Characters.Rui, Motions.m_normal_nod_02l, 2)
+text("ここは何度来ても面白いのに、\nまたしても面白いことが増えてしまいました")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_shgate_099_072_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile, 0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01,0)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_03r, 0)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_02, 3.2)
+text("ふふ。ここでもみんなに会えることが\nわかりましたしね")
+wait_click()
+
+-- ユーザーに
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_072_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal, 0)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+text("ええ。この場所のことをどう思っているのかも……\n想いの持ち主との関係も、すべて興味があります")
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 2)
+change_animation(Characters.Shizuku, Motions.w_normal_idl_01, 2)
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_072_04_016", Characters.Rui)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+change_npc_eye(Characters.Rui, EyePresets.normal, 0)
+change_npc_eye(Characters.Rui, EyePresets.smile, 3.2)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 0)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02l, 3.2)
+text("そうだ。君からもいろいろ聞きたいね。\n今度、時間を作ってもらえないかい？")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_shgate_099_072_05_008", Characters.Shizuku)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 0)
+change_npc_eye(Characters.Shizuku, EyePresets.smile, 5.5)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01,0)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_01, 0)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_02, 5.5)
+text("私も、他のみんなとどんな風に知り合ったのか聞いてみたいわ。\nよければ、話す時は誘ってちょうだい")
+wait_click()

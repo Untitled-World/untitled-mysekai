@@ -1,0 +1,40 @@
+-- シナリオID : mysekai_talk_011musichall_012_001
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_011musichall_012_001_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_normal_nod_02r, 0)
+text("マリンバの鍵盤はピアノと配列が同じらしい")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_011musichall_012_001_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_eye(Characters.Toya, EyePresets.close_normal,1.5)
+change_npc_eye(Characters.Toya, EyePresets.normal_sad,1.8)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,1.5)
+change_animation(Characters.Toya, Motions.m_normal_tilthead_02r, 0)
+emoticon(Characters.Toya, Emoticons.emo_hatena, 0,1.5)
+text("……演奏？　いや、鍵盤がわかっても\nできるわけではないんだが……")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_011musichall_012_001_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_nod_02r, 0)
+text("……わかった。少しやってみよう")
+wait_click()
+
+-- 

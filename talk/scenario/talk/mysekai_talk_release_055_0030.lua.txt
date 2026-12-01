@@ -1,0 +1,36 @@
+﻿-- シナリオID : mysekai_talk_release_055_0030
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_52_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_cool_nod_01, 0)
+text("立派な滑り台だね。\nミク達も喜んでるみたいだ")
+wait_click()
+
+
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal01)
+change_animation(Characters.WnsKAITO, Motions.m_smart_tilthead_02l, 0)
+text("……え？　僕は遊ばないのかって？")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_26_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile_sad)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_smart_nod_02, 0)
+text("気にかけてくれてありがとう。\nでも、さすがに恥ずかしいから遠慮しておくよ")
+wait_click()
+
+

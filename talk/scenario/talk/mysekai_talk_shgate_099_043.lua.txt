@@ -1,0 +1,52 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_043
+
+-- look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Shiho, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_043_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01,0)
+change_animation(Characters.Shiho, Motions.w_adult_tilthead_02l, 0)
+text("あの……さっきの大声、もしかしなくても司さんですよね？")
+wait_click()
+
+-- ユーザーと志歩に
+
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_043_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 0)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile, 3.4)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,0)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_04, 0)
+change_animation(Characters.Tsukasa, Motions.m_normal_joy_01, 3.4)
+text("ああ、ここは開放感があるからな！\nつい腹から声を出したくなってしまったんだ")
+change_animation(Characters.Shiho, Motions.w_normal_idl_01, 1.5)
+wait_click()
+
+-- バッサリ
+
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_043_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 0)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile_angry, 1.8)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,0)
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_01, 0)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 1.5)
+text("お前達も一緒にどうだ？\nとても気持ちいいぞ！")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_043_04_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal, 0)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01,0)
+change_animation(Characters.Shiho, Motions.w_silent_nod_03, 0)
+text("いえ、遠慮しておきます")
+wait_click()

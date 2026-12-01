@@ -1,0 +1,46 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_112
+
+-- look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Mafuyu, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Kanade, 0.5)
+wait_time(0.5,false)
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_shgate_099_112_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal, 0)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01,0)
+change_animation(Characters.Kanade, Motions.w_silent_fun_01, 0)
+text("……他の人達とも会うようになったけど、\nまふゆ、大丈夫？")
+wait_click()
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_shgate_099_112_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal, 0)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01,0)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_03, 0)
+text("うん、大丈夫")
+wait_click()
+-- ユーザーに
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_shgate_099_112_03_018", Characters.Mafuyu)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.5)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal, 0)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01,0)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_03, 0)
+text("……あなたも、気にしなくていいから")
+wait_time_on_auto_mode(2)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+change_animation(Characters.Kanade, Motions.w_silent_idl_01, 0)
+wait_click()
+-- ユーザーに
+
+label("奏")
+voice("talk", "voice_mysekai_talk_shgate_099_112_04_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal, 0)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01,0)
+change_animation(Characters.Kanade, Motions.w_silent_nod_04, 0)
+text("そうだね。\nいつも通り、過ごしてほしいな")
+wait_click()

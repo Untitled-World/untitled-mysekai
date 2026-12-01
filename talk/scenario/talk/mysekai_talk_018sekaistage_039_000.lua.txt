@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_018sekaistage_039_000
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_41_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal)
+change_npc_eye(Characters.VbsLen, EyePresets.normal_l,0.3)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal01)
+change_animation(Characters.VbsLen, Motions.m_adult_tilthead_01, 0)
+text("今日の空、いろんな色が混ざってて、\nえっと……不思議で綺麗な色の空だね")
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.close_angry)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal01)
+change_animation(Characters.VbsLen, Motions.m_normal_nod_05, 0)
+emoticon(Characters.VbsLen,Emoticons.emo_moyamoya,0,2.7)
+text("……うーん、せっかくすごい感じの空なのに\nなんか普通の表現しか出てこないや")
+wait_click()
+
+-- 
+
+label("レン")
+voice("talk", "partvoice_mysekai_30_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal_sad)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_01)
+text("こういう時、冬弥なら何かかっこいい表現できるのかな？")
+wait_click()
+
+-- 

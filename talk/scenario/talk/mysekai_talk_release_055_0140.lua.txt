@@ -1,0 +1,45 @@
+﻿-- シナリオID : mysekai_talk_release_055_0140
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_48_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_normal,0.3)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal_l,0.7)
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_normal,1.7)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal_r,2.0)
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_normal,2.7)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal,3)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_lookaway_01, 0)
+change_animation(Characters.WnsKAITO, Motions.m_adult_nod_01, 2.8)
+text("天気がいろいろ変わるなんて、不思議なセカイだね")
+wait_click()
+
+
+
+label("KAITO")
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.normal01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_tilthead_01, 0)
+text("え、好きな天気？　うーん、そうだね……")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_29_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.close_normal)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile02)
+change_animation(Characters.WnsKAITO, Motions.m_cool_tilthead_02r, 0)
+text("どの天気も、それぞれの楽しみかたがあるから\nなかなか難しいなあ……")
+wait_click()
+
+

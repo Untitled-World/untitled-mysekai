@@ -1,0 +1,61 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_108
+
+-- look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Rui, 0.5)
+wait_time(0.5,false)
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_108_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal, 0)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_cool_nod_01, 0)
+text("ここでも、見知った顔によく会うようになったね")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_shgate_099_108_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal, 0)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01,0)
+change_animation(Characters.Nene, Motions.w_silent_nod_04, 0)
+change_animation(Characters.Nene, Motions.w_silent_joy_03, 3)
+text("うん。ここで会うって変な感じするけど、\nいろんな人と話せるのは嬉しいな")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_108_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile, 0)
+change_npc_eye(Characters.Rui, EyePresets.normal, 1)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02l, 0)
+text("フフ、僕もそう思うよ")
+wait_click()
+
+-- 他人＝ひと
+
+label("類")
+voice("talk", "voice_mysekai_talk_shgate_099_108_04_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal, 0)
+change_npc_eye(Characters.Rui, EyePresets.smile, 3.7)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,0)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 0)
+text("でも、あまり他人のセカイで騒いでもいけないし、\nそこは気を付けようか")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_shgate_099_108_05_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal, 0)
+change_npc_eye(Characters.Nene, EyePresets.close_normal, 1.8)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad, 2.1)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01,0)
+change_animation(Characters.Nene, Motions.w_silent_joy_13, 0)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_07, 1.8)
+text("そうだね。……まあ、一番心配なのは類なんだけど")
+wait_click()

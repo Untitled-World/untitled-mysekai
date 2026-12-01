@@ -1,0 +1,46 @@
+﻿-- シナリオID : mysekai_talk_release_099_0124
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_099_0124_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+text("ここは自然が多いおかげで、\nどこに居てもマイナスイオンを感じるな")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_14_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+text("たしかに、澄んだ空気や木の香りが心地いいよね")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_21_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+text("……ふふ。まさかそういう感覚を\n司くん達と一緒に感じられるなんて思わなかったよ")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_099_0124_04_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+text("たしかに……。オレのセカイにはこれ程の自然もないし、\n現実世界の方ではカイト達はホログラムだからな")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_47_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+text("うん。そういう意味でも、こうして他のセカイに来られたことは\n僕達にとっても大きなことかもしれないな")
+wait_click()
+
+

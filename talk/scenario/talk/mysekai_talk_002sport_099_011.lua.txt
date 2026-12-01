@@ -1,0 +1,50 @@
+-- シナリオID : mysekai_talk_002sport_099_011
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_002sport_099_011_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile)
+change_npc_eye(Characters.Airi, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+text("……その調子よ、雫！\nいい感じでラリーできてるわ！")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_002sport_099_011_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile02)
+text("愛莉ちゃんが相手の球を上手く返すコツを\n教えてくれたおかげだよ。ありがとう")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_002sport_099_011_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+text("どういたしまして！\nじゃあ、今度はスマッシュの練習ね！")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_002sport_099_011_04_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal)
+change_npc_eye(Characters.Airi, EyePresets.normal_angry, 0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+text("よーく見てなさい！\n——いくわよ！")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_002sport_099_011_05_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile02)
+text("うん！")
+wait_click()
+
+--セリフ後、愛莉がスマッシュ

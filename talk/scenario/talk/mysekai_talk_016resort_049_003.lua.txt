@@ -1,0 +1,34 @@
+-- シナリオID : mysekai_talk_016resort_049_003
+
+look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_01_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_normal_tilthead_04, 0)
+text("蛇口がついてないっていうことは、\nスイッチを入れれば自動でお湯をはってくれるのかしら？")
+wait_click()
+
+-- 
+
+label("MEIKO")
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_normal_nod_03, 0)
+text("いいわね、こういうちょっとした手間を省いてくれるお風呂。\n家事をする人の味方だと思うわ")
+wait_click()
+
+-- 
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_07_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_cool_tilthead_02, 0)
+text("これで掃除も自動でしてくれるなら、完璧じゃない？")
+wait_click()
+
+-- 

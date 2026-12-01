@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_002sport_019_002
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_002sport_019_002_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04l, 0)
+text("テニスか……。\nスコートが可愛いなって思ったことはあるけど、\nやる機会は全然ないな")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_002sport_019_002_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_01, 0)
+emoticon(Characters.Ena, Emoticons.emo_hatena, 0 , 3 ,false)
+text("……ていうか、学校以外でテニスができるところ\nシブヤにあるんだっけ？")
+wait_click()
+
+-- 首傾げ

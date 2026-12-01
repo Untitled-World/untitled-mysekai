@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_039_0157
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_41_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal01)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_01, 0)
+text("……好きなことかあ。\n歌うことと、DJやることと……あと、カイトをからかうことかな")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal)
+change_npc_eye(Characters.VbsLen, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_talk_01, 0)
+change_animation(Characters.VbsLen, Motions.m_normal_nod_03r, 3.0)
+text("なんかカイトってさ、\nなんでも許してくれるみたいな雰囲気あって\nつい、いじったりからかったり、甘えちゃうんだ")
+wait_click()
+
+
+
+label("レン")
+voice("talk", "partvoice_mysekai_23_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile_sad)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_nod_01, 0)
+text("……あ、カイトには言わないでよ？\nなんかもう気づいてそうだけど、やっぱ恥ずかしいしさ")
+wait_click()
+
+

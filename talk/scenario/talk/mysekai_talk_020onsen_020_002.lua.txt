@@ -1,0 +1,27 @@
+-- シナリオID : mysekai_talk_020onsen_020_002
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_020onsen_020_002_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_joy_01, 0)
+text("わあ、温泉たまごだ！\nこんな風に作ってるの、観光地でしか見ないよ！")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_020onsen_020_002_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_02, 0)
+emoticon(Characters.Mizuki, Emoticons.emo_moyamoya, 0 , 3 ,false)
+text("いいなあ、出来たてを食べてみたいけど……。\n舌を火傷する自信しかないからなあ")
+wait_click()
+
+-- 

@@ -1,0 +1,51 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_092
+
+-- look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Mizuki, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shgate_099_092_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile, 0)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01,0)
+change_animation(Characters.Mizuki, Motions.w_happy_nod_01, 0)
+text("やっほー、弟くん！\n元気してる～？")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_shgate_099_092_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal, 0)
+change_npc_eye(Characters.Akito, EyePresets.close_normal, 1.4)
+change_npc_eye(Characters.Akito, EyePresets.uniq1_akito, 1.7)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01,0)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01,1.2)
+change_animation(Characters.Akito, Motions.m_cool_nod_02, 0)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02r, 1.4)
+text("おう。……って、まさか絵名も一緒か？")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shgate_099_092_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal, 0)
+change_npc_eye(Characters.Mizuki, EyePresets.smile, 0.5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01,0)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_04l, 0)
+text("あはは！　顔合わせるの嫌なの？")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_shgate_099_092_04_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.uniq1_akito, 0)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01,0)
+change_animation(Characters.Akito, Motions.m_happy_tilthead_01, 0)
+text("当たり前だろ。なんでセカイに来てまで\nあいつと顔合わせなきゃなんねえんだよ")
+wait_click()

@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_001_0025
+
+
+
+look_at_body(Characters.Player, Characters.Ichika, 0.6)
+look_at_body(Characters.Ichika, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0025_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01)
+change_animation(Characters.Ichika, Motions.w_silent_tilthead_05, 0)
+text("あなたって、花のお世話得意なの？")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_001_0025_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_silent_nod_04, 0)
+text("ここの花、いつも綺麗に咲いてるから。\nちゃんとお手入れしてるんだろうなって思ったんだ")
+wait_click()
+
+
+

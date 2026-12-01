@@ -1,0 +1,17 @@
+-- シナリオID : mysekai_talk_019romantic_008_004
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_019romantic_008_004_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile02)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_03r, 0)
+
+change_npc_eye(Characters.Shizuku, EyePresets.smile, 4.2)
+text("お花も咲いていて緑もあって、オシャレな池ね。\n横に座って、のんびり見ていたいわ")
+wait_click()
+
+-- 

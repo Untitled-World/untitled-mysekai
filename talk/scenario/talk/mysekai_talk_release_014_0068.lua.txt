@@ -1,0 +1,18 @@
+﻿-- シナリオID : mysekai_talk_release_014_0068
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.6)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0068_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_cute_nod_01, 0)
+text("ダンベルだ！\nよーし、あたしも挑戦してみようっと♪\n何回持ち上げられるか、勝負だよっ！")
+wait_click()
+
+
+

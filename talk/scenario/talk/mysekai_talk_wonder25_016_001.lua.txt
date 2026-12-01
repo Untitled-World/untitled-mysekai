@@ -1,0 +1,56 @@
+-- シナリオID : mysekai_talk_wonder25_016_001
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_wonder25_016_001_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.hohoemi)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02l, 0)
+text("ここなら、もっといろいろな演出ができそうだねえ……。\nできることなら、ステージを建てたいぐらいだよ……")
+wait_click()
+
+-- 
+
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+
+label("類")
+voice("talk", "voice_mysekai_talk_wonder25_016_001_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.smile,4.2)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01,1.0)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02l, 0)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 3.9)
+text("ん？　ああいや、ただの独り言だよ。\nここにいたら少しばかり、アイディアが膨らんでしまってね")
+
+
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_wonder25_016_001_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02l, 0)
+change_animation(Characters.Rui, Motions.m_cool_nod_01, 3.7)
+text("というのも先日、ショートドラマCMに出演させてもらって、\nまた新たな演出について勉強できたんだ")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_wonder25_016_001_04_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_eye(Characters.Rui, EyePresets.normal,1.5)
+change_npc_eye(Characters.Rui, EyePresets.smile,4.1)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile02,3.8)
+change_animation(Characters.Rui, Motions.m_adult_fun_01, 0)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 3.8)
+text("ああ、今もアイディアがどんどん浮かんでくる……！\nすまないけれど、ペンと紙を貸してもらってもいいかな？")
+wait_click()
+
+-- 

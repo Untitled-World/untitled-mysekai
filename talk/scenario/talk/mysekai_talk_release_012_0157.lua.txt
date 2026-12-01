@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_release_012_0157
+
+
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0157_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_smart_nod_01, 0)
+text("俺には尊敬する先輩がいるんだ。\nその人は、病弱だった妹さんを元気づけようと、\n毎日のようにショーをしていたんだが……")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0157_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_02r, 0)
+text("一緒に遊ぶようになってからは、\n俺のことまで気にかけてくれるようになってな")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0157_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile03)
+change_animation(Characters.Toya, Motions.m_smart_fun_01, 0)
+text("ただ一緒に遊んでくれるだけでもありがたかったのに、\nたくさん笑顔にしてもらった……")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0157_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal,0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile03)
+change_animation(Characters.Toya, Motions.m_adult_sad_01, 0)
+text("あの時、あの人からもらった優しさと真心は\nこの先も決して忘れないだろう")
+wait_click()
+
+

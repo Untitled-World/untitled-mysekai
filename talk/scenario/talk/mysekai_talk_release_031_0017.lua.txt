@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_031_0017
+
+
+
+look_at_body(Characters.Player, Characters.NigMiku, 0.5)
+look_at_body(Characters.NigMiku, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_20_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.smile01)
+change_animation(Characters.NigMiku, Motions.w_silent_fun_01, 0)
+text("中でぐるぐる服が回るのは、見ててすごくおもしろいな")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.NigMiku, EyePresets.normal_sad)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+change_animation(Characters.NigMiku, Motions.w_silent_nod_05, 0)
+text("でも、ずっと見てると目が回るから、気をつけないと……")
+wait_click()
+
+

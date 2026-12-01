@@ -1,0 +1,28 @@
+-- シナリオID : mysekai_talk_024sweets_016_002
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_024sweets_016_002_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.close_normal,3.3)
+change_npc_eye(Characters.Rui, EyePresets.normal_sad,3.6)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02l, 0)
+change_animation(Characters.Rui, Motions.m_cool_nod_01, 2.5)
+text("まるで本物のゼリーのようだけれど……。\nなるほど、食べられないのか")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_024sweets_016_002_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal_sad)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 0)
+text("残念だよ。\n作業をしながら、効率よく糖分を補給できそうだったのに")
+wait_click()
+
+-- 

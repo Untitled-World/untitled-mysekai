@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_011musichall_016_001
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_011musichall_016_001_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02l, 0)
+text("トランペットか。学校の式典なんかでも、\n吹奏楽部がよく演奏しているね")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_011musichall_016_001_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_nod_01, 0)
+text("どこまでも突き抜ける、華やかなあの音色……。\n吹奏楽の花形と言われるのも納得かな")
+wait_click()
+
+-- 

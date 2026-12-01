@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_002_0099
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0099_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_04l, 0)
+text("こういう棚の引き出し、\nアタシすぐいろいろ入れちゃうんだよね")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0099_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal_sad)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_01, 0)
+text("それで、いつもどこに何いれたか忘れちゃうんだ。\n今度ほなちゃんから片づけのコツ、聞こっかな……")
+wait_click()
+
+

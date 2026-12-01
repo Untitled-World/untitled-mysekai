@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_020_0148
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0148_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_silent_joy_13, 0)
+text("素材も家具も、本当にいろいろあるみたいだね")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0148_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_05, 0)
+text("いいなあ、ボク好みの家具を作って\n自分の部屋に持って帰りたいくらいだよ")
+wait_click()
+
+

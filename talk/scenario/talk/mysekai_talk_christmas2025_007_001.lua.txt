@@ -1,0 +1,45 @@
+-- シナリオID : mysekai_talk_christmas2025_007_001
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_christmas2025_007_001_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_normal_tilthead_05, 0)
+text("このソリ、プレゼントに占領されてて\n座る場所なくなっちゃってるわね")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_christmas2025_007_001_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal)
+change_npc_eye(Characters.Airi, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal02)
+change_animation(Characters.Airi, Motions.w_adult_tilthead_03l, 0)
+
+change_npc_eye(Characters.Airi, EyePresets.close_normal,3.9)
+change_npc_eye(Characters.Airi, EyePresets.surprise, 4.2)
+change_animation(Characters.Airi, Motions.w_cool_notice_01, 3.9)
+text("というか、引っ張ってもらうためのトナカイもいないし……。\nまさか、自分で引っ張って運ぶの？")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_christmas2025_007_001_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_normal_nod_02, 0)
+
+change_npc_eye(Characters.Airi, EyePresets.smile, 4.6)
+change_animation(Characters.Airi, Motions.w_cool_joy_02, 4.6)
+text("どこまで運ぶか知らないけど、無理はしないでちょうだいね。\nあなたにも、ハッピーなクリスマスを過ごしてほしいんだから")
+wait_click()
+
+-- 

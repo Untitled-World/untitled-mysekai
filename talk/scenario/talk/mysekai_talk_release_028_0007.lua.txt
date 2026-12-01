@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_028_0007
+
+
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile03)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_03l, 0)
+text("これが、あなたのセカイとわたし達のいるセカイを\nつないでくれてるんだよね")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile03)
+change_animation(Characters.MmjMiku, Motions.w_adult_joy_02, 0)
+text("とっても不思議だけど……\nこれも想いの力、なのかな")
+wait_click()
+
+

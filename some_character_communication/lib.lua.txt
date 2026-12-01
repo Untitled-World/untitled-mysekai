@@ -1,0 +1,120 @@
+require 'xlua.util'
+local command = CS.Sekai.Mysekai.SomeCharacterCommunication.NPCAvatarSomeCharacterCommunicationLuaController
+local animation_blend_time = 0.5
+
+function text(content, ...)
+    command.Text(content, isWait)
+end
+
+function wait_click()
+    coroutine.yield(command.WaitClick())
+end
+
+function log(str)
+    CS.UnityEngine.Debug.Log(str)
+end
+
+function get_character_unit_ids()
+    return command.GetCharacterUnitIds()
+end
+
+function is_communicating(character_unit_id)
+    character_unit_ids = get_character_unit_ids()
+    
+    for i, v in pairs(character_unit_ids) do
+        if(v == character_unit_id) then
+            return true
+        end
+    end
+    return false
+end
+
+function enable_communication()
+    return command.IsDisposed == false
+end
+
+function change_animation(label, anim_name, animation_speed, delay, play_end_motion, animationBlendTime, motionType)
+    -- モーションタイプが指定されているときは、単体モーション再生
+    if(motionType ~= nil)then
+        change_animation_with_suffix(label, anim_name, animation_speed, play_end_motion, animationBlendTime, motionType)
+        return
+    end
+
+    if(play_end_motion == nil) then
+        play_end_motion = false
+    end
+    if(animationBlendTime == nil) then
+        animationBlendTime = animation_blend_time
+    end
+    if(animation_speed == nil) then
+        animation_speed = 1
+    end
+    command.ChangeAnimation(label, anim_name, animation_speed, play_end_motion, animationBlendTime)
+end
+
+-- サフィックスを指定してモーション再生
+function change_animation_with_suffix(label, anim_name, delay, animation_speed, play_end_motion, animation_blend_time, motionType)
+        command.ChangeAnimationWithSuffixAsync(label, anim_name, animation_speed, play_end_motion, animation_blend_time, motionType)
+end
+
+function label(str)
+    command.Label(str)
+end
+
+function wait_look_at_body(label, target_label, time)
+    coroutine.yield(command.WaitLookAtBody(label, target_label, time))
+end
+
+function look_at_body(label, target_label, time)
+    command.LookAtBody(label, target_label, time)
+end
+
+
+function wait_rotate(label, value, time)
+    coroutine.yield(command.WaitRotate(label, value, time))
+end
+
+function wait_time(time)
+    coroutine.yield(command.WaitTime(time))
+end
+
+function rotate(label, value, time)
+    command.Rotate(label, value, time)
+end
+
+function change_npc_eye(label, index)
+    command.ChangeNPCEye(label, index)
+end
+
+function change_npc_mouth(label, index)
+    command.ChangeNPCMouth(label, index)
+end
+
+function emoticon(label, name, time, showing_time, not_play_se)
+    command.ShowEmoticon(label, name, time, not_play_se)
+    
+    if(showing_time ~= nil) then
+        hide_emoticon(label, time + showing_time)
+    end
+end
+
+
+function hide_emoticon(label, time)
+    command.HideEmoticon(label, time)
+end
+
+function show_talk_window()
+    command.ShowTalkWindow()
+end
+
+function hide_talk_window()
+    command.HideTalkWindow()
+end
+
+function play_animation(label, animationName, delay, animation_speed)
+    -- アニメーションスピードの指定がなかったら1に
+    if(animation_speed == 0) then
+        animation_speed = 1
+    end
+    command.PlayAnimation(label, animationName, delay, animation_speed)
+end

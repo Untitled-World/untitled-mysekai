@@ -1,0 +1,18 @@
+﻿-- シナリオID : mysekai_talk_release_013_0052
+
+
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_013_0052_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.angry)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.angry)
+change_animation(Characters.Tsukasa, Motions.m_happy_angry_01, 0)
+emoticon(Characters.Tsukasa, Emoticons.emo_punsuka , 0 ,3)
+text("くっ……！\nこんな単純な仕掛けに引っかかるとは……天馬司、一生の不覚！")
+wait_click()
+
+

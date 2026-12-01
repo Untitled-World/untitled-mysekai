@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_020onsen_049_003
+
+look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_48_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_cool_tilthead_02, 0)
+text("あら、こんな桶みたいな湯舟があるのね")
+wait_click()
+
+-- 
+
+label("MEIKO")
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile,1.0)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_cool_nod_01, 0)
+text("木の香りがしていいわね。\n入ったら、ものすごくリラックスできそうだわ")
+wait_click()
+
+-- 

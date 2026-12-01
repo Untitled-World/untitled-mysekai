@@ -1,0 +1,44 @@
+-- シナリオID : mysekai_talk_019romantic_099_003
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_019romantic_099_003_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+text("こういう上品な雰囲気の場所って、ちょっとそわそわする……")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_019romantic_099_003_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+text("そう？　わたしは素敵だなって感じるし、\nすごく居心地がいいよ")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_019romantic_099_003_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_sad)
+change_npc_eye(Characters.Shiho, EyePresets.surprise,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+
+change_npc_eye(Characters.Shiho, EyePresets.close_normal, 1.8)
+change_npc_eye(Characters.Shiho, EyePresets.normal, 2.1)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01, 1.8)
+text("ほんと？　まあ、趣味の違いってやつかな")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_019romantic_099_003_04_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+text("ふふ、そうだね")
+wait_click()
+
+-- 

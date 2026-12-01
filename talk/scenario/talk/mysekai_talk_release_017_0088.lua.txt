@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_017_0088
+
+
+
+look_at_body(Characters.Player, Characters.Kanade, 0.5)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0088_01_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_03, 0)
+text("ネットで調べものしてると、\nいつの間にか全然関係ないサイト見てることとかない？")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0088_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+change_animation(Characters.Kanade, Motions.w_silent_nod_03, 0)
+text("わたし、和風っぽいテイストを取り入れたらどうなるかなって\n和楽器のことについて調べてたのに、いつの間にか\n和だんすの歴史と種類っていうサイトを見てたことがあって……")
+wait_click()
+
+
+
+label("奏")
+voice("talk", "voice_mysekai_talk_release_017_0088_03_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.normal)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.normal01)
+change_animation(Characters.Kanade, Motions.w_silent_tilthead_02, 0)
+
+change_animation(Characters.Kanade, Motions.w_silent_nod_04, 9)
+text("……あの時調べたことで覚えてるのは、\n和だんすの取手には丸釻とか蕨手、木瓜とか\n難しい名前のデザインがいくつもあるってことくらいかな")
+wait_click()
+
+
+
+

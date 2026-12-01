@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_010dreamy_039_000
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_02_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_joy_01, 0)
+text("なあなあ！　オレが『ヤッホー！』って言ったら、\n『ヤッホー！』って返してくれない？")
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal)
+change_npc_eye(Characters.VbsLen, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_talk_01, 0)
+change_animation(Characters.VbsLen, Motions.m_happy_idl_01, 4.0)
+text("……なんでって、やまびこだよ！\n本物じゃなくていいから、ちょっと気分を味わってみたいんだ！")
+wait_click()
+
+-- 

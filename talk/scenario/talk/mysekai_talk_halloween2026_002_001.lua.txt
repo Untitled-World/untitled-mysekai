@@ -1,0 +1,31 @@
+-- シナリオID : mysekai_talk_halloween2026_002_001
+
+look_at_body(Characters.Player, Characters.Saki, 0.5) 
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_halloween2026_002_001_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02, 0)
+
+change_npc_eye(Characters.Saki, EyePresets.close_normal, 4)
+change_npc_eye(Characters.Saki, EyePresets.surprise, 4.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.angry, 4)
+change_animation(Characters.Saki, Motions.w_normal_surprise_01, 4)
+emoticon(Characters.Saki, Emoticons.emo_odoroki, 4.3 , 3 ,false)
+text("なんだか吸血鬼が使ってそうなベッド！\nもしかして、あなたって実は吸血鬼だったり！？")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_halloween2026_002_001_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_04l, 0)
+text("な～んて、いくらセカイだからって\nそんなことあるわけないよね～")
+wait_click()
+
+-- 

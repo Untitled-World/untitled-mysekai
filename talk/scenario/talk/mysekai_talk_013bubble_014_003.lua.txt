@@ -1,0 +1,29 @@
+-- シナリオID : mysekai_talk_013bubble_014_003
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_013bubble_014_003_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_joy_02, 0)
+text("わあ、かわいい～！\nこの丸いの、キラキラしててでっかい真珠みたいっ☆")
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_013bubble_014_003_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_02, 0)
+
+change_npc_eye(Characters.Emu, EyePresets.close_normal, 4.6)
+change_npc_eye(Characters.Emu, EyePresets.sparkling,4.9)
+change_animation(Characters.Emu, Motions.w_happy_joy_01, 4.6)
+text("きっと、お風呂に入れてしゅわしゅわーってなるやつだよね！\nあ、もしかして、中にお人形さんとか入ってたりする！？")
+wait_click()
+
+-- 

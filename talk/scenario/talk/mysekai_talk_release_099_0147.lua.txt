@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_099_0147
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_099_0147_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+text("想いの数だけセカイがあるってミクは言ってたけど、\n今、それを実感してるよ")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_099_0147_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+text("……そうだね")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_099_0147_03_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+text("でも、全然違うセカイなのに\nあっちのセカイにいるのと同じように過ごせてる気がする")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_099_0147_04_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile03)
+text("あはは。それだけここが居心地いいってことだね♪")
+wait_click()
+
+

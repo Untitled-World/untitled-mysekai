@@ -1,0 +1,57 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_073
+
+-- look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Shizuku, 0.5)
+wait_time(0.5, false)
+
+
+-- ユーザーに
+label("雫")
+voice("talk", "voice_mysekai_talk_shgate_099_073_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_03l, 0)
+text("……朝比奈さんのこと、あなたも知っていたのね")
+wait_click()
+
+-- 裏
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_shgate_099_073_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_05, 0)
+text("……ここに来たのが急だったから、\n取り繕う暇がなくて")
+
+change_animation(Characters.Shizuku, Motions.w_adult_idl_01, 1.0)
+
+wait_time_on_auto_mode(1.5)
+look_at_body(Characters.Shizuku, Characters.Mafuyu, 0.5)
+
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_shgate_099_073_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal,1.7)
+change_npc_eye(Characters.Shizuku, EyePresets.hohoemi,2.0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile03)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_01, 0)
+text("そう……でも、よかったわ。\nここでは、楽にしてほしいから")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_shgate_099_073_04_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_joy_06, 0)
+text("……ありがとう、日野森さん。\nそれに……あなたも")
+wait_time_on_auto_mode(2.8)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.5)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_03, 0)
+wait_click()

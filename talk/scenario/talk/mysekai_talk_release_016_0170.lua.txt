@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_016_0170
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0170_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02r, 0)
+text("何度来ても、この場所は飽きないね")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0170_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_eye(Characters.Rui, EyePresets.close_sad,4.2)
+change_npc_eye(Characters.Rui, EyePresets.normal_sad, 4.5)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_01, 0)
+text("このセカイのことをもっと知りたくて\nここに来ているけれど……さすがに邪魔じゃないかい？")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0170_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_sad)
+change_npc_eye(Characters.Rui, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_02r, 0)
+text("そうかい……それなら、毎日でも来させてもらおうかな")
+wait_click()
+
+

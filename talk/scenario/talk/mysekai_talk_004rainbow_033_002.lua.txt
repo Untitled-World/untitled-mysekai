@@ -1,0 +1,27 @@
+-- シナリオID : mysekai_talk_004rainbow_033_002
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_01_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_04l, 0)
+text("これって何を描いてる絵なの？")
+wait_click()
+
+-- 
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_02, 0)
+
+change_npc_eye(Characters.MmjRin, EyePresets.smile, 3)
+change_animation(Characters.MmjRin, Motions.w_cute_nod_01, 3)
+text("……できあがるまで内緒？\nじゃあそれまで、わたしも何の絵か予想しておこっと♪")
+wait_click()
+
+-- 

@@ -1,0 +1,46 @@
+﻿-- シナリオID : mysekai_talk_release_033_0145
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_41_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.normal01)
+change_animation(Characters.MmjRin, Motions.w_adult_tilthead_02l, 0)
+text("次のライブ、どうしようかって\nみんなと話してたんだけど……")
+wait_click()
+
+
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_adult_nod_01, 0)
+text("カイトくんがたくさん案出してくれたおかげで、\nすごくいいものができそうなんだ！")
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_21_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_adult_tilthead_02r, 0)
+text("カイトくんって、いつもはやわらかーい感じなのに、\n企画とか、ステージのことになると話が止まらなくて……")
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_53_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+change_animation(Characters.MmjRin, Motions.w_cute_tilthead_02, 0)
+text("そういうとこがおもしろいし、かっこいいよね")
+wait_click()
+
+

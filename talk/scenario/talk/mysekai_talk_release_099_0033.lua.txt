@@ -1,0 +1,61 @@
+﻿-- シナリオID : mysekai_talk_release_099_0033
+
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0033_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02)
+text("右手を腰に……足はクロスさせて……\nこんな感じかな？")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_099_0033_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+text("いい感じよ！\nみのりちゃん、ポージングが上手になったわね")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0033_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+text("えへへ、ありがとう。\nこれも雫ちゃんが教えてくれたおかげだね！")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_099_0033_04_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+text("ふふ、そう言ってもらえて嬉しいわ")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_099_0033_05_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+
+change_npc_eye(Characters.Minori, EyePresets.normal, 0.8)
+
+text("基本はどんなポーズにも応用がきくはずだから\n忘れずに覚えておいてね")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0033_06_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+text("はいっ！　雫先生！")
+wait_click()
+
+

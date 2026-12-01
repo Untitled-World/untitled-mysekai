@@ -1,0 +1,42 @@
+-- シナリオID : mysekai_talk_release_014_0174
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0174_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_04r, 0)
+text("ピカーって光ったね！\nあなたは大丈夫？")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0174_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry,6.2)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02,6.2)
+change_animation(Characters.Emu, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Emu, Motions.w_cool_joy_02, 6.2)
+text("もし怖いなら、怖いの吹き飛ばすおまじない教えてあげるから\n一緒にやろ！　いくよ〜……")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0174_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+emoticon(Characters.Emu, Emoticons.emo_star, 2.5)
+change_animation(Characters.Emu, Motions.w_cute_fun_01, 0)
+change_animation(Characters.Emu, Motions.u_emu_wandahoi_02, 1.0)
+text("わんわん～……わんだほーい！")
+wait_click()
+
+

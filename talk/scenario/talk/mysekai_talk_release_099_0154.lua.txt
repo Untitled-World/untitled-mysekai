@@ -1,0 +1,166 @@
+﻿-- シナリオID : mysekai_talk_release_099_0154
+
+look_at_body(Characters.Player, Characters.Airi, 0.6)
+wait_time(0.5, false)
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0154_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal01)
+change_animation(Characters.Airi, Motions.w_normal_nod_01, 0)
+text("……それにしてもこのスマホ、\nわたし達が使ってる配信用のとそっくりだわ")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_099_0154_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_03l, 0)
+text("本当ね。\n……あ、そうだ")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_099_0154_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_02, 0)
+text("みんな、おまたせ～♪\nMORE MORE JUMP！の生配信、始まるわよ")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0154_04_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.surprise)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal01)
+change_animation(Characters.Airi, Motions.w_normal_tilthead_03, 0)
+text("え、ちょっと雫……？")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_099_0154_05_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 0)
+text("今日もおもしろいコーナーやトークが、盛りだくさんだよ♪\nねっ、遥ちゃん！")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_099_0154_06_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_adult_nod_02, 0)
+text("うん。最初のコーナーは、愛莉が企画してくれた\nこのコーナーから！　はい、愛莉！")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0154_07_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal)
+change_npc_eye(Characters.Airi, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.normal01)
+change_animation(Characters.Airi, Motions.w_adult_nod_01, 0)
+text("……！")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0154_08_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_happy_joy_01, 0)
+text("『愛をアピール！　あなたのペット自慢～♪』")
+wait_click()
+
+
+
+label("みのり・遥・雫")
+voice("talk", "voice_mysekai_talk_release_099_0154_09_090", Characters.Minori)
+change_npc_eye( Characters.Minori, EyePresets.smile)
+change_npc_mouth( Characters.Minori, LipSyncPresets.smile01)
+change_animation( Characters.Minori, Motions.w_cute_clap_01, 0)
+
+change_npc_eye(Characters.Haruka, EyePresets.smile)
+change_animation(Characters.Haruka, Motions.w_normal_clap_01, 0)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.lip05)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.lip07,0.3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.lip05,1.0)
+
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_animation(Characters.Shizuku, Motions.w_adult_clap_01, 0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.lip05)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.lip07,0.3)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.lip05,1.0)
+
+
+text("『いえーい！』")
+wait_click()
+
+change_npc_eye(Characters.Minori, EyePresets.normal,0.3)
+change_animation( Characters.Minori, Motions.w_cute_idl_01 ,0.3)
+
+change_npc_eye(Characters.Haruka, EyePresets.normal,0.5)
+change_animation(Characters.Haruka, Motions.w_normal_idl_01,0.5)
+
+
+change_npc_eye(Characters.Shizuku, EyePresets.normal,0.6)
+change_animation(Characters.Shizuku, Motions.w_adult_idl_01,0.6)
+
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0154_10_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_happy_angry_01, 0)
+text("……ってコラ！　急に何やらせるのよ！")
+wait_click()
+
+
+
+label("みのり・遥・愛莉・雫")
+voice("talk", "voice_mysekai_talk_release_099_0154_11_090",Characters.Airi )
+change_npc_eye(Characters.Airi, EyePresets.smile)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_cool_fun_01, 0)
+
+change_npc_eye( Characters.Minori, EyePresets.smile)
+change_npc_mouth( Characters.Minori, LipSyncPresets.smile02)
+change_animation( Characters.Minori, Motions.w_cute_joy_02, 0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.lip06)
+change_npc_mouth(Characters.Minori, LipSyncPresets.lip08,0.5)
+change_npc_mouth(Characters.Minori, LipSyncPresets.lip06,1.3)
+
+
+change_npc_eye(Characters.Haruka, EyePresets.smile)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile02)
+change_animation(Characters.Haruka, Motions.w_cute_tilthead_04r, 0)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.lip06)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.lip08,0.4)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.lip05,1.1)
+
+
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile02)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_01, 0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.lip06)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.lip08,0.3)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.lip06,1.0)
+
+
+text("『あははっ』\n『ふふっ』")
+wait_click()
+
+

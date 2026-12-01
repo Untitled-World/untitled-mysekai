@@ -1,0 +1,27 @@
+-- シナリオID : mysekai_talk_019romantic_013_004
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_019romantic_013_004_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.surprise)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal03)
+change_animation(Characters.Tsukasa, Motions.m_normal_surprise_01, 0)
+emoticon(Characters.Tsukasa,Emoticons.emo_odoroki,0,1.5)
+text("なっ！　バラのアーチだと！？\nこんなスター映えするものを用意していたとは！")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_019romantic_013_004_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry,0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02)
+change_animation(Characters.Tsukasa, Motions.m_happy_angry_01, 0)
+text("こうしてはおれん！\n今すぐこのオシャレなアーチに相応しい、\nかっこいいポーズを考えねば！")
+wait_click()
+
+-- 

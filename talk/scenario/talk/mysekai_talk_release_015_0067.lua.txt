@@ -1,0 +1,18 @@
+﻿-- シナリオID : mysekai_talk_release_015_0067
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0067_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_02, 0)
+text("スタンドマイクで歌うのって、いつもより緊張しそうだな。\n芝居の中で歌うのとは、ちょっと違うもんね")
+wait_click()
+
+

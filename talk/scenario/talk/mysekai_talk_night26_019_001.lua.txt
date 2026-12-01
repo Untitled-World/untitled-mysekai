@@ -1,0 +1,47 @@
+-- シナリオID : mysekai_talk_night26_019_001
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_night26_019_001_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_nod_02, 0)
+text("この前、ニーゴのみんなと日帰り旅行したんだ")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_night26_019_001_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04r, 0)
+text("アスレチックとか海とか……いろいろ行ったな")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_night26_019_001_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.smile)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04l, 0)
+text("あんな風に１日中遊ぶとか、滅多にしないんだけど——")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_night26_019_001_04_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.hohoemi)
+change_npc_eye(Characters.Ena, EyePresets.smile,3.4)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile03)
+change_animation(Characters.Ena, Motions.w_silent_joy_03, 0)
+change_animation(Characters.Ena, Motions.w_silent_joy_13, 2.7)
+text("でも……行けてよかったと思う。\n自分なりの形で、思い出を残したりできたしね")
+wait_click()
+
+-- 

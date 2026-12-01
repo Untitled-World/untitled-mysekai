@@ -1,0 +1,15 @@
+-- シナリオID : mysekai_talk_014space_004_000
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_014space_004_000_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_01, 0)
+text("これが本物の宇宙かどうかはわからないけど、\nこうやって間近で惑星を見るのは貴重な体験すぎるね")
+wait_click()
+
+-- 

@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_039_0077
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_30_023", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_normal_tilthead_03l, 0)
+text("レジャーシートがあるだけで、ピクニックって感じするよ！")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_smart_talk_01, 0)
+change_animation(Characters.VbsLen, Motions.m_smart_nod_02, 3)
+text("……あ、でもせっかくならお弁当とかお菓子も欲しいし、\n飲み物もいろいろあったらいいな～！")
+wait_click()
+
+
+
+label("レン")
+voice("talk", "partvoice_20_023", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile_sad)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_cool_tilthead_02l, 0)
+text("な～んて、さすがに欲張りすぎか？")
+wait_click()
+
+

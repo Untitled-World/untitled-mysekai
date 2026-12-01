@@ -1,0 +1,18 @@
+-- シナリオID : mysekai_talk_014space_001_001
+
+look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_014space_001_001_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal,7.0)
+change_npc_eye(Characters.Ichika, EyePresets.normal,7.5)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01)
+change_animation(Characters.Ichika, Motions.w_cool_tilthead_01, 0)
+change_animation(Characters.Ichika, Motions.w_cool_nod_02, 6.0)
+text("これって、宇宙食……の飲み物？\nなんか、よく見るゼリー飲料みたいだね")
+wait_click()
+
+-- 

@@ -1,0 +1,58 @@
+-- シナリオID : mysekai_talk_idol26_005_001
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_idol26_005_001_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.sparkling,0.2)
+change_npc_eye(Characters.Minori, EyePresets.smile,5.2)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_forward_01, 0)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 4.5)
+text("聞いて聞いて！\nこの前、１週間の密着取材を受けたんだ！\nそれにアイドルのお仕事もいっぱいもらって！")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_idol26_005_001_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_eye(Characters.Minori, EyePresets.smile,5.5)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_01, 0)
+change_animation(Characters.Minori, Motions.w_adult_nod_02, 4.8)
+text("子供番組の体操に、食レポに、雑誌の撮影……\nあと一日署長さんとかも！")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_idol26_005_001_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_eye(Characters.Minori, EyePresets.normal,2.7)
+change_npc_eye(Characters.Minori, EyePresets.smile,5.8)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_04r, 0)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_04l, 2.7)
+change_animation(Characters.Minori, Motions.w_cute_joy_01, 5.5)
+text("いろんなお仕事ができて楽しかったし——\n憧れてたアイドルに、ちゃんと近づけてるんだなって思えたの")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_idol26_005_001_04_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal_angry)
+change_npc_eye(Characters.Minori, EyePresets.smile_angry,4.1)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02,4.1)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 0)
+change_animation(Characters.Minori, Motions.w_normal_joy_01, 3.7)
+emoticon(Characters.Minori,Emoticons.emo_kirakira_loop,4.1,5.0)
+text("これからも、アイドルとして\nみんなに希望を届けられるようにがんばりたいな！")
+wait_click()
+
+-- 

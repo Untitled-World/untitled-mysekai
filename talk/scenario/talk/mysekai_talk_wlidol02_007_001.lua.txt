@@ -1,0 +1,43 @@
+-- シナリオID : mysekai_talk_wlidol02_007_001
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_wlidol02_007_001_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_normal_nod_02, 0)
+text("あっ、ちょうどよかった！\nあなたに伝えたいことがあるの")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_wlidol02_007_001_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_adult_nod_02, 0)
+
+change_npc_eye(Characters.Airi, EyePresets.smile, 6.4)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01, 6.4)
+change_animation(Characters.Airi, Motions.w_cool_joy_02, 6.1)
+text("最近、あらためて思ったのよ。\nわたしが“アイドル”として頑張れるのは、\n応援してくれるみんなのおかげだって")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_wlidol02_007_001_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+change_animation(Characters.Airi, Motions.w_adult_joy_01, 0)
+
+change_npc_eye(Characters.Airi, EyePresets.smile, 3.8)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02, 3.8)
+change_animation(Characters.Airi, Motions.w_normal_joy_02, 3.5)
+text("だから、いつも本当にありがとう！\nこれからも、みんなに元気を届けられるように\nバリバリ頑張っていくわ！")
+wait_click()
+
+-- 

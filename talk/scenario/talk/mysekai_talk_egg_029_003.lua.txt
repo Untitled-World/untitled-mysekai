@@ -1,0 +1,46 @@
+-- シナリオID : mysekai_talk_egg_029_003
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.VbsMiku)
+look_at_to_npc(839,Characters.VbsMiku, 0.5)
+wait_time(0.5, false)
+
+label("みみっち")
+fixture_voice("partvoice_03_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_normal)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_tilthead_01")
+text("ミクちゃんは、計算ドリル得意ぴょん？")
+show_fixture_emoticon(839,Emoticons.emo_hatena,0,1.5)
+wait_click()
+
+-- 
+
+label("ミク")
+voice("talk", "partvoice_mysekai_38_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.normal01)
+change_animation(Characters.VbsMiku, Motions.w_cool_tilthead_02, 0)
+text("計算ドリル？　どうかな……。\nこはね達が勉強してるのを、横から見てたことはあるけど")
+wait_click()
+
+-- 
+
+label("みみっち")
+change_fixture_character_eye(839, EyePresets.egg3_smile)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_talk_01")
+change_fixture_timeline(839, "tl_egg3_idle_02",5.0)
+text("じゃあ、一緒にやってみるぴょん？\nわからないところがあったら、みみっちが教えるぴょん！")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_cute_tilthead_04l, 0)
+text("いいの？　せっかくだしやってみようかな。\n勉強の楽しさとか大変さとか、ちょっとわかるかもしれないし")
+wait_click()
+
+-- 

@@ -1,0 +1,50 @@
+-- シナリオID : mysekai_talk_wonder22_013_001
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_wonder22_013_001_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_normal_angry_01, 0)
+text("仲間とは、やはり素晴らしいものだな……")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_wonder22_013_001_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_sad)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_01, 0)
+change_animation(Characters.Tsukasa, Motions.m_cool_tilthead_02r, 6.7)
+text("いや、とあるショーコンテストに参加したのだが、\nどう絶望を表現するべきか、ずいぶん悩んでしまってな")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_wonder22_013_001_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_sad)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_cool_nod_02, 0)
+--change_animation(Characters.Tsukasa, Motions.m_normal_nod_04, 6.0)
+text("しかし、仲間のおかげで前向きな気持ちを取り戻すことができた。\n悩んでいた演技も、納得のいくものになったと思う")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_wonder22_013_001_04_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry,5.1)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+change_animation(Characters.Tsukasa, Motions.m_normal_fun_01, 5.1)
+text("力になってくれた皆には、本当に感謝している。\nこの礼は、オレが邁進していくことで返していこう！")
+wait_click()
+
+-- 

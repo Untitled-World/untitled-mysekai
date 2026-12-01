@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_002sport_028_002
+
+look_at_body(Characters.Player, Characters.MmjMiku, 0.5)
+look_at_body(Characters.MmjMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_31_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.normal01)
+change_animation(Characters.MmjMiku, Motions.w_adult_tilthead_03l, 0)
+text("野球か……。わたし達が６人でみのりちゃん達は４人だから、\nギリギリ１チーム作れるけど……")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.MmjMiku, EyePresets.close_normal)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+change_animation(Characters.MmjMiku, Motions.w_cute_tilthead_02, 0)
+text("１チームだけだと試合ができないね。\n少ない人数でも野球を楽しめる遊び方って、何かあるのかな？")
+wait_click()
+
+-- 

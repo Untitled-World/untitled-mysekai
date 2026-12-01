@@ -1,0 +1,40 @@
+-- シナリオID : mysekai_talk_010dreamy_015_003
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_010dreamy_015_003_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_joy_13, 0)
+text("小さい頃、雲に乗れたらどんな感じなんだろって想像してたな")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_010dreamy_015_003_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad,0.3)
+change_npc_eye(Characters.Nene, EyePresets.close_sad,3.0)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad_r,3.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01,3.3)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03l, 0)
+text("え、今はさすがに……。\n……いや、ちょっと思うかも。雨の日とか")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_010dreamy_015_003_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_sad)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03r, 0)
+text("雲の上なら雨降ってないし、\n傘もささなくていいのにって。\n……そう思ったことない？")
+wait_click()
+
+-- 

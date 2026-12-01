@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_005garage_015_003
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_005garage_015_003_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_cute_tilthead_04r, 0)
+text("知ってる？　ペンキの缶、空っぽの時に叩くと\n結構いい音がするんだよ")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_005garage_015_003_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_nod_02, 0)
+text("ワンダーステージでショーをやってた頃は\n背景用のペンキが倉庫にたくさんあって、\nよく司やえむが叩いて遊んでたな")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_005garage_015_003_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_fun_02, 0)
+text("類も、『叩く場所で微妙に音が違う』っておもしろがって、\n録音して、ショーの効果音にしたりしてたよ")
+wait_click()
+
+-- 

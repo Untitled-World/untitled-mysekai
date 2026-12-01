@@ -1,0 +1,73 @@
+﻿-- シナリオID : mysekai_talk_release_099_0138
+
+
+
+
+look_at_body(Characters.Ena, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Ena, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_099_0138_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_tilthead_03l, 0)
+text("……あ、この香水、ちょっとバニラっぽい甘い香りがする")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_099_0138_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_nod_01, 0)
+text("んー、これはたしかにバニラっぽい。\nっていうか、プリンの香り？")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_099_0138_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.uniq2_ena, 0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal02)
+change_animation(Characters.Ena, Motions.w_adult_tilthead_03r, 0)
+text("ちょっと、もっといい例えなかったの？\nこれは香水で、匂いがついてる消しゴムじゃないんだから")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_099_0138_04_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_angry)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal04)
+change_animation(Characters.Ena, Motions.w_normal_tilthead_05, 0)
+text("ああもう！　プリンにしか感じられなくなってきた！")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_099_0138_05_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_03l, 0)
+
+change_npc_eye(Characters.Ena, EyePresets.normal_sad, 0.8)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal04, 0.8)
+text("あはは！　いいじゃん別に。\nプリンにもすっごい高級なやつあるし、\n本当に美味しそうな香りしてるんだから")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_099_0138_06_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_eye(Characters.Mizuki, EyePresets.smile,3.5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_nod_01, 0)
+text("あ、なんかプリン食べたくなってきたな。\nコンビニで買ってこよーっと")
+wait_click()
+
+

@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_029_0018
+
+
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_41_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.close_normal)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_normal_tilthead_05, 0)
+text("調味料って、加減が難しいよね。\n『ひとつまみ』なのか、『ひとつかみ』なのか、とか")
+wait_click()
+
+
+
+label("ミク")
+
+change_npc_eye(Characters.VbsMiku, EyePresets.close_normal)
+change_npc_eye(Characters.VbsMiku, EyePresets.surprise, 0.2)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.normal01)
+change_animation(Characters.VbsMiku, Motions.w_cool_notice_01, 0)
+emoticon(Characters.VbsMiku,Emoticons.emo_odoroki,0,1.5)
+text("……君は聞いたことない？\n私はどこかで聞いた気がするんだけど……")
+wait_click()
+
+

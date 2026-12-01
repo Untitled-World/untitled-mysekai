@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_014_0124
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0124_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+emoticon(Characters.Emu, Emoticons.emo_kirakira)
+change_animation(Characters.Emu, Motions.w_cute_joy_01, 0)
+text("わあ、雪だるまさんかわいいね☆\nマフラーも帽子も着せてもらって、すっごくあったかそう！")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0124_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.sparkling)
+change_npc_eye(Characters.Emu, EyePresets.smile, 4.5)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_normal_joy_01, 0)
+change_animation(Characters.Emu, Motions.w_adult_joy_01, 4)
+text("そうだ！　隣にいーっぱい雪だるまを並べたら、\n心もぽかぽか～になるんじゃないかなあ？")
+wait_click()
+
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0124_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_fun_01, 0)
+text("じゃあじゃあ、一緒に作ろ☆\nあたし、あなたの形の雪だるま作ろうっと！")
+wait_click()
+
+

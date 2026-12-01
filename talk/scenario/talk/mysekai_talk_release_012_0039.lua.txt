@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_012_0039
+
+
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0039_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile03)
+change_animation(Characters.Toya, Motions.m_smart_joy_01, 0)
+text("可愛らしいバケツとスコップだな")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_012_0039_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_normal_angry_01, 0)
+text("だが、これを使って子供達はどう遊ぶんだろうか？\n砂の城の土台を作るくらいしか、俺は思い浮かばないが……")
+wait_click()
+
+

@@ -1,0 +1,20 @@
+﻿-- シナリオID : mysekai_talk_release_033_0006
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_40_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal_sad)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.hawawa)
+emoticon(Characters.MmjRin, Emoticons.emo_moyamoya,0,1.7)
+change_animation(Characters.MmjRin, Motions.w_cute_hawawa_01, 0)
+text("真ん中のラベルが回ってるところを見てたんだけど……\n目が回ってきちゃったかも……")
+wait_click()
+
+

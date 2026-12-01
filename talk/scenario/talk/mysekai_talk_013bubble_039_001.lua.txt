@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_013bubble_039_001
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_43_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_nod_01, 0)
+text("お風呂で泡遊びするの、楽しそうだね！")
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal01)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_02r, 0)
+emoticon(Characters.VbsLen,Emoticons.emo_hatena,0,1.7)
+text("でも、泡遊びって何するんだろう？\nすくってみたり、大きな泡を作ったり……？")
+wait_click()
+
+-- 
+
+label("レン")
+voice("talk", "partvoice_mysekai_35_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_tilthead_02r, 0)
+text("え、あごに泡をつけて髭にする？\nあはは、面白そう！　オレもやってみたいな！")
+wait_click()
+
+-- 

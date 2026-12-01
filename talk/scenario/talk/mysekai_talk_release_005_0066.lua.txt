@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_005_0066
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0066_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_adult_nod_01, 0)
+text("遥ちゃん達とアイドルになる前は、\nよくぬいぐるみを審査員がわりにして、\nオーディションの練習をしたんだ")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0066_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_silent_joy_04, 0)
+text("それで本番でも『あの人はうさぎのぬいぐるみ』って考えて、\nちょっとでも緊張をやわらげられないかなって")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0066_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad)
+change_npc_eye(Characters.Minori, EyePresets.smile_sad,2.0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_silent_tilthead_04, 0)
+text("……え、効果？\nうーん、あんまりなかったかも……")
+wait_click()
+
+

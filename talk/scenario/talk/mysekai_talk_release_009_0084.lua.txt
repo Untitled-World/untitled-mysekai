@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_009_0084
+
+
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0084_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_nod_01, 0)
+text("このゲーム、やったことあるよ。\nいろんな曲が入ってるけど、\nどれも良くて、つい聴く方に意識がいっちゃうなあ")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0084_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Kohane, EyePresets.normal_r, 0.3)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.normal01)
+change_animation(Characters.Kohane, Motions.w_adult_tilthead_02r, 0)
+
+text("そういえば、多分すごくうまい人のプレイを見たことあるけど、\nなんていうか、動きに無駄がないっていうか静かだったな")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0084_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Kohane, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_nod_01, 0)
+text("曲さえ聴こえれば目をつむってても\nできちゃうんじゃないかってくらい安定してて、すごかった")
+wait_click()
+
+

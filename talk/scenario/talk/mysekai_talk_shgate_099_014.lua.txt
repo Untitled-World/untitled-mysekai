@@ -1,0 +1,58 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_014
+
+-- look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Saki, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_014_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal, 0)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,0)
+change_animation(Characters.Saki, Motions.w_happy_nod_01, 0)
+text("しほちゃん、知ってる？　はるかちゃん達のセカイには、\nステージがいっぱいあるんだって！")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_014_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile, 0)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,0)
+change_animation(Characters.Saki, Motions.w_happy_fun_01, 0)
+text("いろんなステージで練習できるの、すっごくいいよね〜！")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_014_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal, 0)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,0)
+change_animation(Characters.Shiho, Motions.w_normal_nod_01, 0)
+text("うん。違う環境で演奏するのって、いい経験になるし……。\nちょっと羨ましいな")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_014_04_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal, 0)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,0)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_05, 0)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_01, 3.4)
+text("アタシ達のセカイでもできないかな？\nあっ、演奏する教室を毎日変えてみるとか！")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_shgate_099_014_05_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_sad, 0)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad, 2)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01,0)
+change_animation(Characters.Shiho, Motions.w_cool_shakehead_01, 0)
+text("いや、教室の造りだいたい一緒だし\n意味ないでしょ")
+wait_click()

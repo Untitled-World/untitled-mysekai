@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_004_0172
+
+
+
+look_at_body(Characters.Player, Characters.Shiho, 0.6)
+look_at_body(Characters.Shiho, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0172_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03)
+change_animation(Characters.Shiho, Motions.w_normal_tilthead_03, 0)
+text("いい天気だね。日差しがまぶしいな……")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0172_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03)
+change_animation(Characters.Shiho, Motions.w_cool_joy_01, 0)
+text("こんな日に野外ライブができたら気持ちよさそうだね")
+wait_click()
+
+
+

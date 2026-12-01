@@ -1,0 +1,18 @@
+﻿-- シナリオID : mysekai_talk_release_030_0053
+
+
+
+look_at_body(Characters.Player, Characters.WnsMiku, 0.5)
+look_at_body(Characters.WnsMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_54_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+emoticon(Characters.WnsMiku, Emoticons.emo_joy)
+change_animation(Characters.WnsMiku, Motions.w_cute_hawawa_01, 0)
+text("落ちてくる子達、みんなぷにぷにでかわいい〜♪\nお友達になりたいなあ☆")
+wait_click()
+
+

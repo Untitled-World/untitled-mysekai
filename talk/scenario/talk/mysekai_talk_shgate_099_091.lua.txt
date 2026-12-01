@@ -1,0 +1,57 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_091
+
+-- look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+look_at_body(Characters.Ena, Characters.Akito, 0.5)
+wait_time(0.5,false)
+
+-- お前＝ユーザー
+-- 
+label("彰人")
+voice("talk", "voice_mysekai_talk_shgate_099_091_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal, 0)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01,0)
+change_animation(Characters.Akito, Motions.m_normal_nod_03r, 0)
+text("お前、絵名に迷惑かけられたらちゃんと文句言えよ。\nこいつはすぐ調子乗るからな")
+wait_click()
+
+-- ２行目：ユーザーに
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_091_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_angry, 0)
+change_npc_eye(Characters.Ena, EyePresets.uniq2_ena, 0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01,0)
+change_animation(Characters.Ena, Motions.w_normal_tilthead_05, 0)
+text("はあ？　別に迷惑かけたりしてないし")
+wait_time_on_auto_mode(1.5)
+look_at_body(Characters.Akito, Characters.Ena, 0.5)
+change_animation(Characters.Akito, Motions.m_normal_idl_01, 0)
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_shgate_099_091_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Akito, EyePresets.uniq1_akito, 0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01,0)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02r, 0)
+text("へえ……どうだか")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_shgate_099_091_04_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.uniq2_ena, 0)
+change_npc_eye(Characters.Ena, EyePresets.close_angry, 2.9)
+change_npc_eye(Characters.Ena, EyePresets.uniq2_ena, 3.2)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01,3.2)
+change_animation(Characters.Ena, Motions.w_normal_nod_03, 0)
+change_animation(Characters.Ena, Motions.w_adult_nod_02, 3.2)
+text("ていうか、彰人こそ困らせてるんじゃない？\n何かあったら、はっきり言っていいからね")
+wait_time_on_auto_mode(3.2)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_click()

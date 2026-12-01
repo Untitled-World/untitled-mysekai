@@ -1,0 +1,36 @@
+﻿-- シナリオID : mysekai_talk_release_049_0038
+
+
+
+look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_13_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_tilthead_02l, 0)
+text("ここにガーデニングの道具をいろいろ置いているのね")
+wait_click()
+
+
+
+label("MEIKO")
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_nod_01, 0)
+text("それにしても、しっかり片づいているわ……。\nこういう場所って泥だらけになっていそうなのに")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_08_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile03)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_tilthead_01, 0)
+text("それだけ、あなたが綺麗好きのしっかり者っていうことかしら？")
+wait_click()
+
+

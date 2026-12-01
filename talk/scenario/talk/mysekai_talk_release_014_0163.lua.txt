@@ -1,0 +1,33 @@
+﻿-- シナリオID : mysekai_talk_release_014_0163
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0163_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_eye(Characters.Emu, EyePresets.close_normal,0.6)
+change_npc_eye(Characters.Emu, EyePresets.normal,1.2)
+change_npc_eye(Characters.Emu, EyePresets.smile, 8.0)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_cute_nod_01, 0)
+change_animation(Characters.Emu, Motions.w_happy_joy_02, 8.0)
+text("類くんは、すごい演出家さんなんだよ☆\nあたしじゃ思いつかないようなこといっぱい思いついて、\nそれをシュパパーって形にしちゃうの！")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0163_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry, 7)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_adult_joy_02, 0)
+change_animation(Characters.Emu, Motions.w_cool_joy_02, 7)
+text("類くんの演出でショーをやると、\nお客さんの目がキラキラーってなって……。\nだからあたしも、もっとがんばろうって思うの！")
+wait_click()
+
+

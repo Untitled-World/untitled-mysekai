@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_012vintage_039_005
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_47_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_02r, 0)
+text("何かと思ったら、コーヒーメーカーだったんだね")
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_talk_01, 0)
+change_animation(Characters.VbsLen, Motions.m_happy_idl_01, 5.0)
+text("ねえ、どんな風にコーヒーができるの？\nよかったら作るところ見せてよ")
+wait_click()
+
+-- 

@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_011_0049
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0049_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_smart_tilthead_01, 0)
+text("これ宿題か？　真面目だな")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0049_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02l, 0)
+text("……ん？　ああ、オレか？\n当てられそうな時だけ、授業始まる前にぱぱっとやる")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0049_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.uniq1_akito,0.3)
+
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal04)
+change_animation(Characters.Akito, Motions.m_happy_tilthead_01, 0)
+text("……なんだよ。なんか文句あんのか")
+wait_click()
+
+

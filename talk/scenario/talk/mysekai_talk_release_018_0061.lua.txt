@@ -1,0 +1,33 @@
+﻿-- シナリオID : mysekai_talk_release_018_0061
+
+
+
+look_at_body(Characters.Player, Characters.Mafuyu, 0.6)
+wait_time(0.5,false)
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0061_01_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.close_normal)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_05, 0)
+text("………………")
+wait_click()
+
+
+
+
+
+look_at_body(Characters.Mafuyu, Characters.Player, 0.7)
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0061_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.close_sad,0)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal_sad,1.3)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_shakehead_01, 0)
+text("……ううん。なんでもない……")
+wait_click()
+
+
+

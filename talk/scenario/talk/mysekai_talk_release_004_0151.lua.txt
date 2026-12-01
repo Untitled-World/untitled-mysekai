@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_004_0151
+
+
+
+look_at_body(Characters.Player, Characters.Shiho, 0.6)
+look_at_body(Characters.Shiho, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0151_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho,EyePresets.close_normal)
+change_npc_eye(Characters.Shiho, EyePresets.normal_l,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+change_animation(Characters.Shiho, Motions.w_cool_tilthead_02, 0)
+text("なんで私が君のセカイに入れたんだろうとか、\n不思議なことは多いけど……")
+wait_click()
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0151_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho,EyePresets.close_sad)
+change_npc_eye(Characters.Shiho, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_cool_joy_01, 0)
+text("『まあ、セカイだし』って感じで、\n慣れてきてる自分が一番不思議かな")
+wait_click()
+
+
+

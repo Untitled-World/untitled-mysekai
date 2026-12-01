@@ -1,0 +1,33 @@
+﻿-- シナリオID : mysekai_talk_release_009_0140
+
+
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0140_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal)
+change_npc_eye(Characters.Kohane, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_joy_11, 0)
+text("私だったら、こんなに広いお庭やおうちを\n『好きにしていいよ』って言われても、ちょっと戸惑っちゃうな")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0140_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_sad)
+change_npc_eye(Characters.Kohane, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_nod_02, 0)
+text("でも、やりがいはありそう。\n大変だと思うけど、頑張ってみてほしいな。\n私、応援するね！")
+wait_click()
+
+
+
+
+

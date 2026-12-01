@@ -1,0 +1,30 @@
+-- シナリオID : mysekai_talk_018sekaistage_013_000
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_018sekaistage_013_000_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal,0.7)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal,1.0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+text("なんとも幻想的な雰囲気だな")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_018sekaistage_013_000_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal,3.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,3.3)
+change_animation(Characters.Tsukasa, Motions.m_smart_tilthead_02r, 0)
+change_animation(Characters.Tsukasa, Motions.m_adult_nod_02r, 5.5)
+text("だが荘厳というよりは、優しくあたたかいというか……。\n不思議な感覚だ")
+wait_click()
+
+-- 

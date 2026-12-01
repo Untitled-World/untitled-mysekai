@@ -1,0 +1,64 @@
+﻿-- シナリオID : mysekai_talk_release_099_0121
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0121_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+text("ねえねえ、寧々ちゃん。\nふたりでお散歩しようよ！")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_099_0121_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+text("お散歩？")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0121_03_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile	)
+change_npc_eye(Characters.Emu, EyePresets.hohoemi,4.8)
+change_npc_eye(Characters.Emu, EyePresets.smile	,8.6)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+text("うん！　あたし、このセカイを見てまわるの大好きなんだ♪\nでも、寧々ちゃんと一緒だったら\nもっともーっと楽しいんじゃないかって思って！")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_099_0121_04_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal	)
+change_npc_eye(Characters.Nene, EyePresets.surprise	,0.2)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+text("あ……")
+wait_click()
+
+
+
+change_npc_eye(Characters.Emu, EyePresets.normal,1.0)
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_099_0121_05_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal	)
+change_npc_eye(Characters.Nene, EyePresets.hohoemi,0.2)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+text("予定もないし、ちょっとくらいなら付き合うけど……")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0121_06_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_normal)
+change_npc_eye(Characters.Emu, EyePresets.sparkling,0.2)
+change_npc_eye(Characters.Emu, EyePresets.smile	,3)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+text("本当！？　やったー！\nじゃあ、もうちょっと休憩したらお散歩行こうね♪")
+wait_click()
+
+

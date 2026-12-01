@@ -1,0 +1,64 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_054
+
+-- look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+-- ユーザーに
+-- 
+-- 
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shgate_099_054_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal, 0)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01,0)
+change_animation(Characters.Airi, Motions.w_normal_nod_01, 0)
+text("このセカイも、いろんな意味で\n賑やかになってきたんじゃない？")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_shgate_099_054_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal, 0)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01,0)
+change_animation(Characters.Haruka, Motions.w_silent_joy_13, 0)
+text("私達以外のみんなとも、会うようになったしね")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shgate_099_054_03_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.smile, 0)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad, 1.2)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01,0)
+change_animation(Characters.Airi, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Airi, Motions.w_adult_tilthead_03r, 1.2)
+text("ええ。でも、こんなに人で賑わっちゃって\n迷惑になってないかしら？")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_shgate_099_054_04_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Haruka, EyePresets.normal_sad, 0.3)
+change_npc_eye(Characters.Haruka, EyePresets.close_sad, 1.7)
+change_npc_eye(Characters.Haruka, EyePresets.normal, 2)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01,0)
+change_animation(Characters.Haruka, Motions.w_silent_nod_04, 0)
+text("そうだね……。\nもし困ったことがあったら、遠慮なく言ってほしいな")
+wait_click()
+
+-- 
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_shgate_099_054_05_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal, 0)
+change_npc_eye(Characters.Airi, EyePresets.smile, 0.8)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01,0)
+change_animation(Characters.Airi, Motions.w_cool_angry_01, 0)
+text("そうよ。わたし達はもう、\n遠慮なく話せる仲だって思ってるんだから")
+wait_click()

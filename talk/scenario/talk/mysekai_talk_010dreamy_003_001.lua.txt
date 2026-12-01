@@ -1,0 +1,36 @@
+-- シナリオID : mysekai_talk_010dreamy_003_001
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_010dreamy_003_001_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_eye(Characters.Honami, EyePresets.smile,5.4)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_nod_05, 0)
+text("絵本って小さい子のための本っていうイメージがあるけど、\nわたしは、今でも読むの楽しいな")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_010dreamy_003_001_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_joy_13, 0)
+text("すごく純粋な気持ちになれたり\n何気ない幸せや、大切なことを思い出させてくれるから")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_010dreamy_003_001_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile03)
+change_animation(Characters.Honami, Motions.w_silent_tilthead_02, 0)
+text("あなたも、絵本を読んでみたら\nおもしろい発見があるかもしれないよ")
+wait_click()
+
+-- 

@@ -1,0 +1,46 @@
+﻿-- シナリオID : mysekai_talk_release_099_0128
+
+label("ミク")
+voice("talk", "partvoice_mysekai_28_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.normal01)
+emoticon(Characters.WnsMiku,Emoticons.emo_hatena,0,1.5)
+text("このセカイ、なんだかのんびりしてるけど、\nどうしてこんなに『るんるん♪』って気持ちになれるんだろう？")
+wait_click()
+
+
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_14_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+text("ここがそう思わせてくれる想いで\nあふれているからじゃないかな")
+wait_click()
+
+
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+text("多分だけど、僕達に楽しくすごしてほしいって\nあの子が思ってくれているおかげだと思うんだ")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.WnsMiku, EyePresets.close_normal)
+change_npc_eye(Characters.WnsMiku, EyePresets.sparkling,0.2)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+text("うんうん！　ミクもそうなのかなって思ってた！")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01)
+text("えへへ。じゃあミクも、あの子が楽しいなって思えるように、\nいーっぱいお話しよっと♪")
+wait_click()
+
+

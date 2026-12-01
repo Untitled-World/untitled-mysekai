@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_006_0068
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0068_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_animation(Characters.Haruka, Motions.w_normal_nod_03, 0)
+text("やっぱり、ギターってかっこいいよね")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0068_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_eye(Characters.Haruka, EyePresets.smile,8.3)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03,7.6)
+change_animation(Characters.Haruka, Motions.w_cute_tilthead_01, 0)
+change_animation(Characters.Haruka, Motions.w_cute_tilthead_04l, 7.6)
+text("私の友達がバンドで担当してるんだけど、\nライブで演奏してる姿、すごくかっこよかったんだ。\nきっと、あなたも見惚れちゃうんじゃないかな")
+wait_click()
+
+

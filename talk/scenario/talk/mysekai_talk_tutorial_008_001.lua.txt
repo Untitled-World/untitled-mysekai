@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_tutorial_008_001
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_tutorial_008_001_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_nod_04, 0)
+text("はじめまして。\nMORE MORE JUMP！の日野森雫よ")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_tutorial_008_001_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile02)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_05, 0)
+text("私達のことを知ってくれてるなんて、嬉しいわ")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_tutorial_008_001_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.normal02)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_03r, 0)
+text("……あら、もしかして配信も何度か見てくれているの？")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_tutorial_008_001_04_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_01, 0)
+emoticon(Characters.Shizuku,Emoticons.emo_kirakira)
+text("ありがとう！　あ、よかったら、どの配信がおもしろかったか\nあとで感想を聞いてもいいかしら？")
+wait_click()
+
+

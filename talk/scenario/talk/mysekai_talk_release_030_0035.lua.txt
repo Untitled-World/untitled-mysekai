@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_030_0035
+
+
+
+look_at_body(Characters.Player, Characters.WnsMiku, 0.5)
+look_at_body(Characters.WnsMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_37_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.close_normal)
+change_npc_eye(Characters.WnsMiku, EyePresets.surprise,0.3)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.w_happy_joy_01, 0)
+text("あ、ミクこういうの、見たことある〜！")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.WnsMiku, EyePresets.close_normal)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal,0.3)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01)
+change_animation(Characters.WnsMiku, Motions.w_cute_tilthead_02, 0)
+text("この前、寧々ちゃんに見せてもらったんだ☆\nえ〜っと……たしか、宇宙人をいっぱい倒していくゲームで……\n敵のキャラクターがこんな感じだったよ！")
+wait_click()
+
+

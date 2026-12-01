@@ -1,0 +1,51 @@
+﻿-- シナリオID : mysekai_talk_release_099_0068
+
+
+
+
+look_at_body(Characters.VbsLen, Characters.An, 0.6)
+look_at_body(Characters.An, Characters.VbsLen, 0.5)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_01_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal02)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_01, 0)
+text("この箱みたいなのってテレビなんだよね？")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_099_0068_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_eye(Characters.An, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.An, EyePresets.normal,1.5)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_nod_01, 0)
+text("そうだよ。今のやつからは想像できないよね〜。\nうちのテレビなんて、すっごいペラペラだし")
+wait_click()
+
+
+
+label("レン")
+voice("talk", "partvoice_mysekai_08_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_tilthead_03l, 0)
+text("ペラペラってどのくらい薄いの？　紙くらい？")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_099_0068_04_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cute_tilthead_01, 0)
+text("あ、いや……そこまでは薄くないかな……")
+wait_click()
+
+

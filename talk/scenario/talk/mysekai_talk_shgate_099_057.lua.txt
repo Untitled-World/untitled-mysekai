@@ -1,0 +1,74 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_057
+
+-- look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+-- 
+-- 
+label("遥")
+voice("talk", "voice_mysekai_talk_shgate_099_057_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal, 0)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01,0)
+change_animation(Characters.Haruka, Motions.w_normal_nod_01, 0)
+text("いつも見てるけど、家具とか作れるの\n本当にすごいな")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_shgate_099_057_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal, 0)
+change_npc_eye(Characters.An, EyePresets.close_normal, 1)
+change_npc_eye(Characters.An, EyePresets.normal_sad, 1.5)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01,0)
+change_animation(Characters.An, Motions.w_cool_nod_01, 0)
+change_animation(Characters.An, Motions.w_cool_tilthead_02, 4.8)
+text("うん。私なんて、小学生の時に授業で小さい棚を作ったけど、\n板が斜めになっちゃってさ")
+wait_click()
+
+-- 
+
+label("遥")
+voice("talk", "voice_mysekai_talk_shgate_099_057_03_006", Characters.Haruka)
+look_at_body(Characters.Haruka, Characters.An, 0.5)
+change_npc_eye(Characters.Haruka, EyePresets.normal, 0)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01,0)
+change_animation(Characters.Haruka, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Haruka, Motions.w_adult_tilthead_03r, 0)
+text("ああ、先生がまだ直せるって言ってくれたのに、\nそのまま次の板つけちゃったんだっけ")
+wait_time_on_auto_mode(1.5)
+look_at_body(Characters.An, Characters.Haruka, 0.5)
+change_npc_eye(Characters.An, EyePresets.close_normal, 0)
+change_npc_eye(Characters.An, EyePresets.normal, 0.3)
+change_animation(Characters.An, Motions.w_normal_idl_01, 0)
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_shgate_099_057_04_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile, 0)
+change_npc_eye(Characters.An, EyePresets.normal, 7.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01,0)
+change_npc_mouth(Characters.An, LipSyncPresets.normal01,7.3)
+change_animation(Characters.An, Motions.w_adult_nod_04r, 0)
+change_animation(Characters.An, Motions.w_cute_tilthead_04r, 3.5)
+text("そうそう！　けど、いい感じの台形になって、\n『あれ？オシャレかも』ってなって……ん？")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_shgate_099_057_05_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal, 0)
+change_npc_eye(Characters.An, EyePresets.surprise, 1.1)
+change_npc_mouth(Characters.An, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.An, LipSyncPresets.normal02,1.1)
+change_animation(Characters.An, Motions.w_silent_fun_02, 0)
+change_animation(Characters.An, Motions.w_cool_notice_01, 1.1)
+emoticon(Characters.An,Emoticons.emo_odoroki, 1.1,1.5)
+text("ひょっとして、実は私センスあったってこと！？")
+wait_click()

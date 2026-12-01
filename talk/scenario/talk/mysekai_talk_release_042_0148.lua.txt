@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_042_0148
+
+
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_47_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_nod_02, 0)
+text("この前、また一歌が\n自分で作った曲のデモを聴かせてくれたの")
+wait_click()
+
+
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.close_normal)
+change_npc_eye(Characters.LonLuka, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile03)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_03r, 0)
+text("ミクにはナイショだけど、\nミクのことを想って作った曲なんですって")
+wait_click()
+
+
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_22_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.smile)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_cool_nod_01, 0)
+text("でも、聴いたらすぐにわかると思うわ。\nそれくらい、ミクが好きだって気持ちがつまっていたもの")
+wait_click()
+
+

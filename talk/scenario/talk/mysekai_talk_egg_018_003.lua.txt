@@ -1,0 +1,65 @@
+-- シナリオID : mysekai_talk_egg_018_003
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.Mafuyu)
+look_at_to_npc(839,Characters.Mafuyu, 0.5)
+wait_time(0.5, false)
+
+label("みみっち")
+fixture_voice("partvoice_01_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_normal)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_nod_02")
+text("はじめまして、まふゆちゃん！\nみみっちだぴょん！")
+wait_click()
+
+-- 
+
+label("みみっち")
+change_fixture_character_eye(839, EyePresets.egg3_normal)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_talk_01")
+change_fixture_timeline(839, "tl_egg3_idle_02",5.0)
+text("突然だけど、みみっちと一緒に計算ドリルやってほしいぴょん！")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_egg_018_003_03_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_03, 0)
+text("……計算ドリル？\n計算、苦手なの？")
+wait_click()
+
+-- 
+
+label("みみっち")
+fixture_voice("partvoice_13_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_normal)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_angry_01")
+text("ううん！　得意だから、勝負してほしいぴょん！")
+wait_click()
+
+-- 
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_egg_018_003_05_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_03, 0)
+text("……そうなんだ。\n計算の内容にもよるけど、多分大丈夫だと思うよ")
+wait_click()
+
+-- 
+
+label("みみっち")
+change_fixture_character_eye(839, EyePresets.egg3_smile)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_joy_01")
+text("まふゆちゃん、自信ありそうだぴょん！\nじゃあ、とびっきり難しいヤツを準備しておくぴょん！")
+wait_click()
+
+-- 

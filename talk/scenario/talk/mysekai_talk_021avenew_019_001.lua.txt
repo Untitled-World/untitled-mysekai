@@ -1,0 +1,30 @@
+-- シナリオID : mysekai_talk_021avenew_019_001
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_021avenew_019_001_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.surprise)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile02,1.9)
+change_animation(Characters.Ena, Motions.w_cute_notice_01, 0)
+emoticon(Characters.Ena,Emoticons.emo_odoroki,0,1.5)
+text("え、ちょっと！\nオシャレなブティックがあるじゃん！")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_021avenew_019_001_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.normal,0.3)
+change_npc_eye(Characters.Ena, EyePresets.smile_sad,2.1)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_adult_tilthead_03l, 0)
+change_animation(Characters.Ena, Motions.w_adult_nod_02, 2.3)
+text("いつの間にできたの！？\nもう、こういうことはすぐに教えてよね")
+wait_click()
+
+-- 

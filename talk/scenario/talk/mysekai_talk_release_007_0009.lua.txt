@@ -1,0 +1,33 @@
+﻿-- シナリオID : mysekai_talk_release_007_0009
+
+
+
+look_at_body(Characters.Player, Characters.Airi, 0.5)
+look_at_body(Characters.Airi, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0009_01_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_adult_nod_01, 0)
+text("このゲートが、わたし達のセカイとあなたのセカイを\nつないでくれてるのよね")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_007_0009_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+change_animation(Characters.Airi, Motions.w_silent_tilthead_04)
+
+change_npc_eye(Characters.Airi, EyePresets.smile, 5)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02, 5)
+change_animation(Characters.Airi, Motions.w_normal_joy_02, 5)
+text("初めてここをくぐった時は、さすがにちょっと緊張したけど……\n今では、この場所に来るのが楽しみな気持ちでいっぱいだわ！")
+wait_click()
+
+
+
+

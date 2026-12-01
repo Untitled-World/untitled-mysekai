@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_halloween2025_004_001
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_halloween2025_004_001_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_nod_01, 0)
+text("ジャック・オ・ランタンじゃん。\nよくできてるね")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_halloween2025_004_001_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_tilthead_03, 0)
+text("そういえば、ひょうたんみたいな形の\nかぼちゃがあるの知ってる？")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_halloween2025_004_001_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_silent_fun_01, 0)
+text("それで作ったジャック・オ・ランタンを\n見たことがあるんだけど、怖いどころかちょっと可愛かったな")
+wait_click()
+
+-- 

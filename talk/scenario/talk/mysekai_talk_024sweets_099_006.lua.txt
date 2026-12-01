@@ -1,0 +1,52 @@
+-- シナリオID : mysekai_talk_024sweets_099_006
+
+-- look_at_body(Characters.Player, Characters.NigMiku, 0.5)
+look_at_body(Characters.NigMiku, Characters.Player, 0.7)
+look_at_body(Characters.Kanade, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.smile01)
+text("……チョコつけるの、楽しいな")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_024sweets_099_006_02_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal)
+change_npc_eye(Characters.Kanade, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+text("……でもこれ、いつまでつけてればいいんだろう")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+text("うん…………")
+wait_click()
+
+-- ※チョコをつけている
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_night", Characters.NigMiku)
+change_npc_eye(Characters.NigMiku, EyePresets.normal)
+change_npc_mouth(Characters.NigMiku, LipSyncPresets.normal01)
+text("…………もう、いいかな？")
+wait_click()
+
+-- 
+
+label("奏")
+voice("talk", "voice_mysekai_talk_024sweets_099_006_05_017", Characters.Kanade)
+change_npc_eye(Characters.Kanade, EyePresets.close_normal)
+change_npc_eye(Characters.Kanade, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Kanade, LipSyncPresets.smile01)
+text("そうだね、食べようか")
+wait_click()
+
+-- 

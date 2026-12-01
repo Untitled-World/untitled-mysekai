@@ -1,0 +1,44 @@
+﻿-- シナリオID : mysekai_talk_release_019_0165
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.6)
+look_at_body(Characters.Ena, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0165_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_03l, 0)
+text("ニーゴっていう呼びかた、ちょっと可愛いよね。\nネコみたいっていうか")
+wait_click()
+
+
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0165_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_03r, 0)
+text("……え、わかんない？\n『ニーゴ』っていう響きが、ネコの鳴き声みたいでしょ")
+wait_click()
+
+
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0165_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.uniq2_ena,0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.angry)
+change_animation(Characters.Ena, Motions.w_normal_tilthead_05, 0)
+text("……ちょっと、わざとわかんないふりして\n私に、猫の鳴きまねさせようとしてない？")
+wait_click()
+
+
+
+

@@ -1,0 +1,55 @@
+-- シナリオID : mysekai_talk_egg_039_004
+
+-- look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_fixture(Characters.VbsLen)
+look_at_to_npc(840,Characters.VbsLen, 0.5)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_02_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_nod_02, 0)
+text("また会えて嬉しいよ、めめっち！\nでも、ここでっていうのはびっくりだな")
+wait_click()
+
+-- 
+
+label("めめっち")
+fixture_voice("partvoice_11_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_normal)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile01)
+change_fixture_timeline(840, "tl_egg4_tilthead_03")
+text("本当はレンくん達と会ったセカイに行きたかったんだけど、\nまた迷子になるわけにいかないでしょ？")
+wait_click()
+
+-- 
+
+label("めめっち")
+change_fixture_character_eye(840, EyePresets.egg4_smile)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile01)
+change_fixture_timeline(840, "tl_egg4_nod_02")
+show_fixture_emoticon(840,Emoticons.emo_happy)
+text("だから、ここにお邪魔することになったの")
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_tilthead_02r, 0)
+text("へえ……！　じゃあ、このセカイにも感謝しなくちゃ！")
+wait_click()
+
+-- 
+
+label("レン")
+voice("talk", "partvoice_mysekai_21_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_02r, 0)
+text("えへへ。めめっちにも会えるし、\nここに来るのがますます楽しみになったよ")
+wait_click()
+
+-- 

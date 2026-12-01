@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_042_0155
+
+
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_01_024_band", Characters.LonLuka)
+change_animation(Characters.LonLuka, Motions.w_cool_lookaway_01, 0)
+change_animation(Characters.LonLuka, Motions.w_normal_nod_01, 3.1)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+
+change_npc_eye(Characters.LonLuka,EyePresets.close_normal)
+change_npc_eye(Characters.LonLuka,EyePresets.normal_l,0.3)
+change_npc_eye(Characters.LonLuka,EyePresets.close_normal,1.5)
+change_npc_eye(Characters.LonLuka,EyePresets.normal_r,1.8)
+change_npc_eye(Characters.LonLuka,EyePresets.close_normal,3)
+change_npc_eye(Characters.LonLuka,EyePresets.normal,3.3)
+
+text("この辺りにあるものすべて、\nあなたが作ったものなのよね……")
+wait_click()
+
+
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_eye(Characters.LonLuka, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.LonLuka, EyePresets.normal,1.5)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_cool_nod_01, 0)
+text("そう考えると、本当にすごいと思うわ。\nなかなかできることじゃないもの")
+wait_click()
+
+

@@ -1,0 +1,28 @@
+-- シナリオID : mysekai_talk_japanstyle_002_001
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_japanstyle_002_001_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 0)
+text("なんかすっごく『和』って感じ！\n紅葉狩りの時に入った、古民家カフェを思い出すな～")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_japanstyle_002_001_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_eye(Characters.Saki, EyePresets.smile,3.8)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02, 0)
+change_animation(Characters.Saki, Motions.w_cute_joy_01, 3.4)
+emoticon(Characters.Saki,Emoticons.emo_joy,3.9)
+text("みんなで縁側に座って、のんびりして……\nえへへ、また行きたいな♪")
+wait_click()
+
+-- 

@@ -1,0 +1,18 @@
+-- シナリオID : mysekai_talk_005garage_001_002
+
+look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_005garage_001_002_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01)
+change_animation(Characters.Ichika, Motions.w_cute_tilthead_04l, 0)
+
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01, 5.3)
+change_animation(Characters.Ichika, Motions.w_adult_nod_02, 5.3)
+text("この車……あ、オブジェなんだね。\n本物みたいだから、びっくりしちゃった")
+wait_click()
+
+-- 

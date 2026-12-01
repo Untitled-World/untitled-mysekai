@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_015_0130
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0130_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_animation(Characters.Nene, Motions.w_cute_tilthead_03l, 0)
+text("え……これ、飲んでいいの？")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0130_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_adult_nod_01, 0)
+change_animation(Characters.Nene, Motions.w_cute_tilthead_03r, 4.9)
+text("ありがとう。でも、さすがに熱々すぎて怖いから、\nもうちょっと冷めてからもらおうかな")
+wait_click()
+
+

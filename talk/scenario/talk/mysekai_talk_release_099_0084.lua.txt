@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_099_0084
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_099_0084_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+text("クローゼットの奥に別の世界が広がっていた——\nというファンタジー小説を読んだことがあるが、\nまさか、似たような経験をすることになるとはな")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0084_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+text("そうだね。自分達のセカイがあって、\nミクちゃん達と過ごせてるっていうだけでも、\nいろいろすごいことなのに")
+wait_click()
+
+
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_release_099_0084_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+text("ああ。そんな不思議なことがどんどん起こるこの『セカイ』\nという場所は、本当に面白いな")
+wait_click()
+
+

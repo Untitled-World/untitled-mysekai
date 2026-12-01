@@ -1,0 +1,58 @@
+﻿-- シナリオID : mysekai_talk_release_099_0055
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_099_0055_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+text("この前、愛莉ちゃんとカフェに行った時、\nちょうど窓の近くに猫ちゃんがいてね")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_099_0055_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+text("目が合ったから、窓に手の平をペタッとしたら、\n猫ちゃんもお手てをペタッてしてくれたの")
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_51_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.sparkling,0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+text("えー、カワイイ！")
+
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 0.5)
+
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_099_0055_04_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_eye(Characters.Shizuku, EyePresets.normal, 4.0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+text("ふふ、愛莉ちゃんもメロメロになってたわ。\n写真もあるんだけど、あとで見てみる？")
+
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal,0.5)
+change_npc_eye(Characters.MmjRin, EyePresets.normal,0.8)
+
+wait_click()
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_43_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.smile)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile02)
+emoticon(Characters.MmjRin,Emoticons.emo_joy)
+text("うん♪　見たい見たい！")
+wait_click()
+
+

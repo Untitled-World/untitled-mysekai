@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_016_0143
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0143_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03,4.2)
+change_animation(Characters.Rui, Motions.m_happy_tilthead_01, 0)
+text("もし僕にセカイがあったらどんな風にするか？\nそうだねえ。いろいろやりたいことはあるけれど……")
+wait_click()
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0143_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03)
+change_animation(Characters.Rui, Motions.m_cool_nod_01, 0)
+text("まずは、自分の部屋ではできないような、\n心躍る発明をするための設備を整えたいね")
+wait_click()
+
+
+

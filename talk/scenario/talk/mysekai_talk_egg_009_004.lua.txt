@@ -1,0 +1,59 @@
+-- シナリオID : mysekai_talk_egg_009_004
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.Kohane)
+look_at_to_npc(840,Characters.Kohane, 0.5)
+wait_time(0.5, false)
+
+label("めめっち")
+fixture_voice("partvoice_02_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_normal)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_joy_01")
+show_fixture_emoticon(840,Emoticons.emo_happy)
+text("こはねちゃん、あなた達のおかげで合唱はバッチリだったわ！\nライバルにもいいところを見せられたの！")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_egg_009_004_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.Kohane, Motions.w_adult_nod_02, 2.2)
+text("本当？　よかった！\n合唱のこと気になってたから")
+wait_click()
+
+-- 
+
+label("めめっち")
+change_fixture_character_eye(840, EyePresets.egg4_normal_angry)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_talk_01")
+change_fixture_timeline(840, "tl_egg4_idle_02",5.0)
+text("他にも話したいことがたくさんあるのよ！　\nえっと……あーんもう！　何から話せばいいの？")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_egg_009_004_04_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_cute_tilthead_04r, 0)
+change_animation(Characters.Kohane, Motions.w_silent_nod_04, 3.4)
+text("ふふ。ゆっくりで大丈夫だよ。\nここでならたくさんお話できるみたいだから")
+wait_click()
+
+-- 
+
+label("めめっち")
+fixture_voice("partvoice_08_178_egg", 840)
+change_fixture_character_eye(840, EyePresets.egg4_smile_angry)
+change_fixture_character_mouth(840, LipSyncPresets.egg4_smile02)
+change_fixture_timeline(840, "tl_egg4_nod_02")
+text("それもそうね！\nじゃあまず合唱で歌った後なんだけど、くちぱっちがね——")
+wait_click()
+
+-- 

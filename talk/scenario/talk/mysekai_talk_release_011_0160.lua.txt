@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_011_0160
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0160_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_angry)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal04)
+change_animation(Characters.Akito, Motions.m_normal_angry_01)
+text("杏のヤツ、人をバカにしやがって……")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0160_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.uniq1_akito)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal03)
+change_animation(Characters.Akito, Motions.m_normal_tilthead_05l, 0)
+text("……練習のあと４人で昼を食べに行ったんだが、\nオレが頼んだメニューのつけあわせににんじんがあってな……")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0160_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_angry)
+change_npc_eye(Characters.Akito, EyePresets.normal_angry, 4.1)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Akito, LipSyncPresets.angry,4.1)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_01, 0)
+change_animation(Characters.Akito, Motions.m_cool_angry_01, 4.1)
+text("冬弥にやったら、杏に笑われた。\nくっそ、あいつだってトマト嫌いなクセに……！")
+wait_click()
+
+

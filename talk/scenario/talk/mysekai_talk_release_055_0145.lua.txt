@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_055_0145
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_02_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile02)
+change_animation(Characters.WnsKAITO, Motions.m_adult_tilthead_01, 0)
+text("えむちゃんの夢は、\nおじいちゃんの残した遊園地を中心に、\n世界を笑顔でいっぱいにすることなんだよ")
+wait_click()
+
+
+
+label("KAITO")
+
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile03)
+change_animation(Characters.WnsKAITO, Motions.m_normal_nod_01, 0)
+text("誰かの笑顔のために一生懸命なえむちゃんらしい、\n素敵な夢だよね")
+wait_click()
+
+

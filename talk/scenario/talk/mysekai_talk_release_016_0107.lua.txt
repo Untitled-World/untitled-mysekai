@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_016_0107
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0107_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01, 1.4)
+change_animation(Characters.Rui, Motions.m_smart_tilthead_02r, 0)
+text("これは……天球儀か")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0107_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_nod_02, 0)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02r, 6.7)
+text("星々を線で結んで、\nそこからさまざまな物語を生み出すなんて……。\n本当に、昔の人達は想像力が豊かだよね")
+wait_click()
+
+

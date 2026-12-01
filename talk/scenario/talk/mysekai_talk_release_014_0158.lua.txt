@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_014_0158
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0158_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_happy_fun_01, 0)
+text("今度、みんなでフェニックスワンダーランドに遊びにいくんだ！\n最近は修行があってあんまり行けてなかったから、\nとっても楽しみだな～♪")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0158_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+emoticon(Characters.Emu, Emoticons.emo_joy)
+change_animation(Characters.Emu, Motions.w_cute_fun_01, 0)
+text("回る順番とか、どこでポップコーン買うとかも考えてるんだ！\nみんな、いっぱい楽しんでくれたらいいな〜♪")
+wait_click()
+
+

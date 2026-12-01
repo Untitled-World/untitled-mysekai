@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_tutorial_002_003
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+emoticon(Characters.Saki, Emoticons.emo_kirakira, 0)
+voice("talk", "voice_mysekai_talk_tutorial_002_003_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.sparkling,0.2)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 0)
+text("流れ星の数、すごかったね！\nひとつ見つけたと思ったら、どんどん流れていって！")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_tutorial_002_003_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_05, 0)
+text("えへへ、アタシいろいろお願いしちゃった♪")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_tutorial_002_003_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_04r, 0)
+text("ねえねえ、あなたは何かお願いしたの？")
+wait_click()
+
+

@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_010_0088
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0088_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+change_animation(Characters.An, Motions.w_adult_nod_02, 0)
+text("いいね、このフルーツジュース！\n見た目も綺麗だし、美味しそう")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0088_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_understand_01, 0)
+change_animation(Characters.An, Motions.w_cute_tilthead_04r, 2.5)
+emoticon(Characters.An, Emoticons.emo_hirameki, 0, 2)
+text("……そうだ。うちの店の新メニューに、\nフルーツジュースやデトックスウォーターとか\n提案してみるのもいいかも！")
+wait_click()
+
+

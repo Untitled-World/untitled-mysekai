@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_029_0123
+
+
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_33_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.close_normal)
+change_npc_eye(Characters.VbsMiku, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.normal02)
+change_animation(Characters.VbsMiku, Motions.w_adult_notice_01, 0)
+emoticon(Characters.VbsMiku,Emoticons.emo_odoroki,0,1.5)
+text("あ……！")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.VbsMiku, EyePresets.close_normal)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.normal02)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile02,0.3)
+change_animation(Characters.VbsMiku, Motions.w_adult_tilthead_02l, 0)
+text("ごめん。実は、サンドイッチを一緒に食べようと思って\nメイコに作ってもらってたのに、持ってくるのを忘れて……")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_23_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.close_sad)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal_sad,1.7)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile02)
+change_animation(Characters.VbsMiku, Motions.w_adult_shakehead_01, 0)
+text("今頃、向こうにいる誰かに食べられてるだろうな")
+wait_click()
+
+

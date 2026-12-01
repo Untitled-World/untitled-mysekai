@@ -1,0 +1,45 @@
+-- シナリオID : mysekai_talk_night22_020_001
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+--
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_night22_020_001_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_tilthead_03, 0)
+text("キミは、夢とか目標とかってある？")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_night22_020_001_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_sad)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,2.0)
+change_npc_eye(Characters.Mizuki, EyePresets.close_sad,4.0)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,4.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile03)
+change_animation(Characters.Mizuki, Motions.w_cool_shakehead_01, 0)
+change_animation(Characters.Mizuki, Motions.w_adult_nod_01, 4.0)
+text("ボクはそういうの、全然考えられてなかったんだ。\nでも最近は、こうなれたらいいかもっていうイメージが\nちょっとずつわいてきててさ")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_night22_020_001_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_eye(Characters.Mizuki, EyePresets.smile_sad,5.6)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile03)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02,5.6)
+change_animation(Characters.Mizuki, Motions.w_adult_tilthead_02l, 0)
+change_animation(Characters.Mizuki, Motions.w_adult_tilthead_02r, 5.6)
+text("なんか、今までとはちょっと違う意味で毎日が楽しいって感じ？\nって、こんなこと言ってもわかんないよね！")
+wait_click()
+
+-- 
+

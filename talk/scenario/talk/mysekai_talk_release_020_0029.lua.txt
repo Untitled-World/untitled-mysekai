@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_020_0029
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0029_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_tilthead_05, 0)
+text("うわー、惜しいなあ。色が灰色だったら、\nボクが好きなアニメでよく見る公園の土管なのに")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0029_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_joy_01, 0)
+emoticon(Characters.Mizuki, Emoticons.emo_joy , 0)
+text("あと、緑色で地面に埋まってたら有名なゲームのアレだよね！\nねえ、せっかくだしどっちかに色変えない？")
+wait_click()
+
+
+

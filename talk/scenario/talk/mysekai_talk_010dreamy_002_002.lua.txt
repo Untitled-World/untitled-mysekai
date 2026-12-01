@@ -1,0 +1,38 @@
+-- シナリオID : mysekai_talk_010dreamy_002_002
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_010dreamy_002_002_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_04l, 0)
+text("小さい頃、お母さんやお兄ちゃんに\nいっぱい絵本を読んでもらったって話したっけ？")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_010dreamy_002_002_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_adult_nod_02, 0)
+text("アタシね、自分で絵本を読めるようになってからは\n仲良しのうさぎのぬいぐるみに読んであげてたんだよ")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_010dreamy_002_002_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_eye(Characters.Saki, EyePresets.normal,3.9)
+change_npc_eye(Characters.Saki, EyePresets.smile_sad,4.2)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 0)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_05, 4.2)
+text("お兄ちゃんのマネをして、ちゃんと役にもなりきって！\n上手にできてたかはわかんないけどね")
+wait_click()
+
+-- 

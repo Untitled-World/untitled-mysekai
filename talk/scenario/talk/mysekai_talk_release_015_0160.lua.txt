@@ -1,0 +1,46 @@
+﻿-- シナリオID : mysekai_talk_release_015_0160
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.6)
+look_at_body(Characters.Nene, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0160_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile03)
+change_animation(Characters.Nene, Motions.w_silent_nod_04, 0)
+text("わたし達は、もともとフェニックスワンダーランドっていう\n遊園地のステージでショーをやってたんだ")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0160_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile03)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_07, 0)
+
+change_npc_eye(Characters.Nene, EyePresets.close_sad, 5.6)
+change_npc_eye(Characters.Nene, EyePresets.normal, 5.9)
+change_animation(Characters.Nene, Motions.w_silent_joy_13, 5.6)
+text("お互いの夢のために離れなきゃいけないかもって\n思ったこともあったけど……\nみんなで一緒に夢を叶えるために頑張ることにしたんだ")
+wait_click()
+
+
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0160_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.close_normal)
+change_npc_eye(Characters.Nene, EyePresets.hohoemi, 0.3)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile03)
+change_animation(Characters.Nene, Motions.w_adult_joy_01, 0)
+text("そうだね……うん、大切な仲間だよ")
+wait_click()
+
+
+

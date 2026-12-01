@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_009_0032
+
+
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0032_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal)
+change_npc_eye(Characters.Kohane, EyePresets.normal_r,0.3)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal,1.2)
+change_npc_eye(Characters.Kohane, EyePresets.normal_l,1.5)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal,2.4)
+change_npc_eye(Characters.Kohane, EyePresets.normal_r,2.7)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal,3.3)
+change_npc_eye(Characters.Kohane, EyePresets.normal,3.6)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_lookaway_01, 0)
+change_animation(Characters.Kohane, Motions.w_adult_nod_02, 3.3)
+text("いろいろ置いてある……。\nあ、空の鉢もこんなに……")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0032_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_joy_02, 0)
+emoticon(Characters.Kohane, Emoticons.emo_happy , 0 )
+text("これに全部お花が植えられたら、\nこのお庭はもっと綺麗で賑やかになるね。楽しみだな")
+wait_click()
+
+
+

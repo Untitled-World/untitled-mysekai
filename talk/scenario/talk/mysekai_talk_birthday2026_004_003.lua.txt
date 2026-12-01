@@ -1,0 +1,40 @@
+-- シナリオID : mysekai_talk_birthday2026_004_003
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_birthday2026_004_003_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_silent_joy_12, 0)
+text("今日はいろいろありがとう。\nこんな風にお祝いされるなんて思ってなかったな")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_birthday2026_004_003_02_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_silent_joy_04, 0)
+text("おかげで、すごく楽しい誕生日会だった")
+wait_click()
+
+-- 
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_birthday2026_004_003_03_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+change_animation(Characters.Shiho, Motions.w_normal_nod_01, 0)
+text("今度、何かお返しさせてよ。\nしてほしいこととか、考えておいて")
+wait_click()
+
+-- 
+
+hide_talk_window()
+change_npc_eye(Characters.Shiho, EyePresets.normal)
+change_animation(Characters.Shiho, Motions.w_cool_shakehand_01, 0)
+wait_time(3, false)

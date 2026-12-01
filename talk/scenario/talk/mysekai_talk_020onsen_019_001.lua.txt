@@ -1,0 +1,32 @@
+-- シナリオID : mysekai_talk_020onsen_019_001
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_020onsen_019_001_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal02)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_04l, 0)
+text("え、露天風呂！？\nしかも、めちゃくちゃ本格的じゃん")
+wait_click()
+
+-- 
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_020onsen_019_001_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_adult_tilthead_03r, 0)
+
+change_npc_eye(Characters.Ena, EyePresets.close_normal, 3.2)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad,3.5)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile01, 3.2)
+change_animation(Characters.Ena, Motions.w_normal_nod_03, 3.2)
+text("すごいけど、どこに源泉が……。\n……って、ここはセカイなんだし、気にするだけ無駄か")
+wait_click()
+
+-- 

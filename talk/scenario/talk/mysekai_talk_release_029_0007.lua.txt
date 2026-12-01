@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_029_0007
+
+
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_13_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_normal_nod_01, 0)
+text("私達、ここを通ってこのセカイに来たんだね")
+wait_click()
+
+
+
+label("ミク")
+
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.smile01)
+change_animation(Characters.VbsMiku, Motions.w_silent_fun_01, 0)
+text("他のセカイに来られるなんて全然考えてなかったけど、\nこういう偶然の出会いはおもしろいし、私は大歓迎だよ")
+wait_click()
+
+

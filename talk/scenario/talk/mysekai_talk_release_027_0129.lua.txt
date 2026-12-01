@@ -1,0 +1,47 @@
+﻿-- シナリオID : mysekai_talk_release_027_0129
+
+
+
+look_at_body(Characters.Player, Characters.LonMiku, 0.5)
+look_at_body(Characters.LonMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_01_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_adult_tilthead_02r, 0)
+text("この前、志歩が学校で使ってるノートを見せてもらったんだけど、\nすごくわかりやすくて教科書みたいだったよ")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_adult_tilthead_02l, 0)
+text("志歩のことだから、ノートの書きかたに\nこだわりがあるのかなって思ってたんだけど……")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal,1)
+change_npc_eye(Characters.LonMiku, EyePresets.normal,1.5)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_cool_nod_02, 0)
+text("忙しくてあんまり学校に来れない友達に\nいつでも見せてあげられるように、わかりやすく書いてるんだって")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.smile)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_silent_tilthead_03, 0)
+text("……志歩って、そういうところあるんだよね")
+wait_click()
+
+

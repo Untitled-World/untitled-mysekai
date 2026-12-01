@@ -1,0 +1,45 @@
+-- シナリオID : mysekai_talk_halloween2025_099_012
+
+-- look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Nene, 0.6)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_halloween2025_099_012_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_tilthead_02, 0)
+text("ハロウィンの時期って、\nカイトさんが大変そうにしてるイメージがあるな")
+wait_click()
+
+-- 
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_23_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile_sad)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_cool_tilthead_02l, 0)
+text("あはは……。ミク達やぬいぐるみのみんなが、\nこぞっていたずらしに来るからね")
+wait_click()
+
+-- 
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal_sad)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile02)
+change_animation(Characters.WnsKAITO, Motions.m_adult_nod_02l, 0)
+text("ダンボール箱いっぱいのお菓子があっても\n途中で足りなくなってしまって、結局いたずらされてしまうんだ")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_halloween2025_099_012_04_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_joy_01, 0)
+text("そんなにあっても足りないなんて、\nそれだけカイトさんが人気者ってことなのかも")
+wait_click()
+
+-- 

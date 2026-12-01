@@ -1,0 +1,72 @@
+﻿-- シナリオID : mysekai_talk_release_099_0012
+
+
+
+
+look_at_body(Characters.LonMiku, Characters.Ichika, 0.6)
+look_at_body(Characters.Ichika, Characters.LonMiku, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.normal01)
+change_animation(Characters.LonMiku, Motions.w_cool_tilthead_02, 0)
+emoticon(Characters.LonMiku,Emoticons.emo_hatena,0,1.5)
+text("これって、パンが焼けたら飛ぶんだよね？")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_099_0012_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.normal01)
+change_animation(Characters.Ichika, Motions.w_silent_joy_08, 0)
+text("え？")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.LonMiku, EyePresets.normal,1.5)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile01)
+change_animation(Characters.LonMiku, Motions.w_cool_nod_01, 0)
+text("この前、咲希が教えてくれたんだ。\nトースターでパンを焼くと、\n焼き上がった時に飛ぶからおもしろいって")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_06_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile03)
+change_animation(Characters.LonMiku, Motions.w_adult_tilthead_03l, 0)
+text("天井に当たったりするのかな。\n一歌は知ってる？")
+wait_click()
+
+
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_release_099_0012_05_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal)
+change_npc_eye(Characters.Ichika, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_silent_tilthead_06, 0)
+text("えっと、たしかにパンが跳び出してくるけど……\n多分、ミクが想像してるほど高くは飛ばない、かな")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_35_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal)
+change_npc_eye(Characters.LonMiku, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.normal03)
+change_animation(Characters.LonMiku, Motions.w_silent_nod_02, 0)
+text("え……そ、そうなんだ")
+wait_click()
+
+

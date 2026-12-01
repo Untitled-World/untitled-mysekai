@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_002_0057
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0057_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+emoticon(Characters.Saki,Emoticons.emo_hirameki,0,2)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_03r, 0)
+text("これ、ゴロゴロ～ってやって腹筋鍛えるやつだよね！")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0057_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_normal_joy_01, 0)
+text("誰が一番できるか、みんなで競争したいな～！")
+wait_click()
+
+

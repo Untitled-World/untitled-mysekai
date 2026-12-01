@@ -1,0 +1,33 @@
+-- シナリオID : mysekai_talk_021avenew_010_002
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_021avenew_010_002_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.surprise)
+change_npc_eye(Characters.An, EyePresets.smile,2.4)
+change_npc_mouth(Characters.An, LipSyncPresets.normal02)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01,2.4)
+change_animation(Characters.An, Motions.w_cute_tilthead_04r, 0)
+change_animation(Characters.An, Motions.w_adult_nod_02, 2.4)
+emoticon(Characters.An,Emoticons.emo_bikkuri,0,1.5)
+text("あっ、この電話ボックス！\nアメリカでも同じようなの見たよ！")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_021avenew_010_002_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_eye(Characters.An, EyePresets.smile,3.1)
+change_npc_eye(Characters.An, EyePresets.normal,4.4)
+change_npc_eye(Characters.An, EyePresets.smile,8.0)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cute_tilthead_04l, 0)
+change_animation(Characters.An, Motions.w_normal_tilthead_05,8.0)
+text("空港に着いた時とか街を見た時も『海外だ！』\nってすごい実感したけど、電話ボックス見つけた時も\n『映画とかで見たやつ！』って指さしちゃったな")
+wait_click()
+
+-- 

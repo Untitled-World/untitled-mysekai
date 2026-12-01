@@ -1,0 +1,34 @@
+-- シナリオID : mysekai_talk_002sport_039_002
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_41_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal03)
+change_animation(Characters.VbsLen, Motions.m_happy_tilthead_01, 0)
+text("野球の道具がある！\nあ、でも、グローブひとつだけか……")
+wait_click()
+
+-- 
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_happy_nod_02, 0)
+text("オレ、キャッチボールやってみたいんだよね！\n近いところから始めて、どんどん距離とって遠くなってくやつ！")
+wait_click()
+
+-- 
+
+label("レン")
+voice("talk", "partvoice_mysekai_37_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_normal_nod_04, 0)
+text("もしやったら、どれくらいの距離まで行けるかな？\nこのセカイの端から端までできたら、ものすごいよな！")
+wait_click()
+
+-- 

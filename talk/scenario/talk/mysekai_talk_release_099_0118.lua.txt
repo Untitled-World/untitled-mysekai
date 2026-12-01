@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_099_0118
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0118_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+text("こっちのセカイは、あたし達のいるセカイとは全然違うね〜")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_099_0118_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+text("まあ、オレ達のセカイは遊園地に港に、\n賑やかで人も集まる……いや、ぬいぐるみも集まる場所だからな")
+wait_click()
+
+
+
+label("司")
+voice("talk", "voice_mysekai_talk_release_099_0118_03_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+text("こういうのどかで静かな場所も、たまにはいいものだな")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_099_0118_04_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+text("うんうん♪　気持ちがほわほわ～んってして、\nあたしも好きだなあ～")
+wait_click()
+
+

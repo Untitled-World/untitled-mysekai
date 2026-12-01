@@ -1,0 +1,36 @@
+﻿-- シナリオID : mysekai_talk_release_002_0157
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.6)
+look_at_body(Characters.Saki, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0157_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal_sad)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_silent_tilthead_04, 0)
+text("アタシ、小さい頃は体が弱くて、\nあんまり学校に行けなかったんだ")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0157_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.sparkling,0.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_happy_fun_01, 0)
+emoticon(Characters.Saki,Emoticons.emo_happy)
+
+change_npc_eye(Characters.Saki, EyePresets.smile, 2)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02, 2)
+change_animation(Characters.Saki, Motions.w_normal_joy_02, 2)
+text("でも今は、すっごく元気！\n学校も行って、いっちゃん達と一緒にバンドもできてて……\n毎日とっても楽しいよ！")
+wait_click()
+
+
+

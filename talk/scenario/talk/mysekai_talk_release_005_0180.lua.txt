@@ -1,0 +1,39 @@
+﻿-- シナリオID : mysekai_talk_release_005_0180
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.6)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0180_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_joy_01, 0)
+text("雪だ〜！　サモちゃんがいたら、きっとすっごく\n喜んでただろうな〜")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0180_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_fun_01, 0)
+text("サモちゃんは雪が大好きで、雪の日はいつもの何倍も\nしっぽをブンブンして喜ぶんだ")
+wait_click()
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0180_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad,3)
+change_npc_eye(Characters.Minori, EyePresets.smile_sad,8.5)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_adult_nod_01, 0)
+change_animation(Characters.Minori, Motions.w_adult_tilthead_02r, 3)
+text("うん！　とってもかわいいんだよ〜！\nあ、でも……すっごくはしゃぐからお散歩が大変なんだ……あはは")
+wait_click()
+
+
+

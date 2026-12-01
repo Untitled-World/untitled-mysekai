@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_011_0022
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0022_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_smart_tilthead_02r, 0)
+text("こういうタイプのトースター、なんか懐かしいな")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0022_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_happy_tilthead_02r, 0)
+text("すげえ小さい頃、姉貴とふたりでパン突っ込んで\nどっちのパンが先に飛び出すかって、よく競争してたんだ")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0022_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_01, 0)
+text("誤差だろってくらいの差しかねえのに、\nこっちが早かったとかどうだとか騒いでた。\n今思うと、くだらねえよな")
+wait_click()
+
+

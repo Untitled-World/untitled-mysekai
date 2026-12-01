@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_099_0083
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0083_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+text("ソファふかふかで気持ちいいな。\n私の部屋にも欲しいくらい")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_099_0083_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+text("まあ、オレもソファは部屋にあるが……。\nさすがにふたり掛け用はでかいし、かなり場所とられるぞ")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0083_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal_sad)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+text("そうなんだよね……。\nやっぱり、ベッドで我慢かな")
+wait_click()
+
+

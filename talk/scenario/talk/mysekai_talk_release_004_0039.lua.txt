@@ -1,0 +1,20 @@
+﻿-- シナリオID : mysekai_talk_release_004_0039
+
+
+
+look_at_body(Characters.Player, Characters.Shiho, 0.5)
+look_at_body(Characters.Shiho, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("志歩")
+voice("talk", "voice_mysekai_talk_release_004_0039_01_004", Characters.Shiho)
+change_npc_eye(Characters.Shiho, EyePresets.smile_sad)
+change_npc_mouth(Characters.Shiho, LipSyncPresets.smile03)
+change_animation(Characters.Shiho, Motions.w_silent_fun_01, 0)
+emoticon(Characters.Shiho,Emoticons.emo_happy)
+text("う……。\n本当に招かれる……")
+wait_click()
+
+

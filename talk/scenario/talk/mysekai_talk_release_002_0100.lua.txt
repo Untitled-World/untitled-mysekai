@@ -1,0 +1,40 @@
+﻿-- シナリオID : mysekai_talk_release_002_0100
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0100_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_joy_01, 0)
+emoticon(Characters.Saki,Emoticons.emo_kirakira)
+text("これで新しい星発見しちゃおっかな！")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0100_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02, 0)
+text("新しい星って、見つけた人が名前つけていいんだって！\nだからアタシなら、『Leo/need』って名前をつけて——")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0100_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal_sad)
+change_npc_mouth(Characters.Saki, LipSyncPresets.normal02)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_03l, 0)
+text("……あれ？\nそれってちょっと、しし座っぽくなっちゃう？")
+wait_click()
+
+

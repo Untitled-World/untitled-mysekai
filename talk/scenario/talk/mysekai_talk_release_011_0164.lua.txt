@@ -1,0 +1,27 @@
+﻿-- シナリオID : mysekai_talk_release_011_0164
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0164_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_nod_01, 0)
+text("男女混合チームってのは、\n歌の表現の幅が広くて、いろいろ楽しめるぞ")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0164_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal_angry)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_joy_01, 0)
+text("イベントでよく歌う定番曲なんかは、歌詞割り変えたり、\nハモるメンツを変えたりするだけでも、印象変わるからな")
+wait_click()
+
+

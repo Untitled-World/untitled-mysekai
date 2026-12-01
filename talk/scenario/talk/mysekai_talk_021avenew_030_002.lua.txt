@@ -1,0 +1,24 @@
+-- シナリオID : mysekai_talk_021avenew_030_002
+
+look_at_body(Characters.Player, Characters.WnsMiku, 0.5)
+look_at_body(Characters.WnsMiku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.smile)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01)
+change_animation(Characters.WnsMiku, Motions.w_cute_tilthead_02, 0)
+text("ねえねえ、このタル転がしてもいい？\nミク、上に乗ってコロコロコローってやりたいんだっ☆")
+wait_click()
+
+-- 
+
+label("ミク")
+change_npc_eye(Characters.WnsMiku, EyePresets.normal_angry)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile02)
+change_animation(Characters.WnsMiku, Motions.u_mizuki_pose_01, 0,1.4)
+text("あ、カイトにはしーっだよ！\nきっと、『危ないからダメ』って言われちゃうから！")
+wait_click()
+
+-- 

@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_009_0081
+
+
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0081_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_tilthead_02l, 0)
+text("あ、この子、ぺんぴょんだっけ？\n前にテレビで話題になってたよ")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0081_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_nod_01, 0)
+text("この子は野球の帽子とバットを持ってるけど、\n他にもサッカーボールやトランペットを持ってる子もいて、\n部活をやってる学生に特に人気って、そのテレビでは言ってたな")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_009_0081_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_joy_02, 0)
+emoticon(Characters.Kohane, Emoticons.emo_joy)
+text("ふふ。同じ部活の仲間でそろえて持つの、楽しそうだね")
+wait_click()
+
+

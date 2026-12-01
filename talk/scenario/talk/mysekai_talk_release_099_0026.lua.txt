@@ -1,0 +1,46 @@
+﻿-- シナリオID : mysekai_talk_release_099_0026
+
+label("ミク")
+voice("talk", "partvoice_mysekai_41_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.normal)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.hawawa)
+text("ここはいつ来ても、落ち着くな。\n私達のセカイじゃないのに、なんでだろ？")
+wait_click()
+
+
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_43_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+text("このセカイを形作っている想いが\n影響しているんでしょうね")
+wait_click()
+
+
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.close_normal)
+change_npc_eye(Characters.LonLuka, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+text("この、あたたかくて優しいたくさんの想いが、\nここに来る人を誰でも受け入れてくれるから")
+wait_click()
+
+
+
+label("ミク")
+change_npc_eye(Characters.LonMiku, EyePresets.close_normal)
+change_npc_eye(Characters.LonMiku, EyePresets.hohoemi,0.3)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.smile03)
+text("そうだね……")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_band", Characters.LonMiku)
+change_npc_eye(Characters.LonMiku, EyePresets.smile)
+change_npc_mouth(Characters.LonMiku, LipSyncPresets.lip13)
+text("（これからも、そんなセカイであってくれたら嬉しいな）")
+wait_click()
+
+

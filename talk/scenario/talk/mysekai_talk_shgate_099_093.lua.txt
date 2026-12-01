@@ -1,0 +1,60 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_093
+
+-- look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Toya, 0.5)
+wait_time(0.5,false)
+
+-- 
+-- 
+label("冬弥")
+voice("talk", "voice_mysekai_talk_shgate_099_093_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal, 0)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,0)
+change_animation(Characters.Toya, Motions.m_adult_tilthead_02r, 0)
+change_animation(Characters.Toya, Motions.m_adult_nod_02r, 2.2)
+text("ここに来た時も思いましたが、\n本当にいろいろなセカイがあるんですね")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_093_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,0)
+change_animation(Characters.Tsukasa, Motions.m_cool_nod_02, 0)
+text("そうだな。ちなみにオレ達のセカイには、\n動いて喋るぬいぐるみがいるぞ")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_shgate_099_093_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal, 0)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01,0)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_02r, 0)
+text("ぬいぐるみがですか？")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_shgate_099_093_04_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal, 0)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile, 3.4)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,0)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+change_animation(Characters.Tsukasa, Motions.m_happy_tilthead_02r, 3.4)
+text("ああ。いろいろな性格のやつがいるが、\n皆、ショーが大好きな、いいやつらばかりだな")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_shgate_099_093_05_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal, 0)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,0)
+change_animation(Characters.Toya, Motions.m_normal_nod_02r, 0)
+change_animation(Characters.Toya, Motions.m_normal_tilthead_02r, 5)
+text("なるほど……司先輩達らしい、楽しそうなセカイですね。\n機会があれば、そのぬいぐるみとも会ってみたいです")
+wait_click()

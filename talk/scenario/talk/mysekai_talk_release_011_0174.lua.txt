@@ -1,0 +1,46 @@
+-- シナリオID : mysekai_talk_release_011_0174
+
+
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0174_01_011", Characters.Akito)
+
+change_npc_eye(Characters.Akito,EyePresets.close_normal)
+change_npc_eye(Characters.Akito,EyePresets.normal_l,0.3)
+change_npc_eye(Characters.Akito,EyePresets.close_normal,1.2)
+change_npc_eye(Characters.Akito,EyePresets.normal_r,1.5)
+change_npc_eye(Characters.Akito,EyePresets.close_normal,2.0)
+change_npc_eye(Characters.Akito, EyePresets.normal, 2.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_adult_lookaway_01, 0)
+change_animation(Characters.Akito, Motions.m_normal_idl_01, 2.0)
+text("物騒な音してるな……")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0174_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_01, 0)
+text("オレが住んでるところでも、\n急に天気悪くなって雷鳴り出す時あるんだよな。\nしかも、たまにひょうまで降ったりするし")
+wait_click()
+
+
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_release_011_0174_03_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal_angry,0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_nod_01, 0)
+text("……って、言ってたら\nここでもひょうになるんじゃねえの？")
+wait_click()
+
+
+

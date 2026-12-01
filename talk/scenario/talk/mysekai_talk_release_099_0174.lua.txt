@@ -1,0 +1,69 @@
+﻿-- シナリオID : mysekai_talk_release_099_0174
+
+
+
+
+look_at_body(Characters.WnsMiku, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.WnsMiku, 0.5)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_01_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.smile01)
+change_animation(Characters.WnsMiku, Motions.w_cute_nod_01, 0)
+text("わあ！　このお野菜、綺麗な色だよ☆")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_099_0174_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02l, 0)
+text("そうだね。色は、綺麗だと思うよ")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_39_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.normal)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.normal04)
+change_animation(Characters.WnsMiku, Motions.w_cute_tilthead_02, 0)
+text("……あれれ？\n類くん、おめめ、閉じたままだよ？")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_099_0174_04_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_sad)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_02l, 0)
+text("すまない。僕は今、目の前の現実に、\n目をつむることしかできないんだ")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_35_021_wonder", Characters.WnsMiku)
+change_npc_eye(Characters.WnsMiku, EyePresets.trouble)
+change_npc_mouth(Characters.WnsMiku, LipSyncPresets.hawawa)
+change_animation(Characters.WnsMiku, Motions.w_cute_hawawa_01, 0)
+emoticon(Characters.WnsMiku, Emoticons.emo_sweat , 0 , 2.5)
+text("……あ、そっか！\n類くん、お野菜嫌いだったね。ごめんね～")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_099_0174_06_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_sad)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_shakehead_01, 0)
+text("いや、いいんだよミクくん。\n悪いのは、そこに転がっている自己主張の強い赤色と黄色だからね")
+wait_click()
+
+

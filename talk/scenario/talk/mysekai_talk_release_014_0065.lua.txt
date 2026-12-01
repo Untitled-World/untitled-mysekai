@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_014_0065
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.6)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0065_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_normal_tilthead_01, 0)
+text("あたし、これ得意なんだ〜！\nこの前司くん達と何秒座れるか勝負したら、一番だったよ☆")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0065_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_normal)
+change_npc_eye(Characters.Emu, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_01, 0)
+text("そのあと、ボールの上で立ったら\n玉乗りの練習になるかもって思って立とうとしたんだけど……\n転びそうになっちゃって寧々ちゃん達に怒られちゃった～")
+wait_click()
+
+
+

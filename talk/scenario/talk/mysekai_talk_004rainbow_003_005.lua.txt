@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_004rainbow_003_005
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_004rainbow_003_005_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.normal01)
+change_animation(Characters.Honami, Motions.w_cute_tilthead_03r, 0)
+text("わ……いろいろ置いてあるね。\nでも、種類ごとに箱とか筆立てにしまった方が……")
+wait_click()
+
+-- ２行目ぽつりと
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_004rainbow_003_005_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal)
+change_npc_eye(Characters.Honami, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_01, 0)
+text("……あ、ご、ごめんね！\nバイトで家事手伝いをやらせてもらってるから、\nつい、どう片付けるかを考えちゃって")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_004rainbow_003_005_03_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile_sad)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_joy_01, 0)
+emoticon(Characters.Honami, Emoticons.emo_sweat, 0 , 2.7 ,false)
+text("えっと、本当に気にしないで！\n収納の仕方は人それぞれだし！　ね？")
+wait_click()
+
+-- 

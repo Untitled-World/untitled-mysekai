@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_010dreamy_012_002
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_010dreamy_012_002_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_nod_02r, 0)
+text("ふわふわで気持ちよさそうなクッションだな。\nそれに、雲のデザインというのもいいと思う")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_010dreamy_012_002_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_tilthead_02r, 0)
+text("特に、雲に触れてみたい、座ってみたいと思ったことが\nある人にとっては、それを叶えてくれるようなクッションだ")
+wait_click()
+
+-- 

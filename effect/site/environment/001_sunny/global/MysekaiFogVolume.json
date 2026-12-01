@@ -1,0 +1,59 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6217661078124186913
+  },
+  "m_Name": "MysekaiFogVolume",
+  "active": 1,
+  "enabled": {
+    "m_OverrideState": 1,
+    "m_Value": 1
+  },
+  "density": {
+    "m_OverrideState": 1,
+    "m_Value": 1.0
+  },
+  "nearColor": {
+    "m_OverrideState": 1,
+    "m_Value": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+    }
+  },
+  "nearDensity": {
+    "m_OverrideState": 1,
+    "m_Value": 0.0
+  },
+  "farColor": {
+    "m_OverrideState": 1,
+    "m_Value": {
+      "r": 0.3254716992378235,
+      "g": 0.7585550546646118,
+      "b": 1.0,
+      "a": 1.0
+    }
+  },
+  "farDensity": {
+    "m_OverrideState": 1,
+    "m_Value": 0.5
+  },
+  "fogStartDistance": {
+    "m_OverrideState": 1,
+    "m_Value": 10.0
+  },
+  "fogEndDistance": {
+    "m_OverrideState": 1,
+    "m_Value": 30.0
+  },
+  "fogHeight": {
+    "m_OverrideState": 1,
+    "m_Value": 15.0
+  }
+}

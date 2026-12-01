@@ -1,0 +1,45 @@
+-- シナリオID : mysekai_talk_wlshuffle03_008_001
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.5)
+look_at_body(Characters.Shizuku, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_wlshuffle03_008_001_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal,5.5)
+change_npc_eye(Characters.Shizuku, EyePresets.hohoemi,5.8)
+change_npc_eye(Characters.Shizuku, EyePresets.smile,8.4)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_01, 0)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_01, 5.5)
+text("実はこの前、セカイが生まれる瞬間を見たのよ。\n本当に綺麗で……思わず見惚れてしまったの")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_wlshuffle03_008_001_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_eye(Characters.Shizuku, EyePresets.close_normal,8.0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_02r, 0)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_02l, 5.4)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_01, 8.0)
+text("私達やあなたのセカイも、あんなふうに生まれたのかしら。\nそんなことを考えていたら、胸がじーんとして……")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_wlshuffle03_008_001_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_eye(Characters.Shizuku, EyePresets.smile,0.5)
+change_npc_eye(Characters.Shizuku, EyePresets.hohoemi,5.0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile03,5.0)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_02, 0)
+text("ふふ、言葉にするのが難しいわね。\nでも——とっても大切な思い出になったわ")
+wait_click()
+
+-- 

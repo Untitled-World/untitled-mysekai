@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_016_0129
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0129_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_nod_02r, 0)
+text("大きなリュックだね。これなら、いろいろな物が入るし\nちょっと大きめの道具も入って便利そうだ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0129_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02r, 0)
+text("……おや？　『ちょっと大きめの道具』が気になるのかな？\nいろいろあるよ。例えば——")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0129_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile03)
+change_animation(Characters.Rui, Motions.m_adult_joy_01)
+text("高いところに手が届くようにするための簡易的なポップアップに、\n効率的に筋トレが出来るパワードスーツ、とかね")
+wait_click()
+
+

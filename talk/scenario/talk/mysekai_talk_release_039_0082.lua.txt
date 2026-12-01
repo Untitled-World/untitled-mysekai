@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_039_0082
+
+
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+emoticon(Characters.VbsLen, Emoticons.emo_waiwai, 0 , 1.5)
+voice("talk", "partvoice_mysekai_22_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.smile)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_normal_tilthead_03l, 0)
+text("あはは！　いろいろ詰めすぎて、\nパンもフルーツもとび出ちゃってる！")
+wait_click()
+
+
+
+label("レン")
+change_npc_eye(Characters.VbsLen, EyePresets.normal)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile02)
+change_animation(Characters.VbsLen, Motions.m_normal_talk_01, 0)
+change_animation(Characters.VbsLen, Motions.m_normal_nod_03r, 2.5)
+text("オレでよかったら、持ってくの手伝うよ。\nお礼は、おやつのおすそ分けってことでよろしく！")
+wait_click()
+
+

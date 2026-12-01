@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_042_0073
+
+
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_52_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.close_normal)
+change_npc_eye(Characters.LonLuka, EyePresets.surprise,0.3)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.normal02)
+change_animation(Characters.LonLuka, Motions.w_adult_tilthead_01, 0)
+text("こんなに早く音符が流れていくなんて……")
+wait_click()
+
+
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.close_normal)
+change_npc_eye(Characters.LonLuka, EyePresets.normal_angry,0.3)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile03)
+change_animation(Characters.LonLuka, Motions.w_normal_nod_01, 0)
+text("これを攻略するのは、\nギターを弾けるようになるより難しいかもしれないわね……")
+wait_click()
+
+

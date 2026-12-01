@@ -1,0 +1,119 @@
+﻿-- シナリオID : mysekai_talk_tutorial_020_002
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+
+voice("talk", "voice_mysekai_talk_tutorial_020_002_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal02)
+change_animation(Characters.Mizuki, Motions.w_normal_joy_02, 0)
+
+change_npc_eye(Characters.Mizuki, EyePresets.smile, 3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01, 3)
+change_animation(Characters.Mizuki, Motions.w_normal_joy_01, 3)
+emoticon(Characters.Mizuki, Emoticons.emo_joy,3.7)
+text("絵名だけ、部屋見せてもらってズルいよー。\nボクもおじゃましまーす♪")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_tutorial_020_002_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_l,0.3)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal,1.3)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_r,1.6)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal,2.6)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,2.9)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cool_lookaway_01, 0)
+change_animation(Characters.Mizuki, Motions.w_normal_nod_01, 3)
+text("おお、意外とシンプル。\nっていうか、まだ家具も必要最低限って感じだね？")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_tutorial_020_002_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile03)
+change_animation(Characters.Mizuki, Motions.w_adult_tilthead_02r, 0)
+text("……あはは。絵名にも同じこと言われたんだ？")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_tutorial_020_002_04_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal01)
+change_animation(Characters.Mizuki, Motions.w_adult_tilthead_02l, 0)
+text("……え？\nもっといろいろ飾って、賑やかな感じにしたい？")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_tutorial_020_002_05_020", Characters.Mizuki)
+
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,1.8)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01, 1.8)
+change_animation(Characters.Mizuki, Motions.w_cool_tilthead_01, 0)
+
+text("そうだな……。ちょっとした小物を置いたり、\n壁に何か飾ってみるのがいいんじゃないかな！")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_tutorial_020_002_06_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cool_nod_02)
+text("あとは……やっぱり、\nどんな部屋を作りたいかっていうイメージは大事だと思う！")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_tutorial_020_002_07_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_02, 0)
+text("どう？　カワイイ部屋とか、大人っぽい部屋とか、\nイメージわいてきそう？")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_tutorial_020_002_08_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_eye(Characters.Mizuki, EyePresets.smile,0.7)
+change_npc_eye(Characters.Mizuki, EyePresets.normal,1.2)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02)
+change_animation(Characters.Mizuki, Motions.w_cute_nod_01, 0)
+text("……お、いいじゃんいいじゃん！\nそういう感じ♪")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_tutorial_020_002_09_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02)
+change_animation(Characters.Mizuki, Motions.w_cool_joy_02, 0)
+emoticon(Characters.Mizuki, Emoticons.emo_happy)
+text("それじゃあ、ばっちり模様替えしちゃおう♪")
+wait_click()

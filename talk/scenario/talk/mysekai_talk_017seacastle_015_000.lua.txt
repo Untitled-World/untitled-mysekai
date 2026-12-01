@@ -1,0 +1,27 @@
+-- シナリオID : mysekai_talk_017seacastle_015_000
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_017seacastle_015_000_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03l, 0)
+text("ここって、水の中……なんだよね？\n魚もいるし、上は水面っぽいし……")
+wait_click()
+
+-- 
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_017seacastle_015_000_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01,3.3)
+change_animation(Characters.Nene, Motions.w_adult_tilthead_03r, 0)
+change_animation(Characters.Nene, Motions.w_silent_nod_05, 3.0)
+text("なんか不思議な感じだけど……。\n綺麗だし、いっか")
+wait_click()
+
+-- 

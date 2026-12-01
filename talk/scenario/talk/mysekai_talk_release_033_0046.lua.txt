@@ -1,0 +1,18 @@
+﻿-- シナリオID : mysekai_talk_release_033_0046
+
+
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+
+
+
+label("リン")
+voice("talk", "partvoice_mysekai_38_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.close_normal)
+change_npc_eye(Characters.MmjRin, EyePresets.surprise,0.3)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.normal01)
+change_animation(Characters.MmjRin, Motions.w_happy_joy_01, 0)
+text("これ、映像ちゃんと映るのかな？\n映ったとしても、白黒……？")
+wait_click()
+
+

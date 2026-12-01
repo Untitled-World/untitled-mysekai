@@ -1,0 +1,16 @@
+-- シナリオID : mysekai_talk_021avenew_029_002
+
+look_at_body(Characters.Player, Characters.VbsMiku, 0.5)
+look_at_body(Characters.VbsMiku, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("ミク")
+voice("talk", "partvoice_mysekai_38_021_street", Characters.VbsMiku)
+change_npc_eye(Characters.VbsMiku, EyePresets.normal)
+change_npc_mouth(Characters.VbsMiku, LipSyncPresets.normal01)
+change_animation(Characters.VbsMiku, Motions.w_cool_tilthead_01, 0)
+emoticon(Characters.VbsMiku,Emoticons.emo_hatena,0,1.5)
+text("このタル、何？\n転がして遊ぶとかじゃないよね")
+wait_click()
+
+-- 

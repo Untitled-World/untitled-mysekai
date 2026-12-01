@@ -1,0 +1,61 @@
+-- シナリオID : mysekai_talk_egg_008_003
+
+-- look_at_body(Characters.Player, , 0.5)
+look_at_fixture(Characters.Shizuku)
+look_at_to_npc(839,Characters.Shizuku, 0.5)
+wait_time(0.5, false)
+
+label("みみっち")
+fixture_voice("partvoice_02_177_egg", 839)
+change_fixture_character_eye(839, EyePresets.egg3_normal)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_tilthead_01")
+text("へえ、雫ちゃんには妹がいるぴょん？")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_egg_008_003_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_eye(Characters.Shizuku, EyePresets.smile,3.0)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_04r, 3.0)
+change_animation(Characters.Shizuku, Motions.w_adult_joy_01, 7.5)
+
+text("ええ。しぃちゃんって言って、とっっっても可愛くて\n会うたびについぎゅってしたくなるの")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_egg_008_003_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal_sad)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_02l, 0)
+text("でも、恥ずかしいからって\nいつも嫌がられちゃって……")
+wait_click()
+
+-- 
+
+label("みみっち")
+change_fixture_character_eye(839, EyePresets.egg3_normal)
+change_fixture_character_mouth(839, LipSyncPresets.egg3_normal01)
+change_fixture_timeline(839, "tl_egg3_nod_02")
+text("それは残念ぴょん。みみっちは、いつだって\nぎゅってしてもらえたら嬉しいぴょん！")
+wait_click()
+
+-- 
+
+label("雫")
+voice("talk", "voice_mysekai_talk_egg_008_003_05_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_eye(Characters.Shizuku, EyePresets.normal_sad,3.2)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_silent_joy_04, 0)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_01, 3.2)
+text("ありがとう、みみっち。\n１日だけでいいから、しぃちゃんも\nみみっちみたいに思ってくれないかしら？")
+wait_click()
+
+-- 

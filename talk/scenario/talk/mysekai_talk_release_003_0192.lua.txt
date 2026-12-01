@@ -1,0 +1,28 @@
+﻿-- シナリオID : mysekai_talk_release_003_0192
+
+
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0192_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_nod_02, 0)
+text("可愛い木だね。\nお花も咲いてるし、風船で飾りつけまでしてあって")
+wait_click()
+
+
+
+label("穂波")
+emoticon(Characters.Honami, Emoticons.emo_joy, 0 , 0 ,false)
+voice("talk", "voice_mysekai_talk_release_003_0192_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.smile)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile03)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_03r, 0)
+text("ふふ、見てるだけで楽しい気分になってくるな")
+wait_click()
+
+

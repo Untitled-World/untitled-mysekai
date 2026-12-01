@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_014_0046
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.6)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0046_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_happy_nod_01, 0)
+text("これ、テレビで見たことあるよ！\nお父さん役の人が、ガシャーン！ってひっくり返してるの！")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0046_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_normal)
+change_npc_eye(Characters.Emu, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile01)
+change_animation(Characters.Emu, Motions.w_happy_tilthead_01, 0)
+emoticon(Characters.Emu,Emoticons.emo_hatena,0,1.5)
+text("あれって、なんでひっくり返しちゃうんだろ〜？\n片づけするの、すっごく大変だよね！")
+wait_click()
+
+
+

@@ -1,0 +1,29 @@
+-- シナリオID : mysekai_talk_021avenew_020_002
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_021avenew_020_002_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_normal)
+change_npc_eye(Characters.Mizuki, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.hawawa)
+change_animation(Characters.Mizuki, Motions.w_cool_notice_01, 0)
+emoticon(Characters.Mizuki,Emoticons.emo_bikkuri,0,1.5)
+text("え、中にある電話、ダイヤル式！？")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_021avenew_020_002_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.close_angry)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_angry,0.3)
+change_npc_eye(Characters.Mizuki, EyePresets.smile_angry,4.4)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cool_angry_01, 0)
+text("ぱっと見も十分オシャレなのに、\n中の電話もレトロ風にするなんて、やるね！")
+wait_click()
+
+-- 

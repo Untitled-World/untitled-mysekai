@@ -1,0 +1,28 @@
+-- シナリオID : mysekai_talk_birthday2026_013_001
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_birthday2026_013_001_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal02)
+change_animation(Characters.Tsukasa, Motions.m_cool_tilthead_02r, 0)
+text("……ん？　記念写真だと？")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_birthday2026_013_001_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_happy_nod_01, 0)
+
+change_npc_eye(Characters.Tsukasa, EyePresets.smile,3)
+change_animation(Characters.Tsukasa, Motions.m_adult_joy_02, 3)
+text("ああ、もちろんいいぞ！　このスターの輝き、\nしかとそのカメラに収めるがいい！")
+wait_click()
+
+-- 

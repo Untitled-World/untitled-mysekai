@@ -1,0 +1,28 @@
+-- シナリオID : mysekai_talk_014space_013_002
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_014space_013_002_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_cool_tilthead_02l, 0)
+text("ここに置いてあるのは、宇宙食か？\nどんな味なのか、一度食べてみたいものだ")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_014space_013_002_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.close_normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal,2.6)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01,2.6)
+change_animation(Characters.Tsukasa, Motions.m_cool_shakehead_01, 0)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_04, 3.0)
+text("……いや、たしか通販で手に入るはずだ。\n今度、類達も誘って試してみるか！")
+wait_click()
+
+-- 

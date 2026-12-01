@@ -1,0 +1,26 @@
+﻿-- シナリオID : mysekai_talk_release_055_0042
+
+
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_48_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_happy_nod_02, 0)
+text("レトロなデザインのやかんだね")
+wait_click()
+
+
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile02)
+change_animation(Characters.WnsKAITO, Motions.m_happy_tilthead_02l, 0)
+text("でも、この可愛らしさに反して、\nお湯がわいたらものすごい音でピーって鳴るんだから、\n人……じゃないけど、見かけによらないよね")
+wait_click()
+
+

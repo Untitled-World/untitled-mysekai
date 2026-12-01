@@ -1,0 +1,31 @@
+﻿-- シナリオID : mysekai_talk_release_003_0151
+
+
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0151_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_silent_tilthead_02, 0)
+text("あなたにとっては、\nこのセカイ全体がお庭みたいなものなんだよね")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0151_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_03r, 0)
+
+change_npc_eye(Characters.Honami, EyePresets.smile,3.0)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile03,3.0)
+change_animation(Characters.Honami, Motions.w_adult_nod_05, 3.0)
+text("すごく素敵だなって思うけど……\nこんなに広いと、どこに何を置くか迷っちゃいそうだね")
+wait_click()
+
+

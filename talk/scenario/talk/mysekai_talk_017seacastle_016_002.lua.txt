@@ -1,0 +1,37 @@
+-- シナリオID : mysekai_talk_017seacastle_016_002
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_017seacastle_016_002_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_tilthead_02l, 0)
+text("……おや。この珊瑚、よく見ると淡く光っているんだね")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_017seacastle_016_002_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_tilthead_02l, 0)
+text("ある日、素潜り漁をしている漁師が\n海底で光る珊瑚を見つける。\n不思議に思って割ってみると、中からは美しい人魚姫が……！")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_017seacastle_016_002_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_eye(Characters.Rui, EyePresets.normal,3.0)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02l, 0)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 3.0)
+text("フフ。竹取物語ならぬ珊瑚取物語といったところかな")
+wait_click()
+
+-- 

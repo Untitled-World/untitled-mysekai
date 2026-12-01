@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_020_0065
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0065_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_normal_nod_02, 0)
+text("ヨガはゆっくり呼吸しながらやるから、\n他の運動と比ベてハードル低くていいよね")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0065_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_adult_tilthead_03l, 0)
+text("そういえば、絵名が肩こりが～とかいってたな。\nなんかよさそうなヨガがあったら、教えてあげてよ")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_release_020_0065_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_02, 0)
+emoticon(Characters.Mizuki, Emoticons.emo_joy , 0 )
+text("できれば、おもしろいポーズがいいな。\nそういうののほうが、見るのもやるのも楽しそうだし♪")
+wait_click()
+
+

@@ -1,0 +1,31 @@
+﻿-- シナリオID : mysekai_talk_release_014_0162
+
+
+
+look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0162_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.normal)
+change_npc_eye(Characters.Emu, EyePresets.close_sad,4.5)
+change_npc_eye(Characters.Emu, EyePresets.normal_sad,5.8)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+emoticon(Characters.Emu, Emoticons.emo_happy,4.5)
+change_animation(Characters.Emu, Motions.w_cute_tilthead_02, 0)
+change_animation(Characters.Emu, Motions.w_cute_joy_02, 4.5)
+text("寧々ちゃんの歌は、すごいんだよ！\n聴いてると、ほわわ〜って夢の世界に行けちゃうみたいで……\nとってもきれいなんだ！")
+wait_click()
+
+
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_release_014_0162_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.smile)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile02)
+change_animation(Characters.Emu, Motions.w_cute_nod_01, 0)
+text("えへへ、いつかあなたにも聴いてもらいたいな☆")
+wait_click()
+
+

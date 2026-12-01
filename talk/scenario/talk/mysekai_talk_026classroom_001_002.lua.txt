@@ -1,0 +1,42 @@
+-- シナリオID : mysekai_talk_026classroom_001_002
+
+look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_026classroom_001_002_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_silent_joy_05, 0)
+text("私達のセカイにも、こういう机と椅子が並んだ\n教室みたいな場所があるんだ")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_026classroom_001_002_02_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_silent_joy_03, 0)
+
+change_npc_eye(Characters.Ichika, EyePresets.close_normal, 2.3)
+
+change_npc_eye(Characters.Ichika, EyePresets.normal, 4.9)
+
+text("小学生の頃は、同じ教室にミクがいたら……\nなんて想像したりもしたけど")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_026classroom_001_002_03_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.smile)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_silent_fun_02, 0)
+
+change_npc_eye(Characters.Ichika, EyePresets.normal, 3.7)
+text("まさか現実になるなんて。\nあの頃の私に話しても信じないんだろうな")
+wait_click()
+
+-- 

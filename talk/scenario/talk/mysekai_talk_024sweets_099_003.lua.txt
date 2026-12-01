@@ -1,0 +1,69 @@
+-- シナリオID : mysekai_talk_024sweets_099_003
+
+-- look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_024sweets_099_003_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+text("近くで見ると、本当にたくさんチョコが流れてるね")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_024sweets_099_003_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_eye(Characters.An, EyePresets.smile,3.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+text("これなら、まだまだチョコフォンデュできそうだよね！\n家から果物とかお菓子、いろいろ持ってきちゃおうかな")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_024sweets_099_003_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+text("ふふ。杏ちゃん、そんなに食べるの？")
+
+change_npc_eye(Characters.An, EyePresets.normal,0.7)
+
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_024sweets_099_003_04_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile02)
+emoticon(Characters.An,Emoticons.emo_joy)
+text("だって、チョコつけるの楽しいじゃん？")
+wait_click()
+
+-- 
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_024sweets_099_003_05_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+text("あ、そろそろいいかな？\n食べよ、こはね！")
+
+change_npc_eye(Characters.Kohane, EyePresets.normal,0.4)
+
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_024sweets_099_003_06_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+text("うん！")
+wait_click()
+
+-- 

@@ -1,0 +1,29 @@
+-- シナリオID : mysekai_talk_020onsen_013_003
+
+look_at_body(Characters.Player, Characters.Tsukasa, 0.5)
+look_at_body(Characters.Tsukasa, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("司")
+voice("talk", "voice_mysekai_talk_020onsen_013_003_01_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.smile,6.0)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile01)
+change_animation(Characters.Tsukasa, Motions.m_normal_joy_01, 0)
+change_animation(Characters.Tsukasa, Motions.m_normal_nod_04, 6.0)
+text("おお！　瓶の牛乳とは、いい物があるじゃないか！\n風呂上がりにグッといくのが、何よりも最高だ")
+wait_click()
+
+-- 
+
+label("司")
+voice("talk", "voice_mysekai_talk_020onsen_013_003_02_013", Characters.Tsukasa)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal)
+change_npc_eye(Characters.Tsukasa, EyePresets.normal_angry,2.8)
+change_npc_mouth(Characters.Tsukasa, LipSyncPresets.smile02)
+change_animation(Characters.Tsukasa, Motions.m_normal_tilthead_03r, 0)
+change_animation(Characters.Tsukasa, Motions.m_happy_joy_03, 2.4)
+text("よし、オレも今日風呂に入った後、グッといくとするか！")
+wait_click()
+
+-- 

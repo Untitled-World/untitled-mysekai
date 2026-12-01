@@ -1,0 +1,60 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_085
+
+-- look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Mizuki, 0.5)
+wait_time(0.5,false)
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shgate_099_085_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal, 0)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01,0)
+change_animation(Characters.Mizuki, Motions.w_cute_tilthead_04r, 0)
+emoticon(Characters.Mizuki,Emoticons.emo_talk, 0,1.5)
+text("あれ、杏じゃん！\nこっち来てたんだ？")
+wait_click()
+
+-- 半分冗談で
+
+label("杏")
+voice("talk", "voice_mysekai_talk_shgate_099_085_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.surprise, 0)
+change_npc_eye(Characters.An, EyePresets.smile, 1.2)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01,0)
+change_animation(Characters.An, Motions.w_normal_nod_02, 0)
+text("瑞希も！　ここで会うなんてびっくりだね！")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_shgate_099_085_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.uniq1_an, 0)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01,0)
+change_animation(Characters.An, Motions.w_cool_tilthead_02, 0)
+text("ていうか、学校よりもこっちの方が会えたりして？")
+wait_click()
+
+-- 
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_shgate_099_085_04_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile_sad, 0)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad, 3.7)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01,0)
+change_animation(Characters.Mizuki, Motions.w_adult_tilthead_03l, 0)
+change_animation(Characters.Mizuki, Motions.w_normal_tilthead_05, 3.7)
+text("そんなまさか！って言いたいけど……。\n否定できないなあ")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_shgate_099_085_05_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile_sad, 0)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01,0)
+change_animation(Characters.An, Motions.w_adult_fun_01, 0)
+text("もう、冗談で言ったんだからちゃんと否定してよー")
+wait_click()

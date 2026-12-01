@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_016_0128
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0128_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_smart_tilthead_02r, 0)
+text("マフラーに帽子とは、\nずいぶん暖かそうな格好をしている雪だるまだね")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0128_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01, 1)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_01, 0)
+text("ふむ……。マフラーはたまにしているけれど、帽子か")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0128_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_nod_02r, 0)
+text("冬の時期、耳が冷たくなるのもなかなかつらいからね。\nイヤーマフや帽子をしっかり使うのもいいかもしれないな")
+wait_click()
+
+

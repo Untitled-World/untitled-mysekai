@@ -1,0 +1,30 @@
+-- シナリオID : mysekai_talk_birthday2025_011_004
+
+look_at_body(Characters.Player, Characters.Akito, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_birthday2025_011_004_01_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02r, 0)
+text("やたらすげえイスが置いてあると思ったら、\nこれも誕生日パーティーのために用意したのか")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_birthday2025_011_004_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01)
+change_animation(Characters.Akito, Motions.m_cool_nod_02, 0)
+
+change_npc_eye(Characters.Akito, EyePresets.close_sad, 3.7)
+change_npc_eye(Characters.Akito, EyePresets.normal_angry, 4)
+change_animation(Characters.Akito, Motions.m_normal_nod_04, 3.7)
+text("……はいはい、座ればいいんだろ。\nしっかりふんぞり返ってやるよ")
+wait_click()
+
+-- 

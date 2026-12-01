@@ -1,0 +1,43 @@
+﻿-- シナリオID : mysekai_talk_release_019_0033
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0033_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Ena, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile02)
+change_animation(Characters.Ena, Motions.w_adult_notice_01, 0)
+emoticon(Characters.Ena, Emoticons.emo_talk , 0 , 1.5)
+text("え、懐かしい！\nこういうやかん、うちにもあったな")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0033_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile03)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_03r, 0)
+text("でも、火やIHでわかそうとすると、\nそばで見てないといけないんだよね")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0033_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad)
+change_npc_eye(Characters.Ena, EyePresets.close_sad,1.0)
+change_npc_eye(Characters.Ena, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Ena, LipSyncPresets.smile03)
+change_animation(Characters.Ena, Motions.w_cool_nod_02, 0)
+text("それを思うと、放っておいても\nお湯がわかせる電気ケトルって、ほんと便利だな")
+wait_click()
+
+
+

@@ -1,0 +1,42 @@
+﻿-- シナリオID : mysekai_talk_release_002_0155
+
+
+
+look_at_body(Characters.Player, Characters.Saki, 0.6)
+look_at_body(Characters.Saki, Characters.Player, 0.6)
+wait_time(0.5,false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0155_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_happy_nod_01, 0)
+text("アタシのお兄ちゃんね、\nフェニランのショーキャストなんだよ！")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0155_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_03l, 0)
+change_npc_eye(Characters.Saki, EyePresets.normal,4)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02,4)
+change_animation(Characters.Saki, Motions.w_adult_nod_01,4)
+text("あ、今はそこだけでやってるわけじゃないんだけど……\n世界一のスターになるために、すーっごくがんばってるの！")
+wait_click()
+
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_release_002_0155_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_joy_01, 0)
+emoticon(Characters.Saki,Emoticons.emo_happy)
+text("だからアタシも、お兄ちゃんの夢が叶いますようにって、\nいっぱい応援してるんだ！")
+wait_click()
+
+
+

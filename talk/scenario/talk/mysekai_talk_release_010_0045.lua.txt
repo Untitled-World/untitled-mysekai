@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_010_0045
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0045_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.normal02)
+change_animation(Characters.An, Motions.w_adult_tilthead_03r, 0)
+text("ここにある絵本、全部知ってるかも……")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0045_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_adult_nod_02, 0)
+text("うち、母さんが学校の先生やってるんだけど、\n『この本おもしろいよ』って、\nいろんな絵本の読み聞かせをしてくれてさ")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0045_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.smile)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_silent_joy_13, 0)
+text("多分そのおかげだと思うんだけど、\n国語の教科書で出てくる話とか、図書室に置いてあった絵本とか\n知ってるやつたくさんあったよ")
+wait_click()
+
+

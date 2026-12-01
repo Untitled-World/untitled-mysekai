@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_008_0071
+
+
+
+look_at_body(Characters.Player, Characters.Shizuku, 0.6)
+look_at_body(Characters.Shizuku, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0071_01_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku,EyePresets.hohoemi)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile02)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_01)
+text("紅茶のいい香り……どこからかしら？")
+wait_click()
+
+
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0071_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+emoticon(Characters.Shizuku,Emoticons.emo_happy)
+change_animation(Characters.Shizuku, Motions.w_adult_tilthead_02r, 0)
+text("あなたがいれてくれたの？\nありがとう、とっても美味しそうね♪")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_008_0071_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.normal)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+change_animation(Characters.Shizuku, Motions.w_adult_nod_01, 0)
+text("それじゃあ、一緒にお茶の時間にしましょう！")
+wait_click()
+
+
+

@@ -1,0 +1,81 @@
+-- シナリオID : mysekai_talk_egg_012_002
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+look_at_to_npc(838,Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_egg_012_002_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_normal_tilthead_02r, 0)
+change_animation(Characters.Toya, Motions.m_normal_nod_02r, 6.0)
+text("君か。今、くちぱっちが住んでいるぱっちの森について\n聞いていたんだが、どうやら温泉があるらしい")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+fixture_voice("partvoice_04_176_egg", 838)
+change_fixture_character_eye(838, EyePresets.egg2_smile)
+change_fixture_timeline(838, "tl_egg2_talk_01")
+change_fixture_timeline(838, "tl_egg2_idle_02",5.0)
+text("とっても気持ちがいいだっち！　気持ちよすぎて、\n朝から夜までず～～～っと入ってたこともあるだっち")
+
+
+change_animation(Characters.Toya, Motions.normal_turn45_l, 0)
+look_at_fixture(Characters.Toya,0.5)
+look_at_fixture(Characters.Player,0.5)
+
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_egg_012_002_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_sad_01, 0)
+text("俺達が真似をしたらのぼせてしまいそうだが……")
+
+look_at_to_npc(838,Characters.Toya, 0.5)
+
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_egg_012_002_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_sad)
+change_npc_eye(Characters.Toya, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_tilthead_02l, 0)
+change_animation(Characters.Toya, Motions.m_adult_nod_02l, 3.7)
+text("そもそも、俺にとって温泉はとても珍しいものだから、\n一度しっかり楽しんでみたいな")
+wait_click()
+
+-- 
+
+label("くちぱっち")
+change_fixture_character_eye(838, EyePresets.egg2_normal)
+change_fixture_timeline(838, "tl_egg2_tilthead_01")
+show_fixture_emoticon(838,Emoticons.emo_hatena_egg2,0,1.5)
+text("そうなんだっち？\n冬弥くんのおうちの近くには、温泉ないだっち？")
+
+wait_click()
+
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_egg_012_002_06_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_smart_tilthead_01, 0)
+change_animation(Characters.Toya, Motions.m_smart_nod_02, 3.5)
+text("そういえば、バスで行ける距離に温泉施設があったな。\n試しにそこに行ってみるのもいいかもしれない")
+wait_click()
+
+-- 

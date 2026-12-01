@@ -1,0 +1,41 @@
+﻿-- シナリオID : mysekai_talk_release_010_0153
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0153_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.normal02)
+change_animation(Characters.An, Motions.w_cute_tilthead_01, 0)
+text("ねえねえ。\n私がミントを育ててるって言ったら、どう思う？")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0153_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal, 0)
+change_npc_eye(Characters.An, EyePresets.smile, 3.3)
+change_npc_mouth(Characters.An, LipSyncPresets.normal02)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01, 3.3)
+change_animation(Characters.An, Motions.w_adult_tilthead_03l, 0)
+change_animation(Characters.An, Motions.w_normal_joy_01, 4)
+text("……たくさん面倒を見てくれそう？\nいいこと言ってくれるじゃん！　彰人に聞かせてやりたいくらい")
+wait_click()
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0153_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal_sad)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_silent_tilthead_04, 0)
+text("実はさ、彰人には似合わないって言われたことがあってね。\nあいつ見つけたら、そんなことないって言ってやって！")
+wait_click()
+
+
+

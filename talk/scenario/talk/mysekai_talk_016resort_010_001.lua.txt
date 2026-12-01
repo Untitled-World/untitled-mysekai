@@ -1,0 +1,39 @@
+-- シナリオID : mysekai_talk_016resort_010_001
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_016resort_010_001_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_tilthead_01, 0)
+text("市民プールとか、レジャー施設にあるプールって、\nたまにイルカや魚の大きな絵が描いてない？")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_016resort_010_001_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_normal)
+change_npc_eye(Characters.An, EyePresets.sad,0.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_tilthead_01, 0)
+text("小さい頃、『急に動き出すかも』『食べられるかも』って\n思っちゃって、ちょっと苦手だったんだよね")
+wait_click()
+
+-- 
+
+label("杏")
+voice("talk", "voice_mysekai_talk_016resort_010_001_03_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.close_sad)
+change_npc_eye(Characters.An, EyePresets.surprise,0.3)
+change_npc_eye(Characters.An, EyePresets.close_normal,2)
+change_npc_eye(Characters.An, EyePresets.normal,2.3)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_normal_tilthead_04, 0)
+text("あ、でも小さい頃の話だからね？　今は大丈夫だから！")
+wait_click()
+
+-- 

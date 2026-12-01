@@ -1,0 +1,64 @@
+﻿-- シナリオID : mysekai_talk_release_099_0166
+
+
+
+
+look_at_body(Characters.VbsMEIKO, Characters.Kohane, 0.6)
+look_at_body(Characters.Kohane, Characters.VbsMEIKO, 0.5)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_48_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_nod_01, 0)
+text("へえ……。\nこういう大人っぽいアイテムや着こなしが流行りなのね")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_01_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_cute_tilthead_03r, 0)
+text("こはねちゃん達も、やってみたら？")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0166_03_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal)
+change_npc_eye(Characters.Kohane, EyePresets.surprise,0.2)
+change_npc_eye(Characters.Kohane, EyePresets.close_normal,2.8)
+change_npc_eye(Characters.Kohane, EyePresets.normal_sad,3.1)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.normal02)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01,3.1)
+change_animation(Characters.Kohane, Motions.w_adult_notice_01, 0)
+change_animation(Characters.Kohane, Motions.w_silent_tilthead_04,3.1)
+text("えっ！　杏ちゃんはともかく、\n私は全然似合わない気がします……")
+wait_click()
+
+
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_46_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.smile)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_cool_tilthead_01, 0)
+text("そうかしら？　杏ちゃんとふたりで\nバッチリ決めて並んでいるところが、すぐ浮かんだわよ")
+wait_click()
+
+
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_release_099_0166_05_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.close_sad)
+change_npc_eye(Characters.Kohane, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_silent_joy_08, 0)
+text("ほ、本当ですか？\nじゃあ、私でも意外と似合ったりするかな")
+wait_click()
+
+

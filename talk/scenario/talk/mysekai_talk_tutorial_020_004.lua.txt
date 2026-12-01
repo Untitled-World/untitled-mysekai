@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_tutorial_020_004
+
+
+
+look_at_body(Characters.Player, Characters.Mizuki, 0.5)
+look_at_body(Characters.Mizuki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_tutorial_020_004_01_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_cool_joy_01, 0)
+
+text("いやー、自分の想いを自分で形にするなんて、\nキミのセカイおもしろいね！")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_tutorial_020_004_02_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile01)
+change_animation(Characters.Mizuki, Motions.w_adult_tilthead_02r, 0)
+text("いいなあ。ボクも、『材料があれば\nどんなカワイイ服でも作れるセカイ』が欲しいよ")
+wait_click()
+
+
+
+label("瑞希")
+voice("talk", "voice_mysekai_talk_tutorial_020_004_03_020", Characters.Mizuki)
+change_npc_eye(Characters.Mizuki, EyePresets.smile_sad)
+change_npc_mouth(Characters.Mizuki, LipSyncPresets.smile02)
+change_animation(Characters.Mizuki, Motions.w_cool_tilthead_01, 0)
+text("あ、でもそんな最高なセカイがあったら、\nボクそっちに入り浸っちゃうなあ")
+wait_click()
+
+

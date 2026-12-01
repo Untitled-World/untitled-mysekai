@@ -1,0 +1,33 @@
+﻿-- シナリオID : mysekai_talk_release_003_0152
+
+
+
+look_at_body(Characters.Player, Characters.Honami, 0.5)
+look_at_body(Characters.Honami, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0152_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.normal)
+change_npc_eye(Characters.Honami, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Honami, EyePresets.normal,1.5)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_cool_nod_02, 0)
+text("へえ。川や花畑も他の場所に行くとあるんだね")
+wait_click()
+
+
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_release_003_0152_02_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.hohoemi)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_02l, 0)
+
+change_npc_eye(Characters.Honami, EyePresets.smile,5)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile03,5)
+change_animation(Characters.Honami, Motions.w_silent_fun_01, 5)
+text("窓から川が見える家なんてあったら、素敵だろうな。\n……ふふっ、夢が広がるね")
+wait_click()
+
+

@@ -1,0 +1,61 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_086
+
+-- look_at_body(Characters.Player, Characters.Toya, 0.5)
+-- 違え＝ちげえ
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+look_at_body(Characters.Akito, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_shgate_099_086_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal, 0)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,0)
+change_animation(Characters.Toya, Motions.m_adult_tilthead_02r, 0)
+text("こんにちは。\nお邪魔させてもらっているぞ")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_shgate_099_086_02_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.normal, 0)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01,0)
+change_animation(Characters.Akito, Motions.m_cool_tilthead_02r, 0)
+text("今、セカイごとに、バーチャル・シンガーも\n違えんだなって話してたんだよ")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_shgate_099_086_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal, 0)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,0)
+change_animation(Characters.Toya, Motions.m_adult_nod_02r, 0)
+text("俺が会ったカイトさんも、静かで控えめだったり、\n穏やかで落ち着いた人だったりして驚いたんだ")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_shgate_099_086_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal, 0)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01,0)
+change_animation(Characters.Toya, Motions.m_normal_tilthead_02r, 0)
+change_animation(Characters.Toya, Motions.m_normal_nod_02r, 3.5)
+text("だがみんな、頼りになる人という点は同じだった。\n俺達のカイトさんも、とても頼りになるからな")
+wait_click()
+
+-- 
+
+label("彰人")
+voice("talk", "voice_mysekai_talk_shgate_099_086_05_011", Characters.Akito)
+change_npc_eye(Characters.Akito, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Akito, EyePresets.normal_sad, 2.2)
+change_npc_mouth(Characters.Akito, LipSyncPresets.normal01,0)
+change_npc_mouth(Characters.Akito, LipSyncPresets.smile01,2.2)
+change_animation(Characters.Akito, Motions.m_happy_tilthead_01, 0)
+text("頼りに……まあ、あの人もいざって時はそうだが、\nそうじゃない時がな……")
+wait_click()

@@ -1,0 +1,47 @@
+-- シナリオID : mysekai_talk_street20_012_0001
+
+look_at_body(Characters.Player, Characters.Toya, 0.5)
+look_at_body(Characters.Toya, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_street20_012_0001_01_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.normal01)
+change_animation(Characters.Toya, Motions.m_adult_nod_02r, 0)
+text("実は、父の友人から昔の父の話を聞く機会があったんだ")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_street20_012_0001_02_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.normal)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_adult_tilthead_02r, 0)
+text("俺が知っている父とは印象が違っていて、\n少し驚いてしまった")
+wait_click()
+
+-- 
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_street20_012_0001_03_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_normal)
+change_npc_eye(Characters.Toya, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_normal_tilthead_02r, 0)
+text("……父さんは俺のことを\nわかってくれないと思ってしまっていたが、\n俺も父さんのことをまったく知らなかったんだと、改めて気づいた")
+wait_click()
+
+-- 苦笑
+
+label("冬弥")
+voice("talk", "voice_mysekai_talk_street20_012_0001_04_012", Characters.Toya)
+change_npc_eye(Characters.Toya, EyePresets.close_sad)
+change_npc_eye(Characters.Toya, EyePresets.normal,0.3)
+change_npc_mouth(Characters.Toya, LipSyncPresets.smile01)
+change_animation(Characters.Toya, Motions.m_normal_nod_02r, 0)
+text("……もし機会があれば、\n父さんに学生だった頃のことをいろいろ聞いてみたいな")
+wait_click()
+
+-- 

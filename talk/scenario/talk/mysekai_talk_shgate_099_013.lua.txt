@@ -1,0 +1,69 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_013
+
+-- look_at_body(Characters.Player, Characters.Honami, 0.5)
+-- ＞＜
+look_at_body(Characters.Honami, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Honami, 0.5)
+wait_time(0.5,false)
+-- 
+-- 
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_013_01_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Honami, EyePresets.hohoemi, 0.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,0)
+change_animation(Characters.Honami, Motions.w_adult_tilthead_03l, 0)
+text("最近、いろんな人とセカイの話ができて、嬉しいな")
+wait_click()
+
+-- 
+
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_013_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile, 0)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,0)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 0)
+emoticon(Characters.Saki,Emoticons.emo_happy, 0)
+text("うんうん！　ミクちゃん達のことも、みんなには\n隠さなくてよくなったもんね！")
+change_npc_eye(Characters.Honami, EyePresets.close_normal, 1)
+change_npc_eye(Characters.Honami, EyePresets.normal, 1.3)
+change_animation(Characters.Honami, Motions.w_normal_idl_01, 1.5)
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_013_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal, 0)
+change_npc_eye(Characters.Saki, EyePresets.close_normal, 4)
+change_npc_eye(Characters.Saki, EyePresets.normal_sad, 4.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.normal02,0)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02, 0)
+change_animation(Characters.Saki, Motions.w_cute_fun_01, 4)
+text("あ、でも……。この前、お兄ちゃんと話してた時、\nお母さん達の前で、セカイのこと言っちゃいそうになったの！")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_013_04_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal_sad, 0)
+change_npc_eye(Characters.Saki, EyePresets.smile_sad, 4)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01,0)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_05, 0)
+change_animation(Characters.Saki, Motions.w_normal_tilthead_05, 4)
+text("アタシ達の名演技でなんとか誤魔化したけど、\nもうハラハラしちゃったよー！")
+wait_click()
+
+-- 
+
+label("穂波")
+voice("talk", "voice_mysekai_talk_shgate_099_013_05_003", Characters.Honami)
+change_npc_eye(Characters.Honami, EyePresets.close_normal, 0)
+change_npc_eye(Characters.Honami, EyePresets.normal_sad, 0.3)
+change_npc_mouth(Characters.Honami, LipSyncPresets.smile01,0)
+change_animation(Characters.Honami, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Honami, Motions.w_adult_nod_05, 3)
+text("学校でも起きちゃうかもしれないね……。\nわたしも気をつけなくちゃ")
+wait_click()

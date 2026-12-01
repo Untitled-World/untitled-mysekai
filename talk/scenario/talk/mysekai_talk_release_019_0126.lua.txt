@@ -1,0 +1,44 @@
+﻿-- シナリオID : mysekai_talk_release_019_0126
+
+
+
+look_at_body(Characters.Player, Characters.Ena, 0.5)
+look_at_body(Characters.Ena, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0126_01_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_cute_tilthead_01, 0)
+text("まるで、今から山に登りますって感じのリュックだけど、\n何が入ってるの？")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0126_02_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal01)
+change_animation(Characters.Ena, Motions.w_adult_tilthead_03l, 0)
+
+change_npc_eye(Characters.Ena, EyePresets.close_sad,3.2)
+change_npc_eye(Characters.Ena, EyePresets.normal_sad,3.5)
+change_animation(Characters.Ena, Motions.w_normal_nod_02, 3.2)
+text("……え、中身は全部お菓子？\nもう、そんな適当なこと言って")
+wait_click()
+
+
+
+label("絵名")
+voice("talk", "voice_mysekai_talk_release_019_0126_03_019", Characters.Ena)
+change_npc_eye(Characters.Ena, EyePresets.close_normal)
+change_npc_eye(Characters.Ena, EyePresets.uniq1_ena, 0.3)
+change_npc_mouth(Characters.Ena, LipSyncPresets.normal04)
+change_animation(Characters.Ena, Motions.w_normal_tilthead_05, 0)
+text("他の人は騙されるかもしれないけど、\n私はそこまでお人よしじゃないから")
+wait_click()
+
+

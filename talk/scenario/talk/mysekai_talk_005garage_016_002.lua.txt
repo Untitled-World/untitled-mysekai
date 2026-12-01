@@ -1,0 +1,48 @@
+-- シナリオID : mysekai_talk_005garage_016_002
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("類")
+voice("talk", "voice_mysekai_talk_005garage_016_002_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_normal)
+change_npc_eye(Characters.Rui, EyePresets.normal_angry, 0.3)
+change_npc_mouth(Characters.Rui, LipSyncPresets.normal01)
+change_animation(Characters.Rui, Motions.m_smart_tilthead_01, 0)
+emoticon(Characters.Rui, Emoticons.emo_bikkuri, 0 , 3 ,false)
+text("これは……")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_005garage_016_002_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.close_angry)
+change_npc_eye(Characters.Rui, EyePresets.normal, 0.3)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_tilthead_02l, 0)
+text("おっと、すまない。\nなんの図面なのか、興味がわいてしまってね")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_005garage_016_002_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_normal_nod_02l, 0)
+text("僕が思うに、これは何かの土台部分で\n重要な部分はまだこれから、といったところかな")
+wait_click()
+
+-- 
+
+label("類")
+voice("talk", "voice_mysekai_talk_005garage_016_002_04_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.smile)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile02)
+change_animation(Characters.Rui, Motions.m_adult_joy_03, 0)
+text("もしひとりでは大変なら、図面に書き起こすのを手伝うよ。\nここから何が生まれるのか興味あるしね")
+wait_click()
+
+-- 

@@ -1,0 +1,40 @@
+-- シナリオID : mysekai_talk_025marche_005_002
+
+look_at_body(Characters.Player, Characters.Minori, 0.5)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_025marche_005_002_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_04r, 0)
+text("こんなふうにアクセサリーが並んでると、\nつい遥ちゃんに似合いそうなのを探しちゃうんだ")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_025marche_005_002_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_eye(Characters.Minori, EyePresets.close_normal,2.8)
+change_npc_eye(Characters.Minori, EyePresets.hohoemi,3.1)
+change_npc_eye(Characters.Minori, EyePresets.smile,7.0)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_adult_nod_02, 0)
+change_animation(Characters.Minori, Motions.w_silent_joy_13, 3.0)
+text("……っていう話を、遥ちゃんにしたら、\n『それじゃあ私は、みのりに似合うのを探すね』\nって言ってくれて……！")
+wait_click()
+
+-- 
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_025marche_005_002_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile_sad)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_fun_01, 0)
+emoticon(Characters.Minori, Emoticons.emo_heart,0,3.0)
+text("もう、心臓が破裂しそうになっちゃった……！")
+wait_click()
+
+-- 

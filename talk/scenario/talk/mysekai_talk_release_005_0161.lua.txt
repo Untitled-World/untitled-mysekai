@@ -1,0 +1,43 @@
+﻿-- シナリオID : mysekai_talk_release_005_0161
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.6)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0161_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.smile)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_fun_01, 0)
+text("あのね、今日はオフだったから\n遥ちゃんと一緒に下校したんだ")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0161_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal)
+change_npc_eye(Characters.Minori, EyePresets.close_normal, 0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_01, 0)
+text("同じグループだし、一緒にいることも多いけど\n友達として帰るのはちょっと違うというか……")
+wait_click()
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0161_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.sparkling)
+change_npc_eye(Characters.Minori, EyePresets.smile,1)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02)
+emoticon(Characters.Minori, Emoticons.emo_joy_loop)
+change_animation(Characters.Minori, Motions.w_cute_joy_02, 0)
+text("あ、遥ちゃんのチートデーに一緒に\nスイーツを食べに行く約束もしたんだよ。\nえへへ、楽しみだなあ")
+wait_click()
+
+
+
+

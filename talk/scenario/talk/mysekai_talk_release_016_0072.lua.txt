@@ -1,0 +1,38 @@
+﻿-- シナリオID : mysekai_talk_release_016_0072
+
+
+
+look_at_body(Characters.Player, Characters.Rui, 0.5)
+look_at_body(Characters.Rui, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0072_01_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_cool_nod_02, 0)
+text("折りたたみテーブルは、イベントごとには欠かせないね")
+wait_click()
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0072_02_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_joy_01, 0)
+text("以前参加した映画撮影でも、役者の控え室や\n機材の荷物置きなど、いろいろなところに\nこんなテーブルを設置したんだ")
+wait_click()
+
+
+
+label("類")
+voice("talk", "voice_mysekai_talk_release_016_0072_03_016", Characters.Rui)
+change_npc_eye(Characters.Rui, EyePresets.normal)
+change_npc_mouth(Characters.Rui, LipSyncPresets.smile01)
+change_animation(Characters.Rui, Motions.m_adult_nod_01, 0)
+text("最後のほうは、設置も撤収も\nみんな手慣れたものだったよ")
+wait_click()
+
+

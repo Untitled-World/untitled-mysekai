@@ -1,0 +1,30 @@
+﻿-- シナリオID : mysekai_talk_release_006_0006
+
+
+
+look_at_body(Characters.Player, Characters.Haruka, 0.5)
+look_at_body(Characters.Haruka, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0006_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.normal01)
+change_animation(Characters.Haruka, Motions.w_cool_tilthead_01, 0)
+text("もしかして、このセカイに流れてる音楽って\nあなたが選んでるの？")
+wait_click()
+
+
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_006_0006_02_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_eye(Characters.Haruka, EyePresets.close_normal,1.0)
+change_npc_eye(Characters.Haruka, EyePresets.hohoemi,1.5)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile03)
+change_animation(Characters.Haruka, Motions.w_cool_nod_02, 0)
+text("そっか……。素敵な曲だね")
+wait_click()
+

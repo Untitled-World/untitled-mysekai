@@ -1,0 +1,45 @@
+﻿-- シナリオID : mysekai_talk_release_015_0054
+
+
+
+look_at_body(Characters.Player, Characters.Nene, 0.5)
+look_at_body(Characters.Nene, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0054_01_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile01)
+change_animation(Characters.Nene, Motions.w_silent_nod_04, 0)
+text("いい香りがすると思ったら、アロマキャンドルだったんだ。\nわたしも、作ったことあるよ")
+wait_click()
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0054_02_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.normal)
+change_npc_mouth(Characters.Nene, LipSyncPresets.normal01)
+change_animation(Characters.Nene, Motions.w_cute_tilthead_03l, 0)
+
+change_npc_eye(Characters.Nene, EyePresets.close_normal,3.5)
+change_npc_eye(Characters.Nene, EyePresets.normal_l,3.8)
+
+change_npc_eye(Characters.Nene, EyePresets.close_normal,6.8)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile03,6.8)
+text("あ、司達とじゃなくて……。\nえっと……と、友達と……")
+wait_click()
+
+
+
+
+
+label("寧々")
+voice("talk", "voice_mysekai_talk_release_015_0054_03_015", Characters.Nene)
+change_npc_eye(Characters.Nene, EyePresets.hohoemi)
+change_npc_mouth(Characters.Nene, LipSyncPresets.smile02)
+change_animation(Characters.Nene, Motions.w_silent_fun_01, 0)
+text("あ……うん、そうだね。楽しかったな")
+wait_click()
+
+

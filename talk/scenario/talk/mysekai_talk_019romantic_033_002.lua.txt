@@ -1,0 +1,24 @@
+-- シナリオID : mysekai_talk_019romantic_033_002
+
+look_at_body(Characters.Player, Characters.MmjRin, 0.5)
+look_at_body(Characters.MmjRin, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("リン")
+voice("talk", "partvoice_mysekai_11_022_idol", Characters.MmjRin)
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_cute_nod_01, 0)
+text("これは像だけど、\n本物のお馬さんもこれくらい大きいって聞いたよ")
+wait_click()
+
+-- 
+
+label("リン")
+change_npc_eye(Characters.MmjRin, EyePresets.normal)
+change_npc_mouth(Characters.MmjRin, LipSyncPresets.smile01)
+change_animation(Characters.MmjRin, Motions.w_adult_tilthead_03l, 0)
+text("でも、お馬さんにもいろんな種類がいるんでしょ？\n世界で一番大きくなるお馬さんだと、\nどれくらい大きくなるんだろうね！")
+wait_click()
+
+-- 

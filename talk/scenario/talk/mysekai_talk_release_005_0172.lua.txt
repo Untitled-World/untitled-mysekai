@@ -1,0 +1,54 @@
+﻿-- シナリオID : mysekai_talk_release_005_0172
+
+
+
+look_at_body(Characters.Player, Characters.Minori, 0.6)
+look_at_body(Characters.Minori, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0172_01_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.normal_sad)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile01)
+change_animation(Characters.Minori, Motions.w_cute_nod_01, 0)
+
+change_npc_eye(Characters.Minori, EyePresets.normal,8)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal02,8)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_02, 8)
+text("わたし、昔から運が悪くて……。\n登下校の時、よく鳥のフンをかけられたりしてたんだけど\n昔より回数が減ってる気がするんだよね")
+wait_click()
+
+
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0172_02_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.normal_r, 0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal01)
+change_animation(Characters.Minori, Motions.w_cute_tilthead_01, 0)
+text("なんでだろうって考えたんだけど、\n帰りは遥ちゃん達と一緒のことが多いなってことくらいしか\nわからなくて……")
+wait_click()
+
+
+
+label("みのり")
+voice("talk", "voice_mysekai_talk_release_005_0172_03_005", Characters.Minori)
+change_npc_eye(Characters.Minori, EyePresets.close_normal)
+change_npc_eye(Characters.Minori, EyePresets.surprise, 0.3)
+change_npc_mouth(Characters.Minori, LipSyncPresets.normal04)
+change_animation(Characters.Minori, Motions.w_cute_surprise_01, 0)
+emoticon(Characters.Minori, Emoticons.emo_odoroki,0,1)
+
+change_npc_eye(Characters.Minori, EyePresets.close_normal, 1.5)
+change_npc_eye(Characters.Minori, EyePresets.normal, 1.8)
+change_npc_mouth(Characters.Minori, LipSyncPresets.smile02,1.5)
+change_animation(Characters.Minori, Motions.w_cute_forward_01, 1.5)
+
+text("はっ！　ひょっとして、遥ちゃん達のアイドルオーラが\nわたしの不運を打ち消してくれてるのかな！？")
+wait_click()
+
+
+

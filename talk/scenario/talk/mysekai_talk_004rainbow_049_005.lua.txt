@@ -1,0 +1,15 @@
+-- シナリオID : mysekai_talk_004rainbow_049_005
+
+look_at_body(Characters.Player, Characters.VbsMEIKO, 0.5)
+look_at_body(Characters.VbsMEIKO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("MEIKO")
+voice("talk", "partvoice_mysekai_01_025_street", Characters.VbsMEIKO)
+change_npc_eye(Characters.VbsMEIKO, EyePresets.normal)
+change_npc_mouth(Characters.VbsMEIKO, LipSyncPresets.smile01)
+change_animation(Characters.VbsMEIKO, Motions.w_adult_tilthead_02r, 0)
+text("メーカーが違いそうな絵の具がいくつかあるけど、\n発色とか、描き心地とかが違うのかしら？")
+wait_click()
+
+-- 

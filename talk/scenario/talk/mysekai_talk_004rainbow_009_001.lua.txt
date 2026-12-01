@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_004rainbow_009_001
+
+look_at_body(Characters.Player, Characters.Kohane, 0.5)
+look_at_body(Characters.Kohane, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_004rainbow_009_001_01_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.smile)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile02)
+change_animation(Characters.Kohane, Motions.w_cute_joy_01, 0)
+emoticon(Characters.Kohane, Emoticons.emo_happy, 0 , 3 ,false)
+text("虹は運がよくないと見れないから、\nこうやって見れて嬉しい……！")
+wait_click()
+
+-- 
+
+label("こはね")
+voice("talk", "voice_mysekai_talk_004rainbow_009_001_02_009", Characters.Kohane)
+change_npc_eye(Characters.Kohane, EyePresets.normal)
+change_npc_mouth(Characters.Kohane, LipSyncPresets.smile01)
+change_animation(Characters.Kohane, Motions.w_adult_tilthead_03r, 0)
+text("他のみんなはもう見たのかな。\n教えてあげたいな……")
+wait_click()
+
+-- 

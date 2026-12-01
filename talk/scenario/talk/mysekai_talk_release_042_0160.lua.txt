@@ -1,0 +1,37 @@
+﻿-- シナリオID : mysekai_talk_release_042_0160
+
+
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_01_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_adult_nod_01, 0)
+text("この前、教室に入ったら\nリンと穂波が黒板に絵を描いていたの")
+wait_click()
+
+
+
+label("ルカ")
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_cool_nod_02, 0)
+text("穂波は恥ずかしそうにしていたけれど、\n見せてもらったら、可愛い怪獣の絵だったわ")
+wait_click()
+
+
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_05_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.close_normal)
+change_npc_eye(Characters.LonLuka, EyePresets.normal_l, 0.3)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.normal01)
+change_animation(Characters.LonLuka, Motions.w_cool_tilthead_01, 0)
+text("でも、リンは柴犬を描いていたみたいなの。\nもしかするとあの怪獣、穂波が飼ってるしばおだったのかしら？")
+wait_click()
+
+

@@ -1,0 +1,35 @@
+-- シナリオID : mysekai_talk_019romantic_002_002
+
+look_at_body(Characters.Player, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_019romantic_002_002_01_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_nod_01, 0)
+
+change_npc_mouth(Characters.Saki, LipSyncPresets.normal02, 1.9)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_02, 1.9)
+
+text("大きい像だね！\nあれ、でも背中についてる鞍は本物？")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_019romantic_002_002_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.close_normal)
+change_npc_eye(Characters.Saki, EyePresets.surprise,0.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.normal02)
+change_animation(Characters.Saki, Motions.w_cute_surprise_01, 0)
+emoticon(Characters.Saki, Emoticons.emo_bikkuri, 0 , 2 ,false)
+
+change_npc_eye(Characters.Saki, EyePresets.smile,3.2)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile02, 2.9)
+change_animation(Characters.Saki, Motions.w_cute_joy_01, 2.9)
+text("……えっ、この子乗れるの！？\nおおー！　じゃあ、遠慮なく乗っちゃうよ！")
+wait_click()
+
+-- 

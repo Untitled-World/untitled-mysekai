@@ -1,0 +1,63 @@
+﻿-- シナリオID : mysekai_talk_shgate_099_106
+
+-- look_at_body(Characters.Player, Characters.Emu, 0.5)
+look_at_body(Characters.Emu, Characters.Player, 0.5)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.5)
+wait_time(0.5, false)
+
+
+--
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_106_01_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_normal)
+change_npc_eye(Characters.Emu, EyePresets.surprise,0.2)
+change_npc_mouth(Characters.Emu, LipSyncPresets.normal02)
+change_animation(Characters.Emu, Motions.w_happy_joy_01, 0)
+text("えーっ！　あなたも朝比奈センパイとお友達だったの！？")
+emoticon(Characters.Emu, Emoticons.emo_odoroki, 0,1.5)
+wait_click()
+
+-- 小声で
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_106_02_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.close_angry)
+change_npc_eye(Characters.Emu, EyePresets.normal_angry,0.2)
+change_npc_mouth(Characters.Emu, LipSyncPresets.normal01)
+change_animation(Characters.Emu, Motions.w_cute_forward_01, 0)
+text("も、もしかして……\n笑ってるけど笑ってない笑顔とか見たり……")
+wait_click()
+
+-- 表（特に圧はナシ。だが笑ってない笑顔になっている）
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_shgate_099_106_03_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.hl_hohoemi)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.smile01)
+change_animation(Characters.Mafuyu, Motions.w_adult_tilthead_03l, 0)
+text("もしかして、なあに？")
+
+look_at_body(Characters.Mafuyu, Characters.Emu, 0.5)
+wait_click()
+
+-- 
+
+label("えむ")
+voice("talk", "voice_mysekai_talk_shgate_099_106_04_014", Characters.Emu)
+change_npc_eye(Characters.Emu, EyePresets.round_eyes)
+change_npc_eye(Characters.Emu, EyePresets.smile_sad,1.2)
+change_npc_mouth(Characters.Emu, LipSyncPresets.normal02)
+change_npc_mouth(Characters.Emu, LipSyncPresets.smile03,1.2)
+change_animation(Characters.Emu, Motions.w_happy_surprise_01, 0)
+change_animation(Characters.Emu, Motions.w_happy_shakehead_02,1.5)
+
+text("ひょわっ！\nい、いえ！　なんでもありませんっ！")
+emoticon(Characters.Emu, Emoticons.emo_odoroki, 0,0.8)
+emoticon(Characters.Emu, Emoticons.emo_sweat, 2.0,1.7)
+
+look_at_body(Characters.Emu, Characters.Mafuyu, 0.5)
+
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_01, 1.2)
+
+
+wait_click()

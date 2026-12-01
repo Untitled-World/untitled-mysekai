@@ -1,0 +1,26 @@
+-- シナリオID : mysekai_talk_020onsen_039_001
+
+look_at_body(Characters.Player, Characters.VbsLen, 0.5)
+look_at_body(Characters.VbsLen, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("レン")
+voice("talk", "partvoice_mysekai_52_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.surprise)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.normal02)
+change_animation(Characters.VbsLen, Motions.m_normal_surprise_01, 0)
+text("す、すげー！　これが露天風呂なんだ！")
+wait_click()
+
+-- 
+
+label("レン")
+voice("talk", "voice_mysekai_talk_020onsen_039_001_02_023_street", Characters.VbsLen)
+change_npc_eye(Characters.VbsLen, EyePresets.close_normal)
+change_npc_eye(Characters.VbsLen, EyePresets.normal,0.3)
+change_npc_mouth(Characters.VbsLen, LipSyncPresets.smile01)
+change_animation(Characters.VbsLen, Motions.m_cool_tilthead_02r, 0)
+text("いいなあ。ものすごく特別って感じするし、\n自分だけのお風呂だから泳いでも誰も怒らないよ")
+wait_click()
+
+-- 

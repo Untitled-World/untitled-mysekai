@@ -1,0 +1,48 @@
+﻿-- シナリオID : mysekai_talk_release_018_0167
+
+
+
+look_at_body(Characters.Player, Characters.Mafuyu, 0.6)
+look_at_body(Characters.Mafuyu, Characters.Player, 0.7)
+wait_time(0.5,false)
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0167_01_018", Characters.Mafuyu)
+change_animation(Characters.Mafuyu, Motions.w_silent_lookaway_01, 0)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+
+change_npc_eye(Characters.Mafuyu,EyePresets.close_normal)
+change_npc_eye(Characters.Mafuyu,EyePresets.normal_r,0.3)
+change_npc_eye(Characters.Mafuyu,EyePresets.close_normal,1.2)
+change_npc_eye(Characters.Mafuyu,EyePresets.normal_l,1.5)
+change_npc_eye(Characters.Mafuyu,EyePresets.close_normal,2.4)
+change_npc_eye(Characters.Mafuyu,EyePresets.normal,3.1)
+
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_02, 2.4)
+text("最初に来た時より、いろいろ変わってきたね")
+wait_click()
+
+
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0167_02_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_tilthead_02, 0)
+text("……これから、どんなセカイにしたらいいか？")
+wait_click()
+
+
+
+label("まふゆ")
+voice("talk", "voice_mysekai_talk_release_018_0167_03_018", Characters.Mafuyu)
+change_npc_eye(Characters.Mafuyu, EyePresets.normal)
+change_npc_mouth(Characters.Mafuyu, LipSyncPresets.normal01)
+change_animation(Characters.Mafuyu, Motions.w_silent_nod_04, 0)
+text("……ここはあなたのセカイなんだし、好きにしたらいいと思うよ")
+wait_click()
+
+
+

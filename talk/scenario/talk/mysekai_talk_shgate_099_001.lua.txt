@@ -1,0 +1,72 @@
+-- シナリオID : mysekai_talk_shgate_099_001
+
+-- look_at_body(Characters.Player, Characters.Ichika, 0.5)
+look_at_body(Characters.Ichika, Characters.Saki, 0.5)
+look_at_body(Characters.Saki, Characters.Ichika, 0.5)
+wait_time(0.5, false)
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_shgate_099_001_01_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_adult_tilthead_03r, 0)
+text("みのり達と普通にセカイの話してるの……\nまだちょっと、不思議な感じだな")
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_001_02_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal)
+change_npc_eye(Characters.Saki, EyePresets.smile,0.5)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_happy_nod_01, 0)
+text("ねー！\nあの大きな木のセカイに行くまで、全然気づいてなかったもん！")
+
+change_animation(Characters.Ichika, Motions.w_normal_idl_01, 1.5)
+
+wait_click()
+
+-- 
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_001_03_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.normal_r,0.3)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_01, 0)
+text("もしかして、アタシ達が知らないだけで\n実はうちのクラス全員にセカイがあったりして！？")
+wait_click()
+
+-- 
+
+label("一歌")
+voice("talk", "voice_mysekai_talk_shgate_099_001_04_001", Characters.Ichika)
+change_npc_eye(Characters.Ichika, EyePresets.normal)
+change_npc_eye(Characters.Ichika, EyePresets.close_normal,5.9)
+change_npc_eye(Characters.Ichika, EyePresets.normal,6.8)
+change_npc_eye(Characters.Ichika, EyePresets.smile,9.3)
+change_npc_mouth(Characters.Ichika, LipSyncPresets.smile01)
+change_animation(Characters.Ichika, Motions.w_normal_nod_02, 0)
+change_animation(Characters.Ichika, Motions.w_silent_joy_03, 3.0)
+change_animation(Characters.Ichika, Motions.w_adult_nod_02, 8.6)
+emoticon(Characters.Ichika, Emoticons.emo_kirakira,9.3)
+text("ありえない話じゃないよね。\nクラスのみんなと、セカイの——ミクの話ができたら、\nすごく楽しそう……！")
+
+change_npc_eye(Characters.Saki, EyePresets.close_normal,1.2)
+change_npc_eye(Characters.Saki, EyePresets.normal,1.5)
+change_animation(Characters.Saki, Motions.w_normal_idl_01, 1.5)
+
+
+wait_click()
+
+-- キラキラ
+
+label("咲希")
+voice("talk", "voice_mysekai_talk_shgate_099_001_05_002", Characters.Saki)
+change_npc_eye(Characters.Saki, EyePresets.smile)
+change_npc_mouth(Characters.Saki, LipSyncPresets.smile01)
+change_animation(Characters.Saki, Motions.w_cute_tilthead_05, 0)
+text("あははっ♪　いっちゃん、さすがのミクちゃん愛だね！")
+wait_click()
+
+-- 

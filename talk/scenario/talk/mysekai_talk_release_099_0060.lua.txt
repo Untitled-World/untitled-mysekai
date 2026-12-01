@@ -1,0 +1,56 @@
+﻿-- シナリオID : mysekai_talk_release_099_0060
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_01_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.normal)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+text("……雫ちゃん、なんだか嬉しそうだね。\n何かいいことでもあった？")
+
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_099_0060_02_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile)
+change_npc_eye(Characters.Shizuku, EyePresets.normal,2.4)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile01)
+text("ふふ。実はね、昨日のお夕飯がハンバーグで、\n私もお手伝いしたんだけど——")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_099_0060_03_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.sparkling)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile02)
+emoticon(Characters.Shizuku,Emoticons.emo_kirakira)
+text("私が作ったハンバーグを、\nしぃちゃんが美味しそうに食べてくれたの！")
+wait_click()
+
+
+
+label("雫")
+voice("talk", "voice_mysekai_talk_release_099_0060_04_008", Characters.Shizuku)
+change_npc_eye(Characters.Shizuku, EyePresets.smile_sad)
+change_npc_mouth(Characters.Shizuku, LipSyncPresets.smile02)
+text("その時の顔が可愛くて、つい思い出してにこにこしちゃったわ")
+wait_click()
+
+
+
+label("ミク")
+voice("talk", "partvoice_mysekai_21_021_idol", Characters.MmjMiku)
+change_npc_eye(Characters.MmjMiku, EyePresets.smile)
+change_npc_mouth(Characters.MmjMiku, LipSyncPresets.smile01)
+
+change_npc_eye(Characters.Shizuku, EyePresets.normal,0.5)
+change_npc_eye(Characters.Shizuku, EyePresets.smile, 1.2)
+text("ふふ。雫ちゃんは、本当に妹さんが大好きなんだね！")
+wait_click()
+
+

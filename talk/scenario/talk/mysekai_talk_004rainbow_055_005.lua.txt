@@ -1,0 +1,25 @@
+-- シナリオID : mysekai_talk_004rainbow_055_005
+
+look_at_body(Characters.Player, Characters.WnsKAITO, 0.5)
+look_at_body(Characters.WnsKAITO, Characters.Player, 0.6)
+wait_time(0.5, false)
+
+label("KAITO")
+voice("talk", "partvoice_mysekai_11_026_wonder", Characters.WnsKAITO)
+change_npc_eye(Characters.WnsKAITO, EyePresets.normal)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_joy_01, 0)
+text("そういえば、前にえむちゃんが\n僕の似顔絵を描いてくれたことがあってね")
+wait_click()
+
+-- 
+
+label("KAITO")
+change_npc_eye(Characters.WnsKAITO, EyePresets.smile)
+change_npc_mouth(Characters.WnsKAITO, LipSyncPresets.smile01)
+change_animation(Characters.WnsKAITO, Motions.m_adult_nod_02r, 0)
+emoticon(Characters.WnsKAITO, Emoticons.emo_happy, 0 , 3 ,false)
+text("描いてくれたことも嬉しかったけど、\n絵の僕は、とても優しい笑顔を浮かべていて——\nすごく感動したな")
+wait_click()
+
+-- 

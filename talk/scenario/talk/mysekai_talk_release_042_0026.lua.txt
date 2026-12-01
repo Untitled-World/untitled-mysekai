@@ -1,0 +1,17 @@
+﻿-- シナリオID : mysekai_talk_release_042_0026
+
+
+
+look_at_body(Characters.Player, Characters.LonLuka, 0.5)
+look_at_body(Characters.LonLuka, Characters.Player, 0.7)
+wait_time(0.5, false)
+
+label("ルカ")
+voice("talk", "partvoice_mysekai_21_024_band", Characters.LonLuka)
+change_npc_eye(Characters.LonLuka, EyePresets.normal)
+change_npc_mouth(Characters.LonLuka, LipSyncPresets.smile01)
+change_animation(Characters.LonLuka, Motions.w_normal_nod_01, 0)
+text("綺麗に咲いてるわね。\n悪い虫にいたずらされないように気をつけないと")
+wait_click()
+
+

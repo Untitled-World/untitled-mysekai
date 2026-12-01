@@ -1,0 +1,29 @@
+﻿-- シナリオID : mysekai_talk_release_010_0142
+
+
+
+look_at_body(Characters.Player, Characters.An, 0.5)
+look_at_body(Characters.An, Characters.Player, 0.5)
+wait_time(0.5,false)
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0142_01_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_eye(Characters.An, EyePresets.smile,1.0)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_nod_02, 0)
+text("天気や時間帯もいろいろ変わっておもしろいね")
+wait_click()
+
+
+
+
+label("杏")
+voice("talk", "voice_mysekai_talk_release_010_0142_02_010", Characters.An)
+change_npc_eye(Characters.An, EyePresets.normal)
+change_npc_mouth(Characters.An, LipSyncPresets.smile01)
+change_animation(Characters.An, Motions.w_cool_tilthead_01, 0)
+text("あ、でも夜なのに昼だって勘違いしたりして、\n帰り遅くならないように、気をつけないと")
+wait_click()
+
+

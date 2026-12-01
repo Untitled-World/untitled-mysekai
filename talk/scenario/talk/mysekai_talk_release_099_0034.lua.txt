@@ -1,0 +1,58 @@
+﻿-- シナリオID : mysekai_talk_release_099_0034
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_099_0034_01_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+text("２台も置いてくれたんだ。\nこれなら、ふたりで一緒に運動できるね")
+wait_click()
+
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0034_02_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.normal)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+text("でも、相手のペースが気になっちゃいそうだわ。\nわたし、自分より速い人がいたら\nついその人と張り合いたくなっちゃうし……")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_099_0034_03_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+text("愛莉、負けず嫌いだもんね")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0034_04_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_normal)
+change_npc_eye(Characters.Airi, EyePresets.normal_sad,0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile01)
+text("アンタに言われたくないわよ……。\nというか遥だって、競う相手がいたほうが気合い入るでしょ？")
+wait_click()
+
+
+
+label("遥")
+voice("talk", "voice_mysekai_talk_release_099_0034_05_006", Characters.Haruka)
+change_npc_eye(Characters.Haruka, EyePresets.normal)
+change_npc_mouth(Characters.Haruka, LipSyncPresets.smile01)
+text("そうだね。……じゃあせっかくだし、勝負してみる？\n負けたほうがジュースおごりってことで")
+wait_click()
+
+
+
+label("愛莉")
+voice("talk", "voice_mysekai_talk_release_099_0034_06_007", Characters.Airi)
+change_npc_eye(Characters.Airi, EyePresets.close_sad)
+change_npc_eye(Characters.Airi, EyePresets.normal_angry,0.3)
+change_npc_mouth(Characters.Airi, LipSyncPresets.smile02)
+text("言ったわね。絶対負けないわよ！")
+wait_click()
