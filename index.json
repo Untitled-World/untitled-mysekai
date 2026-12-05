@@ -3,8 +3,8 @@
   "name": "untitled-mysekai",
   "kind": "mysekai",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-12-05T15:14:45.671492+00:00",
-  "bundleCount": 4233,
+  "updatedAt": "2026-12-05T15:21:15.787887+00:00",
+  "bundleCount": 4262,
   "fileCount": 18272,
   "totalBytes": 331135711,
   "files": [
@@ -148485,6 +148485,20 @@
       "size": 25101
     },
     {
+      "path": "bundles/mysekai/custom_fixture_attach/mdl_cst0002_attach_acrylic1stage1",
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_acrylic1stage1",
+      "sha256": "81be33e57733e270365eb546f63ea903917b69385b87e64c9184c126be0b0941",
+      "size": 10309,
+      "status": "bundle-only"
+    },
+    {
+      "path": "bundles/mysekai/custom_fixture_attach/mdl_cst0002_attach_acrylic1stand1",
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_acrylic1stand1",
+      "sha256": "17a28d50b18805a991294a35c3d1b34be2ac12fbdf1529bfeef5e541ba2eb837",
+      "size": 15397,
+      "status": "bundle-only"
+    },
+    {
       "path": "bundles/mysekai/custom_fixture_attach/mdl_cst0002_attach_badge1board1",
       "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_badge1board1",
       "sha256": "36b5f6c1b90a375777f03f6307f2f7c2dc8c3689290ee85529f17d82a7819b4f",
@@ -148521,6 +148535,20 @@
       "size": 46113
     },
     {
+      "path": "bundles/mysekai/custom_fixture_attach/mdl_cst0002_attach_logo1board1",
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_logo1board1",
+      "sha256": "8a9335565cc8477d47088d0d177b762773ae744ac7572b7e54b2c8586e94c82a",
+      "size": 9874,
+      "status": "bundle-only"
+    },
+    {
+      "path": "bundles/mysekai/custom_fixture_attach/mdl_cst0002_attach_logo1stage1",
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_logo1stage1",
+      "sha256": "8de9f5d3dada6e3c126b78682eaf67d3d1a03a0246953e9ae549adcae094ba8f",
+      "size": 9906,
+      "status": "bundle-only"
+    },
+    {
       "path": "bundles/mysekai/custom_fixture_attach/mdl_cst0002_attach_logo1stand1",
       "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_logo1stand1",
       "sha256": "0943cbf3d934c441f4ae2669534fb097157d2e9b7446b9b7a6d7a8d90f74757d",
@@ -148531,6 +148559,13 @@
       "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_penlight1board1",
       "sha256": "a3b793e30fb29e0183e770c43d1033cca770d709f747b3202d6b37c3bfec026a",
       "size": 23615
+    },
+    {
+      "path": "bundles/mysekai/custom_fixture_attach/mdl_cst0002_attach_penlight1stage1",
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_penlight1stage1",
+      "sha256": "dda2f8abfed131eca8446922c6b42f9a97bc7a3a78c73f4c8a01f80c5f759fd0",
+      "size": 2105,
+      "status": "bundle-only"
     },
     {
       "path": "bundles/mysekai/custom_fixture_attach/mdl_cst0002_attach_penlight1stand1",
@@ -148557,10 +148592,24 @@
       "size": 41427
     },
     {
+      "path": "bundles/mysekai/custom_fixture_attach/mdl_cst0002_attach_tapestry1board1",
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_tapestry1board1",
+      "sha256": "a5c8c16be47e26bcbe9cff75375affd15dab40dc7e6ad5bdecc99b252a3677f3",
+      "size": 16846,
+      "status": "bundle-only"
+    },
+    {
       "path": "bundles/mysekai/custom_fixture_attach/mdl_cst0002_attach_ticketholder1board1",
       "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_ticketholder1board1",
       "sha256": "a53fbab422a65e6ffc799fddca71255ce74e9d59df2933d7d350baae47857860",
       "size": 44320
+    },
+    {
+      "path": "bundles/mysekai/custom_fixture_attach/mdl_cst0002_attach_ticketholder1stage1",
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_ticketholder1stage1",
+      "sha256": "7c66acb0ce91eee63cbee1a0b2f15f7f404f1c09d2b582db2fe1df940db76d6b",
+      "size": 39090,
+      "status": "bundle-only"
     },
     {
       "path": "bundles/mysekai/custom_fixture_attach/mdl_cst0002_attach_ticketholder1stand1",
@@ -148723,6 +148772,13 @@
       "bundleName": "mysekai/effect/common/fx_stay_lostitem_nomal_01",
       "sha256": "3e6874f7ce85ed2583f0a05c791f522e0bc5dfa38ed5dcda8b28f6d14dd68cbc",
       "size": 37631
+    },
+    {
+      "path": "bundles/mysekai/effect/common/material",
+      "bundleName": "mysekai/effect/common/material",
+      "sha256": "515a53dbbad9b0017c013c9266524f76d1891f24aeef89b01724cfd50059c6f1",
+      "size": 4919,
+      "status": "bundle-only"
     },
     {
       "path": "bundles/mysekai/effect/common/texture",
@@ -149133,6 +149189,13 @@
       "size": 57102
     },
     {
+      "path": "bundles/mysekai/effect/fixture/fx_con0006_fixture_table1",
+      "bundleName": "mysekai/effect/fixture/fx_con0006_fixture_table1",
+      "sha256": "82f256b0c1a8606a57856c0e129d56326d28f7e53bc31ec77caa86c33c88c183",
+      "size": 33178,
+      "status": "bundle-only"
+    },
+    {
       "path": "bundles/mysekai/effect/fixture/fx_con0007_fixture_cauldron1",
       "bundleName": "mysekai/effect/fixture/fx_con0007_fixture_cauldron1",
       "sha256": "09ab5fd0b20d4459409e6d111c60b1846c7bf61e6abd22b56131b6757ff6ecc1",
@@ -149149,6 +149212,13 @@
       "bundleName": "mysekai/effect/fixture/fx_con0008_fixture_lamp1",
       "sha256": "a7ab0d5189281b856c4e0ff92466233833dbcbba79a23b17b668d9f2b2d1e511",
       "size": 72754
+    },
+    {
+      "path": "bundles/mysekai/effect/fixture/fx_env0003_fixture_chair_cup",
+      "bundleName": "mysekai/effect/fixture/fx_env0003_fixture_chair_cup",
+      "sha256": "1c53092f0b143ffeebeb52118e93e637603dbaff739b69feb4012843c1148edf",
+      "size": 32307,
+      "status": "bundle-only"
     },
     {
       "path": "bundles/mysekai/effect/fixture/fx_env0003_fixture_drum",
@@ -149223,6 +149293,13 @@
       "size": 58834
     },
     {
+      "path": "bundles/mysekai/effect/fixture/fx_ext0002_fixture_toaster",
+      "bundleName": "mysekai/effect/fixture/fx_ext0002_fixture_toaster",
+      "sha256": "956e6ff2be050c32e1d7ef0b3ecf45fc5fdbf4ff63d934134e233f21f41719fe",
+      "size": 32295,
+      "status": "bundle-only"
+    },
+    {
       "path": "bundles/mysekai/effect/fixture/fx_ext0003_fixture_washbasin",
       "bundleName": "mysekai/effect/fixture/fx_ext0003_fixture_washbasin",
       "sha256": "87a1760b99b44379d434aac76ab615d21620f61837ce01b5fcb5110b916728c8",
@@ -149251,6 +149328,13 @@
       "bundleName": "mysekai/effect/fixture/fx_ext0010_fixture_candle",
       "sha256": "0cec6e1c2c6110ef29d6569099df338c09ad315d01f124718bbf445721a7879f",
       "size": 71089
+    },
+    {
+      "path": "bundles/mysekai/effect/fixture/fx_ext0010_fixture_teapot_cup",
+      "bundleName": "mysekai/effect/fixture/fx_ext0010_fixture_teapot_cup",
+      "sha256": "498c3347ded7f50221e72e9e792bb1d3586117445df44858c3e3f0630896c4ca",
+      "size": 32066,
+      "status": "bundle-only"
     },
     {
       "path": "bundles/mysekai/effect/fixture/fx_ext0019_pierce_jacuzzi1",
@@ -149299,6 +149383,20 @@
       "bundleName": "mysekai/effect/fixture/fx_ext0023_fixture_tree1",
       "sha256": "45dc4f9972b590c87678c2fef91531d68eafd9e10ced0558043ed6a3e43d4d52",
       "size": 101744
+    },
+    {
+      "path": "bundles/mysekai/effect/fixture/fx_ext0025_fixture_boutique1",
+      "bundleName": "mysekai/effect/fixture/fx_ext0025_fixture_boutique1",
+      "sha256": "9aea0334bbb8945faecabc89f985e4aa6c0dff8d19fb0627b0ddda8968bd7366",
+      "size": 60060,
+      "status": "bundle-only"
+    },
+    {
+      "path": "bundles/mysekai/effect/fixture/fx_ext0025_fixture_cafe1",
+      "bundleName": "mysekai/effect/fixture/fx_ext0025_fixture_cafe1",
+      "sha256": "edac47bbc59c75a974677b8e7426a0379544693964f5a6bf6df3a8665549ea65",
+      "size": 61416,
+      "status": "bundle-only"
     },
     {
       "path": "bundles/mysekai/effect/fixture/fx_ext0026_fixture_candelabrum1",
@@ -149407,6 +149505,13 @@
       "bundleName": "mysekai/effect/fixture/fx_fixture_put_mark_02",
       "sha256": "2ab5de29091b5eb77dac136c7dcd228b329638daf9e1af959a26e4ceb440aa8b",
       "size": 72010
+    },
+    {
+      "path": "bundles/mysekai/effect/fixture/fx_non0003_fixture_system_convert",
+      "bundleName": "mysekai/effect/fixture/fx_non0003_fixture_system_convert",
+      "sha256": "5fc298b0dd4f5bc47738af8161d5a37b3074ec2bb11dae7b72a37f573ad74811",
+      "size": 33006,
+      "status": "bundle-only"
     },
     {
       "path": "bundles/mysekai/effect/fixture/fx_non0004_fixture_system_bgm",
@@ -149883,6 +149988,13 @@
       "size": 121805
     },
     {
+      "path": "bundles/mysekai/effect/site/environment/010_snow/unique/beach",
+      "bundleName": "mysekai/effect/site/environment/010_snow/unique/beach",
+      "sha256": "56f6da831d236d5aaae51ca0cdbcfc8bd570feecc36bd508b4e4bdab9cfe4666",
+      "size": 2025,
+      "status": "bundle-only"
+    },
+    {
       "path": "bundles/mysekai/effect/site/environment/010_snow/unique/first_floor",
       "bundleName": "mysekai/effect/site/environment/010_snow/unique/first_floor",
       "sha256": "2ee3a6598998fdcf2f35318d9997b860f6ca55e466e2bb64960b885e0def1c06",
@@ -149893,6 +150005,27 @@
       "bundleName": "mysekai/effect/site/environment/010_snow/unique/flowergarden",
       "sha256": "e7c54a2b82c270c690f9d69e45865c00a0f47f36e1b3e670becb284a0e67adaa",
       "size": 67551
+    },
+    {
+      "path": "bundles/mysekai/effect/site/environment/010_snow/unique/grasslands",
+      "bundleName": "mysekai/effect/site/environment/010_snow/unique/grasslands",
+      "sha256": "6a7a455833c2b6582bd51fc43f4a9cfcb84ef56be18d85defed0bb082d844120",
+      "size": 2039,
+      "status": "bundle-only"
+    },
+    {
+      "path": "bundles/mysekai/effect/site/environment/010_snow/unique/home",
+      "bundleName": "mysekai/effect/site/environment/010_snow/unique/home",
+      "sha256": "5abd183fb71a775bb97e2045279c117577c263d44bde0619a57e679badec3786",
+      "size": 2027,
+      "status": "bundle-only"
+    },
+    {
+      "path": "bundles/mysekai/effect/site/environment/010_snow/unique/memorialplace",
+      "bundleName": "mysekai/effect/site/environment/010_snow/unique/memorialplace",
+      "sha256": "4d92627c175f40797693face8fe2bb1e0a71a68f06e249c119e184d5883168ae",
+      "size": 2039,
+      "status": "bundle-only"
     },
     {
       "path": "bundles/mysekai/effect/site/environment/011_snownight/common",
@@ -150349,6 +150482,13 @@
       "bundleName": "mysekai/effect/site/harvest/object/hit/fx_hit_wood_nomal_04",
       "sha256": "60cd42387aee6b0583fa356c3bcba2ac2efe37d4f3a5e7118924fbb6bf0badfc",
       "size": 39742
+    },
+    {
+      "path": "bundles/mysekai/effect/site/harvest/object/stay/fx_stay_barrel_nomal_01",
+      "bundleName": "mysekai/effect/site/harvest/object/stay/fx_stay_barrel_nomal_01",
+      "sha256": "eb48b280a195c026baae92d22be3ac1033f93be8a02b16108ac88e33c18cc464",
+      "size": 32489,
+      "status": "bundle-only"
     },
     {
       "path": "bundles/mysekai/effect/site/home/fx_act_user_craft",
@@ -152547,6 +152687,13 @@
       "size": 469466
     },
     {
+      "path": "bundles/mysekai/shader",
+      "bundleName": "mysekai/shader",
+      "sha256": "bf2edae3f03d449db78b299c360f1b573c823be0770117bca87e97ae5d580c93",
+      "size": 4758956,
+      "status": "bundle-only"
+    },
+    {
       "path": "bundles/mysekai/site/common_asset/rare_stone",
       "bundleName": "mysekai/site/common_asset/rare_stone",
       "sha256": "c126017b040ea836c160c14b5c2b75ef426a1929873a813963b2d3f73f4a9734",
@@ -153757,6 +153904,55 @@
       "bundleName": "mysekai/site/field/object/treasure_box1",
       "sha256": "f9f54f4fa25f3dd82d9d79aa34079c3c69e9976968e83e653a8e1f559d7fb986",
       "size": 144291
+    },
+    {
+      "path": "bundles/mysekai/site/house/lv_01",
+      "bundleName": "mysekai/site/house/lv_01",
+      "sha256": "f224043e237435c11d394a9967ca03d2816023baa5e0979408de100703ae9cdc",
+      "size": 5210,
+      "status": "bundle-only"
+    },
+    {
+      "path": "bundles/mysekai/site/house/lv_02",
+      "bundleName": "mysekai/site/house/lv_02",
+      "sha256": "94430c2d379131ed825ff1fc775407eaf9645e478c8b15eab96ad6d56f230ef6",
+      "size": 5227,
+      "status": "bundle-only"
+    },
+    {
+      "path": "bundles/mysekai/site/house/lv_03",
+      "bundleName": "mysekai/site/house/lv_03",
+      "sha256": "a40476cde5d770118e5a1f77a7d6389ab1c4233c1e32b6feab6d0d0bca5e7d06",
+      "size": 5241,
+      "status": "bundle-only"
+    },
+    {
+      "path": "bundles/mysekai/site/house/lv_04",
+      "bundleName": "mysekai/site/house/lv_04",
+      "sha256": "2f66b899acf0f51500c592e2b2ceb4588aa790f78d2a7cd6419752016399fe39",
+      "size": 5243,
+      "status": "bundle-only"
+    },
+    {
+      "path": "bundles/mysekai/site/house/lv_05",
+      "bundleName": "mysekai/site/house/lv_05",
+      "sha256": "c645b7a33290917dd89b0c91ae99401047fd39decf446d24682bf2229eeb32c1",
+      "size": 5207,
+      "status": "bundle-only"
+    },
+    {
+      "path": "bundles/mysekai/site/house/navigation_mesh",
+      "bundleName": "mysekai/site/house/navigation_mesh",
+      "sha256": "c005ecbff0a0ccb7571b00ebfd59f0d8cb6423cffba3121e362a4aed9ec24273",
+      "size": 2949,
+      "status": "bundle-only"
+    },
+    {
+      "path": "bundles/mysekai/site/house/preview",
+      "bundleName": "mysekai/site/house/preview",
+      "sha256": "c3e8f9294b097d5450141121e472d70a2d233df1f3eeaf486d0c12a200d2f944",
+      "size": 7105,
+      "status": "bundle-only"
     },
     {
       "path": "bundles/mysekai/site/move/cannon",
@@ -171583,7 +171779,14 @@
       "bundleName": "mysekai/visit/visit_avater",
       "sha256": "b709063a88550987ae7c5c0541136a24f5905380e93605935ff319aaea97d9e7",
       "size": 156193
+    },
+    {
+      "path": "bundles/mysekai/warmup_material",
+      "bundleName": "mysekai/warmup_material",
+      "sha256": "d68c753c063cf5afb1d74ad9d5ff322624f9fd78dd6839345771b3a54853edf7",
+      "size": 10858,
+      "status": "bundle-only"
     }
   ],
-  "bundleBytes": 232043962
+  "bundleBytes": 237283351
 }
