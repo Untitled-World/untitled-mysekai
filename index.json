@@ -3,10 +3,10 @@
   "name": "untitled-mysekai",
   "kind": "mysekai",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-12-05T15:41:33.512493+00:00",
-  "bundleCount": 4282,
-  "fileCount": 19388,
-  "totalBytes": 405748281,
+  "updatedAt": "2026-12-05T16:06:29.490423+00:00",
+  "bundleCount": 4283,
+  "fileCount": 19394,
+  "totalBytes": 405807769,
   "files": [
     {
       "path": "acrylic_stand_texture/2ndanniversary_25nc_ena_acrylicstand/2ndanniversary_25nc_ena_acrylicstand.png",
@@ -6959,6 +6959,54 @@
       "size": 7288,
       "width": null,
       "height": null
+    },
+    {
+      "path": "common_bg/tex_cubemap_nx.png",
+      "bundleName": "mysekai/common_bg",
+      "sha256": "6d3382621995097f5216904e4dc171351dd3a541b08b8fd49d3234c4690223a4",
+      "size": 8850,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "common_bg/tex_cubemap_ny.png",
+      "bundleName": "mysekai/common_bg",
+      "sha256": "a61da1298d426a4b25b95c608787f38ed44c1d6215ae6266e58316fe0fb1b8ce",
+      "size": 8101,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "common_bg/tex_cubemap_nz.png",
+      "bundleName": "mysekai/common_bg",
+      "sha256": "57be5147b86c62001d330ea9eba1e8ba46745b1c6914f983ff9d069a15c65e2b",
+      "size": 7436,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "common_bg/tex_cubemap_px.png",
+      "bundleName": "mysekai/common_bg",
+      "sha256": "419ca3e33591380e2d6a62bbb2ffd9ad916877fa483789ecfe2dbde113b79c17",
+      "size": 11549,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "common_bg/tex_cubemap_py.png",
+      "bundleName": "mysekai/common_bg",
+      "sha256": "3bf48187bae1e3288ebc66d95c3a4546c63c081f338d26cb9679ab8cbae552db",
+      "size": 12199,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "common_bg/tex_cubemap_pz.png",
+      "bundleName": "mysekai/common_bg",
+      "sha256": "25af4bb9b4672bf780b3bc845b99c00f624261bd861b3a66fec9fdd81220e2eb",
+      "size": 11353,
+      "width": 128,
+      "height": 128
     },
     {
       "path": "custom_fixture_attach/mdl_cst0002_attach_acrylic1board1/tex_cst0002_attach_common_acrylic1board1_1.png",
@@ -157407,6 +157455,12 @@
       "size": 4295
     },
     {
+      "path": "bundles/mysekai/common_bg",
+      "bundleName": "mysekai/common_bg",
+      "sha256": "711f14f195400b130627b17258b8a60645f03db95b55a41d1ccf8d82ed504f92",
+      "size": 44960
+    },
+    {
       "path": "bundles/mysekai/custom_fixture_attach/mdl_cst0002_attach_acrylic1board1",
       "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_acrylic1board1",
       "sha256": "13f3f99aa2b81674064fbb971b3eee12a8c8ffbfbddeb6a2ace948bbe9f26637",
@@ -180836,5 +180890,5 @@
       "status": "bundle-only"
     }
   ],
-  "bundleBytes": 243714687
+  "bundleBytes": 243759647
 }
