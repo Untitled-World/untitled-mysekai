@@ -1,0 +1,85 @@
+-- 一人行動用のlib
+require 'xlua.util'
+local command = CS.Sekai.Mysekai.NPCAloneAction.NPCAloneActionController
+local animation_blend_time = 0.5
+
+
+function is_end(label)
+    return command.IsEnd(label)
+end
+
+function log(str)
+    CS.UnityEngine.Debug.Log(str)
+end
+
+function change_animation(label, anim_name, animation_speed, delay, play_end_motion, animationBlendTime, motionType)
+    -- モーションタイプが指定されているときは、単体モーション再生
+    if(motionType ~= nil)then
+        change_animation_with_suffix(label, anim_name, animation_speed, play_end_motion, animationBlendTime, motionType)
+        return
+    end
+
+    if(play_end_motion == nil) then
+        play_end_motion = false
+    end
+    if(animationBlendTime == nil) then
+        animationBlendTime = animation_blend_time
+    end
+    if(animation_speed == nil) then
+        animation_speed = 1
+    end
+    command.ChangeAnimation(label, anim_name, animation_speed, play_end_motion, animationBlendTime)
+end
+
+function wait_look_at_body(label, target_label, time)
+    coroutine.yield(command.WaitLookAtBody(label, target_label, time))
+end
+
+function look_at_body(label, target_label, time)
+    command.LookAtBody(label, target_label, time)
+end
+
+function alone_wait_time(label, time)
+    coroutine.yield(command.WaitTime(label, time))
+end
+
+function change_npc_eye(label, index, time)
+    command.ChangeNPCEye(label, index, time)
+end
+
+function change_npc_mouth(label, index, time)
+    command.ChangeNPCMouth(label, index, time)
+end
+
+function emoticon(label, name, time, showing_time, not_play_se)
+    command.ShowEmoticon(label, name, time, not_play_se)
+    
+    if(showing_time ~= nil) then
+        hide_emoticon(label, time + showing_time)
+    end
+end
+
+function hide_emoticon(label)
+    command.HideEmoticon(label)
+end
+
+function show_tweet(label, text)
+    command.ShowTweet(label, text)
+end
+
+function hide_tweet(label, text)
+    command.HideTweet(label, text)
+end
+
+function get_phenomenaId()
+    return command.GetPhenomenaId()
+end
+
+function get_current_site_id(label)
+    return command.GetCurrentSiteId(label)
+end
+
+-- サフィックスを指定してモーション再生
+function change_animation_with_suffix(label, anim_name, animation_speed, play_end_motion, animation_blend_time, motionType)
+        command.ChangeAnimationWithSuffixAsync(label, anim_name, animation_speed, play_end_motion, animation_blend_time, motionType)
+end
