@@ -1,0 +1,116 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -5024571995042446301
+  },
+  "m_Name": "Site Expansion Track",
+  "m_Version": 3,
+  "m_AnimClip": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Locked": 0,
+  "m_Muted": 0,
+  "m_CustomPlayableFullTypename": "",
+  "m_Curves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Parent": {
+    "m_FileID": 0,
+    "m_PathID": 5013600721094687689
+  },
+  "m_Children": [],
+  "m_Clips": [
+    {
+      "m_Version": 1,
+      "m_Start": 3.8474521099279357,
+      "m_ClipIn": 0.0,
+      "m_Asset": {
+        "m_FileID": 0,
+        "m_PathID": 5652935829047130424
+      },
+      "m_Duration": 2.266666666666667,
+      "m_TimeScale": 1.0,
+      "m_ParentTrack": {
+        "m_FileID": 0,
+        "m_PathID": -1361735489701469636
+      },
+      "m_EaseInDuration": 0.0,
+      "m_EaseOutDuration": 0.0,
+      "m_BlendInDuration": -1.0,
+      "m_BlendOutDuration": -1.0,
+      "m_MixInCurve": {
+        "m_Curve": [
+          {
+            "time": 0.0,
+            "value": 0.0,
+            "inSlope": -0.0,
+            "outSlope": -0.0,
+            "weightedMode": 0,
+            "inWeight": 0.0,
+            "outWeight": 0.14162415266036987
+          },
+          {
+            "time": 1.0,
+            "value": 1.0,
+            "inSlope": -0.034003160893917084,
+            "outSlope": -0.034003160893917084,
+            "weightedMode": 0,
+            "inWeight": 0.19221413135528564,
+            "outWeight": 0.1771325021982193
+          }
+        ],
+        "m_PreInfinity": 2,
+        "m_PostInfinity": 2,
+        "m_RotationOrder": 4
+      },
+      "m_MixOutCurve": {
+        "m_Curve": [
+          {
+            "time": 0.0,
+            "value": 1.0,
+            "inSlope": -2.649350643157959,
+            "outSlope": -2.649350643157959,
+            "weightedMode": 0,
+            "inWeight": 0.0,
+            "outWeight": 0.11764705926179886
+          },
+          {
+            "time": 1.0,
+            "value": 0.0,
+            "inSlope": 0.03211333975195885,
+            "outSlope": 0.03211333975195885,
+            "weightedMode": 0,
+            "inWeight": 0.20220589637756348,
+            "outWeight": 0.0
+          }
+        ],
+        "m_PreInfinity": 2,
+        "m_PostInfinity": 2,
+        "m_RotationOrder": 4
+      },
+      "m_BlendInCurveMode": 1,
+      "m_BlendOutCurveMode": 1,
+      "m_ExposedParameterNames": [],
+      "m_AnimationCurves": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Recordable": 0,
+      "m_PostExtrapolationMode": 0,
+      "m_PreExtrapolationMode": 0,
+      "m_PostExtrapolationTime": 0.0,
+      "m_PreExtrapolationTime": 0.0,
+      "m_DisplayName": "ShowExpansionEffectClip"
+    }
+  ],
+  "m_Markers": {
+    "m_Objects": []
+  }
+}
