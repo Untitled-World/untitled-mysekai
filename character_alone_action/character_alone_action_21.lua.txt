@@ -1,0 +1,44 @@
+﻿-- 一人行動用 ピアプロミク
+
+while (is_end(Characters.Miku) == false) do
+    rand = math.random(0, 99) -- 乱数発生
+    if (rand < 20) then
+        change_npc_eye(Characters.Miku, EyePresets.normal)
+        change_npc_mouth(Characters.Miku, LipSyncPresets.smile01)
+        alone_wait_time(Characters.Miku,0.1)
+        change_animation(Characters.Miku, Motions.w_silent_nod_03, 0)
+        alone_wait_time(Characters.Miku,3)
+        
+    elseif (rand < 40) then
+        change_npc_eye(Characters.Miku, EyePresets.normal)
+        change_npc_mouth(Characters.Miku, LipSyncPresets.smile01)
+        alone_wait_time(Characters.Miku,0.1)
+        change_animation(Characters.Miku, Motions.w_silent_tilthead_03, 0)
+        alone_wait_time(Characters.Miku,3)
+
+    elseif (rand < 60) then
+        change_npc_eye(Characters.Miku, EyePresets.normal)
+        change_npc_mouth(Characters.Miku, LipSyncPresets.smile01)
+        alone_wait_time(Characters.Miku,0.1)
+        change_animation(Characters.Miku, Motions.w_silent_tilthead_02, 0)
+        alone_wait_time(Characters.Miku,3)
+
+    elseif (rand < 80) then
+        change_npc_eye(Characters.Miku, EyePresets.normal)
+        change_npc_mouth(Characters.Miku, LipSyncPresets.smile01)
+        alone_wait_time(Characters.Miku,0.1)
+        change_animation(Characters.Miku, Motions.w_silent_nod_04, 0)
+        alone_wait_time(Characters.Miku,3)
+
+    elseif (rand < 100) then
+        change_npc_eye(Characters.Miku, EyePresets.normal)
+        change_npc_mouth(Characters.Miku, LipSyncPresets.smile01)
+        alone_wait_time(Characters.Miku,0.1)
+        change_animation(Characters.Miku, Motions.w_cute_tilthead_03l, 0)
+        alone_wait_time(Characters.Miku,3)
+    end
+    change_npc_eye(Characters.Miku, EyePresets.normal)
+    change_npc_mouth(Characters.Miku, LipSyncPresets.smile01)
+    change_animation(Characters.Miku, Motions.w_normal_idl_01, 0)
+    alone_wait_time(Characters.Miku,3)
+end

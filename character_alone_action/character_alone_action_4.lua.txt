@@ -1,0 +1,302 @@
+﻿-- 一人行動用:  志歩
+
+-- 乱数生成の時間を記録
+local startTime = os.time() 
+
+-- 時刻が経過したかどうかをチェックする関数
+local function hasTimeElapsed(limit)
+    if not startTime then
+        return false
+    end
+    local currentTime = os.time()
+    local elapsedTime = currentTime - startTime
+    return elapsedTime < limit
+end
+
+-- 指定確率で処理を実行するかどうかをチェックする関数
+local function shouldExecuteWithProbability(probability)
+    local chance = math.random(0, 99)
+    return chance < probability * 100
+end
+
+-- 秒数の設定
+local timeLimit_2 = 2
+local timeLimit_5 = 5
+local timeLimit_10 = 10
+local timeLimit_15 = 15
+
+--確率の設定
+local probability_8 = 0.08 --8%
+local probability_15 = 0.15 --15%
+local probability_20 = 0.2 --20%
+local probability_30 = 0.3 --30%
+
+-- 重複抽選を避けるための変数
+local lastSelectedTimes = {}
+local memoryDuration = 15 -- 記憶する秒数
+
+-- モーションのID定義
+local MOTION_1 = 1
+local MOTION_2 = 2
+local MOTION_3 = 3
+local MOTION_4 = 4
+local MOTION_5 = 5
+local MOTION_6 = 6
+
+
+--重複抽選を避ける処理のリセット時間を計算
+local function canSelectMotion(id, nowTime)
+  if not lastSelectedTimes[id] then
+      return true
+  end
+  return (nowTime - lastSelectedTimes[id]) > memoryDuration
+end
+
+
+while (is_end(Characters.Shiho) == false) do
+    rand = math.random(0, 99) -- 乱数発生
+    local nowTime = os.time()
+
+    if hasTimeElapsed(timeLimit_2) and shouldExecuteWithProbability(probability_8) then
+        -- うとうと
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        alone_wait_time(Characters.Shiho,0.1)
+        
+        change_animation(Characters.Shiho, Motions.w_other_utouto_01, 0)
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        alone_wait_time(Characters.Shiho,3.6)
+        
+        change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        alone_wait_time(Characters.Shiho,3.6)
+        
+        change_animation(Characters.Shiho, Motions.w_other_utouto_01,0,1,false,animation_blend_time,E)
+        alone_wait_time(Characters.Shiho,0.3)
+        
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.lip03)
+        alone_wait_time(Characters.Shiho,1.2)
+
+        change_npc_eye(Characters.Shiho, EyePresets.close_angry)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal04)
+        change_animation(Characters.Shiho, Motions.w_cool_shakehead_01, 0)
+        alone_wait_time(Characters.Shiho,3)
+
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        change_animation(Characters.Shiho, Motions.w_cool_idl_01, 0)
+        alone_wait_time(Characters.Shiho,2)
+   end
+
+   if hasTimeElapsed(timeLimit_5) and shouldExecuteWithProbability(probability_8) then
+       --あくび
+       change_npc_eye(Characters.Shiho, EyePresets.normal)
+       change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+       alone_wait_time(Characters.Shiho,0.1)
+    
+       change_animation(Characters.Shiho, Motions.w_other_akubi_01, 0)
+       change_npc_eye(Characters.Shiho, EyePresets.normal)
+       change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+       alone_wait_time(Characters.Shiho,0.65)
+
+       change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+       change_npc_mouth(Characters.Shiho, LipSyncPresets.lip03)
+       alone_wait_time(Characters.Shiho,2.4)
+    
+       change_npc_eye(Characters.Shiho, EyePresets.normal)
+       change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+       change_animation(Characters.Shiho, Motions.w_cool_idl_01, 0)
+       alone_wait_time(Characters.Shiho,3)
+   end
+
+   if hasTimeElapsed(timeLimit_5) and shouldExecuteWithProbability(probability_8) then
+       -- 上を見上げる
+       change_npc_eye(Characters.Shiho, EyePresets.normal)
+       change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+       alone_wait_time(Characters.Shiho,0.1)
+    
+       change_animation(Characters.Shiho, Motions.w_normal_lookup_02, 0)
+       change_npc_eye(Characters.Shiho, EyePresets.normal)
+       change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+       alone_wait_time(Characters.Shiho,6)
+
+       change_npc_eye(Characters.Shiho, EyePresets.normal)
+       change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+       change_animation(Characters.Shiho, Motions.w_cool_idl_01, 0)
+       alone_wait_time(Characters.Shiho,3)
+   end
+
+    if hasTimeElapsed(timeLimit_5) and shouldExecuteWithProbability(probability_8) then
+        -- 見渡す
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        alone_wait_time(Characters.Shiho,0.1)
+        
+        change_animation(Characters.Shiho, Motions.w_cool_lookaway_01, 0,0.7)
+        alone_wait_time(Characters.Shiho,0.3)
+        
+        change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+        alone_wait_time(Characters.Shiho,0.2)
+        
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        alone_wait_time(Characters.Shiho,2)
+        
+        change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+        alone_wait_time(Characters.Shiho,0.2)
+        
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        alone_wait_time(Characters.Shiho,1.8)
+        
+        change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+        alone_wait_time(Characters.Shiho,0.2)
+        
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        alone_wait_time(Characters.Shiho,1.7)
+        
+        change_npc_eye(Characters.Shiho, EyePresets.close_normal)
+        alone_wait_time(Characters.Shiho,0.2)
+        
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        change_animation(Characters.Shiho, Motions.w_cool_idl_01, 0)
+        alone_wait_time(Characters.Shiho,3)
+    end
+
+    if hasTimeElapsed(timeLimit_10) and shouldExecuteWithProbability(probability_20) and canSelectMotion(MOTION_1, nowTime) then
+        -- くびかしげ
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        alone_wait_time(Characters.Shiho,0.1)
+        
+        change_animation(Characters.Shiho, Motions.w_cool_tilthead_02, 0)
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        alone_wait_time(Characters.Shiho,3)
+
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        change_animation(Characters.Shiho, Motions.w_cool_idl_01, 0)
+        alone_wait_time(Characters.Shiho,3)
+
+        -- モーション選択時間を記録
+         lastSelectedTimes[MOTION_1] = nowTime
+    end
+
+    if hasTimeElapsed(timeLimit_10) and shouldExecuteWithProbability(probability_15) and canSelectMotion(MOTION_2, nowTime) then
+        -- うなずき
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        alone_wait_time(Characters.Shiho,0.1)
+        
+        change_animation(Characters.Shiho, Motions.w_normal_nod_01, 0)
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        alone_wait_time(Characters.Shiho,3)
+
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        change_animation(Characters.Shiho, Motions.w_cool_idl_01, 0)
+        alone_wait_time(Characters.Shiho,3)
+
+        -- モーション選択時間を記録
+         lastSelectedTimes[MOTION_2] = nowTime
+    end
+
+    if hasTimeElapsed(timeLimit_10) and shouldExecuteWithProbability(probability_20) and canSelectMotion(MOTION_3, nowTime) then
+        -- くびかしげ
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        alone_wait_time(Characters.Shiho,0.1)
+        
+        change_animation(Characters.Shiho, Motions.w_normal_tilthead_03, 0)
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        alone_wait_time(Characters.Shiho,3)
+
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        change_animation(Characters.Shiho, Motions.w_cool_idl_01, 0)
+        alone_wait_time(Characters.Shiho,3)
+
+        -- モーション選択時間を記録
+         lastSelectedTimes[MOTION_3] = nowTime
+    end
+
+    if hasTimeElapsed(timeLimit_10) and shouldExecuteWithProbability(probability_15) and canSelectMotion(MOTION_4, nowTime) then
+        -- うなずき
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        alone_wait_time(Characters.Shiho,0.1)
+        
+        change_animation(Characters.Shiho, Motions.w_silent_nod_03, 0)
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        alone_wait_time(Characters.Shiho,3)
+
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        change_animation(Characters.Shiho, Motions.w_cool_idl_01, 0)
+        alone_wait_time(Characters.Shiho,3)
+
+        -- モーション選択時間を記録
+         lastSelectedTimes[MOTION_4] = nowTime
+    end
+
+    if hasTimeElapsed(timeLimit_10) and shouldExecuteWithProbability(probability_20) and canSelectMotion(MOTION_5, nowTime) then
+        -- くびかしげ
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        alone_wait_time(Characters.Shiho,0.1)
+        
+        change_animation(Characters.Shiho, Motions.w_silent_tilthead_03, 0)
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        alone_wait_time(Characters.Shiho,3)
+
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        change_animation(Characters.Shiho, Motions.w_cool_idl_01, 0)
+        alone_wait_time(Characters.Shiho,3)
+
+        -- モーション選択時間を記録
+         lastSelectedTimes[MOTION_5] = nowTime
+    end
+
+    if hasTimeElapsed(timeLimit_10) and shouldExecuteWithProbability(probability_15) and canSelectMotion(MOTION_6, nowTime) then
+        -- 腕組
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        alone_wait_time(Characters.Shiho,0.1)
+        
+        change_animation(Characters.Shiho, Motions.w_cool_joy_01, 0)
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.smile01)
+        alone_wait_time(Characters.Shiho,3)
+
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        change_animation(Characters.Shiho, Motions.w_cool_idl_01, 0)
+        alone_wait_time(Characters.Shiho,3)
+
+        -- モーション選択時間を記録
+         lastSelectedTimes[MOTION_6] = nowTime
+    end
+
+    if hasTimeElapsed(timeLimit_15) and shouldExecuteWithProbability(probability_30) then
+        -- 立ち止まる
+        change_npc_eye(Characters.Shiho, EyePresets.normal)
+        change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+        change_animation(Characters.Shiho, Motions.w_cool_idl_01, 0)
+        alone_wait_time(Characters.Shiho,3)
+    end
+
+    change_npc_eye(Characters.Shiho, EyePresets.normal)
+    change_npc_mouth(Characters.Shiho, LipSyncPresets.normal01)
+    change_animation(Characters.Shiho, Motions.w_cool_idl_01, 0)
+    alone_wait_time(Characters.Shiho,3)
+end
