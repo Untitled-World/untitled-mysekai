@@ -1,0 +1,134 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 2236857596319517741
+  },
+  "m_Name": "Cinemachine Track",
+  "m_Version": 3,
+  "m_AnimClip": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Locked": 0,
+  "m_Muted": 0,
+  "m_CustomPlayableFullTypename": "",
+  "m_Curves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Parent": {
+    "m_FileID": 0,
+    "m_PathID": -7549059012925858357
+  },
+  "m_Children": [],
+  "m_Clips": [
+    {
+      "m_Version": 1,
+      "m_Start": 0.0,
+      "m_ClipIn": 0.0,
+      "m_Asset": {
+        "m_FileID": 0,
+        "m_PathID": -5829174516647876347
+      },
+      "m_Duration": 6.6141187765946015,
+      "m_TimeScale": 1.0,
+      "m_ParentTrack": {
+        "m_FileID": 0,
+        "m_PathID": 7328680273050166060
+      },
+      "m_EaseInDuration": 0.0,
+      "m_EaseOutDuration": 0.0,
+      "m_BlendInDuration": -1.0,
+      "m_BlendOutDuration": -1.0,
+      "m_MixInCurve": {
+        "m_Curve": [
+          {
+            "time": 0.0,
+            "value": 0.0,
+            "inSlope": 0.0642741322517395,
+            "outSlope": 0.0642741322517395,
+            "weightedMode": 0,
+            "inWeight": 0.0,
+            "outWeight": 0.8372976779937744
+          },
+          {
+            "time": 0.23891180753707886,
+            "value": 0.33498477935791016,
+            "inSlope": 3.1059186458587646,
+            "outSlope": 3.1059186458587646,
+            "weightedMode": 0,
+            "inWeight": 0.452497273683548,
+            "outWeight": 0.3333333432674408
+          },
+          {
+            "time": 0.47213757038116455,
+            "value": 0.8698036670684814,
+            "inSlope": 0.5017353296279907,
+            "outSlope": 0.5017353296279907,
+            "weightedMode": 0,
+            "inWeight": 0.5224414467811584,
+            "outWeight": 0.19797727465629578
+          },
+          {
+            "time": 1.0,
+            "value": 1.0,
+            "inSlope": 0.04153415933251381,
+            "outSlope": 0.04153415933251381,
+            "weightedMode": 0,
+            "inWeight": 0.22411108016967773,
+            "outWeight": 0.0
+          }
+        ],
+        "m_PreInfinity": 2,
+        "m_PostInfinity": 2,
+        "m_RotationOrder": 4
+      },
+      "m_MixOutCurve": {
+        "m_Curve": [
+          {
+            "time": 0.0,
+            "value": 1.0,
+            "inSlope": 0.0,
+            "outSlope": 0.0,
+            "weightedMode": 0,
+            "inWeight": 0.0,
+            "outWeight": 0.0
+          },
+          {
+            "time": 1.0,
+            "value": 0.0,
+            "inSlope": 0.0,
+            "outSlope": 0.0,
+            "weightedMode": 0,
+            "inWeight": 0.0,
+            "outWeight": 0.0
+          }
+        ],
+        "m_PreInfinity": 2,
+        "m_PostInfinity": 2,
+        "m_RotationOrder": 4
+      },
+      "m_BlendInCurveMode": 1,
+      "m_BlendOutCurveMode": 0,
+      "m_ExposedParameterNames": [],
+      "m_AnimationCurves": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Recordable": 0,
+      "m_PostExtrapolationMode": 0,
+      "m_PreExtrapolationMode": 0,
+      "m_PostExtrapolationTime": 0.0,
+      "m_PreExtrapolationTime": 0.0,
+      "m_DisplayName": "Virtual Camera_02"
+    }
+  ],
+  "m_Markers": {
+    "m_Objects": []
+  }
+}
