@@ -1,0 +1,631 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6959115028198254016
+  },
+  "m_Name": "ChangeEyePresetClip(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)",
+  "EyeDataList": [
+    {
+      "PatternName": "normal",
+      "OpenEyeIndex": 1,
+      "CloseEyeIndex": 5,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "normal_angry",
+      "OpenEyeIndex": 18,
+      "CloseEyeIndex": 6,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "normal_sad",
+      "OpenEyeIndex": 19,
+      "CloseEyeIndex": 7,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "angry",
+      "OpenEyeIndex": 2,
+      "CloseEyeIndex": 6,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "sad",
+      "OpenEyeIndex": 3,
+      "CloseEyeIndex": 7,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "sparkling",
+      "OpenEyeIndex": 4,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "normal_r",
+      "OpenEyeIndex": 9,
+      "CloseEyeIndex": 5,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "normal_angry_r",
+      "OpenEyeIndex": 22,
+      "CloseEyeIndex": 6,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "normal_sad_r",
+      "OpenEyeIndex": 23,
+      "CloseEyeIndex": 7,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "angry_r",
+      "OpenEyeIndex": 10,
+      "CloseEyeIndex": 6,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "sad_r",
+      "OpenEyeIndex": 11,
+      "CloseEyeIndex": 7,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "normal_l",
+      "OpenEyeIndex": 13,
+      "CloseEyeIndex": 5,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "normal_angry_l",
+      "OpenEyeIndex": 26,
+      "CloseEyeIndex": 6,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "normal_sad_l",
+      "OpenEyeIndex": 27,
+      "CloseEyeIndex": 7,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "angry_l",
+      "OpenEyeIndex": 14,
+      "CloseEyeIndex": 6,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "sad_l",
+      "OpenEyeIndex": 15,
+      "CloseEyeIndex": 7,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "smile",
+      "OpenEyeIndex": 8,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "smile_angry",
+      "OpenEyeIndex": 16,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "smile_sad",
+      "OpenEyeIndex": 12,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "trouble",
+      "OpenEyeIndex": 20,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "wink",
+      "OpenEyeIndex": 24,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "round_eyes",
+      "OpenEyeIndex": 28,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "close_normal",
+      "OpenEyeIndex": 5,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "close_angry",
+      "OpenEyeIndex": 6,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "close_sad",
+      "OpenEyeIndex": 7,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "hohoemi",
+      "OpenEyeIndex": 17,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "surprise",
+      "OpenEyeIndex": 21,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "uniq1_airi",
+      "OpenEyeIndex": 29,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "uniq1_saki",
+      "OpenEyeIndex": 29,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "uniq1_shiho",
+      "OpenEyeIndex": 29,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "uniq1_an",
+      "OpenEyeIndex": 29,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "uniq1_akito",
+      "OpenEyeIndex": 29,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "uniq1_tsukasa",
+      "OpenEyeIndex": 29,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "uniq2_tsukasa",
+      "OpenEyeIndex": 30,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "uniq1_emu",
+      "OpenEyeIndex": 29,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "uniq2_emu",
+      "OpenEyeIndex": 30,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "uniq1_nene",
+      "OpenEyeIndex": 29,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "uniq1_rui",
+      "OpenEyeIndex": 29,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "uniq2_rui",
+      "OpenEyeIndex": 30,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "uniq1_wnsmiku",
+      "OpenEyeIndex": 29,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "uniq1_ena",
+      "OpenEyeIndex": 29,
+      "CloseEyeIndex": 31,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "uniq2_ena",
+      "OpenEyeIndex": 30,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "uniq1_mizuki",
+      "OpenEyeIndex": 29,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg1_normal",
+      "OpenEyeIndex": 0,
+      "CloseEyeIndex": 4,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg1_angry",
+      "OpenEyeIndex": 1,
+      "CloseEyeIndex": 5,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg1_sad",
+      "OpenEyeIndex": 2,
+      "CloseEyeIndex": 6,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg1_sparkling",
+      "OpenEyeIndex": 3,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg1_smile",
+      "OpenEyeIndex": 7,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg1_round_eyes",
+      "OpenEyeIndex": 27,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg1_close_normal",
+      "OpenEyeIndex": 4,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg1_close_angry",
+      "OpenEyeIndex": 5,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg1_close_sad",
+      "OpenEyeIndex": 6,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg1_smile_sad",
+      "OpenEyeIndex": 11,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg1_smile_angry",
+      "OpenEyeIndex": 15,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg2_normal",
+      "OpenEyeIndex": 0,
+      "CloseEyeIndex": 4,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg2_normal_angry",
+      "OpenEyeIndex": 1,
+      "CloseEyeIndex": 5,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg2_sad",
+      "OpenEyeIndex": 18,
+      "CloseEyeIndex": 4,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg2_normal_sad",
+      "OpenEyeIndex": 2,
+      "CloseEyeIndex": 4,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg2_sparkling",
+      "OpenEyeIndex": 3,
+      "CloseEyeIndex": 4,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg2_smile",
+      "OpenEyeIndex": 7,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg2_round_eyes",
+      "OpenEyeIndex": 27,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg2_close",
+      "OpenEyeIndex": 11,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg2_close_normal",
+      "OpenEyeIndex": 4,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg2_close_angry",
+      "OpenEyeIndex": 5,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg2_smile_angry",
+      "OpenEyeIndex": 15,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg2_happy",
+      "OpenEyeIndex": 19,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg3_close_sad",
+      "OpenEyeIndex": 6,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg3_normal",
+      "OpenEyeIndex": 0,
+      "CloseEyeIndex": 4,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg3_angry",
+      "OpenEyeIndex": 31,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg3_sad",
+      "OpenEyeIndex": 18,
+      "CloseEyeIndex": 4,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg3_sparkling",
+      "OpenEyeIndex": 3,
+      "CloseEyeIndex": 4,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg3_smile",
+      "OpenEyeIndex": 7,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg3_round_eyes",
+      "OpenEyeIndex": 27,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg3_close_normal",
+      "OpenEyeIndex": 4,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg4_normal",
+      "OpenEyeIndex": 0,
+      "CloseEyeIndex": 4,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg4_angry",
+      "OpenEyeIndex": 21,
+      "CloseEyeIndex": 5,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg4_normal_angry",
+      "OpenEyeIndex": 1,
+      "CloseEyeIndex": 5,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg4_sad",
+      "OpenEyeIndex": 18,
+      "CloseEyeIndex": 6,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg4_normal_sad",
+      "OpenEyeIndex": 2,
+      "CloseEyeIndex": 6,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg4_normal_sparkling",
+      "OpenEyeIndex": 3,
+      "CloseEyeIndex": 12,
+      "BlinkEnabled": 1,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg4_smile",
+      "OpenEyeIndex": 7,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg4_round_eyes",
+      "OpenEyeIndex": 27,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg4_close_normal",
+      "OpenEyeIndex": 4,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg4_close_angry",
+      "OpenEyeIndex": 5,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg4_close_sad",
+      "OpenEyeIndex": 6,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg4_smile_sad",
+      "OpenEyeIndex": 12,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg4_smile_angry",
+      "OpenEyeIndex": 16,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    },
+    {
+      "PatternName": "egg4_happy",
+      "OpenEyeIndex": 19,
+      "CloseEyeIndex": -1,
+      "BlinkEnabled": 0,
+      "TextureIndex": 0
+    }
+  ],
+  "SelectIndex": 26
+}
