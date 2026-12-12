@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 2831468029653966101
+  },
+  "m_Name": "FadeCharacterClip(Clone)(Clone)",
+  "AnimationCurve": {
+    "m_Curve": [
+      {
+        "time": 0.9586334228515625,
+        "value": -0.00048828125,
+        "inSlope": 24.185909271240234,
+        "outSlope": 24.185909271240234,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.3333333432674408
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 24.185909271240234,
+        "outSlope": 24.185909271240234,
+        "weightedMode": 0,
+        "inWeight": 0.3333333432674408,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  }
+}
